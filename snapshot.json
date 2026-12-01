@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T13:48:23.000Z",
+ "generatedAt": "2026-12-01T14:00:56.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -14,13 +14,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-11-30T13:48:23.000Z",
-   "end": "2026-12-01T13:48:23.000Z"
+   "start": "2026-11-30T14:00:56.000Z",
+   "end": "2026-12-01T14:00:56.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
-   "start": "2026-11-24T13:48:23.000Z",
-   "end": "2026-12-01T13:48:23.000Z"
+   "start": "2026-11-24T14:00:56.000Z",
+   "end": "2026-12-01T14:00:56.000Z"
   }
  },
  "players": [
@@ -1523,5 +1523,5 @@
   }
  ],
  "errors": [],
- "discord": "**Green Team scout** (updated <t:1796132903:R>)\n_Bingo starts <t:1796533200:F>. This is pre-bingo activity._\n**Working on now (last 24h):**\n- 1.5m Agility EXP: 1 player (air5wolf 100k xp agility)\n- 2m Farming EXP: 1 player (VitamineMe 142k xp farming)\n- 200 Amoxliatl KC: 1 player (oDapperDano 1 Amoxliatl)\n- Any Jar: 2 players (J usti 19 Alchemical Hydra, VitamineMe 117 Cerberus)\n- 4 Moons Uniques: 1 player (hoilmion 18 Moons chests)\n- 2 Gauntlet Uniques: 1 player (i like plant 3 Corrupted Gauntlet)\n**Maybe (guesses from XP):** Revenant Unique (5), 2 Zenyte Shards (5), 2 TDs Uniques (5), Blood Shard (3)\n_9 Green players have not updated WOM in 24h+, so their recent work is hidden._\nFull board: <{{SITE_URL}}>"
+ "discord": "**Green Team scout** (updated <t:1796133656:R>)\n_Bingo starts <t:1796533200:F>. This is pre-bingo activity._\n**Working on now (last 24h):**\n- 1.5m Agility EXP: 1 player (air5wolf 100k xp agility)\n- 2m Farming EXP: 1 player (VitamineMe 142k xp farming)\n- 200 Amoxliatl KC: 1 player (oDapperDano 1 Amoxliatl)\n- Any Jar: 2 players (J usti 19 Alchemical Hydra, VitamineMe 117 Cerberus)\n- 4 Moons Uniques: 1 player (hoilmion 18 Moons chests)\n- 2 Gauntlet Uniques: 1 player (i like plant 3 Corrupted Gauntlet)\n**Maybe (guesses from XP):** Revenant Unique (5), 2 Zenyte Shards (5), 2 TDs Uniques (5), Blood Shard (3)\n_9 Green players have not updated WOM in 24h+, so their recent work is hidden._\nFull board: <{{SITE_URL}}>"
 }
