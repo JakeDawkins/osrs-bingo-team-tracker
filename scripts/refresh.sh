@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Hourly refresh: pull Green Team's WOM gains, write snapshot.json, and push it
-# to the "data" branch. The Netlify site reads that file from GitHub, so data
-# updates never trigger a Netlify deploy.
+# Manual refresh from a laptop: same as .github/workflows/refresh.yml, which
+# runs this hourly on GitHub. Pulls Green Team's WOM gains, writes
+# snapshot.json, and pushes it to the "data" branch.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -14,10 +14,10 @@ if [ ! -e "$DATA/.git" ]; then
 fi
 git -C "$DATA" pull --quiet --ff-only origin data
 
-uv run --quiet scout/bingo_scout.py --out "$DATA/snapshot.json"
+uv run --quiet scout/bingo_scout.py --out "$DATA/snapshot.json" --state "$DATA/state"
 
 cd "$DATA"
-git add snapshot.json
+git add snapshot.json state
 if git diff --cached --quiet; then
   echo "No change in snapshot."
   exit 0

@@ -7,7 +7,8 @@
 Pulls Green Team's gains from Wise Old Man (WOM), maps them to bingo tiles,
 and writes a snapshot JSON that site/index.html renders.
 
-Run: uv run scout/bingo_scout.py [--out PATH]   (default: site/data/snapshot.json)
+Run: uv run scout/bingo_scout.py [--out PATH] [--state DIR]
+(defaults: site/data/snapshot.json and state/)
 """
 from __future__ import annotations
 
@@ -29,7 +30,7 @@ API = "https://api.wiseoldman.net/v2"
 USER_AGENT = "bingo-scout"
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_OUT = ROOT / "site" / "data" / "snapshot.json"
-STATE = ROOT / "state"
+DEFAULT_STATE = ROOT / "state"
 
 # Minimum gain in a window before it counts as evidence.
 SKILL_MIN_XP = 15_000
@@ -273,7 +274,10 @@ def main() -> int:
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
-    out_path = ap.parse_args().out.resolve()
+    ap.add_argument("--state", type=Path, default=DEFAULT_STATE,
+                    help="where the previous run and history are kept")
+    args = ap.parse_args()
+    out_path, state_dir = args.out.resolve(), args.state.resolve()
     now = datetime.now(timezone.utc)
     comp = wom_get(f"/competitions/{COMPETITION_ID}")
     starts = parse_iso(comp["startsAt"])
@@ -349,7 +353,7 @@ def main() -> int:
 
     # Previous snapshot for "change since last run".
     prev = {}
-    prev_path = STATE / "last_tiles.json"
+    prev_path = state_dir / "last_tiles.json"
     if prev_path.exists():
         try:
             prev = json.loads(prev_path.read_text())
@@ -435,10 +439,10 @@ def main() -> int:
     snapshot["discord"] = discord_message(snapshot)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    STATE.mkdir(exist_ok=True)
+    state_dir.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(snapshot, indent=1))
     prev_path.write_text(json.dumps({t["id"]: {"peopleNow": t["peopleNow"]} for t in tiles_out}))
-    hist = STATE / "history.jsonl"
+    hist = state_dir / "history.jsonl"
     with hist.open("a") as f:
         f.write(json.dumps({"at": snapshot["generatedAt"],
                             "tiles": {t["id"]: [t["peopleNow"], t.get("green")] for t in tiles_out}}) + "\n")
