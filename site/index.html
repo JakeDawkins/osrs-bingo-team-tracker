@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Green Team Scout</title>
+<meta name="description" content="Which RNG Rejects bingo tiles Green Team is working on, estimated hourly from Wise Old Man gains.">
+<!-- Hourly data lives on the repo's "data" branch so data updates never need a Netlify redeploy. -->
+<meta name="scout-data" content="https://raw.githubusercontent.com/jakedawkins/osrs-bingo-team-tracker/data/snapshot.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: scout report. Header + summary strip, then the 6x6 board beside the selected tile's evidence, then ranked tiles, Discord post, roster. */
+:root {
+  --bg: #f3f1ec; --surface: #ffffff; --surface-2: #ebe7df; --line: #d9d3c7;
+  --fg: #1f1c17; --muted: #6b6457; --accent: #8a5d00; --accent-soft: #f6e7bf;
+  --green: #1d8656; --green-soft: #d8efe3; --red: #c0352d; --red-soft: #f7dcd9;
+  --warn: #b85c00; --warn-soft: #fbe6cf;
+  --font-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #191712; --surface: #23201a; --surface-2: #2d2921; --line: #3b362c;
+  --fg: #ede6d6; --muted: #a39a88; --accent: #ffd54a; --accent-soft: #3d3418;
+  --green: #4cc38a; --green-soft: #183a2a; --red: #ef6b62; --red-soft: #45201d;
+  --warn: #f5a04a; --warn-soft: #43301a; color-scheme: dark;
+} }
+:root[data-theme="dark"] {
+  --bg: #191712; --surface: #23201a; --surface-2: #2d2921; --line: #3b362c;
+  --fg: #ede6d6; --muted: #a39a88; --accent: #ffd54a; --accent-soft: #3d3418;
+  --green: #4cc38a; --green-soft: #183a2a; --red: #ef6b62; --red-soft: #45201d;
+  --warn: #f5a04a; --warn-soft: #43301a; color-scheme: dark;
+}
+:root { --sprite: url("board_sprite.jpg"); }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 14px; line-height: 1.5; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 20px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 20px; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 700; letter-spacing: .01em; margin: 0; text-wrap: balance; }
+h1 { font-size: 34px; line-height: 1.05; }
+h2 { font-size: 22px; }
+h3 { font-size: 20px; }
+.muted { color: var(--muted); }
+.num { font-variant-numeric: tabular-nums; }
+.eyebrow { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+
+header.top { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; }
+header.top .title { display: grid; gap: 4px; min-width: 0; }
+.team-dot { display: inline-block; width: .55em; height: .55em; border-radius: 50%; background: var(--green); margin-right: .3em; vertical-align: .12em; }
+.fresh { display: grid; gap: 2px; text-align: right; font-size: 13px; }
+.fresh strong { font-weight: 600; }
+.fresh.late strong { color: var(--warn); }
+
+.banner { border: 1px solid var(--line); background: var(--surface-2); border-radius: 8px; padding: 10px 14px; font-size: 13px; }
+.banner.warn { background: var(--warn-soft); border-color: transparent; }
+
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.stat { background: var(--surface); padding: 12px 14px; display: grid; gap: 2px; min-width: 0; }
+.stat .v { font-family: var(--font-display); font-size: 30px; line-height: 1; font-variant-numeric: tabular-nums; }
+.stat .l { font-size: 12px; color: var(--muted); }
+@media (max-width: 640px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.main { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+@media (max-width: 860px) { .main { grid-template-columns: minmax(0, 1fr); } }
+
+.board { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; padding: 4px; background: #2a251d; border-radius: 10px; }
+.tile { position: relative; aspect-ratio: 1; max-width: 100%; border: 0; padding: 0; border-radius: 5px; cursor: pointer; overflow: hidden;
+  background-image: var(--sprite); background-size: 600% 600%; background-color: #3e3529;
+  outline: 3px solid transparent; outline-offset: -3px; transition: filter .15s, outline-color .15s; }
+.tile:focus-visible { outline-color: #fff; }
+.tile.st-quiet, .tile.st-earlier { filter: grayscale(.85) brightness(.55); }
+.tile.st-earlier { filter: grayscale(.5) brightness(.75); }
+.tile.st-possible { outline: 2px dashed #e8d9a6; outline-offset: -2px; }
+.tile.st-active { outline-color: #ffd54a; }
+.tile.st-hot { outline-color: #ff9d2e; outline-width: 4px; outline-offset: -4px; }
+.tile.st-close { outline-color: #ff9d2e; outline-width: 4px; outline-offset: -4px; }
+.tile.st-claimed { outline-color: #ff5c52; outline-width: 4px; outline-offset: -4px; }
+.tile.sel { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--fg); z-index: 1; }
+.tile:hover { filter: none; }
+.badge { position: absolute; right: 3px; bottom: 3px; min-width: 22px; padding: 1px 5px; border-radius: 999px; font-size: 12px; font-weight: 700; line-height: 18px; text-align: center;
+  background: rgba(0,0,0,.78); color: #ffd54a; font-variant-numeric: tabular-nums; }
+.badge.zero { display: none; }
+.bar { position: absolute; left: 4px; right: 4px; bottom: 26px; height: 5px; border-radius: 3px; background: rgba(0,0,0,.6); overflow: hidden; }
+.bar i { position: absolute; left: 0; top: 0; bottom: 0; }
+.bar .g { background: #4cc38a; }
+.bar .r { background: #ef6b62; height: 2px; top: auto; }
+@media (max-width: 520px) { .badge { font-size: 10px; line-height: 14px; min-width: 16px; padding: 0 3px; right: 2px; bottom: 2px; } .bar { bottom: 18px; height: 4px; } }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--muted); margin-top: 8px; }
+.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; border: 2px solid; }
+.lg-claimed::before { border-color: #ff5c52 !important; }
+.lg-hot::before { border-color: #ff9d2e !important; }
+.lg-active::before { border-color: #ffd54a !important; }
+.lg-possible::before { border-style: dashed !important; border-color: #c9b870 !important; }
+.lg-note::before { display: none; }
+.lg-quiet::before { border-color: var(--line) !important; background: var(--surface-2); }
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: grid; gap: 14px; min-width: 0; }
+.panel-head { display: flex; gap: 10px; align-items: start; justify-content: space-between; flex-wrap: wrap; }
+.chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.c-claimed { background: var(--red-soft); color: var(--red); }
+.c-close, .c-hot { background: var(--warn-soft); color: var(--warn); }
+.c-active { background: var(--accent-soft); color: var(--accent); }
+.c-possible, .c-earlier, .c-quiet { background: var(--surface-2); color: var(--muted); }
+.s-tracked, .s-strong { background: var(--green-soft); color: var(--green); }
+.s-partial { background: var(--accent-soft); color: var(--accent); }
+.s-guess { background: var(--surface-2); color: var(--muted); }
+
+.race { display: grid; gap: 8px; }
+.race-row { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 10px; align-items: center; font-size: 13px; }
+.track { height: 10px; border-radius: 5px; background: var(--surface-2); overflow: hidden; }
+.track i { display: block; height: 100%; border-radius: 5px; }
+.track.green i { background: var(--green); }
+.track.red i { background: var(--red); }
+
+.ev { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.ev li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; padding: 7px 0; border-top: 1px solid var(--line); align-items: center; }
+.ev li:first-child { border-top: 0; }
+.ev .who { font-weight: 600; }
+.ev .what { color: var(--muted); }
+.ev-group { display: grid; gap: 4px; }
+.note { font-size: 13px; color: var(--muted); border-left: 3px solid var(--line); padding-left: 10px; }
+
+.ranked { display: grid; gap: 0; }
+.rk { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 10px 4px; border-top: 1px solid var(--line); cursor: pointer; background: none; border-left: 0; border-right: 0; border-bottom: 0; color: inherit; font: inherit; text-align: left; width: 100%; }
+.rk:first-child { border-top: 0; }
+.rk:hover, .rk:focus-visible { background: var(--surface-2); outline: none; }
+.rk .ico { width: 34px; height: 34px; border-radius: 4px; background-image: var(--sprite); background-size: 600% 600%; }
+.rk .nm { font-weight: 600; }
+.rk .sub { color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
+.rk .ppl { text-align: right; font-size: 13px; color: var(--muted); white-space: nowrap; }
+.rk .ppl b { font-family: var(--font-display); font-size: 22px; color: var(--fg); font-weight: 700; display: block; line-height: 1; }
+
+.discord pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--font-mono); font-size: 12.5px; line-height: 1.55; background: var(--surface-2); border-radius: 8px; padding: 12px 14px; max-height: 360px; overflow: auto; }
+.btn { font: inherit; font-weight: 600; font-size: 13px; padding: 7px 14px; border-radius: 7px; border: 1px solid var(--line); background: var(--fg); color: var(--bg); cursor: pointer; }
+.btn:hover { opacity: .9; }
+.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { text-align: left; font-weight: 600; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td { padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.r, th.r { text-align: right; }
+tr.stale td { color: var(--muted); }
+.how { font-size: 13px; color: var(--muted); display: grid; gap: 6px; max-width: 75ch; }
+.how p { margin: 0; }
+.empty { padding: 28px 16px; text-align: center; color: var(--muted); }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+@media (max-width: 860px) { .two { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="title">
+      <span class="eyebrow" id="compTitle">RNG Rejects bingo</span>
+      <h1><span class="team-dot"></span>Green Team Scout</h1>
+      <span class="muted">Which tiles Green is grinding, estimated from their Wise Old Man gains.</span>
+    </div>
+    <div class="fresh" id="fresh"><span class="muted">Waiting for data</span></div>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <section class="stats" aria-label="Summary">
+    <div class="stat"><span class="v" id="stActive">–</span><span class="l">Green players with gains in the last 24h</span></div>
+    <div class="stat"><span class="v" id="stTiles">–</span><span class="l">Tiles with Green activity in the last 24h</span></div>
+    <div class="stat"><span class="v" id="stClose">–</span><span class="l">WOM tiles Green is 75%+ through</span></div>
+    <div class="stat"><span class="v" id="stStale">–</span><span class="l">Green players not updated on WOM for 24h+</span></div>
+  </section>
+
+  <section class="main">
+    <div>
+      <div class="board" id="board" role="grid" aria-label="Bingo board"></div>
+      <div class="legend">
+        <span class="lg-claimed">Green hit the total</span>
+        <span class="lg-hot">Hot or nearly done</span>
+        <span class="lg-active">Active</span>
+        <span class="lg-possible">Guess from XP</span>
+        <span class="lg-quiet">Quiet</span>
+        <span class="lg-note">Badge = Green players on it in the last 24h</span>
+      </div>
+    </div>
+    <article class="panel" id="detail" aria-live="polite">
+      <div class="empty">Pick a tile to see who on Green is working on it.</div>
+    </article>
+  </section>
+
+  <section class="two">
+    <article class="panel">
+      <div class="panel-head"><h2>Tiles Green is on</h2><span class="muted" id="rankedNote"></span></div>
+      <div class="ranked" id="ranked"><div class="empty">No data yet.</div></div>
+    </article>
+    <article class="panel discord">
+      <div class="panel-head">
+        <h2>Discord post</h2>
+        <button class="btn" id="copyBtn" type="button">Copy</button>
+      </div>
+      <pre id="discordText" tabindex="0">The summary appears here after the first update.</pre>
+      <span class="muted" style="font-size:12px">Timestamps use Discord's &lt;t:…&gt; format, so each reader sees their own time zone.</span>
+    </article>
+  </section>
+
+  <article class="panel">
+    <div class="panel-head"><h2>Green roster</h2><span class="muted" id="rosterNote"></span></div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Player</th><th>Last WOM update</th><th class="r">XP, 24h</th><th>Top gains, 24h</th><th class="r">New clog slots</th></tr></thead>
+        <tbody id="roster"><tr><td colspan="5" class="empty">No data yet.</td></tr></tbody>
+      </table>
+    </div>
+  </article>
+
+  <section class="how">
+    <h3 style="color:var(--fg)">How the estimate works</h3>
+    <p>Every hour a script pulls each Green player's gains from Wise Old Man for the last 24 hours and for the whole bingo, then maps them to tiles. A player counts toward a tile when their gains match it.</p>
+    <p><b>WOM tile</b> means the tile is itself a WOM total, such as 2m Thieving. <b>Boss KC</b> means kills that only fit that tile, such as Zulrah KC for Zulrah uniques. <b>Shared KC</b> means kills that also feed another tile, such as Cerberus for Any Jar. <b>Guess</b> means XP that could mean several tiles, such as slayer XP for Tormented Demons or Zenyte.</p>
+    <p>WOM only sees what the hiscores track, and only after a player updates (the RuneLite plugin does it on logout). Champion scrolls, revenants, gorillas and tormented demons have no hiscore, so those tiles are guesses at best. New collection log slots hint that someone got a new drop.</p>
+    <p><b>Terms.</b> WOM is Wise Old Man, the stat tracker the bingo uses. KC is kill count. XP is experience. Clog is the in-game collection log.</p>
+    <p><b>Sources.</b> Gains come from the <a href="https://wiseoldman.net/competitions/168538" target="_blank" rel="noopener" style="color:inherit">WOM competition page</a> and each player's WOM profile. Tile rules come from the organizers' tile-by-tile doc.</p>
+  </section>
+</div>
+
+<script>
+(function () {
+  const SPRITE_POS = (r, c) => `${c * 20}% ${r * 20}%`;
+  const STATUS = {
+    claimed: "Green hit the total", close: "Green is close", hot: "Hot", active: "Active",
+    possible: "Guess", earlier: "Earlier only", quiet: "Quiet",
+  };
+  const STRENGTH = { tracked: "WOM tile", strong: "Boss KC", partial: "Shared KC", guess: "Guess" };
+  let snap = null, selected = null, dataNote = "";
+
+  const el = (tag, attrs, ...kids) => {
+    const n = document.createElement(tag);
+    if (attrs) for (const [k, v] of Object.entries(attrs)) {
+      if (v == null || v === false) continue;
+      if (k === "class") n.className = v; else if (k === "style") n.style.cssText = v;
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v === true ? "" : v);
+    }
+    for (const kid of kids.flat()) if (kid != null && kid !== false) n.append(kid.nodeType ? kid : String(kid));
+    return n;
+  };
+  const $ = (id) => document.getElementById(id);
+  const fmt = (v) => {
+    v = Number(v) || 0;
+    if (Math.abs(v) >= 1e6) return (v / 1e6).toFixed(2).replace(/\.?0+$/, "") + "m";
+    if (Math.abs(v) >= 1e4) return Math.round(v / 1e3) + "k";
+    if (Math.abs(v) >= 1e3) return (v / 1e3).toFixed(1).replace(/\.0$/, "") + "k";
+    return String(Math.round(v));
+  };
+  const ago = (iso) => {
+    if (!iso) return "never";
+    const s = (Date.now() - new Date(iso).getTime()) / 1000;
+    if (s < 90) return "just now";
+    if (s < 3600) return Math.round(s / 60) + " min ago";
+    if (s < 86400 * 2) return Math.round(s / 3600) + " h ago";
+    return Math.round(s / 86400) + " days ago";
+  };
+  const when = (iso) => new Date(iso).toLocaleString([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+
+  function renderFresh() {
+    const f = $("fresh");
+    f.replaceChildren();
+    if (!snap) { f.append(el("span", { class: "muted" }, dataNote || "Waiting for data")); return; }
+    const ageH = (Date.now() - new Date(snap.generatedAt).getTime()) / 3.6e6;
+    f.className = "fresh" + (ageH > 2 ? " late" : "");
+    f.append(el("strong", null, "Updated " + ago(snap.generatedAt)), el("span", { class: "muted" }, when(snap.generatedAt)));
+    if (ageH > 2) f.append(el("span", { class: "muted" }, "Hourly updates look stuck"));
+  }
+
+  function render() {
+    renderFresh();
+    if (!snap) return;
+    const c = snap.competition, tiles = snap.tiles, players = snap.players;
+    $("compTitle").textContent = c.title;
+    const b = $("banner");
+    if (!c.started) {
+      b.hidden = false; b.className = "banner";
+      b.textContent = `Bingo starts ${when(c.startsAt)}. Until then this shows Green's activity from the last 24 hours and last 7 days, and WOM tile totals stay at zero.`;
+    } else if (c.finished) {
+      b.hidden = false; b.className = "banner"; b.textContent = `Bingo ended ${when(c.endsAt)}.`;
+    } else if (snap.errors && snap.errors.length) {
+      b.hidden = false; b.className = "banner warn";
+      b.textContent = `WOM did not return data for ${snap.errors.length} Green player(s) this run, so counts may be low.`;
+    } else b.hidden = true;
+
+    $("stActive").textContent = `${players.filter((p) => p.recentXp > 0 || p.recentTop.length).length}/${players.length}`;
+    $("stTiles").textContent = tiles.filter((t) => t.peopleNow > 0).length;
+    $("stClose").textContent = tiles.filter((t) => t.status === "close" || t.status === "claimed").length;
+    $("stStale").textContent = players.filter((p) => p.stale).length;
+
+    // Board
+    const board = $("board");
+    board.replaceChildren(...tiles.map((t) => {
+      const label = `${t.name}: ${STATUS[t.status]}, ${t.peopleNow} Green player${t.peopleNow === 1 ? "" : "s"} in the last 24h`;
+      const btn = el("button", {
+        class: `tile st-${t.status}${selected === t.id ? " sel" : ""}`, type: "button", title: label, "aria-label": label,
+        style: `background-position:${SPRITE_POS(t.row, t.col)}`, onclick: () => select(t.id),
+      });
+      if (t.target) {
+        btn.append(el("span", { class: "bar" },
+          el("i", { class: "g", style: `width:${Math.min(100, t.greenPct)}%` }),
+          el("i", { class: "r", style: `width:${Math.min(100, t.redPct)}%` })));
+      }
+      btn.append(el("span", { class: "badge" + (t.peopleNow ? "" : " zero") }, t.peopleNow));
+      return btn;
+    }));
+
+    // Ranked list
+    const order = { claimed: 0, close: 1, hot: 2, active: 3, possible: 4, earlier: 5, quiet: 6 };
+    const ranked = tiles.filter((t) => t.status !== "quiet")
+      .sort((a, z) => order[a.status] - order[z.status] || z.score - a.score);
+    $("rankedNote").textContent = `${ranked.length} of ${tiles.length}`;
+    $("ranked").replaceChildren(...(ranked.length ? ranked.map((t) => {
+      const first = t.evidence.slice(0, 2).map((e) => `${e.player} ${e.text}`).join(" · ");
+      const sub = t.target ? `Green ${fmt(t.green)}/${fmt(t.target)} (${Math.round(t.greenPct)}%) · Red ${Math.round(t.redPct)}%` : first;
+      return el("button", { class: "rk", type: "button", onclick: () => select(t.id, true) },
+        el("span", { class: "ico", style: `background-position:${SPRITE_POS(t.row, t.col)}`, "aria-hidden": "true" }),
+        el("span", { style: "min-width:0" },
+          el("span", { class: "nm" }, t.name, " "), el("span", { class: `chip c-${t.status}` }, STATUS[t.status]),
+          el("div", { class: "sub" }, sub || "")),
+        el("span", { class: "ppl" }, el("b", null, t.peopleNow), t.peopleLonger > t.peopleNow ? `${t.peopleLonger} total` : "now"));
+    }) : [el("div", { class: "empty" }, "No Green activity matched any tile yet.")]));
+
+    const here = location.origin + location.pathname.replace(/index\.html$/, "");
+    $("discordText").textContent = (snap.discord || "").split("{{SITE_URL}}").join(here);
+
+    // Roster
+    const stale = players.filter((p) => p.stale).length;
+    $("rosterNote").textContent = stale ? `${stale} not updated in 24h+` : "";
+    $("roster").replaceChildren(...players.map((p) => el("tr", { class: p.stale ? "stale" : "" },
+      el("td", null, el("a", { href: `https://wiseoldman.net/players/${encodeURIComponent(p.name)}`, target: "_blank", rel: "noopener", style: "color:inherit" }, p.name)),
+      el("td", null, ago(p.updatedAt)),
+      el("td", { class: "r num" }, p.recentXp ? fmt(p.recentXp) : "–"),
+      el("td", null, p.recentTop.length ? p.recentTop.slice(0, 4).join(", ") : (p.stale ? "Not updated" : "Nothing tracked")),
+      el("td", { class: "r num" }, p.clogRecent ? `+${p.clogRecent}` : "–"))));
+
+    if (!selected && ranked.length) selected = ranked[0].id;
+    renderDetail();
+    board.querySelectorAll(".tile").forEach((n, i) => n.classList.toggle("sel", tiles[i].id === selected));
+  }
+
+  function renderDetail() {
+    const d = $("detail");
+    const t = snap && snap.tiles.find((x) => x.id === selected);
+    if (!t) { d.replaceChildren(el("div", { class: "empty" }, "Pick a tile to see who on Green is working on it.")); return; }
+    const kids = [el("div", { class: "panel-head" },
+      el("div", { style: "display:grid;gap:4px;min-width:0" },
+        el("span", { class: "eyebrow" }, `Row ${t.row + 1}, column ${t.col + 1}`), el("h2", null, t.name)),
+      el("span", { class: `chip c-${t.status}` }, STATUS[t.status]))];
+
+    const nowMsg = `${t.peopleNow} Green player${t.peopleNow === 1 ? "" : "s"} in the last 24h`;
+    const longMsg = t.peopleLonger ? `, ${t.peopleLonger} over the ${snap.competition.started ? "whole bingo" : "last 7 days"}` : "";
+    kids.push(el("div", null, el("b", null, nowMsg), longMsg));
+
+    if (t.target) {
+      const unit = t.unit === "xp" ? " xp" : " kc";
+      kids.push(el("div", { class: "race" },
+        el("div", { class: "eyebrow" }, `Team totals toward ${fmt(t.target)}${unit}`),
+        el("div", { class: "race-row" }, el("span", null, "Green"), el("span", { class: "track green" }, el("i", { style: `width:${Math.min(100, t.greenPct)}%` })), el("span", { class: "num" }, `${fmt(t.green)} · ${Math.round(t.greenPct)}%`)),
+        el("div", { class: "race-row" }, el("span", null, "Red"), el("span", { class: "track red" }, el("i", { style: `width:${Math.min(100, t.redPct)}%` })), el("span", { class: "num" }, `${fmt(t.red)} · ${Math.round(t.redPct)}%`))));
+    }
+
+    const group = (title, list) => list.length ? el("div", { class: "ev-group" },
+      el("div", { class: "eyebrow" }, title),
+      el("ul", { class: "ev" }, ...list.map((e) => el("li", null,
+        el("span", null, el("span", { class: "who" }, e.player), " ", el("span", { class: "what" }, e.text)),
+        el("span", { class: `chip s-${e.strength}` }, STRENGTH[e.strength]))))) : null;
+    const now = t.evidence.filter((e) => e.window === "24h");
+    const earlier = t.evidence.filter((e) => e.window !== "24h");
+    kids.push(group("Evidence, last 24h", now));
+    kids.push(group(snap.competition.started ? "Earlier in the bingo" : "Earlier this week", earlier));
+    if (!t.evidence.length) kids.push(el("div", { class: "muted" }, t.trackable ? "No Green gains match this tile." : "WOM has no data that maps to this tile."));
+    if (t.note) kids.push(el("div", { class: "note" }, t.note));
+    d.replaceChildren(...kids.filter(Boolean));
+  }
+
+  function select(id, scroll) {
+    selected = id;
+    if (!snap) return;
+    document.querySelectorAll("#board .tile").forEach((n, i) => n.classList.toggle("sel", snap.tiles[i].id === id));
+    renderDetail();
+    if (scroll && window.matchMedia("(max-width: 860px)").matches) $("detail").scrollIntoView({ block: "start", behavior: "smooth" });
+  }
+
+  $("copyBtn").addEventListener("click", async () => {
+    const text = $("discordText").textContent;
+    const btn = $("copyBtn");
+    try { await navigator.clipboard.writeText(text); btn.textContent = "Copied"; }
+    catch (e) {
+      const r = document.createRange(); r.selectNodeContents($("discordText"));
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = "Selected, press Ctrl+C";
+    }
+    setTimeout(() => (btn.textContent = "Copy"), 2500);
+  });
+
+  setInterval(renderFresh, 60000);
+
+  // Local dev: ?local reads site/data/snapshot.json written by the scout script.
+  const DATA_URL = new URLSearchParams(location.search).has("local")
+    ? "data/snapshot.json"
+    : document.querySelector('meta[name="scout-data"]').content;
+
+  async function load() {
+    try {
+      const res = await fetch(`${DATA_URL}?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const next = await res.json();
+      if (!snap || next.generatedAt !== snap.generatedAt) { snap = next; render(); }
+    } catch (e) {
+      if (!snap) { dataNote = "Couldn't load scout data (" + e.message + "). Retrying in 5 min."; renderFresh(); }
+    }
+  }
+  load();
+  setInterval(load, 5 * 60 * 1000);
+})();
+</script>
+</body>
+</html>

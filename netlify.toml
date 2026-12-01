@@ -1,0 +1,4 @@
+# Static site, no build step. Netlify deploys only when main changes;
+# hourly data goes to the "data" branch and is fetched by the page at runtime.
+[build]
+  publish = "site"

@@ -1,0 +1,8 @@
+# Local scout state (previous run, history)
+state/
+# Worktree for the data branch, used by scripts/refresh.sh
+.data/
+# Local dev output from scout/bingo_scout.py
+site/data/
+__pycache__/
+.DS_Store
