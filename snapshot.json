@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T23:00:39.000Z",
+ "generatedAt": "2026-12-02T23:10:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T23:00:39.000Z",
-   "end": "2026-12-02T23:00:39.000Z"
+   "start": "2026-12-01T23:10:34.000Z",
+   "end": "2026-12-02T23:10:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T23:00:39.000Z",
-   "end": "2026-12-02T23:00:39.000Z"
+   "start": "2026-11-25T23:10:34.000Z",
+   "end": "2026-12-02T23:10:34.000Z"
   }
  },
  "players": {
@@ -293,16 +293,15 @@
     "lastChangedAt": "2026-11-30T22:35:20.331Z",
     "stale": true,
     "recentXp": 0,
-    "longerXp": 4563179,
+    "longerXp": 4228355,
     "recentTop": [],
     "longerTop": [
      "188 Vardorvis",
      "84 Maggot King",
-     "16 Duke Sucellus",
      "1 CoX CM",
-     "1.58m xp strength",
+     "1.47m xp strength",
      "1.05m xp hunter",
-     "806k xp hitpoints"
+     "757k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 11
@@ -422,19 +421,21 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-02T22:29:46.804Z",
-    "lastChangedAt": "2026-12-02T07:13:17.618Z",
+    "updatedAt": "2026-12-02T23:02:42.602Z",
+    "lastChangedAt": "2026-12-02T23:02:42.602Z",
     "stale": false,
-    "recentXp": 65825,
-    "longerXp": 2563009,
+    "recentXp": 125555,
+    "longerXp": 2622739,
     "recentTop": [
-     "66k xp woodcutting"
+     "75k xp woodcutting",
+     "29k xp defence",
+     "10k xp hitpoints"
     ],
     "longerTop": [
      "17 Corrupted Gauntlet",
      "2 Tempoross",
      "806k xp sailing",
-     "610k xp woodcutting",
+     "620k xp woodcutting",
      "277k xp agility"
     ],
     "clogRecent": 0,
@@ -692,7 +693,7 @@
        "player": "dr loads",
        "window": "longer",
        "strength": "tracked",
-       "text": "270k xp agility"
+       "text": "165k xp agility"
       },
       {
        "player": "eileenie",
@@ -811,8 +812,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 10,
-     "score": 1.4,
+     "peopleLonger": 9,
+     "score": 1.29,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -833,12 +834,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
-      },
-      {
-       "player": "dr loads",
-       "window": "longer",
-       "strength": "guess",
-       "text": "19k xp slayer"
       },
       {
        "player": "eileenie",
@@ -897,12 +892,18 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 5,
-     "score": 0.88,
+     "score": 1.23,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "guess",
+       "text": "42k xp combat, no boss KC"
+      },
       {
        "player": "J usti",
        "window": "24h",
@@ -920,12 +921,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
-      },
-      {
-       "player": "i like plant",
-       "window": "longer",
-       "strength": "guess",
-       "text": "35k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -1005,8 +1000,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 10,
-     "score": 1.4,
+     "peopleLonger": 9,
+     "score": 1.29,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1027,12 +1022,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
-      },
-      {
-       "player": "dr loads",
-       "window": "longer",
-       "strength": "guess",
-       "text": "19k xp slayer"
       },
       {
        "player": "eileenie",
@@ -1091,12 +1080,18 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 5,
-     "score": 0.88,
+     "score": 1.23,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "guess",
+       "text": "42k xp combat, no boss KC"
+      },
       {
        "player": "J usti",
        "window": "24h",
@@ -1114,12 +1109,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
-      },
-      {
-       "player": "i like plant",
-       "window": "longer",
-       "strength": "guess",
-       "text": "35k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -1152,12 +1141,6 @@
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
-      {
-       "player": "dr loads",
-       "window": "longer",
-       "strength": "strong",
-       "text": "16 Duke Sucellus"
-      },
       {
        "player": "dr loads",
        "window": "longer",
@@ -1479,7 +1462,7 @@
        "player": "dr loads",
        "window": "longer",
        "strength": "tracked",
-       "text": "22k xp thieving"
+       "text": "15k xp thieving"
       },
       {
        "player": "surelythiskc",
@@ -1730,7 +1713,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "66k xp woodcutting"
+       "text": "75k xp woodcutting"
       },
       {
        "player": "J usti",
@@ -1825,7 +1808,7 @@
        "player": "dr loads",
        "window": "longer",
        "strength": "guess",
-       "text": "22k xp thieving"
+       "text": "15k xp thieving"
       },
       {
        "player": "surelythiskc",
@@ -2170,8 +2153,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 10,
-     "score": 1.4,
+     "peopleLonger": 9,
+     "score": 1.29,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2192,12 +2175,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
-      },
-      {
-       "player": "dr loads",
-       "window": "longer",
-       "strength": "guess",
-       "text": "19k xp slayer"
       },
       {
        "player": "eileenie",
@@ -2256,12 +2233,18 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 5,
-     "score": 0.88,
+     "score": 1.23,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "guess",
+       "text": "42k xp combat, no boss KC"
+      },
       {
        "player": "J usti",
        "window": "24h",
@@ -2279,12 +2262,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
-      },
-      {
-       "player": "i like plant",
-       "window": "longer",
-       "strength": "guess",
-       "text": "35k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -2420,7 +2397,7 @@
        "player": "dr loads",
        "window": "longer",
        "strength": "guess",
-       "text": "46k xp sailing"
+       "text": "45k xp sailing"
       },
       {
        "player": "eileenie",
@@ -2774,7 +2751,7 @@
        "player": "dr loads",
        "window": "longer",
        "strength": "guess",
-       "text": "22k xp thieving"
+       "text": "15k xp thieving"
       },
       {
        "player": "eileenie",
@@ -2797,23 +2774,23 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 5,
-     "score": 0.53,
-     "guessOnly": false,
-     "activity": "earlier",
+     "score": 0.88,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "guess",
+       "text": "42k xp combat, no boss KC"
+      },
       {
        "player": "air5wolf",
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
-      },
-      {
-       "player": "i like plant",
-       "window": "longer",
-       "strength": "guess",
-       "text": "17k xp thieving"
       },
       {
        "player": "J usti",
