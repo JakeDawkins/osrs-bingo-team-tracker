@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T18:10:36.000Z",
+ "generatedAt": "2026-12-02T18:20:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T18:10:36.000Z",
-   "end": "2026-12-02T18:10:36.000Z"
+   "start": "2026-12-01T18:20:35.000Z",
+   "end": "2026-12-02T18:20:35.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T18:10:36.000Z",
-   "end": "2026-12-02T18:10:36.000Z"
+   "start": "2026-11-25T18:20:35.000Z",
+   "end": "2026-12-02T18:20:35.000Z"
   }
  },
  "players": {
@@ -86,30 +86,6 @@
     "clogLonger": 9
    },
    {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-02T04:11:49.642Z",
-    "lastChangedAt": "2026-12-02T04:11:49.642Z",
-    "stale": false,
-    "recentXp": 344194,
-    "longerXp": 2245508,
-    "recentTop": [
-     "184k xp agility",
-     "148k xp smithing",
-     "9.9k xp thieving"
-    ],
-    "longerTop": [
-     "24 Grotesque Guardians",
-     "22 Abyssal Sire",
-     "8 Sarachnis",
-     "1 Hespori",
-     "584k xp strength",
-     "308k xp hitpoints",
-     "254k xp slayer"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 9
-   },
-   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-02T17:56:19.223Z",
     "lastChangedAt": "2026-12-02T17:56:19.223Z",
@@ -132,31 +108,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 8
-   },
-   {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-02T04:59:12.970Z",
-    "lastChangedAt": "2026-12-02T04:59:12.970Z",
-    "stale": false,
-    "recentXp": 270459,
-    "longerXp": 3093317,
-    "recentTop": [
-     "3 Cerberus",
-     "120k xp farming",
-     "40k xp attack",
-     "34k xp agility"
-    ],
-    "longerTop": [
-     "96 Cerberus",
-     "42 KBD",
-     "21 Hueycoatl",
-     "10 Shellbane Gryphon",
-     "400k xp woodcutting",
-     "364k xp herblore",
-     "339k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 3
    },
    {
     "name": "Girt",
@@ -226,6 +177,29 @@
     "clogLonger": 0
    },
    {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-02T04:59:12.970Z",
+    "lastChangedAt": "2026-12-02T04:59:12.970Z",
+    "stale": false,
+    "recentXp": 29020,
+    "longerXp": 3093317,
+    "recentTop": [
+     "17k xp agility",
+     "12k xp fletching"
+    ],
+    "longerTop": [
+     "96 Cerberus",
+     "42 KBD",
+     "21 Hueycoatl",
+     "10 Shellbane Gryphon",
+     "400k xp woodcutting",
+     "364k xp herblore",
+     "339k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 3
+   },
+   {
     "name": "matut0",
     "updatedAt": "2026-12-02T16:06:28.102Z",
     "lastChangedAt": "2026-12-02T16:06:28.102Z",
@@ -245,6 +219,26 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-02T04:11:49.642Z",
+    "lastChangedAt": "2026-12-02T04:11:49.642Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 2245508,
+    "recentTop": [],
+    "longerTop": [
+     "24 Grotesque Guardians",
+     "22 Abyssal Sire",
+     "8 Sarachnis",
+     "1 Hespori",
+     "584k xp strength",
+     "308k xp hitpoints",
+     "254k xp slayer"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 9
    },
    {
     "name": "Menasos",
@@ -496,7 +490,7 @@
     "lastChangedAt": "2026-12-02T13:16:52.985Z",
     "stale": false,
     "recentXp": 88847,
-    "longerXp": 1538277,
+    "longerXp": 1384623,
     "recentTop": [
      "14 Brutus",
      "3 Barrows chests",
@@ -505,16 +499,16 @@
      "9.2k xp magic"
     ],
     "longerTop": [
-     "80 Brutus",
+     "69 Brutus",
      "11 Hueycoatl",
      "7 Barrows chests",
-     "2 Scurrius",
-     "332k xp attack",
-     "244k xp hitpoints",
-     "171k xp ranged"
+     "1 Amoxliatl",
+     "325k xp attack",
+     "211k xp hitpoints",
+     "170k xp fishing"
     ],
     "clogRecent": 0,
-    "clogLonger": 6
+    "clogLonger": 5
    },
    {
     "name": "wetcarr0t",
@@ -678,9 +672,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 6,
+     "peopleNow": 5,
      "peopleLonger": 8,
-     "score": 8.4,
+     "score": 7.4,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -709,16 +703,10 @@
        "text": "113k xp agility"
       },
       {
-       "player": "Reinagayde",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "184k xp agility"
-      },
-      {
        "player": "surelythiskc",
        "window": "24h",
        "strength": "tracked",
-       "text": "34k xp agility"
+       "text": "17k xp agility"
       },
       {
        "player": "dr loads",
@@ -731,6 +719,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "37k xp agility"
+      },
+      {
+       "player": "Reinagayde",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "226k xp agility"
       }
      ]
     },
@@ -939,7 +933,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "97k xp slayer"
+       "text": "78k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1133,7 +1127,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "97k xp slayer"
+       "text": "78k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1365,9 +1359,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 6,
-     "score": 2.4,
+     "score": 1.9,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -1382,12 +1376,6 @@
        "window": "24h",
        "strength": "partial",
        "text": "3 Grotesque Guardians"
-      },
-      {
-       "player": "surelythiskc",
-       "window": "24h",
-       "strength": "partial",
-       "text": "3 Cerberus"
       },
       {
        "player": "DiscoSnail",
@@ -1424,6 +1412,12 @@
        "window": "longer",
        "strength": "partial",
        "text": "8 Sarachnis"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "longer",
+       "strength": "partial",
+       "text": "96 Cerberus"
       }
      ]
     },
@@ -2010,11 +2004,11 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 7,
-     "score": 5.1,
+     "score": 4.1,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
       {
        "player": "DiscoSnail",
@@ -2027,12 +2021,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "62k xp farming"
-      },
-      {
-       "player": "surelythiskc",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "120k xp farming"
       },
       {
        "player": "kendarthe0rc",
@@ -2057,6 +2045,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "137k xp farming"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "185k xp farming"
       }
      ]
     },
@@ -2278,7 +2272,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "97k xp slayer"
+       "text": "78k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -2299,23 +2293,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 1.6,
+     "score": 0.6,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "Reinagayde",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "148k xp smithing"
-      },
       {
        "player": "dr loads",
        "window": "longer",
        "strength": "tracked",
        "text": "21k xp smithing"
+      },
+      {
+       "player": "Reinagayde",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "148k xp smithing"
       }
      ]
     },
@@ -2645,8 +2639,8 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleLonger": 1,
+     "score": 0.3,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
@@ -2655,12 +2649,6 @@
        "window": "longer",
        "strength": "tracked",
        "text": "1 Scurrius"
-      },
-      {
-       "player": "oDapperDano",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "2 Scurrius"
       }
      ]
     }
