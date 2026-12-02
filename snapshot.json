@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T22:00:40.000Z",
+ "generatedAt": "2026-12-02T22:10:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T22:00:40.000Z",
-   "end": "2026-12-02T22:00:40.000Z"
+   "start": "2026-12-01T22:10:28.000Z",
+   "end": "2026-12-02T22:10:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T22:00:40.000Z",
-   "end": "2026-12-02T22:00:40.000Z"
+   "start": "2026-11-25T22:10:28.000Z",
+   "end": "2026-12-02T22:10:28.000Z"
   }
  },
  "players": {
@@ -391,26 +391,6 @@
     "clogLonger": 1
    },
    {
-    "name": "air5wolf",
-    "updatedAt": "2026-12-01T23:31:32.859Z",
-    "lastChangedAt": "2026-12-01T23:31:32.859Z",
-    "stale": false,
-    "recentXp": 270353,
-    "longerXp": 920335,
-    "recentTop": [
-     "103k xp magic",
-     "67k xp hitpoints",
-     "50k xp defence"
-    ],
-    "longerTop": [
-     "246k xp agility",
-     "129k xp magic",
-     "123k xp hitpoints"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 6
-   },
-   {
     "name": "VitamineMe",
     "updatedAt": "2026-12-02T15:03:44.358Z",
     "lastChangedAt": "2026-12-02T15:03:44.358Z",
@@ -458,6 +438,26 @@
     ],
     "clogRecent": 0,
     "clogLonger": 28
+   },
+   {
+    "name": "air5wolf",
+    "updatedAt": "2026-12-01T23:31:32.859Z",
+    "lastChangedAt": "2026-12-01T23:31:32.859Z",
+    "stale": false,
+    "recentXp": 173827,
+    "longerXp": 920335,
+    "recentTop": [
+     "67k xp magic",
+     "43k xp hitpoints",
+     "32k xp defence"
+    ],
+    "longerTop": [
+     "246k xp agility",
+     "129k xp magic",
+     "123k xp hitpoints"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 6
    },
    {
     "name": "oDapperDano",
@@ -910,13 +910,13 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "43k xp slayer"
+       "text": "25k xp slayer"
       },
       {
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "220k xp combat, no boss KC"
+       "text": "142k xp combat, no boss KC"
       },
       {
        "player": "J usti",
@@ -1104,13 +1104,13 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "43k xp slayer"
+       "text": "25k xp slayer"
       },
       {
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "220k xp combat, no boss KC"
+       "text": "142k xp combat, no boss KC"
       },
       {
        "player": "J usti",
@@ -2262,13 +2262,13 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "43k xp slayer"
+       "text": "25k xp slayer"
       },
       {
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "220k xp combat, no boss KC"
+       "text": "142k xp combat, no boss KC"
       },
       {
        "player": "J usti",
@@ -2803,7 +2803,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "220k xp combat, no boss KC"
+       "text": "142k xp combat, no boss KC"
       },
       {
        "player": "i like plant",
