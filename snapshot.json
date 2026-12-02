@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T21:10:36.000Z",
+ "generatedAt": "2026-12-02T21:20:39.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,38 +27,38 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T21:10:36.000Z",
-   "end": "2026-12-02T21:10:36.000Z"
+   "start": "2026-12-01T21:20:39.000Z",
+   "end": "2026-12-02T21:20:39.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T21:10:36.000Z",
-   "end": "2026-12-02T21:10:36.000Z"
+   "start": "2026-11-25T21:20:39.000Z",
+   "end": "2026-12-02T21:20:39.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-02T17:08:03.508Z",
-    "lastChangedAt": "2026-12-02T17:08:03.508Z",
+    "updatedAt": "2026-12-02T21:17:09.196Z",
+    "lastChangedAt": "2026-12-02T21:17:09.196Z",
     "stale": false,
-    "recentXp": 619040,
-    "longerXp": 2229443,
+    "recentXp": 819629,
+    "longerXp": 2430032,
     "recentTop": [
      "258k xp cooking",
-     "81k xp farming",
-     "76k xp agility"
+     "147k xp hunter",
+     "81k xp farming"
     ],
     "longerTop": [
      "152 Kraken",
-     "377k xp ranged",
-     "369k xp hitpoints",
-     "348k xp attack"
+     "394k xp ranged",
+     "376k xp hitpoints",
+     "349k xp attack"
     ],
-    "clogRecent": 6,
-    "clogLonger": 9
+    "clogRecent": 8,
+    "clogLonger": 11
    },
    {
     "name": "Mobbiinn",
@@ -155,6 +155,27 @@
     "clogLonger": 1
    },
    {
+    "name": "matut0",
+    "updatedAt": "2026-12-02T21:18:36.597Z",
+    "lastChangedAt": "2026-12-02T21:18:36.597Z",
+    "stale": false,
+    "recentXp": 77071,
+    "longerXp": 237186,
+    "recentTop": [
+     "42k xp woodcutting",
+     "19k xp hunter",
+     "12k xp farming"
+    ],
+    "longerTop": [
+     "2 Hespori",
+     "114k xp woodcutting",
+     "64k xp farming",
+     "50k xp hunter"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "surelythiskc",
     "updatedAt": "2026-12-02T04:59:12.970Z",
     "lastChangedAt": "2026-12-02T04:59:12.970Z",
@@ -176,27 +197,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 3
-   },
-   {
-    "name": "matut0",
-    "updatedAt": "2026-12-02T16:06:28.102Z",
-    "lastChangedAt": "2026-12-02T16:06:28.102Z",
-    "stale": false,
-    "recentXp": 19825,
-    "longerXp": 179940,
-    "recentTop": [
-     "13k xp woodcutting",
-     "4.8k xp hunter",
-     "1.6k xp thieving"
-    ],
-    "longerTop": [
-     "2 Hespori",
-     "85k xp woodcutting",
-     "52k xp farming",
-     "36k xp hunter"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "Reinagayde",
@@ -435,7 +435,7 @@
     "lastChangedAt": "2026-12-02T07:06:51.805Z",
     "stale": false,
     "recentXp": 184645,
-    "longerXp": 1522660,
+    "longerXp": 1485534,
     "recentTop": [
      "106k xp mining",
      "72k xp prayer",
@@ -444,11 +444,11 @@
     "longerTop": [
      "28 Hueycoatl",
      "25 Dagannoth Rex",
-     "24 Moons chests",
+     "21 Moons chests",
      "4 Crazy Archaeologist",
      "349k xp mining",
-     "275k xp strength",
-     "194k xp cooking"
+     "254k xp strength",
+     "192k xp cooking"
     ],
     "clogRecent": 0,
     "clogLonger": 28
@@ -823,7 +823,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "174k xp combat, no boss KC"
+       "text": "201k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -1023,7 +1023,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "174k xp combat, no boss KC"
+       "text": "201k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -1695,17 +1695,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 2,
-     "score": 0.21,
-     "guessOnly": false,
-     "activity": "earlier",
+     "score": 0.56,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
       {
        "player": "matut0",
-       "window": "longer",
+       "window": "24h",
        "strength": "guess",
-       "text": "85k xp woodcutting"
+       "text": "42k xp woodcutting"
       },
       {
        "player": "surelythiskc",
@@ -2046,7 +2046,7 @@
        "player": "matut0",
        "window": "longer",
        "strength": "tracked",
-       "text": "52k xp farming"
+       "text": "64k xp farming"
       },
       {
        "player": "Mobbiinn",
@@ -2150,7 +2150,7 @@
        "player": "hoilmion",
        "window": "longer",
        "strength": "strong",
-       "text": "24 Moons chests"
+       "text": "21 Moons chests"
       }
      ]
     }
@@ -2181,7 +2181,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "174k xp combat, no boss KC"
+       "text": "201k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -2683,12 +2683,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleNow": 1,
+     "peopleLonger": 3,
+     "score": 1.9,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "DiscoSnail",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "24k xp crafting"
+      },
       {
        "player": "Reinagayde",
        "window": "longer",
@@ -2758,7 +2764,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "174k xp combat, no boss KC"
+       "text": "201k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
