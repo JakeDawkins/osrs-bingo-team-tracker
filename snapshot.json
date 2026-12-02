@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T23:40:35.000Z",
+ "generatedAt": "2026-12-02T23:50:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T23:40:35.000Z",
-   "end": "2026-12-02T23:40:35.000Z"
+   "start": "2026-12-01T23:50:32.000Z",
+   "end": "2026-12-02T23:50:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T23:40:35.000Z",
-   "end": "2026-12-02T23:40:35.000Z"
+   "start": "2026-11-25T23:50:32.000Z",
+   "end": "2026-12-02T23:50:32.000Z"
   }
  },
  "players": {
@@ -230,7 +230,7 @@
     "lastChangedAt": "2026-12-02T04:59:12.970Z",
     "stale": false,
     "recentXp": 29020,
-    "longerXp": 3093317,
+    "longerXp": 3062052,
     "recentTop": [
      "17k xp agility",
      "12k xp fletching"
@@ -241,7 +241,7 @@
      "21 Hueycoatl",
      "10 Shellbane Gryphon",
      "400k xp woodcutting",
-     "364k xp herblore",
+     "356k xp herblore",
      "339k xp strength"
     ],
     "clogRecent": 0,
@@ -2648,8 +2648,8 @@
    "teams": {
     "red": {
      "peopleNow": 3,
-     "peopleLonger": 4,
-     "score": 4.2,
+     "peopleLonger": 3,
+     "score": 3.9,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -2670,12 +2670,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "377k xp crafting"
-      },
-      {
-       "player": "surelythiskc",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "24k xp crafting"
       }
      ]
     },
