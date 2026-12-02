@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T18:40:41.000Z",
+ "generatedAt": "2026-12-02T18:50:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T18:40:41.000Z",
-   "end": "2026-12-02T18:40:41.000Z"
+   "start": "2026-12-01T18:50:32.000Z",
+   "end": "2026-12-02T18:50:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T18:40:41.000Z",
-   "end": "2026-12-02T18:40:41.000Z"
+   "start": "2026-11-25T18:50:32.000Z",
+   "end": "2026-12-02T18:50:32.000Z"
   }
  },
  "players": {
@@ -44,13 +44,12 @@
     "updatedAt": "2026-12-02T16:46:45.338Z",
     "lastChangedAt": "2026-12-02T16:46:45.338Z",
     "stale": false,
-    "recentXp": 1544002,
+    "recentXp": 1517756,
     "longerXp": 5878398,
     "recentTop": [
-     "3 Grotesque Guardians",
      "949k xp cooking",
-     "187k xp strength",
-     "114k xp hitpoints"
+     "185k xp strength",
+     "109k xp hitpoints"
     ],
     "longerTop": [
      "17 Grotesque Guardians",
@@ -91,19 +90,19 @@
     "lastChangedAt": "2026-12-02T17:56:19.223Z",
     "stale": false,
     "recentXp": 325228,
-    "longerXp": 3250614,
+    "longerXp": 3218327,
     "recentTop": [
      "188k xp fletching",
      "113k xp agility",
      "24k xp magic"
     ],
     "longerTop": [
-     "608 Calvarion",
+     "595 Calvarion",
      "247 Thermy",
      "64 Artio",
      "3 Zulrah",
-     "1.44m xp defence",
-     "603k xp hitpoints",
+     "1.41m xp defence",
+     "595k xp hitpoints",
      "225k xp agility"
     ],
     "clogRecent": 0,
@@ -130,29 +129,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
-   },
-   {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-02T16:57:58.667Z",
-    "lastChangedAt": "2026-12-01T21:45:54.948Z",
-    "stale": false,
-    "recentXp": 102866,
-    "longerXp": 1490118,
-    "recentTop": [
-     "7 Grotesque Guardians",
-     "37k xp agility",
-     "14k xp strength",
-     "11k xp slayer"
-    ],
-    "longerTop": [
-     "1225 Brutus",
-     "28 Grotesque Guardians",
-     "495k xp attack",
-     "333k xp hitpoints",
-     "201k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 3
    },
    {
     "name": "ImChill",
@@ -255,6 +231,24 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-02T16:57:58.667Z",
+    "lastChangedAt": "2026-12-01T21:45:54.948Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 1490118,
+    "recentTop": [],
+    "longerTop": [
+     "1225 Brutus",
+     "28 Grotesque Guardians",
+     "495k xp attack",
+     "333k xp hitpoints",
+     "201k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 3
    },
    {
     "name": "bigswifty69",
@@ -672,9 +666,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
+     "peopleNow": 4,
      "peopleLonger": 9,
-     "score": 7.7,
+     "score": 6.7,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -683,12 +677,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "76k xp agility"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "37k xp agility"
       },
       {
        "player": "kendarthe0rc",
@@ -719,6 +707,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "37k xp agility"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "46k xp agility"
       },
       {
        "player": "liymxd",
@@ -840,7 +834,13 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "108k xp slayer"
+       "text": "104k xp slayer"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "436k xp combat, no boss KC"
       },
       {
        "player": "dr loads",
@@ -1034,7 +1034,13 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "108k xp slayer"
+       "text": "104k xp slayer"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "436k xp combat, no boss KC"
       },
       {
        "player": "dr loads",
@@ -1365,29 +1371,29 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 0,
      "peopleLonger": 6,
-     "score": 1.9,
+     "score": 0.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "IR0N RYAN",
-       "window": "24h",
-       "strength": "partial",
-       "text": "7 Grotesque Guardians"
-      },
-      {
-       "player": "kendarthe0rc",
-       "window": "24h",
-       "strength": "partial",
-       "text": "3 Grotesque Guardians"
-      },
       {
        "player": "DiscoSnail",
        "window": "longer",
        "strength": "partial",
        "text": "152 Kraken"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "longer",
+       "strength": "partial",
+       "text": "28 Grotesque Guardians"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "longer",
+       "strength": "partial",
+       "text": "17 Grotesque Guardians"
       },
       {
        "player": "Mobbiinn",
@@ -2185,7 +2191,13 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "108k xp slayer"
+       "text": "104k xp slayer"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "436k xp combat, no boss KC"
       },
       {
        "player": "dr loads",
@@ -2586,7 +2598,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "strong",
-       "text": "608 Calvarion"
+       "text": "595 Calvarion"
       }
      ]
     },
@@ -2747,9 +2759,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 4,
-     "score": 0.77,
+     "score": 1.12,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2758,6 +2770,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "354k xp combat, no boss KC"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "436k xp combat, no boss KC"
       },
       {
        "player": "dr loads",
