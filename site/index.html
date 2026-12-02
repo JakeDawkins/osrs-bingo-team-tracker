@@ -79,7 +79,6 @@ h3 { font-size: 18px; }
 .toggle button { font: inherit; font-weight: 600; font-size: 13px; border: 0; background: none; color: var(--muted); padding: 6px 14px; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
 .toggle button[aria-pressed="true"] { background: var(--surface); color: var(--fg); box-shadow: 0 1px 3px rgba(0,0,0,.15); }
 .toggle button:focus-visible { outline: 2px solid var(--team); outline-offset: 1px; }
-.toggle .tag { font-size: 11px; font-weight: 600; color: var(--muted); }
 .row-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
 .fresh { font-size: 12px; color: var(--muted); }
 .fresh.late { color: var(--warn); font-weight: 600; }
@@ -427,10 +426,10 @@ tr.stale td { color: var(--muted); }
 
   function renderToggle() {
     const box = $("toggle");
-    const list = snap ? snap.teams : [{ key: "red", name: "Red Team", ours: true }, { key: "green", name: "Green Team" }];
+    const list = snap ? snap.teams : [{ key: "red", name: "Red Team" }, { key: "green", name: "Green Team" }];
     box.replaceChildren(...list.map((t) => el("button", {
       type: "button", "aria-pressed": String(t.key === view), onclick: () => setView(t.key),
-    }, el("i", { class: `dot ${t.key}` }), t.name, t.ours ? el("span", { class: "tag" }, "us") : null)));
+    }, el("i", { class: `dot ${t.key}` }), t.name)));
   }
 
   function setView(k) {
@@ -461,7 +460,7 @@ tr.stale td { color: var(--muted); }
     const players = snap.players[view] || [];
     const meName = me.name;
     document.title = `${meName} scout`;
-    $("teamTitle").textContent = meName + (me.ours ? " (us)" : "");
+    $("teamTitle").textContent = meName;
     $("copyBtn").disabled = false;
 
     const b = $("banner");
@@ -612,7 +611,7 @@ tr.stale td { color: var(--muted); }
     kids.push(el("div", { class: "h2h" }, ...order.map((k) => {
       const a = t.teams[k];
       return el("div", { class: `side-card${k === view ? " viewing" : ""}` },
-        el("div", { class: "nm" }, el("i", { class: `dot ${k}` }), team(k).name, team(k).ours ? el("span", { class: "muted", style: "font-weight:400" }, "(us)") : null),
+        el("div", { class: "nm" }, el("i", { class: `dot ${k}` }), team(k).name),
         el("div", null, el("span", { class: "big" }, a.peopleNow), el("span", { class: "small" }, ` on it in the last 24h`)),
         el("div", { class: "small" }, `${plural(a.peopleLonger, "player")} over ${longLabel}`),
         t.target ? el("div", { style: "display:grid;gap:4px" },

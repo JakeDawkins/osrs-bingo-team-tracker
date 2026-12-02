@@ -2,7 +2,7 @@
 
 Scouts which tiles each team is working on in the RNG Rejects bingo
 ([WOM competition 168538](https://wiseoldman.net/competitions/168538)), using each
-player's Wise Old Man gains. The page toggles between Red Team (us) and Green
+player's Wise Old Man gains. The page toggles between Red Team and Green
 Team, shows which tiles each team has claimed, flags open tiles both teams are
 working on, and copies a Discord-ready update for the team in view.
 
