@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T14:00:56.000Z",
+ "generatedAt": "2026-12-02T03:32:15.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -14,147 +14,163 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-11-30T14:00:56.000Z",
-   "end": "2026-12-01T14:00:56.000Z"
+   "start": "2026-12-01T03:32:15.000Z",
+   "end": "2026-12-02T03:32:15.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
-   "start": "2026-11-24T14:00:56.000Z",
-   "end": "2026-12-01T14:00:56.000Z"
+   "start": "2026-11-25T03:32:15.000Z",
+   "end": "2026-12-02T03:32:15.000Z"
   }
  },
  "players": [
   {
    "name": "VitamineMe",
-   "updatedAt": "2026-12-01T07:13:10.313Z",
-   "lastChangedAt": "2026-12-01T07:13:10.313Z",
+   "updatedAt": "2026-12-01T22:16:19.431Z",
+   "lastChangedAt": "2026-12-01T22:16:19.431Z",
    "stale": false,
-   "recentXp": 741505,
-   "longerXp": 5848994,
+   "recentXp": 495289,
+   "longerXp": 5453506,
    "recentTop": [
-    "117 Cerberus",
-    "322k xp ranged",
-    "142k xp farming",
-    "124k xp hitpoints"
+    "82 Cerberus",
+    "4 Phantom Muspah",
+    "256k xp ranged",
+    "106k xp hitpoints",
+    "69k xp slayer"
    ],
    "longerTop": [
-    "183 Cerberus",
+    "191 Cerberus",
     "111 Vorkath",
     "88 Abyssal Sire",
     "83 Kraken",
-    "969k xp ranged",
-    "933k xp hitpoints",
+    "968k xp ranged",
+    "936k xp hitpoints",
     "835k xp attack"
    ],
    "clogRecent": 1,
-   "clogLonger": 5
+   "clogLonger": 4
+  },
+  {
+   "name": "air5wolf",
+   "updatedAt": "2026-12-01T23:31:32.859Z",
+   "lastChangedAt": "2026-12-01T23:31:32.859Z",
+   "stale": false,
+   "recentXp": 453081,
+   "longerXp": 1385918,
+   "recentTop": [
+    "110k xp magic",
+    "103k xp hitpoints",
+    "71k xp slayer"
+   ],
+   "longerTop": [
+    "7 Calvarion",
+    "248k xp agility",
+    "229k xp strength",
+    "217k xp hitpoints"
+   ],
+   "clogRecent": 2,
+   "clogLonger": 6
+  },
+  {
+   "name": "hoilmion",
+   "updatedAt": "2026-12-02T02:26:56.395Z",
+   "lastChangedAt": "2026-12-02T01:57:56.759Z",
+   "stale": false,
+   "recentXp": 220969,
+   "longerXp": 1366981,
+   "recentTop": [
+    "4 Moons chests",
+    "177k xp mining",
+    "23k xp strength",
+    "10k xp hitpoints"
+   ],
+   "longerTop": [
+    "28 Hueycoatl",
+    "25 Dagannoth Rex",
+    "24 Moons chests",
+    "8 Tempoross",
+    "275k xp strength",
+    "243k xp mining",
+    "189k xp cooking"
+   ],
+   "clogRecent": 0,
+   "clogLonger": 28
   },
   {
    "name": "J usti",
-   "updatedAt": "2026-12-01T06:52:01.505Z",
-   "lastChangedAt": "2026-12-01T06:52:01.505Z",
+   "updatedAt": "2026-12-01T23:22:02.458Z",
+   "lastChangedAt": "2026-12-01T23:22:02.458Z",
    "stale": false,
-   "recentXp": 325891,
-   "longerXp": 3414146,
+   "recentXp": 44939,
+   "longerXp": 3110363,
    "recentTop": [
-    "19 Alchemical Hydra",
-    "1 The Fractured Archive",
-    "166k xp ranged",
-    "74k xp hitpoints",
-    "51k xp strength"
+    "1 Corrupted Gauntlet",
+    "21k xp mining",
+    "5.4k xp strength",
+    "5.1k xp hitpoints"
    ],
    "longerTop": [
-    "156 Alchemical Hydra",
+    "117 Alchemical Hydra",
     "15 Mad Angel",
     "5 The Fractured Archive",
     "5 Hueycoatl",
-    "1.13m xp ranged",
-    "545k xp hitpoints",
-    "361k xp strength"
+    "920k xp ranged",
+    "479k xp hitpoints",
+    "366k xp strength"
    ],
    "clogRecent": 0,
    "clogLonger": 4
   },
   {
-   "name": "air5wolf",
-   "updatedAt": "2026-12-01T01:57:13.964Z",
-   "lastChangedAt": "2026-12-01T01:57:13.964Z",
+   "name": "oDapperDano",
+   "updatedAt": "2026-12-02T02:25:15.311Z",
+   "lastChangedAt": "2026-12-02T02:25:15.311Z",
    "stale": false,
-   "recentXp": 292901,
-   "longerXp": 1354531,
+   "recentXp": 31138,
+   "longerXp": 1580889,
    "recentTop": [
-    "100k xp agility",
-    "35k xp sailing",
-    "33k xp strength"
+    "7.5k xp hunter",
+    "5.8k xp runecrafting",
+    "4.7k xp defence"
    ],
    "longerTop": [
-    "7 Calvarion",
-    "306k xp strength",
-    "238k xp hitpoints",
-    "223k xp ranged"
-   ],
-   "clogRecent": 3,
-   "clogLonger": 3
-  },
-  {
-   "name": "hoilmion",
-   "updatedAt": "2026-12-01T07:54:59.147Z",
-   "lastChangedAt": "2026-12-01T07:54:59.147Z",
-   "stale": false,
-   "recentXp": 289596,
-   "longerXp": 2047698,
-   "recentTop": [
-    "18 Moons chests",
-    "127k xp strength",
-    "67k xp hitpoints",
-    "38k xp attack"
-   ],
-   "longerTop": [
-    "28 Hueycoatl",
-    "25 Dagannoth Rex",
-    "23 Moons chests",
-    "8 Tempoross",
-    "762k xp firemaking",
-    "269k xp strength",
-    "196k xp woodcutting"
-   ],
-   "clogRecent": 1,
-   "clogLonger": 28
-  },
-  {
-   "name": "i like plant",
-   "updatedAt": "2026-12-01T02:44:43.921Z",
-   "lastChangedAt": "2026-12-01T02:44:43.921Z",
-   "stale": false,
-   "recentXp": 226909,
-   "longerXp": 3103256,
-   "recentTop": [
-    "3 Corrupted Gauntlet",
-    "202k xp woodcutting",
-    "8k xp ranged",
-    "6.9k xp hitpoints"
-   ],
-   "longerTop": [
-    "29 Corrupted Gauntlet",
-    "1.27m xp sailing",
-    "421k xp agility",
-    "361k xp woodcutting"
+    "66 Brutus",
+    "11 Hueycoatl",
+    "4 Barrows chests",
+    "2 Scurrius",
+    "332k xp attack",
+    "237k xp hitpoints",
+    "184k xp fishing"
    ],
    "clogRecent": 0,
-   "clogLonger": 5
+   "clogLonger": 6
+  },
+  {
+   "name": "wetcarr0t",
+   "updatedAt": "2026-12-01T14:11:41.458Z",
+   "lastChangedAt": "2026-12-01T14:11:41.458Z",
+   "stale": false,
+   "recentXp": 15533,
+   "longerXp": 38670,
+   "recentTop": [
+    "16k xp sailing"
+   ],
+   "longerTop": [
+    "20k xp sailing",
+    "7.7k xp farming",
+    "5k xp herblore"
+   ],
+   "clogRecent": 2,
+   "clogLonger": 2
   },
   {
    "name": "langilly",
    "updatedAt": "2026-12-01T07:31:26.009Z",
    "lastChangedAt": "2026-12-01T07:31:26.009Z",
    "stale": false,
-   "recentXp": 223842,
+   "recentXp": 0,
    "longerXp": 1158358,
-   "recentTop": [
-    "105k xp attack",
-    "59k xp mining",
-    "40k xp hitpoints"
-   ],
+   "recentTop": [],
    "longerTop": [
     "735 Giant Mole",
     "8 Scorpia",
@@ -164,51 +180,6 @@
    ],
    "clogRecent": 0,
    "clogLonger": 1
-  },
-  {
-   "name": "oDapperDano",
-   "updatedAt": "2026-12-01T03:13:33.545Z",
-   "lastChangedAt": "2026-12-01T03:13:33.545Z",
-   "stale": false,
-   "recentXp": 131771,
-   "longerXp": 1429912,
-   "recentTop": [
-    "1 Amoxliatl",
-    "36k xp magic",
-    "25k xp attack",
-    "22k xp hitpoints"
-   ],
-   "longerTop": [
-    "77 Brutus",
-    "11 Hueycoatl",
-    "4 Barrows chests",
-    "2 Scurrius",
-    "188k xp hitpoints",
-    "184k xp attack",
-    "173k xp fishing"
-   ],
-   "clogRecent": 3,
-   "clogLonger": 9
-  },
-  {
-   "name": "wetcarr0t",
-   "updatedAt": "2026-12-01T12:52:19.950Z",
-   "lastChangedAt": "2026-12-01T12:52:19.950Z",
-   "stale": false,
-   "recentXp": 23137,
-   "longerXp": 23137,
-   "recentTop": [
-    "7.7k xp farming",
-    "5k xp herblore",
-    "4.8k xp sailing"
-   ],
-   "longerTop": [
-    "7.7k xp farming",
-    "5k xp herblore",
-    "4.8k xp sailing"
-   ],
-   "clogRecent": 0,
-   "clogLonger": 0
   },
   {
    "name": "Koala Juice",
@@ -276,6 +247,23 @@
    "clogLonger": 0
   },
   {
+   "name": "i like plant",
+   "updatedAt": "2026-12-01T20:20:24.368Z",
+   "lastChangedAt": "2026-12-01T20:20:24.368Z",
+   "stale": false,
+   "recentXp": 0,
+   "longerXp": 2696036,
+   "recentTop": [],
+   "longerTop": [
+    "28 Corrupted Gauntlet",
+    "841k xp sailing",
+    "437k xp woodcutting",
+    "421k xp agility"
+   ],
+   "clogRecent": 0,
+   "clogLonger": 5
+  },
+  {
    "name": "bestie grae",
    "updatedAt": "2026-11-21T16:59:38.127Z",
    "lastChangedAt": "2026-11-21T16:59:38.127Z",
@@ -330,16 +318,16 @@
    "name": "1.5m Agility EXP",
    "row": 0,
    "col": 0,
-   "peopleNow": 1,
+   "peopleNow": 0,
    "peopleLonger": 5,
-   "score": 2.5,
+   "score": 1.5,
    "guessOnly": false,
    "evidence": [
     {
      "player": "air5wolf",
-     "window": "24h",
+     "window": "longer",
      "strength": "tracked",
-     "text": "100k xp agility"
+     "text": "248k xp agility"
     },
     {
      "player": "i like plant",
@@ -376,7 +364,7 @@
    "red": 0,
    "greenPct": 0.0,
    "redPct": 0.0,
-   "status": "active"
+   "status": "earlier"
   },
   {
    "id": "wintertodt",
@@ -384,17 +372,10 @@
    "row": 0,
    "col": 1,
    "peopleNow": 0,
-   "peopleLonger": 1,
-   "score": 0.3,
+   "peopleLonger": 0,
+   "score": 0.0,
    "guessOnly": false,
-   "evidence": [
-    {
-     "player": "hoilmion",
-     "window": "longer",
-     "strength": "tracked",
-     "text": "8 Wintertodt"
-    }
-   ],
+   "evidence": [],
    "note": null,
    "trackable": true,
    "prevPeopleNow": 0,
@@ -405,59 +386,53 @@
    "red": 0,
    "greenPct": 0.0,
    "redPct": 0.0,
-   "status": "earlier"
+   "status": "quiet"
   },
   {
    "id": "revenant",
    "name": "Revenant Unique",
    "row": 0,
    "col": 2,
-   "peopleNow": 5,
+   "peopleNow": 2,
    "peopleLonger": 5,
-   "score": 2.27,
+   "score": 1.23,
    "guessOnly": true,
    "evidence": [
     {
      "player": "air5wolf",
      "window": "24h",
      "strength": "guess",
-     "text": "90k xp combat, no boss KC"
+     "text": "71k xp slayer"
     },
     {
-     "player": "J usti",
+     "player": "air5wolf",
      "window": "24h",
      "strength": "guess",
-     "text": "28k xp slayer"
-    },
-    {
-     "player": "langilly",
-     "window": "24h",
-     "strength": "guess",
-     "text": "161k xp combat, no boss KC"
-    },
-    {
-     "player": "oDapperDano",
-     "window": "24h",
-     "strength": "guess",
-     "text": "20k xp slayer"
-    },
-    {
-     "player": "oDapperDano",
-     "window": "24h",
-     "strength": "guess",
-     "text": "86k xp combat, no boss KC"
+     "text": "373k xp combat, no boss KC"
     },
     {
      "player": "VitamineMe",
      "window": "24h",
      "strength": "guess",
-     "text": "93k xp slayer"
+     "text": "69k xp slayer"
     },
     {
      "player": "i like plant",
      "window": "longer",
      "strength": "guess",
      "text": "35k xp slayer"
+    },
+    {
+     "player": "J usti",
+     "window": "longer",
+     "strength": "guess",
+     "text": "157k xp slayer"
+    },
+    {
+     "player": "oDapperDano",
+     "window": "longer",
+     "strength": "guess",
+     "text": "93k xp slayer"
     }
    ],
    "note": "Revenant kills are not on the hiscores. Only combat or slayer XP with no boss KC hints at it.",
@@ -504,52 +479,46 @@
    "name": "2 Zenyte Shards",
    "row": 0,
    "col": 4,
-   "peopleNow": 5,
+   "peopleNow": 2,
    "peopleLonger": 5,
-   "score": 2.27,
+   "score": 1.23,
    "guessOnly": true,
    "evidence": [
     {
      "player": "air5wolf",
      "window": "24h",
      "strength": "guess",
-     "text": "90k xp combat, no boss KC"
+     "text": "71k xp slayer"
     },
     {
-     "player": "J usti",
+     "player": "air5wolf",
      "window": "24h",
      "strength": "guess",
-     "text": "28k xp slayer"
-    },
-    {
-     "player": "langilly",
-     "window": "24h",
-     "strength": "guess",
-     "text": "161k xp combat, no boss KC"
-    },
-    {
-     "player": "oDapperDano",
-     "window": "24h",
-     "strength": "guess",
-     "text": "20k xp slayer"
-    },
-    {
-     "player": "oDapperDano",
-     "window": "24h",
-     "strength": "guess",
-     "text": "86k xp combat, no boss KC"
+     "text": "373k xp combat, no boss KC"
     },
     {
      "player": "VitamineMe",
      "window": "24h",
      "strength": "guess",
-     "text": "93k xp slayer"
+     "text": "69k xp slayer"
     },
     {
      "player": "i like plant",
      "window": "longer",
      "strength": "guess",
      "text": "35k xp slayer"
+    },
+    {
+     "player": "J usti",
+     "window": "longer",
+     "strength": "guess",
+     "text": "157k xp slayer"
+    },
+    {
+     "player": "oDapperDano",
+     "window": "longer",
+     "strength": "guess",
+     "text": "93k xp slayer"
     }
    ],
    "note": "Demonic gorillas are not on the hiscores. Combat or slayer XP with no boss KC hints at it.",
@@ -656,11 +625,18 @@
    "name": "50 Muspah KC",
    "row": 1,
    "col": 3,
-   "peopleNow": 0,
-   "peopleLonger": 0,
-   "score": 0.0,
+   "peopleNow": 1,
+   "peopleLonger": 1,
+   "score": 1.3,
    "guessOnly": false,
-   "evidence": [],
+   "evidence": [
+    {
+     "player": "VitamineMe",
+     "window": "24h",
+     "strength": "tracked",
+     "text": "4 Phantom Muspah"
+    }
+   ],
    "note": null,
    "trackable": true,
    "prevPeopleNow": 0,
@@ -671,29 +647,29 @@
    "red": 0,
    "greenPct": 0.0,
    "redPct": 0.0,
-   "status": "quiet"
+   "status": "active"
   },
   {
    "id": "jar",
    "name": "Any Jar",
    "row": 1,
    "col": 4,
-   "peopleNow": 2,
+   "peopleNow": 1,
    "peopleLonger": 3,
-   "score": 1.45,
+   "score": 0.95,
    "guessOnly": false,
    "evidence": [
-    {
-     "player": "J usti",
-     "window": "24h",
-     "strength": "partial",
-     "text": "19 Alchemical Hydra"
-    },
     {
      "player": "VitamineMe",
      "window": "24h",
      "strength": "partial",
-     "text": "117 Cerberus"
+     "text": "82 Cerberus"
+    },
+    {
+     "player": "J usti",
+     "window": "longer",
+     "strength": "partial",
+     "text": "117 Alchemical Hydra"
     },
     {
      "player": "Koala Juice",
@@ -705,7 +681,7 @@
    "note": null,
    "trackable": true,
    "prevPeopleNow": 2,
-   "status": "active"
+   "status": "possible"
   },
   {
    "id": "thieving",
@@ -759,14 +735,14 @@
    "name": "200 Amoxliatl KC",
    "row": 2,
    "col": 0,
-   "peopleNow": 1,
+   "peopleNow": 0,
    "peopleLonger": 2,
-   "score": 1.6,
+   "score": 0.6,
    "guessOnly": false,
    "evidence": [
     {
      "player": "oDapperDano",
-     "window": "24h",
+     "window": "longer",
      "strength": "tracked",
      "text": "1 Amoxliatl"
     },
@@ -787,7 +763,7 @@
    "red": 0,
    "greenPct": 0.0,
    "redPct": 0.0,
-   "status": "active"
+   "status": "earlier"
   },
   {
    "id": "gotr",
@@ -817,17 +793,10 @@
    "row": 2,
    "col": 2,
    "peopleNow": 0,
-   "peopleLonger": 1,
-   "score": 0.3,
+   "peopleLonger": 0,
+   "score": 0.0,
    "guessOnly": false,
-   "evidence": [
-    {
-     "player": "hoilmion",
-     "window": "longer",
-     "strength": "tracked",
-     "text": "42k xp construction"
-    }
-   ],
+   "evidence": [],
    "note": null,
    "trackable": true,
    "prevPeopleNow": 0,
@@ -838,7 +807,7 @@
    "red": 0,
    "greenPct": 0.0,
    "redPct": 0.0,
-   "status": "earlier"
+   "status": "quiet"
   },
   {
    "id": "champion",
@@ -860,34 +829,34 @@
    "name": "2 Forestry Uniques",
    "row": 2,
    "col": 4,
-   "peopleNow": 1,
+   "peopleNow": 0,
    "peopleLonger": 3,
-   "score": 0.66,
-   "guessOnly": true,
+   "score": 0.31,
+   "guessOnly": false,
    "evidence": [
-    {
-     "player": "i like plant",
-     "window": "24h",
-     "strength": "guess",
-     "text": "202k xp woodcutting"
-    },
     {
      "player": "hoilmion",
      "window": "longer",
      "strength": "guess",
-     "text": "196k xp woodcutting"
+     "text": "173k xp woodcutting"
+    },
+    {
+     "player": "i like plant",
+     "window": "longer",
+     "strength": "guess",
+     "text": "437k xp woodcutting"
     },
     {
      "player": "VitamineMe",
      "window": "longer",
      "strength": "guess",
-     "text": "677k xp woodcutting"
+     "text": "450k xp woodcutting"
     }
    ],
    "note": null,
    "trackable": true,
    "prevPeopleNow": 1,
-   "status": "possible"
+   "status": "earlier"
   },
   {
    "id": "cox",
@@ -963,8 +932,8 @@
    "row": 3,
    "col": 1,
    "peopleNow": 0,
-   "peopleLonger": 3,
-   "score": 0.9,
+   "peopleLonger": 1,
+   "score": 0.3,
    "guessOnly": false,
    "evidence": [
     {
@@ -972,18 +941,6 @@
      "window": "longer",
      "strength": "tracked",
      "text": "735 Giant Mole"
-    },
-    {
-     "player": "oDapperDano",
-     "window": "longer",
-     "strength": "tracked",
-     "text": "1 Giant Mole"
-    },
-    {
-     "player": "VitamineMe",
-     "window": "longer",
-     "strength": "tracked",
-     "text": "64 Giant Mole"
     }
    ],
    "note": null,
@@ -1003,16 +960,16 @@
    "name": "Slayer Helm Head",
    "row": 3,
    "col": 2,
-   "peopleNow": 1,
+   "peopleNow": 0,
    "peopleLonger": 2,
-   "score": 0.8,
+   "score": 0.3,
    "guessOnly": false,
    "evidence": [
     {
      "player": "J usti",
-     "window": "24h",
+     "window": "longer",
      "strength": "partial",
-     "text": "19 Alchemical Hydra"
+     "text": "117 Alchemical Hydra"
     },
     {
      "player": "VitamineMe",
@@ -1030,7 +987,7 @@
    "note": null,
    "trackable": true,
    "prevPeopleNow": 1,
-   "status": "possible"
+   "status": "earlier"
   },
   {
    "id": "gwd",
@@ -1059,17 +1016,11 @@
    "name": "2m Farming EXP",
    "row": 3,
    "col": 4,
-   "peopleNow": 1,
+   "peopleNow": 0,
    "peopleLonger": 4,
-   "score": 2.2,
+   "score": 1.2,
    "guessOnly": false,
    "evidence": [
-    {
-     "player": "VitamineMe",
-     "window": "24h",
-     "strength": "tracked",
-     "text": "142k xp farming"
-    },
     {
      "player": "i like plant",
      "window": "longer",
@@ -1087,6 +1038,12 @@
      "window": "longer",
      "strength": "tracked",
      "text": "19k xp farming"
+    },
+    {
+     "player": "VitamineMe",
+     "window": "longer",
+     "strength": "tracked",
+     "text": "156k xp farming"
     }
    ],
    "note": null,
@@ -1099,7 +1056,7 @@
    "red": 0,
    "greenPct": 0.0,
    "redPct": 0.0,
-   "status": "active"
+   "status": "earlier"
   },
   {
    "id": "moons",
@@ -1115,7 +1072,7 @@
      "player": "hoilmion",
      "window": "24h",
      "strength": "strong",
-     "text": "18 Moons chests"
+     "text": "4 Moons chests"
     }
    ],
    "note": null,
@@ -1128,52 +1085,46 @@
    "name": "2 TDs Uniques",
    "row": 4,
    "col": 0,
-   "peopleNow": 5,
+   "peopleNow": 2,
    "peopleLonger": 5,
-   "score": 2.27,
+   "score": 1.23,
    "guessOnly": true,
    "evidence": [
     {
      "player": "air5wolf",
      "window": "24h",
      "strength": "guess",
-     "text": "90k xp combat, no boss KC"
+     "text": "71k xp slayer"
     },
     {
-     "player": "J usti",
+     "player": "air5wolf",
      "window": "24h",
      "strength": "guess",
-     "text": "28k xp slayer"
-    },
-    {
-     "player": "langilly",
-     "window": "24h",
-     "strength": "guess",
-     "text": "161k xp combat, no boss KC"
-    },
-    {
-     "player": "oDapperDano",
-     "window": "24h",
-     "strength": "guess",
-     "text": "20k xp slayer"
-    },
-    {
-     "player": "oDapperDano",
-     "window": "24h",
-     "strength": "guess",
-     "text": "86k xp combat, no boss KC"
+     "text": "373k xp combat, no boss KC"
     },
     {
      "player": "VitamineMe",
      "window": "24h",
      "strength": "guess",
-     "text": "93k xp slayer"
+     "text": "69k xp slayer"
     },
     {
      "player": "i like plant",
      "window": "longer",
      "strength": "guess",
      "text": "35k xp slayer"
+    },
+    {
+     "player": "J usti",
+     "window": "longer",
+     "strength": "guess",
+     "text": "157k xp slayer"
+    },
+    {
+     "player": "oDapperDano",
+     "window": "longer",
+     "strength": "guess",
+     "text": "93k xp slayer"
     }
    ],
    "note": "Tormented demons are not on the hiscores. Slayer or combat XP with no boss KC hints at it.",
@@ -1216,15 +1167,21 @@
    "row": 4,
    "col": 2,
    "peopleNow": 1,
-   "peopleLonger": 1,
-   "score": 1.3,
+   "peopleLonger": 2,
+   "score": 1.6,
    "guessOnly": false,
    "evidence": [
     {
-     "player": "i like plant",
+     "player": "J usti",
      "window": "24h",
      "strength": "strong",
-     "text": "3 Corrupted Gauntlet"
+     "text": "1 Corrupted Gauntlet"
+    },
+    {
+     "player": "i like plant",
+     "window": "longer",
+     "strength": "strong",
+     "text": "28 Corrupted Gauntlet"
     }
    ],
    "note": null,
@@ -1238,15 +1195,21 @@
    "row": 4,
    "col": 3,
    "peopleNow": 1,
-   "peopleLonger": 5,
-   "score": 0.88,
+   "peopleLonger": 6,
+   "score": 0.98,
    "guessOnly": true,
    "evidence": [
     {
-     "player": "air5wolf",
+     "player": "wetcarr0t",
      "window": "24h",
      "strength": "guess",
-     "text": "35k xp sailing"
+     "text": "16k xp sailing"
+    },
+    {
+     "player": "air5wolf",
+     "window": "longer",
+     "strength": "guess",
+     "text": "36k xp sailing"
     },
     {
      "player": "hoilmion",
@@ -1258,7 +1221,7 @@
      "player": "i like plant",
      "window": "longer",
      "strength": "guess",
-     "text": "1.27m xp sailing"
+     "text": "841k xp sailing"
     },
     {
      "player": "J usti",
@@ -1419,13 +1382,13 @@
      "player": "J usti",
      "window": "longer",
      "strength": "tracked",
-     "text": "30k xp crafting"
+     "text": "34k xp crafting"
     },
     {
      "player": "oDapperDano",
      "window": "longer",
      "strength": "tracked",
-     "text": "86k xp crafting"
+     "text": "87k xp crafting"
     }
    ],
    "note": null,
@@ -1445,28 +1408,16 @@
    "name": "Blood Shard",
    "row": 5,
    "col": 4,
-   "peopleNow": 3,
+   "peopleNow": 1,
    "peopleLonger": 4,
-   "score": 1.47,
+   "score": 0.77,
    "guessOnly": true,
    "evidence": [
     {
      "player": "air5wolf",
      "window": "24h",
      "strength": "guess",
-     "text": "90k xp combat, no boss KC"
-    },
-    {
-     "player": "langilly",
-     "window": "24h",
-     "strength": "guess",
-     "text": "161k xp combat, no boss KC"
-    },
-    {
-     "player": "oDapperDano",
-     "window": "24h",
-     "strength": "guess",
-     "text": "86k xp combat, no boss KC"
+     "text": "373k xp combat, no boss KC"
     },
     {
      "player": "i like plant",
@@ -1479,6 +1430,12 @@
      "window": "longer",
      "strength": "guess",
      "text": "18k xp thieving"
+    },
+    {
+     "player": "oDapperDano",
+     "window": "longer",
+     "strength": "guess",
+     "text": "52k xp thieving"
     },
     {
      "player": "VitamineMe",
@@ -1523,5 +1480,5 @@
   }
  ],
  "errors": [],
- "discord": "**Green Team scout** (updated <t:1796133656:R>)\n_Bingo starts <t:1796533200:F>. This is pre-bingo activity._\n**Working on now (last 24h):**\n- 1.5m Agility EXP: 1 player (air5wolf 100k xp agility)\n- 2m Farming EXP: 1 player (VitamineMe 142k xp farming)\n- 200 Amoxliatl KC: 1 player (oDapperDano 1 Amoxliatl)\n- Any Jar: 2 players (J usti 19 Alchemical Hydra, VitamineMe 117 Cerberus)\n- 4 Moons Uniques: 1 player (hoilmion 18 Moons chests)\n- 2 Gauntlet Uniques: 1 player (i like plant 3 Corrupted Gauntlet)\n**Maybe (guesses from XP):** Revenant Unique (5), 2 Zenyte Shards (5), 2 TDs Uniques (5), Blood Shard (3)\n_9 Green players have not updated WOM in 24h+, so their recent work is hidden._\nFull board: <{{SITE_URL}}>"
+ "discord": "**Green Team scout** (updated <t:1796182335:R>)\n_Bingo starts <t:1796533200:F>. This is pre-bingo activity._\n**Working on now (last 24h):**\n- 2 Gauntlet Uniques: 1 player (J usti 1 Corrupted Gauntlet)\n- 50 Muspah KC: 1 player (VitamineMe 4 Phantom Muspah)\n- 4 Moons Uniques: 1 player (hoilmion 4 Moons chests)\n**Maybe (guesses from XP):** Revenant Unique (2), 2 Zenyte Shards (2), 2 TDs Uniques (2), Inky Paint (1)\n_9 Green players have not updated WOM in 24h+, so their recent work is hidden._\nFull board: <{{SITE_URL}}>"
 }
