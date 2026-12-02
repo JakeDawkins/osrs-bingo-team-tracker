@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T16:40:36.000Z",
+ "generatedAt": "2026-12-02T16:50:44.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,38 +27,38 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T16:40:36.000Z",
-   "end": "2026-12-02T16:40:36.000Z"
+   "start": "2026-12-01T16:50:44.000Z",
+   "end": "2026-12-02T16:50:44.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T16:40:36.000Z",
-   "end": "2026-12-02T16:40:36.000Z"
+   "start": "2026-11-25T16:50:44.000Z",
+   "end": "2026-12-02T16:50:44.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-02T16:10:32.625Z",
-    "lastChangedAt": "2026-12-02T16:10:32.625Z",
+    "updatedAt": "2026-12-02T16:46:45.338Z",
+    "lastChangedAt": "2026-12-02T16:46:45.338Z",
     "stale": false,
-    "recentXp": 1413092,
-    "longerXp": 5747488,
+    "recentXp": 1544002,
+    "longerXp": 5878398,
     "recentTop": [
      "3 Grotesque Guardians",
-     "945k xp cooking",
+     "949k xp cooking",
      "187k xp strength",
-     "89k xp hitpoints"
+     "114k xp hitpoints"
     ],
     "longerTop": [
      "17 Grotesque Guardians",
      "14 Barrows chests",
      "5 Moons chests",
      "2 Hespori",
-     "985k xp cooking",
-     "787k xp hitpoints",
+     "990k xp cooking",
+     "813k xp hitpoints",
      "668k xp strength"
     ],
     "clogRecent": 0,
@@ -251,19 +251,15 @@
     "updatedAt": "2026-12-01T20:57:21.792Z",
     "lastChangedAt": "2026-12-01T20:57:21.792Z",
     "stale": false,
-    "recentXp": 11411,
+    "recentXp": 0,
     "longerXp": 14806,
-    "recentTop": [
-     "7k xp crafting",
-     "4.3k xp agility",
-     "115 xp magic"
-    ],
+    "recentTop": [],
     "longerTop": [
      "10k xp crafting",
      "4.3k xp agility",
      "115 xp magic"
     ],
-    "clogRecent": 2,
+    "clogRecent": 0,
     "clogLonger": 2
    },
    {
@@ -845,7 +841,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "77k xp slayer"
+       "text": "108k xp slayer"
       },
       {
        "player": "dr loads",
@@ -1039,7 +1035,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "77k xp slayer"
+       "text": "108k xp slayer"
       },
       {
        "player": "dr loads",
@@ -2172,7 +2168,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "77k xp slayer"
+       "text": "108k xp slayer"
       },
       {
        "player": "dr loads",
