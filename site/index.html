@@ -459,6 +459,7 @@ tr.stale td { color: var(--muted); }
     document.body.dataset.team = view;
     renderToggle();
     renderFresh();
+    renderLinks();
     if (!snap) return;
     const c = snap.competition, tiles = snap.tiles, me = team(view), rk = rivalKey();
     const players = snap.players[view] || [];
@@ -733,15 +734,21 @@ tr.stale td { color: var(--muted); }
   }
 
   const LINK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
+  let docLinks = [];
+  function renderLinks() {
+    const list = docLinks.filter((l) => !l.team || l.team === view);
+    const nav = $("docs");
+    nav.replaceChildren(...list.map((l) => el("a", { href: l.url, target: "_blank", rel: "noopener", html: LINK_ICON }, l.label)));
+    nav.hidden = !list.length;
+  }
   async function loadLinks() {
     const metaUrl = document.querySelector('meta[name="scout-links"]').content;
     for (const url of LOCAL ? ["links.json"] : [metaUrl, "links.json"]) {
       try {
         const j = await getJSON(url);
         const list = ((j && j.links) || []).filter((l) => l && l.label && /^https?:\/\//.test(l.url || ""));
-        const nav = $("docs");
-        nav.replaceChildren(...list.map((l) => el("a", { href: l.url, target: "_blank", rel: "noopener", html: LINK_ICON }, l.label)));
-        nav.hidden = !list.length;
+        docLinks = list;
+        renderLinks();
         return;
       } catch (e) {}
     }

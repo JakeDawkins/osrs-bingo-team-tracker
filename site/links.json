@@ -1,6 +1,7 @@
 {
-  "_how": "Links shown under the page title. Add one entry per doc with a label and a url, in the order they should appear. The page picks up changes within about 5 minutes.",
+  "_how": "Links shown under the page title. Add one entry per doc with a label and a url, in the order they should appear. Add \"team\": \"red\" or \"green\" to show a link only while that team is in view. The page picks up changes within about 5 minutes.",
   "links": [
+    {"label": "War plan", "url": "https://docs.google.com/document/d/1tn19_RKk4VFn1AjqZvPkxb4xfO1GxJaCvTQT2C-hLns/edit?tab=t.0", "team": "red"},
     {"label": "WOM competition", "url": "https://wiseoldman.net/competitions/168538"}
   ]
 }

@@ -21,7 +21,8 @@ working on, and copies a Discord-ready update for the team in view.
   only this file.
 - `site/links.json` lists the docs linked under the page title (rules, plans
   and so on). It works like `claims.json`: edit it on GitHub, and the page picks
-  it up without a deploy.
+  it up without a deploy. A link with `"team": "red"` shows only in the Red
+  view, but it is still public in the file and the page source.
 - `.github/workflows/refresh.yml` runs the scout every hour on GitHub Actions and
   commits `snapshot.json` (plus run history in `state/`) to the `data` branch.
   Run it on demand from the Actions tab. `scripts/refresh.sh` does the same
