@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T21:30:32.000Z",
+ "generatedAt": "2026-12-02T21:40:38.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T21:30:32.000Z",
-   "end": "2026-12-02T21:30:32.000Z"
+   "start": "2026-12-01T21:40:38.000Z",
+   "end": "2026-12-02T21:40:38.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T21:30:32.000Z",
-   "end": "2026-12-02T21:30:32.000Z"
+   "start": "2026-11-25T21:40:38.000Z",
+   "end": "2026-12-02T21:40:38.000Z"
   }
  },
  "players": {
@@ -65,12 +65,12 @@
     "updatedAt": "2026-12-02T17:56:19.223Z",
     "lastChangedAt": "2026-12-02T17:56:19.223Z",
     "stale": false,
-    "recentXp": 289523,
+    "recentXp": 263557,
     "longerXp": 2981240,
     "recentTop": [
      "188k xp fletching",
-     "91k xp agility",
-     "10k xp magic"
+     "69k xp agility",
+     "6.7k xp magic"
     ],
     "longerTop": [
      "595 Calvarion",
@@ -677,7 +677,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "tracked",
-       "text": "91k xp agility"
+       "text": "69k xp agility"
       },
       {
        "player": "surelythiskc",
