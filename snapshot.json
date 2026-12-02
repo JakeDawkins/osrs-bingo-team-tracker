@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T20:10:38.000Z",
+ "generatedAt": "2026-12-02T20:20:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T20:10:38.000Z",
-   "end": "2026-12-02T20:10:38.000Z"
+   "start": "2026-12-01T20:20:32.000Z",
+   "end": "2026-12-02T20:20:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T20:10:38.000Z",
-   "end": "2026-12-02T20:10:38.000Z"
+   "start": "2026-11-25T20:20:32.000Z",
+   "end": "2026-12-02T20:20:32.000Z"
   }
  },
  "players": {
@@ -110,14 +110,14 @@
    },
    {
     "name": "Girt",
-    "updatedAt": "2026-12-02T06:43:11.008Z",
-    "lastChangedAt": "2026-12-02T06:43:11.008Z",
+    "updatedAt": "2026-12-02T20:17:41.341Z",
+    "lastChangedAt": "2026-12-02T20:17:41.341Z",
     "stale": false,
-    "recentXp": 118822,
-    "longerXp": 427654,
+    "recentXp": 119356,
+    "longerXp": 428188,
     "recentTop": [
      "1 Hespori",
-     "62k xp farming",
+     "63k xp farming",
      "11k xp thieving",
      "11k xp attack"
     ],
@@ -385,31 +385,6 @@
     "clogLonger": 1
    },
    {
-    "name": "hoilmion",
-    "updatedAt": "2026-12-02T07:06:51.805Z",
-    "lastChangedAt": "2026-12-02T07:06:51.805Z",
-    "stale": false,
-    "recentXp": 373409,
-    "longerXp": 1551626,
-    "recentTop": [
-     "1 Moons chests",
-     "284k xp mining",
-     "72k xp prayer",
-     "7.1k xp cooking"
-    ],
-    "longerTop": [
-     "28 Hueycoatl",
-     "25 Dagannoth Rex",
-     "24 Moons chests",
-     "8 Tempoross",
-     "349k xp mining",
-     "275k xp strength",
-     "196k xp cooking"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 28
-   },
-   {
     "name": "VitamineMe",
     "updatedAt": "2026-12-02T15:03:44.358Z",
     "lastChangedAt": "2026-12-02T15:03:44.358Z",
@@ -440,44 +415,43 @@
     "lastChangedAt": "2026-12-01T23:31:32.859Z",
     "stale": false,
     "recentXp": 270353,
-    "longerXp": 1355403,
+    "longerXp": 920335,
     "recentTop": [
      "103k xp magic",
      "67k xp hitpoints",
      "50k xp defence"
     ],
     "longerTop": [
-     "7 Calvarion",
      "246k xp agility",
-     "212k xp strength",
-     "210k xp hitpoints"
+     "129k xp magic",
+     "123k xp hitpoints"
     ],
     "clogRecent": 1,
     "clogLonger": 6
    },
    {
-    "name": "i like plant",
-    "updatedAt": "2026-12-02T07:13:17.618Z",
-    "lastChangedAt": "2026-12-02T07:13:17.618Z",
+    "name": "hoilmion",
+    "updatedAt": "2026-12-02T07:06:51.805Z",
+    "lastChangedAt": "2026-12-02T07:06:51.805Z",
     "stale": false,
-    "recentXp": 220093,
-    "longerXp": 2668135,
+    "recentXp": 184645,
+    "longerXp": 1551626,
     "recentTop": [
-     "2 Tempoross",
-     "1 Corrupted Gauntlet",
-     "174k xp woodcutting",
-     "25k xp fishing",
-     "4.5k xp strength"
+     "106k xp mining",
+     "72k xp prayer",
+     "6.4k xp cooking"
     ],
     "longerTop": [
-     "17 Corrupted Gauntlet",
-     "2 Tempoross",
-     "806k xp sailing",
-     "610k xp woodcutting",
-     "376k xp agility"
+     "28 Hueycoatl",
+     "25 Dagannoth Rex",
+     "24 Moons chests",
+     "8 Tempoross",
+     "349k xp mining",
+     "275k xp strength",
+     "196k xp cooking"
     ],
     "clogRecent": 0,
-    "clogLonger": 4
+    "clogLonger": 28
    },
    {
     "name": "oDapperDano",
@@ -504,6 +478,26 @@
     ],
     "clogRecent": 0,
     "clogLonger": 5
+   },
+   {
+    "name": "i like plant",
+    "updatedAt": "2026-12-02T07:13:17.618Z",
+    "lastChangedAt": "2026-12-02T07:13:17.618Z",
+    "stale": false,
+    "recentXp": 65825,
+    "longerXp": 2668135,
+    "recentTop": [
+     "66k xp woodcutting"
+    ],
+    "longerTop": [
+     "17 Corrupted Gauntlet",
+     "2 Tempoross",
+     "806k xp sailing",
+     "610k xp woodcutting",
+     "376k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 4
    },
    {
     "name": "wetcarr0t",
@@ -1732,7 +1726,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "174k xp woodcutting"
+       "text": "66k xp woodcutting"
       },
       {
        "player": "J usti",
@@ -2034,7 +2028,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "62k xp farming"
+       "text": "63k xp farming"
       },
       {
        "player": "kendarthe0rc",
@@ -2146,17 +2140,17 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 1,
-     "score": 1.3,
+     "score": 0.3,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "hoilmion",
-       "window": "24h",
+       "window": "longer",
        "strength": "strong",
-       "text": "1 Moons chests"
+       "text": "24 Moons chests"
       }
      ]
     }
@@ -2387,17 +2381,17 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 1.6,
+     "score": 0.6,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "i like plant",
-       "window": "24h",
+       "window": "longer",
        "strength": "strong",
-       "text": "1 Corrupted Gauntlet"
+       "text": "17 Corrupted Gauntlet"
       },
       {
        "player": "J usti",
@@ -2606,18 +2600,11 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 1,
-     "score": 0.3,
+     "peopleLonger": 0,
+     "score": 0.0,
      "guessOnly": false,
-     "activity": "earlier",
-     "evidence": [
-      {
-       "player": "air5wolf",
-       "window": "longer",
-       "strength": "strong",
-       "text": "7 Calvarion"
-      }
-     ]
+     "activity": "quiet",
+     "evidence": []
     }
    }
   },
@@ -2807,8 +2794,8 @@
     },
     "green": {
      "peopleNow": 1,
-     "peopleLonger": 4,
-     "score": 0.77,
+     "peopleLonger": 5,
+     "score": 0.88,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2863,23 +2850,23 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 1.6,
+     "score": 0.6,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "i like plant",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "2 Tempoross"
-      },
       {
        "player": "hoilmion",
        "window": "longer",
        "strength": "tracked",
        "text": "8 Tempoross"
+      },
+      {
+       "player": "i like plant",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "2 Tempoross"
       }
      ]
     }
