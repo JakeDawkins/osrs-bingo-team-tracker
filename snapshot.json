@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T19:10:36.000Z",
+ "generatedAt": "2026-12-02T19:20:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T19:10:36.000Z",
-   "end": "2026-12-02T19:10:36.000Z"
+   "start": "2026-12-01T19:20:36.000Z",
+   "end": "2026-12-02T19:20:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T19:10:36.000Z",
-   "end": "2026-12-02T19:10:36.000Z"
+   "start": "2026-11-25T19:20:36.000Z",
+   "end": "2026-12-02T19:20:36.000Z"
   }
  },
  "players": {
@@ -90,7 +90,7 @@
     "lastChangedAt": "2026-12-02T17:56:19.223Z",
     "stale": false,
     "recentXp": 325228,
-    "longerXp": 3218327,
+    "longerXp": 3171162,
     "recentTop": [
      "188k xp fletching",
      "113k xp agility",
@@ -98,11 +98,11 @@
     ],
     "longerTop": [
      "595 Calvarion",
-     "247 Thermy",
+     "216 Thermy",
      "64 Artio",
      "3 Zulrah",
-     "1.41m xp defence",
-     "595k xp hitpoints",
+     "1.38m xp defence",
+     "585k xp hitpoints",
      "225k xp agility"
     ],
     "clogRecent": 0,
@@ -887,7 +887,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "guess",
-       "text": "138k xp slayer"
+       "text": "131k xp slayer"
       },
       {
        "player": "Reinagayde",
@@ -1087,7 +1087,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "guess",
-       "text": "138k xp slayer"
+       "text": "131k xp slayer"
       },
       {
        "player": "Reinagayde",
@@ -1398,7 +1398,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "partial",
-       "text": "247 Thermy"
+       "text": "216 Thermy"
       },
       {
        "player": "Mobbiinn",
@@ -2238,7 +2238,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "guess",
-       "text": "138k xp slayer"
+       "text": "131k xp slayer"
       },
       {
        "player": "Reinagayde",
