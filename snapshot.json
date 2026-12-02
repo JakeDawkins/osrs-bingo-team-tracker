@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T16:20:38.000Z",
+ "generatedAt": "2026-12-02T16:30:39.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T16:20:38.000Z",
-   "end": "2026-12-02T16:20:38.000Z"
+   "start": "2026-12-01T16:30:39.000Z",
+   "end": "2026-12-02T16:30:39.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T16:20:38.000Z",
-   "end": "2026-12-02T16:20:38.000Z"
+   "start": "2026-11-25T16:30:39.000Z",
+   "end": "2026-12-02T16:30:39.000Z"
   }
  },
  "players": {
@@ -69,12 +69,12 @@
     "updatedAt": "2026-12-02T15:56:24.896Z",
     "lastChangedAt": "2026-12-02T15:56:24.896Z",
     "stale": false,
-    "recentXp": 858843,
+    "recentXp": 819072,
     "longerXp": 2232491,
     "recentTop": [
      "258k xp cooking",
-     "123k xp ranged",
-     "94k xp attack"
+     "110k xp ranged",
+     "85k xp hitpoints"
     ],
     "longerTop": [
      "152 Kraken",
@@ -833,13 +833,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "70k xp slayer"
+       "text": "64k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "387k xp combat, no boss KC"
+       "text": "354k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -1027,13 +1027,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "70k xp slayer"
+       "text": "64k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "387k xp combat, no boss KC"
+       "text": "354k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -2160,13 +2160,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "70k xp slayer"
+       "text": "64k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "387k xp combat, no boss KC"
+       "text": "354k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -2750,7 +2750,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "387k xp combat, no boss KC"
+       "text": "354k xp combat, no boss KC"
       },
       {
        "player": "dr loads",
