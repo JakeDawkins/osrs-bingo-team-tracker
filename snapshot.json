@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T23:20:31.000Z",
+ "generatedAt": "2026-12-02T23:30:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T23:20:31.000Z",
-   "end": "2026-12-02T23:20:31.000Z"
+   "start": "2026-12-01T23:30:36.000Z",
+   "end": "2026-12-02T23:30:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T23:20:31.000Z",
-   "end": "2026-12-02T23:20:31.000Z"
+   "start": "2026-11-25T23:30:36.000Z",
+   "end": "2026-12-02T23:30:36.000Z"
   }
  },
  "players": {
@@ -372,16 +372,16 @@
     "updatedAt": "2026-12-02T15:25:16.063Z",
     "lastChangedAt": "2026-12-02T15:25:16.063Z",
     "stale": false,
-    "recentXp": 499023,
+    "recentXp": 328632,
     "longerXp": 3307310,
     "recentTop": [
      "11 KQ",
-     "3 Araxxor",
      "1 Hespori",
      "1 Sol Heredit",
-     "130k xp strength",
-     "105k xp ranged",
-     "83k xp hitpoints"
+     "1 The Fractured Archive",
+     "112k xp strength",
+     "93k xp ranged",
+     "75k xp hitpoints"
     ],
     "longerTop": [
      "117 Alchemical Hydra",
@@ -892,9 +892,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 5,
-     "score": 1.23,
+     "score": 0.88,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -903,12 +903,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "42k xp combat, no boss KC"
-      },
-      {
-       "player": "J usti",
-       "window": "24h",
-       "strength": "guess",
-       "text": "27k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -921,6 +915,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
+      },
+      {
+       "player": "J usti",
+       "window": "longer",
+       "strength": "guess",
+       "text": "184k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -1080,9 +1080,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 5,
-     "score": 1.23,
+     "score": 0.88,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1091,12 +1091,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "42k xp combat, no boss KC"
-      },
-      {
-       "player": "J usti",
-       "window": "24h",
-       "strength": "guess",
-       "text": "27k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1109,6 +1103,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
+      },
+      {
+       "player": "J usti",
+       "window": "longer",
+       "strength": "guess",
+       "text": "184k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -1416,12 +1416,6 @@
        "text": "11 KQ"
       },
       {
-       "player": "J usti",
-       "window": "24h",
-       "strength": "partial",
-       "text": "3 Araxxor"
-      },
-      {
        "player": "VitamineMe",
        "window": "longer",
        "strength": "partial",
@@ -1703,9 +1697,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 4,
-     "score": 1.12,
+     "score": 0.77,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1716,16 +1710,16 @@
        "text": "75k xp woodcutting"
       },
       {
-       "player": "J usti",
-       "window": "24h",
-       "strength": "guess",
-       "text": "30k xp woodcutting"
-      },
-      {
        "player": "hoilmion",
        "window": "longer",
        "strength": "guess",
        "text": "173k xp woodcutting"
+      },
+      {
+       "player": "J usti",
+       "window": "longer",
+       "strength": "guess",
+       "text": "34k xp woodcutting"
       },
       {
        "player": "VitamineMe",
@@ -1934,12 +1928,6 @@
        "window": "24h",
        "strength": "partial",
        "text": "11 KQ"
-      },
-      {
-       "player": "J usti",
-       "window": "24h",
-       "strength": "partial",
-       "text": "3 Araxxor"
       },
       {
        "player": "VitamineMe",
@@ -2233,9 +2221,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 5,
-     "score": 1.23,
+     "score": 0.88,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2244,12 +2232,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "42k xp combat, no boss KC"
-      },
-      {
-       "player": "J usti",
-       "window": "24h",
-       "strength": "guess",
-       "text": "27k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -2262,6 +2244,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
+      },
+      {
+       "player": "J usti",
+       "window": "longer",
+       "strength": "guess",
+       "text": "184k xp slayer"
       },
       {
        "player": "oDapperDano",
