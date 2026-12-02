@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T16:30:39.000Z",
+ "generatedAt": "2026-12-02T16:40:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T16:30:39.000Z",
-   "end": "2026-12-02T16:30:39.000Z"
+   "start": "2026-12-01T16:40:36.000Z",
+   "end": "2026-12-02T16:40:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T16:30:39.000Z",
-   "end": "2026-12-02T16:30:39.000Z"
+   "start": "2026-11-25T16:40:36.000Z",
+   "end": "2026-12-02T16:40:36.000Z"
   }
  },
  "players": {
@@ -44,7 +44,7 @@
     "updatedAt": "2026-12-02T16:10:32.625Z",
     "lastChangedAt": "2026-12-02T16:10:32.625Z",
     "stale": false,
-    "recentXp": 1500631,
+    "recentXp": 1413092,
     "longerXp": 5747488,
     "recentTop": [
      "3 Grotesque Guardians",
@@ -705,7 +705,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "63k xp agility"
+       "text": "25k xp agility"
       },
       {
        "player": "Mobbiinn",
