@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T21:50:34.000Z",
+ "generatedAt": "2026-12-02T22:00:40.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T21:50:34.000Z",
-   "end": "2026-12-02T21:50:34.000Z"
+   "start": "2026-12-01T22:00:40.000Z",
+   "end": "2026-12-02T22:00:40.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T21:50:34.000Z",
-   "end": "2026-12-02T21:50:34.000Z"
+   "start": "2026-11-25T22:00:40.000Z",
+   "end": "2026-12-02T22:00:40.000Z"
   }
  },
  "players": {
@@ -44,7 +44,7 @@
     "updatedAt": "2026-12-02T21:17:09.196Z",
     "lastChangedAt": "2026-12-02T21:17:09.196Z",
     "stale": false,
-    "recentXp": 772475,
+    "recentXp": 692238,
     "longerXp": 2430032,
     "recentTop": [
      "258k xp cooking",
@@ -113,11 +113,11 @@
     "updatedAt": "2026-12-02T21:47:16.983Z",
     "lastChangedAt": "2026-12-02T21:47:16.983Z",
     "stale": false,
-    "recentXp": 150926,
+    "recentXp": 149766,
     "longerXp": 459758,
     "recentTop": [
      "1 Hespori",
-     "89k xp farming",
+     "88k xp farming",
      "11k xp thieving",
      "11k xp attack"
     ],
@@ -823,13 +823,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "22k xp slayer"
-      },
-      {
-       "player": "DiscoSnail",
-       "window": "24h",
-       "strength": "guess",
-       "text": "161k xp combat, no boss KC"
+       "text": "94k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -1023,13 +1017,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "22k xp slayer"
-      },
-      {
-       "player": "DiscoSnail",
-       "window": "24h",
-       "strength": "guess",
-       "text": "161k xp combat, no boss KC"
+       "text": "94k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -2040,7 +2028,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "89k xp farming"
+       "text": "88k xp farming"
       },
       {
        "player": "kendarthe0rc",
@@ -2187,13 +2175,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "22k xp slayer"
-      },
-      {
-       "player": "DiscoSnail",
-       "window": "24h",
-       "strength": "guess",
-       "text": "161k xp combat, no boss KC"
+       "text": "94k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -2776,7 +2758,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "161k xp combat, no boss KC"
+       "text": "94k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
