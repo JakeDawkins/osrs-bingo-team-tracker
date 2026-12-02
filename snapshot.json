@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T21:40:38.000Z",
+ "generatedAt": "2026-12-02T21:50:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T21:40:38.000Z",
-   "end": "2026-12-02T21:40:38.000Z"
+   "start": "2026-12-01T21:50:34.000Z",
+   "end": "2026-12-02T21:50:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T21:40:38.000Z",
-   "end": "2026-12-02T21:40:38.000Z"
+   "start": "2026-11-25T21:50:34.000Z",
+   "end": "2026-12-02T21:50:34.000Z"
   }
  },
  "players": {
@@ -85,6 +85,52 @@
     "clogLonger": 8
    },
    {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-02T21:49:33.426Z",
+    "lastChangedAt": "2026-12-02T21:49:33.426Z",
+    "stale": false,
+    "recentXp": 205100,
+    "longerXp": 1695218,
+    "recentTop": [
+     "46 Royal Titans",
+     "52k xp strength",
+     "50k xp ranged",
+     "49k xp hitpoints"
+    ],
+    "longerTop": [
+     "1225 Brutus",
+     "46 Royal Titans",
+     "28 Grotesque Guardians",
+     "537k xp attack",
+     "382k xp hitpoints",
+     "251k xp ranged"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 5
+   },
+   {
+    "name": "Girt",
+    "updatedAt": "2026-12-02T21:47:16.983Z",
+    "lastChangedAt": "2026-12-02T21:47:16.983Z",
+    "stale": false,
+    "recentXp": 150926,
+    "longerXp": 459758,
+    "recentTop": [
+     "1 Hespori",
+     "89k xp farming",
+     "11k xp thieving",
+     "11k xp attack"
+    ],
+    "longerTop": [
+     "1 Hespori",
+     "142k xp farming",
+     "122k xp ranged",
+     "42k xp slayer"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 2
+   },
+   {
     "name": "kendarthe0rc",
     "updatedAt": "2026-12-02T16:46:45.338Z",
     "lastChangedAt": "2026-12-02T16:46:45.338Z",
@@ -107,28 +153,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 13
-   },
-   {
-    "name": "Girt",
-    "updatedAt": "2026-12-02T20:36:19.882Z",
-    "lastChangedAt": "2026-12-02T20:17:41.341Z",
-    "stale": false,
-    "recentXp": 119356,
-    "longerXp": 428188,
-    "recentTop": [
-     "1 Hespori",
-     "63k xp farming",
-     "11k xp thieving",
-     "11k xp attack"
-    ],
-    "longerTop": [
-     "1 Hespori",
-     "120k xp ranged",
-     "115k xp farming",
-     "42k xp slayer"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 2
    },
    {
     "name": "ImChill",
@@ -232,24 +256,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
-   },
-   {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-02T16:57:58.667Z",
-    "lastChangedAt": "2026-12-01T21:45:54.948Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 1490118,
-    "recentTop": [],
-    "longerTop": [
-     "1225 Brutus",
-     "28 Grotesque Guardians",
-     "495k xp attack",
-     "333k xp hitpoints",
-     "201k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 3
    },
    {
     "name": "bigswifty69",
@@ -385,31 +391,6 @@
     "clogLonger": 1
    },
    {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-02T15:03:44.358Z",
-    "lastChangedAt": "2026-12-02T15:03:44.358Z",
-    "stale": false,
-    "recentXp": 286953,
-    "longerXp": 4588287,
-    "recentTop": [
-     "25 Phantom Muspah",
-     "174k xp ranged",
-     "78k xp hitpoints",
-     "34k xp magic"
-    ],
-    "longerTop": [
-     "191 Cerberus",
-     "111 Vorkath",
-     "44 Royal Titans",
-     "43 Vardorvis",
-     "1.06m xp ranged",
-     "789k xp hitpoints",
-     "694k xp attack"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 5
-   },
-   {
     "name": "air5wolf",
     "updatedAt": "2026-12-01T23:31:32.859Z",
     "lastChangedAt": "2026-12-01T23:31:32.859Z",
@@ -428,6 +409,31 @@
     ],
     "clogRecent": 1,
     "clogLonger": 6
+   },
+   {
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-02T15:03:44.358Z",
+    "lastChangedAt": "2026-12-02T15:03:44.358Z",
+    "stale": false,
+    "recentXp": 266172,
+    "longerXp": 4588287,
+    "recentTop": [
+     "23 Phantom Muspah",
+     "162k xp ranged",
+     "72k xp hitpoints",
+     "32k xp magic"
+    ],
+    "longerTop": [
+     "191 Cerberus",
+     "111 Vorkath",
+     "44 Royal Titans",
+     "43 Vardorvis",
+     "1.06m xp ranged",
+     "789k xp hitpoints",
+     "694k xp attack"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 5
    },
    {
     "name": "hoilmion",
@@ -865,13 +871,13 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "179k xp combat, no boss KC"
+       "text": "182k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
        "window": "longer",
        "strength": "guess",
-       "text": "41k xp slayer"
+       "text": "42k xp slayer"
       },
       {
        "player": "liymxd",
@@ -1065,13 +1071,13 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "179k xp combat, no boss KC"
+       "text": "182k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
        "window": "longer",
        "strength": "guess",
-       "text": "41k xp slayer"
+       "text": "42k xp slayer"
       },
       {
        "player": "liymxd",
@@ -1213,12 +1219,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 1,
-     "score": 0.3,
+     "peopleNow": 1,
+     "peopleLonger": 2,
+     "score": 1.6,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "46 Royal Titans"
+      },
       {
        "player": "liymxd",
        "window": "longer",
@@ -1344,7 +1356,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "tracked",
-       "text": "25 Phantom Muspah"
+       "text": "23 Phantom Muspah"
       }
      ]
     }
@@ -2028,7 +2040,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "63k xp farming"
+       "text": "89k xp farming"
       },
       {
        "player": "kendarthe0rc",
@@ -2223,13 +2235,13 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "179k xp combat, no boss KC"
+       "text": "182k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
        "window": "longer",
        "strength": "guess",
-       "text": "41k xp slayer"
+       "text": "42k xp slayer"
       },
       {
        "player": "liymxd",
@@ -2788,7 +2800,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "179k xp combat, no boss KC"
+       "text": "182k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
