@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T16:00:38.000Z",
+ "generatedAt": "2026-12-02T16:10:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,25 +27,50 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T16:00:38.000Z",
-   "end": "2026-12-02T16:00:38.000Z"
+   "start": "2026-12-01T16:10:33.000Z",
+   "end": "2026-12-02T16:10:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T16:00:38.000Z",
-   "end": "2026-12-02T16:00:38.000Z"
+   "start": "2026-11-25T16:10:33.000Z",
+   "end": "2026-12-02T16:10:33.000Z"
   }
  },
  "players": {
   "red": [
+   {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-02T16:10:32.625Z",
+    "lastChangedAt": "2026-12-02T16:10:32.625Z",
+    "stale": false,
+    "recentXp": 1500631,
+    "longerXp": 5747488,
+    "recentTop": [
+     "3 Grotesque Guardians",
+     "945k xp cooking",
+     "187k xp strength",
+     "89k xp hitpoints"
+    ],
+    "longerTop": [
+     "17 Grotesque Guardians",
+     "14 Barrows chests",
+     "5 Moons chests",
+     "2 Hespori",
+     "985k xp cooking",
+     "787k xp hitpoints",
+     "668k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 13
+   },
    {
     "name": "DiscoSnail",
     "updatedAt": "2026-12-02T15:56:24.896Z",
     "lastChangedAt": "2026-12-02T15:56:24.896Z",
     "stale": false,
     "recentXp": 858843,
-    "longerXp": 2251471,
+    "longerXp": 2232491,
     "recentTop": [
      "258k xp cooking",
      "123k xp ranged",
@@ -156,31 +181,6 @@
     "clogLonger": 2
    },
    {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-01T21:09:47.868Z",
-    "lastChangedAt": "2026-12-01T21:09:47.868Z",
-    "stale": false,
-    "recentXp": 113785,
-    "longerXp": 4360642,
-    "recentTop": [
-     "3 Grotesque Guardians",
-     "48k xp prayer",
-     "39k xp agility",
-     "5.5k xp defence"
-    ],
-    "longerTop": [
-     "17 Grotesque Guardians",
-     "14 Barrows chests",
-     "5 Moons chests",
-     "2 Hespori",
-     "703k xp hitpoints",
-     "529k xp slayer",
-     "523k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 13
-   },
-   {
     "name": "IR0N RYAN",
     "updatedAt": "2026-12-01T21:45:54.948Z",
     "lastChangedAt": "2026-12-01T21:45:54.948Z",
@@ -221,6 +221,27 @@
      "14k xp ranged",
      "8.7k xp hitpoints",
      "6.4k xp magic"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
+    "name": "matut0",
+    "updatedAt": "2026-12-02T16:06:28.102Z",
+    "lastChangedAt": "2026-12-02T16:06:28.102Z",
+    "stale": false,
+    "recentXp": 19825,
+    "longerXp": 179940,
+    "recentTop": [
+     "13k xp woodcutting",
+     "4.8k xp hunter",
+     "1.6k xp thieving"
+    ],
+    "longerTop": [
+     "2 Hespori",
+     "85k xp woodcutting",
+     "52k xp farming",
+     "36k xp hunter"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -290,23 +311,6 @@
     "clogLonger": 11
    },
    {
-    "name": "matut0",
-    "updatedAt": "2026-12-02T14:47:49.323Z",
-    "lastChangedAt": "2026-12-02T14:47:49.323Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 160115,
-    "recentTop": [],
-    "longerTop": [
-     "2 Hespori",
-     "72k xp woodcutting",
-     "52k xp farming",
-     "31k xp hunter"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "eileenie",
     "updatedAt": "2026-11-27T09:00:44.296Z",
     "lastChangedAt": "2026-11-27T09:00:44.296Z",
@@ -373,7 +377,7 @@
     "lastChangedAt": "2026-12-02T15:25:16.063Z",
     "stale": false,
     "recentXp": 543962,
-    "longerXp": 3340475,
+    "longerXp": 3307310,
     "recentTop": [
      "11 KQ",
      "3 Araxxor",
@@ -393,7 +397,7 @@
      "496k xp strength"
     ],
     "clogRecent": 0,
-    "clogLonger": 4
+    "clogLonger": 1
    },
    {
     "name": "air5wolf",
@@ -701,7 +705,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "39k xp agility"
+       "text": "63k xp agility"
       },
       {
        "player": "Mobbiinn",
@@ -758,7 +762,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
-       "text": "320k xp agility"
+       "text": "289k xp agility"
       },
       {
        "player": "oDapperDano",
@@ -819,9 +823,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 10,
-     "score": 1.4,
+     "score": 1.75,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -836,6 +840,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "387k xp combat, no boss KC"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "77k xp slayer"
       },
       {
        "player": "dr loads",
@@ -872,12 +882,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "98k xp slayer"
-      },
-      {
-       "player": "kendarthe0rc",
-       "window": "longer",
-       "strength": "guess",
-       "text": "529k xp slayer"
       },
       {
        "player": "liymxd",
@@ -1013,9 +1017,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 10,
-     "score": 1.4,
+     "score": 1.75,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1030,6 +1034,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "387k xp combat, no boss KC"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "77k xp slayer"
       },
       {
        "player": "dr loads",
@@ -1066,12 +1076,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "98k xp slayer"
-      },
-      {
-       "player": "kendarthe0rc",
-       "window": "longer",
-       "strength": "guess",
-       "text": "529k xp slayer"
       },
       {
        "player": "liymxd",
@@ -1503,7 +1507,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
-       "text": "18k xp thieving"
+       "text": "16k xp thieving"
       },
       {
        "player": "oDapperDano",
@@ -1692,7 +1696,7 @@
        "player": "matut0",
        "window": "longer",
        "strength": "guess",
-       "text": "72k xp woodcutting"
+       "text": "85k xp woodcutting"
       },
       {
        "player": "surelythiskc",
@@ -1835,7 +1839,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
-       "text": "18k xp thieving"
+       "text": "16k xp thieving"
       },
       {
        "player": "oDapperDano",
@@ -2146,9 +2150,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 10,
-     "score": 1.4,
+     "score": 1.75,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2163,6 +2167,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "387k xp combat, no boss KC"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "77k xp slayer"
       },
       {
        "player": "dr loads",
@@ -2199,12 +2209,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "98k xp slayer"
-      },
-      {
-       "player": "kendarthe0rc",
-       "window": "longer",
-       "strength": "guess",
-       "text": "529k xp slayer"
       },
       {
        "player": "liymxd",
@@ -2797,7 +2801,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
-       "text": "18k xp thieving"
+       "text": "16k xp thieving"
       },
       {
        "player": "oDapperDano",
