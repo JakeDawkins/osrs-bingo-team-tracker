@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T17:50:36.000Z",
+ "generatedAt": "2026-12-02T18:00:44.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T17:50:36.000Z",
-   "end": "2026-12-02T17:50:36.000Z"
+   "start": "2026-12-01T18:00:44.000Z",
+   "end": "2026-12-02T18:00:44.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T17:50:36.000Z",
-   "end": "2026-12-02T17:50:36.000Z"
+   "start": "2026-11-25T18:00:44.000Z",
+   "end": "2026-12-02T18:00:44.000Z"
   }
  },
  "players": {
@@ -110,6 +110,30 @@
     "clogLonger": 9
    },
    {
+    "name": "Mobbiinn",
+    "updatedAt": "2026-12-02T17:56:19.223Z",
+    "lastChangedAt": "2026-12-02T17:56:19.223Z",
+    "stale": false,
+    "recentXp": 325228,
+    "longerXp": 3250614,
+    "recentTop": [
+     "188k xp fletching",
+     "113k xp agility",
+     "24k xp magic"
+    ],
+    "longerTop": [
+     "608 Calvarion",
+     "247 Thermy",
+     "64 Artio",
+     "3 Zulrah",
+     "1.44m xp defence",
+     "603k xp hitpoints",
+     "225k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 8
+   },
+   {
     "name": "surelythiskc",
     "updatedAt": "2026-12-02T04:59:12.970Z",
     "lastChangedAt": "2026-12-02T04:59:12.970Z",
@@ -133,30 +157,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 3
-   },
-   {
-    "name": "Mobbiinn",
-    "updatedAt": "2026-12-02T04:26:46.838Z",
-    "lastChangedAt": "2026-12-02T04:26:46.838Z",
-    "stale": false,
-    "recentXp": 187344,
-    "longerXp": 3112730,
-    "recentTop": [
-     "94k xp fletching",
-     "69k xp agility",
-     "24k xp magic"
-    ],
-    "longerTop": [
-     "608 Calvarion",
-     "247 Thermy",
-     "64 Artio",
-     "3 Zulrah",
-     "1.44m xp defence",
-     "603k xp hitpoints",
-     "181k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 8
    },
    {
     "name": "Girt",
@@ -706,7 +706,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "tracked",
-       "text": "69k xp agility"
+       "text": "113k xp agility"
       },
       {
        "player": "Reinagayde",
