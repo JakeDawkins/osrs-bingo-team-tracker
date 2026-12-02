@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T18:50:32.000Z",
+ "generatedAt": "2026-12-02T19:00:38.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T18:50:32.000Z",
-   "end": "2026-12-02T18:50:32.000Z"
+   "start": "2026-12-01T19:00:38.000Z",
+   "end": "2026-12-02T19:00:38.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T18:50:32.000Z",
-   "end": "2026-12-02T18:50:32.000Z"
+   "start": "2026-11-25T19:00:38.000Z",
+   "end": "2026-12-02T19:00:38.000Z"
   }
  },
  "players": {
@@ -132,25 +132,25 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-02T06:05:35.890Z",
-    "lastChangedAt": "2026-12-02T05:54:17.437Z",
+    "updatedAt": "2026-12-02T18:57:36.165Z",
+    "lastChangedAt": "2026-12-02T18:57:36.165Z",
     "stale": false,
-    "recentXp": 35718,
-    "longerXp": 35718,
+    "recentXp": 44393,
+    "longerXp": 44393,
     "recentTop": [
      "3 Corrupted Gauntlet",
      "14k xp ranged",
      "8.7k xp hitpoints",
-     "6.4k xp magic"
+     "8.6k xp agility"
     ],
     "longerTop": [
      "3 Corrupted Gauntlet",
      "14k xp ranged",
      "8.7k xp hitpoints",
-     "6.4k xp magic"
+     "8.6k xp agility"
     ],
-    "clogRecent": 0,
-    "clogLonger": 0
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "surelythiskc",
@@ -384,27 +384,6 @@
     "clogLonger": 1
    },
    {
-    "name": "air5wolf",
-    "updatedAt": "2026-12-01T23:31:32.859Z",
-    "lastChangedAt": "2026-12-01T23:31:32.859Z",
-    "stale": false,
-    "recentXp": 453081,
-    "longerXp": 1366269,
-    "recentTop": [
-     "110k xp magic",
-     "103k xp hitpoints",
-     "71k xp slayer"
-    ],
-    "longerTop": [
-     "7 Calvarion",
-     "246k xp agility",
-     "219k xp strength",
-     "213k xp hitpoints"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 6
-   },
-   {
     "name": "hoilmion",
     "updatedAt": "2026-12-02T07:06:51.805Z",
     "lastChangedAt": "2026-12-02T07:06:51.805Z",
@@ -453,6 +432,27 @@
     ],
     "clogRecent": 1,
     "clogLonger": 5
+   },
+   {
+    "name": "air5wolf",
+    "updatedAt": "2026-12-01T23:31:32.859Z",
+    "lastChangedAt": "2026-12-01T23:31:32.859Z",
+    "stale": false,
+    "recentXp": 270353,
+    "longerXp": 1366269,
+    "recentTop": [
+     "103k xp magic",
+     "67k xp hitpoints",
+     "50k xp defence"
+    ],
+    "longerTop": [
+     "7 Calvarion",
+     "246k xp agility",
+     "219k xp strength",
+     "213k xp hitpoints"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 6
    },
    {
     "name": "i like plant",
@@ -915,13 +915,13 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "71k xp slayer"
+       "text": "43k xp slayer"
       },
       {
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "373k xp combat, no boss KC"
+       "text": "220k xp combat, no boss KC"
       },
       {
        "player": "J usti",
@@ -1115,13 +1115,13 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "71k xp slayer"
+       "text": "43k xp slayer"
       },
       {
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "373k xp combat, no boss KC"
+       "text": "220k xp combat, no boss KC"
       },
       {
        "player": "J usti",
@@ -2272,13 +2272,13 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "71k xp slayer"
+       "text": "43k xp slayer"
       },
       {
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "373k xp combat, no boss KC"
+       "text": "220k xp combat, no boss KC"
       },
       {
        "player": "J usti",
@@ -2814,7 +2814,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "373k xp combat, no boss KC"
+       "text": "220k xp combat, no boss KC"
       },
       {
        "player": "i like plant",
