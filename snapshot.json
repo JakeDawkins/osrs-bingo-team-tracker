@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T19:00:38.000Z",
+ "generatedAt": "2026-12-02T19:10:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T19:00:38.000Z",
-   "end": "2026-12-02T19:00:38.000Z"
+   "start": "2026-12-01T19:10:36.000Z",
+   "end": "2026-12-02T19:10:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T19:00:38.000Z",
-   "end": "2026-12-02T19:00:38.000Z"
+   "start": "2026-11-25T19:10:36.000Z",
+   "end": "2026-12-02T19:10:36.000Z"
   }
  },
  "players": {
@@ -68,12 +68,12 @@
     "updatedAt": "2026-12-02T17:08:03.508Z",
     "lastChangedAt": "2026-12-02T17:08:03.508Z",
     "stale": false,
-    "recentXp": 833063,
+    "recentXp": 619040,
     "longerXp": 2229443,
     "recentTop": [
      "258k xp cooking",
-     "110k xp ranged",
-     "85k xp hitpoints"
+     "81k xp farming",
+     "76k xp agility"
     ],
     "longerTop": [
      "152 Kraken",
@@ -202,15 +202,14 @@
     "lastChangedAt": "2026-12-02T04:11:49.642Z",
     "stale": false,
     "recentXp": 0,
-    "longerXp": 2245508,
+    "longerXp": 2208599,
     "recentTop": [],
     "longerTop": [
      "24 Grotesque Guardians",
      "22 Abyssal Sire",
-     "8 Sarachnis",
      "1 Hespori",
-     "584k xp strength",
-     "308k xp hitpoints",
+     "571k xp strength",
+     "303k xp hitpoints",
      "254k xp slayer"
     ],
     "clogRecent": 0,
@@ -822,13 +821,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "64k xp slayer"
+       "text": "30k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "354k xp combat, no boss KC"
+       "text": "174k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -1022,13 +1021,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "64k xp slayer"
+       "text": "30k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "354k xp combat, no boss KC"
+       "text": "174k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -1418,12 +1417,6 @@
        "window": "longer",
        "strength": "partial",
        "text": "24 Grotesque Guardians"
-      },
-      {
-       "player": "Reinagayde",
-       "window": "longer",
-       "strength": "partial",
-       "text": "8 Sarachnis"
       },
       {
        "player": "surelythiskc",
@@ -2179,13 +2172,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "64k xp slayer"
+       "text": "30k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "354k xp combat, no boss KC"
+       "text": "174k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -2704,7 +2697,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "tracked",
-       "text": "38k xp crafting"
+       "text": "20k xp crafting"
       },
       {
        "player": "surelythiskc",
@@ -2769,7 +2762,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "354k xp combat, no boss KC"
+       "text": "174k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
