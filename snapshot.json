@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T22:40:32.000Z",
+ "generatedAt": "2026-12-02T22:50:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T22:40:32.000Z",
-   "end": "2026-12-02T22:40:32.000Z"
+   "start": "2026-12-01T22:50:33.000Z",
+   "end": "2026-12-02T22:50:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T22:40:32.000Z",
-   "end": "2026-12-02T22:40:32.000Z"
+   "start": "2026-11-25T22:50:33.000Z",
+   "end": "2026-12-02T22:50:33.000Z"
   }
  },
  "players": {
@@ -135,20 +135,20 @@
    },
    {
     "name": "Girt",
-    "updatedAt": "2026-12-02T21:47:16.983Z",
-    "lastChangedAt": "2026-12-02T21:47:16.983Z",
+    "updatedAt": "2026-12-02T22:49:22.753Z",
+    "lastChangedAt": "2026-12-02T22:49:22.753Z",
     "stale": false,
-    "recentXp": 149766,
-    "longerXp": 459758,
+    "recentXp": 172953,
+    "longerXp": 482945,
     "recentTop": [
      "1 Hespori",
-     "88k xp farming",
-     "11k xp thieving",
-     "11k xp attack"
+     "91k xp farming",
+     "19k xp crafting",
+     "11k xp thieving"
     ],
     "longerTop": [
      "1 Hespori",
-     "142k xp farming",
+     "145k xp farming",
      "122k xp ranged",
      "42k xp slayer"
     ],
@@ -202,23 +202,23 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-02T22:22:33.399Z",
-    "lastChangedAt": "2026-12-02T20:00:50.710Z",
+    "updatedAt": "2026-12-02T22:44:08.234Z",
+    "lastChangedAt": "2026-12-02T22:44:08.234Z",
     "stale": false,
-    "recentXp": 85028,
-    "longerXp": 85028,
+    "recentXp": 100802,
+    "longerXp": 100802,
     "recentTop": [
-     "11 Amoxliatl",
+     "16 Amoxliatl",
      "3 Corrupted Gauntlet",
-     "26k xp attack",
-     "17k xp hitpoints",
+     "38k xp attack",
+     "21k xp hitpoints",
      "14k xp ranged"
     ],
     "longerTop": [
-     "11 Amoxliatl",
+     "16 Amoxliatl",
      "3 Corrupted Gauntlet",
-     "26k xp attack",
-     "17k xp hitpoints",
+     "38k xp attack",
+     "21k xp hitpoints",
      "14k xp ranged"
     ],
     "clogRecent": 1,
@@ -1542,7 +1542,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "11 Amoxliatl"
+       "text": "16 Amoxliatl"
       }
      ]
     },
@@ -2024,7 +2024,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "88k xp farming"
+       "text": "91k xp farming"
       },
       {
        "player": "kendarthe0rc",
@@ -2667,17 +2667,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
-     "peopleLonger": 3,
-     "score": 2.9,
+     "peopleNow": 3,
+     "peopleLonger": 4,
+     "score": 4.2,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "tracked",
        "text": "24k xp crafting"
+      },
+      {
+       "player": "Girt",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "19k xp crafting"
       },
       {
        "player": "Reinagayde",
