@@ -2,10 +2,11 @@
 # requires-python = ">=3.11"
 # dependencies = []
 # ///
-"""Green team bingo scout.
+"""Bingo scout for both teams.
 
-Pulls Green Team's gains from Wise Old Man (WOM), maps them to bingo tiles,
-and writes a snapshot JSON that site/index.html renders.
+Pulls every team's gains from Wise Old Man (WOM), maps them to bingo tiles,
+and writes a snapshot JSON that site/index.html renders. Which tiles are
+claimed lives in site/claims.json, which the page reads directly.
 
 Run: uv run scout/bingo_scout.py [--out PATH] [--state DIR]
 (defaults: site/data/snapshot.json and state/)
@@ -22,10 +23,11 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 COMPETITION_ID = 168538
-WATCH_TEAM = "Green Team"
-OUR_TEAM = "Red Team"
-# The page swaps this placeholder for its own URL, so the link follows wherever it is hosted.
-SITE_URL_PLACEHOLDER = "{{SITE_URL}}"
+# Teams as named on WOM. "key" is the short id the page and claims.json use.
+TEAMS = [
+    dict(name="Red Team", key="red", ours=True),
+    dict(name="Green Team", key="green", ours=False),
+]
 API = "https://api.wiseoldman.net/v2"
 USER_AGENT = "bingo-scout"
 ROOT = Path(__file__).resolve().parent.parent
@@ -270,64 +272,29 @@ def evidence_text(metric: str, gained: float) -> str:
     return f"{int(gained)} {label}"
 
 
-def main() -> int:
-    import argparse
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
-    ap.add_argument("--state", type=Path, default=DEFAULT_STATE,
-                    help="where the previous run and history are kept")
-    args = ap.parse_args()
-    out_path, state_dir = args.out.resolve(), args.state.resolve()
-    now = datetime.now(timezone.utc)
-    comp = wom_get(f"/competitions/{COMPETITION_ID}")
-    starts = parse_iso(comp["startsAt"])
-    ends = parse_iso(comp["endsAt"])
-    started = now >= starts
-    finished = now >= ends
 
-    parts = comp["participations"]
-    green = [p for p in parts if p.get("teamName") == WATCH_TEAM]
-    red = [p for p in parts if p.get("teamName") == OUR_TEAM]
 
-    # Team totals for WOM-tracked tiles straight from the competition deltas.
-    def team_totals(team):
-        tot: dict[str, float] = {}
-        for p in team:
-            for d in p.get("deltas", []):
-                tot[d["metric"]] = tot.get(d["metric"], 0) + max(d["values"]["gained"], 0)
-        return tot
-
-    green_tot, red_tot = team_totals(green), team_totals(red)
-
-    recent_end = min(now, ends)
-    recent_start = recent_end - timedelta(hours=24)
-    if started:
-        comp_window = {"label": "Since bingo start", "start": iso(starts), "end": iso(recent_end)}
-    else:
-        comp_window = {"label": "Last 7 days (before bingo start)",
-                       "start": iso(now - timedelta(days=7)), "end": iso(now)}
-
-    players_out = []
+def scout_team(members: list[dict], now: datetime, recent: dict, longer: dict) -> dict:
+    """Pull gains for one team and score every tile from them."""
+    players_out, errors = [], []
     per_player_hits: dict[str, dict[str, list]] = {}
-    errors = []
-    for p in green:
+    for p in members:
         pl = p["player"]
         name = pl["displayName"]
         uname = urllib.parse.quote(pl["username"])
         try:
-            recent = wom_get(f"/players/{uname}/gained",
-                             {"startDate": iso(recent_start), "endDate": iso(recent_end)})
-            longer = wom_get(f"/players/{uname}/gained",
-                             {"startDate": comp_window["start"], "endDate": comp_window["end"]})
+            rgain = wom_get(f"/players/{uname}/gained",
+                            {"startDate": recent["start"], "endDate": recent["end"]})
+            lgain = wom_get(f"/players/{uname}/gained",
+                            {"startDate": longer["start"], "endDate": longer["end"]})
         except Exception as e:  # keep going; one bad player should not sink the run
             errors.append(f"{name}: {e}")
             continue
         if not SKILL_METRICS:
-            SKILL_METRICS.update(recent["data"]["skills"].keys())
-            BOSS_METRICS.update(recent["data"]["bosses"].keys())
-        rg, lg = flatten_gains(recent), flatten_gains(longer)
+            SKILL_METRICS.update(rgain["data"]["skills"].keys())
+            BOSS_METRICS.update(rgain["data"]["bosses"].keys())
+        rg, lg = flatten_gains(rgain), flatten_gains(lgain)
         updated = parse_iso(pl.get("updatedAt"))
-        changed = parse_iso(pl.get("lastChangedAt"))
         stale = updated is None or (now - updated) > timedelta(hours=STALE_HOURS)
         per_player_hits[name] = {"recent": evidence_for(rg), "longer": evidence_for(lg)}
 
@@ -351,17 +318,8 @@ def main() -> int:
             "clogLonger": lg.get("collections_logged", 0),
         })
 
-    # Previous snapshot for "change since last run".
-    prev = {}
-    prev_path = state_dir / "last_tiles.json"
-    if prev_path.exists():
-        try:
-            prev = json.loads(prev_path.read_text())
-        except json.JSONDecodeError:
-            prev = {}
-
-    tiles_out = []
-    for idx, tile in enumerate(TILES):
+    tiles = {}
+    for tile in TILES:
         ev = []
         now_players, long_players = set(), set()
         score_now = score_long = 0.0
@@ -386,120 +344,105 @@ def main() -> int:
                 best_long = max(best_long, WEIGHT[strength])
             score_now += best_now
             score_long += best_long
-
-        row = {
-            "id": tile["id"], "name": tile["name"], "row": idx // 6, "col": idx % 6,
+        guess_only = bool(strengths_now) and strengths_now <= {"guess"}
+        # Activity only. Claims and progress toward a total are applied by the page.
+        if score_now >= 2.5 and not guess_only:
+            activity = "hot"
+        elif score_now >= 0.9 and not guess_only:
+            activity = "active"
+        elif score_now > 0:
+            activity = "possible"
+        elif score_long > 0:
+            activity = "earlier"
+        else:
+            activity = "quiet"
+        tiles[tile["id"]] = {
             "peopleNow": len(now_players), "peopleLonger": len(long_players),
             "score": round(score_now + 0.3 * score_long, 2),
-            "guessOnly": bool(strengths_now) and strengths_now <= {"guess"},
+            "guessOnly": guess_only, "activity": activity,
             "evidence": sorted(ev, key=lambda e: (e["window"] != "24h",
                                                   -WEIGHT[e["strength"]], e["player"].lower())),
-            "note": tile.get("note"),
-            "trackable": bool(tile["signals"]),
-            "prevPeopleNow": prev.get(tile["id"], {}).get("peopleNow"),
+        }
+    return {"players": sorted(players_out, key=lambda p: -p["recentXp"]),
+            "tiles": tiles, "errors": errors}
+
+
+def main() -> int:
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
+    ap.add_argument("--state", type=Path, default=DEFAULT_STATE,
+                    help="where run history is kept")
+    args = ap.parse_args()
+    out_path, state_dir = args.out.resolve(), args.state.resolve()
+    now = datetime.now(timezone.utc)
+    comp = wom_get(f"/competitions/{COMPETITION_ID}")
+    starts = parse_iso(comp["startsAt"])
+    ends = parse_iso(comp["endsAt"])
+    started = now >= starts
+    finished = now >= ends
+
+    recent_end = min(now, ends)
+    recent = {"label": "Last 24 hours", "start": iso(recent_end - timedelta(hours=24)), "end": iso(recent_end)}
+    if started:
+        longer = {"label": "Since bingo start", "start": iso(starts), "end": iso(recent_end)}
+    else:
+        longer = {"label": "Last 7 days (before bingo start)",
+                  "start": iso(now - timedelta(days=7)), "end": iso(now)}
+
+    parts = comp["participations"]
+    teams_out, team_data, totals = [], {}, {}
+    for team in TEAMS:
+        members = [p for p in parts if p.get("teamName") == team["name"]]
+        # Team totals for XP/KC goal tiles straight from the competition deltas.
+        tot: dict[str, float] = {}
+        for p in members:
+            for d in p.get("deltas", []):
+                tot[d["metric"]] = tot.get(d["metric"], 0) + max(d["values"]["gained"], 0)
+        totals[team["key"]] = tot
+        team_data[team["key"]] = scout_team(members, now, recent, longer)
+        teams_out.append({**team, "size": len(members)})
+
+    tiles_out = []
+    for idx, tile in enumerate(TILES):
+        row = {
+            "id": tile["id"], "name": tile["name"], "row": idx // 6, "col": idx % 6,
+            "note": tile.get("note"), "trackable": bool(tile["signals"]),
+            "teams": {k: d["tiles"][tile["id"]] for k, d in team_data.items()},
         }
         if "target" in tile:
             metric = tile["signals"][0][0]
-            g, r = green_tot.get(metric, 0), red_tot.get(metric, 0)
             row.update(target=tile["target"], unit=tile["unit"], metric=metric,
-                       green=g, red=r, greenPct=round(100 * g / tile["target"], 1),
-                       redPct=round(100 * r / tile["target"], 1))
-        # Status
-        if "target" in tile and row["green"] >= tile["target"]:
-            status = "claimed"
-        elif "target" in tile and row["greenPct"] >= 75:
-            status = "close"
-        elif score_now >= 2.5 and not row["guessOnly"]:
-            status = "hot"
-        elif score_now >= 0.9 and not row["guessOnly"]:
-            status = "active"
-        elif score_now > 0:
-            status = "possible"
-        elif score_long > 0:
-            status = "earlier"
-        else:
-            status = "quiet"
-        row["status"] = status
+                       totals={k: totals[k].get(metric, 0) for k in team_data})
         tiles_out.append(row)
 
     snapshot = {
+        "version": 2,
         "generatedAt": iso(now),
         "competition": {
             "id": COMPETITION_ID, "title": comp["title"], "startsAt": comp["startsAt"],
             "endsAt": comp["endsAt"], "started": started, "finished": finished,
             "url": f"https://wiseoldman.net/competitions/{COMPETITION_ID}",
         },
-        "watchTeam": WATCH_TEAM, "ourTeam": OUR_TEAM,
-        "windows": {"recent": {"label": "Last 24 hours", "start": iso(recent_start), "end": iso(recent_end)},
-                    "longer": comp_window},
-        "players": sorted(players_out, key=lambda p: -p["recentXp"]),
+        "teams": teams_out,
+        "windows": {"recent": recent, "longer": longer},
+        "players": {k: d["players"] for k, d in team_data.items()},
+        "errors": {k: d["errors"] for k, d in team_data.items()},
         "tiles": tiles_out,
-        "errors": errors,
     }
-    snapshot["discord"] = discord_message(snapshot)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     state_dir.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(snapshot, indent=1))
-    prev_path.write_text(json.dumps({t["id"]: {"peopleNow": t["peopleNow"]} for t in tiles_out}))
-    hist = state_dir / "history.jsonl"
-    with hist.open("a") as f:
-        f.write(json.dumps({"at": snapshot["generatedAt"],
-                            "tiles": {t["id"]: [t["peopleNow"], t.get("green")] for t in tiles_out}}) + "\n")
-    print(f"wrote {out_path}: {len(players_out)} players, {len(errors)} errors")
+    (state_dir / "last_tiles.json").unlink(missing_ok=True)  # no longer used
+    with (state_dir / "history.jsonl").open("a") as f:
+        f.write(json.dumps({"at": snapshot["generatedAt"], "v": 2, "tiles": {
+            t["id"]: {k: [t["teams"][k]["peopleNow"], (t.get("totals") or {}).get(k)] for k in team_data}
+            for t in tiles_out}}) + "\n")
+    n_players = sum(len(d["players"]) for d in team_data.values())
+    n_errors = sum(len(d["errors"]) for d in team_data.values())
+    print(f"wrote {out_path}: {n_players} players, {n_errors} errors")
     return 0
-
-
-def discord_message(s: dict) -> str:
-    ts = int(parse_iso(s["generatedAt"]).timestamp())
-    tiles = s["tiles"]
-    lines = [f"**{s['watchTeam']} scout** (updated <t:{ts}:R>)"]
-    if not s["competition"]["started"]:
-        start_ts = int(parse_iso(s["competition"]["startsAt"]).timestamp())
-        lines.append(f"_Bingo starts <t:{start_ts}:F>. This is pre-bingo activity._")
-
-    def who(t, n=3):
-        now_ev = [e for e in t["evidence"] if e["window"] == "24h"]
-        seen, bits = set(), []
-        for e in now_ev:
-            if e["player"] in seen:
-                continue
-            seen.add(e["player"])
-            bits.append(f"{e['player']} {e['text']}")
-        extra = len(seen) - n
-        out = ", ".join(bits[:n])
-        return out + (f", +{extra} more" if extra > 0 else "")
-
-    claimed = [t for t in tiles if t["status"] == "claimed"]
-    close = sorted([t for t in tiles if t["status"] == "close"], key=lambda t: -t["greenPct"])
-    if claimed:
-        lines.append("**Green has hit the total (check if claimed):** " + ", ".join(
-            f"{t['name']} ({fmt_num(t['green'])}/{fmt_num(t['target'])})" for t in claimed))
-    if close:
-        lines.append("**Green is close:** " + ", ".join(
-            f"{t['name']} {t['greenPct']:.0f}% (red {t['redPct']:.0f}%)" for t in close))
-
-    hot = sorted([t for t in tiles if t["status"] in ("hot", "active", "close")
-                  and t["peopleNow"] > 0], key=lambda t: (-t["score"], -t["peopleNow"]))[:6]
-    if hot:
-        lines.append("**Working on now (last 24h):**")
-        for t in hot:
-            prog = ""
-            if "target" in t and s["competition"]["started"]:
-                prog = f" [{t['greenPct']:.0f}% done]"
-            lines.append(f"- {t['name']}: {t['peopleNow']} player{'s' if t['peopleNow'] != 1 else ''}{prog} ({who(t)})")
-    guesses = sorted([t for t in tiles if t["status"] == "possible"], key=lambda t: -t["score"])[:4]
-    if guesses:
-        lines.append("**Maybe (guesses from XP):** " + ", ".join(
-            f"{t['name']} ({t['peopleNow']})" for t in guesses))
-    if not hot and not guesses:
-        lines.append("No Green activity on WOM in the last 24h.")
-    stale = [p["name"] for p in s["players"] if p["stale"]]
-    if stale:
-        lines.append(f"_{len(stale)} Green players have not updated WOM in 24h+, so their recent work is hidden._")
-    lines.append(f"Full board: <{SITE_URL_PLACEHOLDER}>")
-    msg = "\n".join(lines)
-    return msg[:1990]
 
 
 if __name__ == "__main__":

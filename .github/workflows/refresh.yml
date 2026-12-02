@@ -1,6 +1,6 @@
 name: Refresh scout data
 
-# Hourly: pull Green Team's WOM gains and commit snapshot.json to the data
+# Hourly: pull both teams' WOM gains and commit snapshot.json to the data
 # branch. The Netlify page reads it from there, so no deploy is needed.
 on:
   schedule:

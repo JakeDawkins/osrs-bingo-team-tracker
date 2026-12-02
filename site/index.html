@@ -3,142 +3,214 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Green Team Scout</title>
-<meta name="description" content="Which RNG Rejects bingo tiles Green Team is working on, estimated hourly from Wise Old Man gains.">
+<title>Bingo Team Scout</title>
+<meta name="description" content="Which RNG Rejects bingo tiles each team is working on, estimated hourly from Wise Old Man gains, plus which tiles are claimed.">
 <!-- Hourly data lives on the repo's "data" branch so data updates never need a Netlify redeploy. -->
 <meta name="scout-data" content="https://raw.githubusercontent.com/jakedawkins/osrs-bingo-team-tracker/data/snapshot.json">
+<!-- Claims are read from main on GitHub so an edit shows up without a Netlify deploy. -->
+<meta name="scout-claims" content="https://raw.githubusercontent.com/jakedawkins/osrs-bingo-team-tracker/main/site/claims.json">
+<meta name="scout-claims-edit" content="https://github.com/jakedawkins/osrs-bingo-team-tracker/edit/main/site/claims.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-/* Layout: scout report. Header + summary strip, then the 6x6 board beside the selected tile's evidence, then ranked tiles, Discord post, roster. */
+/* Layout: header with team toggle and Discord copy, scoreboard, 6x6 board beside the tile panel, then tile lists and roster. */
 :root {
-  --bg: #f3f1ec; --surface: #ffffff; --surface-2: #ebe7df; --line: #d9d3c7;
+  --bg: #f2efe8; --surface: #ffffff; --surface-2: #ebe6dc; --line: #ddd5c6;
   --fg: #1f1c17; --muted: #6b6457; --accent: #8a5d00; --accent-soft: #f6e7bf;
-  --green: #1d8656; --green-soft: #d8efe3; --red: #c0352d; --red-soft: #f7dcd9;
-  --warn: #b85c00; --warn-soft: #fbe6cf;
+  --red: #c8372f; --red-soft: #f8dedb; --red-bar: #e0574e;
+  --green: #1b7f52; --green-soft: #d6eee1; --green-bar: #34a56f;
+  --warn: #b35500; --warn-soft: #fbe6cf;
+  --frame: #2a251d; --shadow: 0 1px 2px rgba(40, 30, 10, .06), 0 4px 16px rgba(40, 30, 10, .06);
   --font-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #191712; --surface: #23201a; --surface-2: #2d2921; --line: #3b362c;
-  --fg: #ede6d6; --muted: #a39a88; --accent: #ffd54a; --accent-soft: #3d3418;
-  --green: #4cc38a; --green-soft: #183a2a; --red: #ef6b62; --red-soft: #45201d;
-  --warn: #f5a04a; --warn-soft: #43301a; color-scheme: dark;
+  --bg: #17150f; --surface: #221f18; --surface-2: #2c281f; --line: #3a352a;
+  --fg: #efe8d8; --muted: #a59c89; --accent: #ffd54a; --accent-soft: #3d3418;
+  --red: #f0726a; --red-soft: #47211e; --red-bar: #e8564c;
+  --green: #52c891; --green-soft: #173a2a; --green-bar: #3fb57c;
+  --warn: #f5a04a; --warn-soft: #43301a; --frame: #0f0d09; --shadow: none; color-scheme: dark;
 } }
 :root[data-theme="dark"] {
-  --bg: #191712; --surface: #23201a; --surface-2: #2d2921; --line: #3b362c;
-  --fg: #ede6d6; --muted: #a39a88; --accent: #ffd54a; --accent-soft: #3d3418;
-  --green: #4cc38a; --green-soft: #183a2a; --red: #ef6b62; --red-soft: #45201d;
-  --warn: #f5a04a; --warn-soft: #43301a; color-scheme: dark;
+  --bg: #17150f; --surface: #221f18; --surface-2: #2c281f; --line: #3a352a;
+  --fg: #efe8d8; --muted: #a59c89; --accent: #ffd54a; --accent-soft: #3d3418;
+  --red: #f0726a; --red-soft: #47211e; --red-bar: #e8564c;
+  --green: #52c891; --green-soft: #173a2a; --green-bar: #3fb57c;
+  --warn: #f5a04a; --warn-soft: #43301a; --frame: #0f0d09; --shadow: none; color-scheme: dark;
 }
+/* The team being viewed drives the accent. */
+body[data-team="red"] { --team-btn: #c0352d; --team: var(--red); --team-soft: var(--red-soft); --team-bar: var(--red-bar); --rival: var(--green); --rival-bar: var(--green-bar); }
+body[data-team="green"] { --team-btn: #187a4d; --team: var(--green); --team-soft: var(--green-soft); --team-bar: var(--green-bar); --rival: var(--red); --rival-bar: var(--red-bar); }
 :root { --sprite: url("board_sprite.jpg"); }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 14px; line-height: 1.5; }
 [hidden] { display: none !important; }
-body { background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 14px; line-height: 1.5; }
-.wrap { max-width: 1180px; margin: 0 auto; padding-block: 20px 48px;
+a { color: inherit; }
+.wrap { max-width: 1200px; margin: 0 auto; padding-block: 20px 56px;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
   display: grid; gap: 20px; }
 h1, h2, h3 { font-family: var(--font-display); font-weight: 700; letter-spacing: .01em; margin: 0; text-wrap: balance; }
-h1 { font-size: 34px; line-height: 1.05; }
-h2 { font-size: 22px; }
-h3 { font-size: 20px; }
+h1 { font-size: 38px; line-height: 1; }
+h2 { font-size: 22px; line-height: 1.1; }
+h3 { font-size: 18px; }
 .muted { color: var(--muted); }
 .num { font-variant-numeric: tabular-nums; }
 .eyebrow { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.dot.red { background: var(--red); } .dot.green { background: var(--green); }
 
-header.top { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; }
-header.top .title { display: grid; gap: 4px; min-width: 0; }
-.team-dot { display: inline-block; width: .55em; height: .55em; border-radius: 50%; background: var(--green); margin-right: .3em; vertical-align: .12em; }
-.fresh { display: grid; gap: 2px; text-align: right; font-size: 13px; }
-.fresh strong { font-weight: 600; }
-.fresh.late strong { color: var(--warn); }
+/* Header */
+.hero { padding: 24px 0 20px; border-bottom: 1px solid var(--line); background: linear-gradient(180deg, color-mix(in srgb, var(--team) 14%, var(--bg)), var(--bg)); }
+.hero-in { max-width: 1200px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: end; justify-content: space-between; }
+.hero .title { display: grid; gap: 6px; min-width: 0; }
+.hero h1 .who { color: var(--team); }
+.hero .sub { color: var(--muted); max-width: 60ch; }
+.hero-actions { display: grid; gap: 10px; justify-items: end; }
+@media (max-width: 640px) { .hero-actions { justify-items: start; width: 100%; } h1 { font-size: 32px; } }
+.toggle { display: inline-flex; padding: 3px; gap: 3px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); }
+.toggle button { font: inherit; font-weight: 600; font-size: 13px; border: 0; background: none; color: var(--muted); padding: 6px 14px; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
+.toggle button[aria-pressed="true"] { background: var(--surface); color: var(--fg); box-shadow: 0 1px 3px rgba(0,0,0,.15); }
+.toggle button:focus-visible { outline: 2px solid var(--team); outline-offset: 1px; }
+.toggle .tag { font-size: 11px; font-weight: 600; color: var(--muted); }
+.row-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.fresh { font-size: 12px; color: var(--muted); }
+.fresh.late { color: var(--warn); font-weight: 600; }
+.btn { font: inherit; font-weight: 600; font-size: 13px; padding: 8px 14px; border-radius: 8px; border: 1px solid transparent; background: var(--team-btn); color: #fff; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+.btn:hover { filter: brightness(1.06); }
+.btn:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.btn svg { width: 16px; height: 16px; }
+.btn.done { background: var(--fg); color: var(--bg); }
+.btn.ghost { background: var(--surface); color: var(--fg); border-color: var(--line); }
 
-.banner { border: 1px solid var(--line); background: var(--surface-2); border-radius: 8px; padding: 10px 14px; font-size: 13px; }
+.banner { border: 1px solid var(--line); background: var(--surface-2); border-radius: 10px; padding: 10px 14px; font-size: 13px; }
 .banner.warn { background: var(--warn-soft); border-color: transparent; }
 
-.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
-.stat { background: var(--surface); padding: 12px 14px; display: grid; gap: 2px; min-width: 0; }
-.stat .v { font-family: var(--font-display); font-size: 30px; line-height: 1; font-variant-numeric: tabular-nums; }
+/* Scoreboard */
+.score { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 860px) { .score { grid-template-columns: repeat(3, minmax(0, 1fr)); } .score .claims { grid-column: 1 / -1; } }
+@media (max-width: 520px) { .score { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); min-width: 0; }
+.stat { padding: 12px 14px; display: grid; gap: 2px; align-content: start; }
+.stat .v { font-family: var(--font-display); font-size: 32px; line-height: 1; font-variant-numeric: tabular-nums; }
 .stat .l { font-size: 12px; color: var(--muted); }
-@media (max-width: 640px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.stat.contest .v { color: var(--warn); }
+.claims { padding: 12px 14px; display: grid; gap: 8px; }
+.claims-top { display: flex; justify-content: space-between; align-items: end; gap: 8px; }
+.claims .side { display: grid; gap: 0; }
+.claims .side.right { text-align: right; }
+.claims .side .v { font-family: var(--font-display); font-size: 32px; line-height: 1; font-variant-numeric: tabular-nums; }
+.claims .side.red .v { color: var(--red); } .claims .side.green .v { color: var(--green); }
+.claims .mid { text-align: center; font-size: 12px; color: var(--muted); }
+.split { display: grid; grid-template-columns: repeat(36, minmax(0, 1fr)); gap: 2px; height: 10px; }
+.split i { border-radius: 2px; background: var(--surface-2); }
+.split i.red { background: var(--red-bar); } .split i.green { background: var(--green-bar); }
 
-.main { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; align-items: start; }
-@media (max-width: 860px) { .main { grid-template-columns: minmax(0, 1fr); } }
-
-.board { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; padding: 4px; background: #2a251d; border-radius: 10px; }
-.tile { position: relative; aspect-ratio: 1; max-width: 100%; border: 0; padding: 0; border-radius: 5px; cursor: pointer; overflow: hidden;
+/* Board */
+.main { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+@media (max-width: 900px) { .main { grid-template-columns: minmax(0, 1fr); } }
+.board { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; padding: 5px; background: var(--frame); border-radius: 12px; box-shadow: var(--shadow); }
+.tile { position: relative; aspect-ratio: 1; border: 0; padding: 0; border-radius: 6px; cursor: pointer; overflow: hidden;
   background-image: var(--sprite); background-size: 600% 600%; background-color: #3e3529;
-  outline: 3px solid transparent; outline-offset: -3px; transition: filter .15s, outline-color .15s; }
-.tile:focus-visible { outline-color: #fff; }
-.tile.st-quiet, .tile.st-earlier { filter: grayscale(.85) brightness(.55); }
-.tile.st-earlier { filter: grayscale(.5) brightness(.75); }
-.tile.st-possible { outline: 2px dashed #e8d9a6; outline-offset: -2px; }
-.tile.st-active { outline-color: #ffd54a; }
-.tile.st-hot { outline-color: #ff9d2e; outline-width: 4px; outline-offset: -4px; }
-.tile.st-close { outline-color: #ff9d2e; outline-width: 4px; outline-offset: -4px; }
-.tile.st-claimed { outline-color: #ff5c52; outline-width: 4px; outline-offset: -4px; }
-.tile.sel { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--fg); z-index: 1; }
-.tile:hover { filter: none; }
-.badge { position: absolute; right: 3px; bottom: 3px; min-width: 22px; padding: 1px 5px; border-radius: 999px; font-size: 12px; font-weight: 700; line-height: 18px; text-align: center;
-  background: rgba(0,0,0,.78); color: #ffd54a; font-variant-numeric: tabular-nums; }
-.badge.zero { display: none; }
-.bar { position: absolute; left: 4px; right: 4px; bottom: 26px; height: 5px; border-radius: 3px; background: rgba(0,0,0,.6); overflow: hidden; }
-.bar i { position: absolute; left: 0; top: 0; bottom: 0; }
-.bar .g { background: #4cc38a; }
-.bar .r { background: #ef6b62; height: 2px; top: auto; }
-@media (max-width: 520px) { .badge { font-size: 10px; line-height: 14px; min-width: 16px; padding: 0 3px; right: 2px; bottom: 2px; } .bar { bottom: 18px; height: 4px; } }
-.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--muted); margin-top: 8px; }
-.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; border: 2px solid; }
-.lg-claimed::before { border-color: #ff5c52 !important; }
-.lg-hot::before { border-color: #ff9d2e !important; }
-.lg-active::before { border-color: #ffd54a !important; }
-.lg-possible::before { border-style: dashed !important; border-color: #c9b870 !important; }
-.legend .lg-note::before { display: none; }
-.lg-quiet::before { border-color: var(--line) !important; background: var(--surface-2); }
+  outline: 3px solid transparent; outline-offset: -3px; transition: filter .15s, outline-color .15s, transform .15s; }
+.tile:focus-visible { outline: 3px solid #fff !important; outline-offset: -3px; }
+.tile.a-quiet { filter: grayscale(.8) brightness(.55); }
+.tile.a-earlier { filter: grayscale(.45) brightness(.75); }
+.tile.a-possible { outline: 2px dashed color-mix(in srgb, var(--team-bar) 70%, #fff); outline-offset: -2px; }
+.tile.a-active { outline-color: var(--team-bar); }
+.tile.a-hot, .tile.a-close { outline-color: var(--team-bar); outline-width: 5px; outline-offset: -5px; }
+.tile:hover { filter: none; transform: translateY(-1px); }
+.tile.sel { box-shadow: 0 0 0 3px var(--frame), 0 0 0 5px #fff; z-index: 2; }
+.tile .shade { position: absolute; inset: 0; pointer-events: none; }
+.tile.cl-red .shade { background: linear-gradient(180deg, transparent 30%, rgba(200, 55, 47, .55)); box-shadow: inset 0 0 0 3px var(--red-bar); }
+.tile.cl-green .shade { background: linear-gradient(180deg, transparent 30%, rgba(27, 127, 82, .6)); box-shadow: inset 0 0 0 3px var(--green-bar); }
+.ribbon { position: absolute; left: 0; right: 0; bottom: 0; padding: 2px 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: #fff; text-align: center; line-height: 16px; display: flex; align-items: center; justify-content: center; gap: 3px; }
+.ribbon svg { width: 11px; height: 11px; flex: none; }
+.cl-red .ribbon { background: var(--red-bar); } .cl-green .ribbon { background: var(--green-bar); }
+.badge { position: absolute; right: 3px; bottom: 3px; min-width: 22px; padding: 1px 6px; border-radius: 999px; font-size: 12px; font-weight: 700; line-height: 18px; text-align: center;
+  background: var(--team-btn); color: #fff; font-variant-numeric: tabular-nums; box-shadow: 0 1px 3px rgba(0,0,0,.5); }
+.vs { position: absolute; left: 3px; bottom: 3px; padding: 1px 5px; border-radius: 4px; font-size: 10px; font-weight: 800; letter-spacing: .04em; line-height: 16px;
+  background: #ff9d2e; color: #241400; box-shadow: 0 1px 3px rgba(0,0,0,.5); }
+.bars { position: absolute; left: 4px; right: 4px; bottom: 26px; display: grid; gap: 2px; }
+.bars span { height: 4px; border-radius: 2px; background: rgba(0,0,0,.6); overflow: hidden; display: block; }
+.bars i { display: block; height: 100%; }
+.bars .me i { background: var(--team-bar); } .bars .them i { background: var(--rival-bar); }
+@media (max-width: 520px) {
+  .badge { font-size: 10px; line-height: 14px; min-width: 16px; padding: 0 4px; right: 2px; bottom: 2px; }
+  .vs { font-size: 9px; line-height: 13px; padding: 0 3px; left: 2px; bottom: 2px; }
+  .bars { bottom: 18px; } .bars span { height: 3px; }
+  .ribbon { font-size: 0; height: 6px; padding: 0; } .ribbon svg { display: none; }
+}
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12px; color: var(--muted); margin-top: 10px; align-items: center; }
+.legend > span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; background: #6b5d48; flex: none; }
+.sw.hot { box-shadow: inset 0 0 0 3px var(--team-bar); }
+.sw.active { box-shadow: inset 0 0 0 2px var(--team-bar); }
+.sw.possible { outline: 2px dashed color-mix(in srgb, var(--team-bar) 70%, #fff); outline-offset: -2px; }
+.sw.quiet { filter: grayscale(1) brightness(.6); }
+.sw.cl { background: linear-gradient(90deg, var(--red-bar) 50%, var(--green-bar) 50%); }
+.sw.sw-vs { background: #ff9d2e; color: #241400; font-size: 8px; font-weight: 800; display: inline-grid; place-items: center; width: auto; padding: 0 3px; }
+.sw.sw-badge { background: var(--team-btn); color: #fff; border-radius: 999px; font-size: 10px; font-weight: 700; display: inline-grid; place-items: center; width: 18px; }
 
-.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: grid; gap: 14px; min-width: 0; }
-.panel-head { display: flex; gap: 10px; align-items: start; justify-content: space-between; flex-wrap: wrap; }
-.chip { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
-.c-claimed { background: var(--red-soft); color: var(--red); }
-.c-close, .c-hot { background: var(--warn-soft); color: var(--warn); }
-.c-active { background: var(--accent-soft); color: var(--accent); }
-.c-possible, .c-earlier, .c-quiet { background: var(--surface-2); color: var(--muted); }
-.s-tracked, .s-strong { background: var(--green-soft); color: var(--green); }
-.s-partial { background: var(--accent-soft); color: var(--accent); }
-.s-guess { background: var(--surface-2); color: var(--muted); }
+/* Panels */
+.panel { padding: 16px; display: grid; gap: 14px; }
+.panel-head { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip svg { width: 12px; height: 12px; flex: none; }
+.chip { display: inline-flex; align-items: center; gap: 5px; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.chip.cl-red { background: var(--red-soft); color: var(--red); }
+.chip.cl-green { background: var(--green-soft); color: var(--green); }
+.chip.contest { background: var(--warn-soft); color: var(--warn); }
+.chip.a-close, .chip.a-hot, .chip.a-active { background: var(--team-soft); color: var(--team); }
+.chip.a-possible, .chip.a-earlier, .chip.a-quiet { background: var(--surface-2); color: var(--muted); }
+.chip.s-tracked, .chip.s-strong { background: var(--team-soft); color: var(--team); }
+.chip.s-partial { background: var(--accent-soft); color: var(--accent); }
+.chip.s-guess { background: var(--surface-2); color: var(--muted); }
+.detail-head { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 14px; align-items: center; }
+.detail-head .ico { width: 64px; height: 64px; border-radius: 8px; background-image: var(--sprite); background-size: 600% 600%; }
 
-.race { display: grid; gap: 8px; }
-.race-row { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 10px; align-items: center; font-size: 13px; }
-.track { height: 10px; border-radius: 5px; background: var(--surface-2); overflow: hidden; }
-.track i { display: block; height: 100%; border-radius: 5px; }
-.track.green i { background: var(--green); }
-.track.red i { background: var(--red); }
+.h2h { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.side-card { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 6px; background: var(--surface); }
+.side-card.viewing { border-color: var(--team); box-shadow: inset 0 0 0 1px var(--team); }
+.side-card .nm { display: flex; align-items: center; gap: 6px; font-weight: 600; }
+.side-card .big { font-family: var(--font-display); font-size: 28px; line-height: 1; font-variant-numeric: tabular-nums; }
+.side-card .small { font-size: 12px; color: var(--muted); }
+.track { height: 8px; border-radius: 4px; background: var(--surface-2); overflow: hidden; }
+.track i { display: block; height: 100%; border-radius: 4px; }
+.track.red i { background: var(--red-bar); } .track.green i { background: var(--green-bar); }
 
-.ev { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+.ev { display: grid; margin: 0; padding: 0; list-style: none; }
 .ev li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; padding: 7px 0; border-top: 1px solid var(--line); align-items: center; }
 .ev li:first-child { border-top: 0; }
 .ev .who { font-weight: 600; }
 .ev .what { color: var(--muted); }
 .ev-group { display: grid; gap: 4px; }
 .note { font-size: 13px; color: var(--muted); border-left: 3px solid var(--line); padding-left: 10px; }
+.claim-box { font-size: 13px; border-radius: 8px; padding: 8px 12px; background: var(--surface-2); display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between; align-items: center; }
+.claim-box code { font-size: 12px; background: var(--surface); padding: 1px 6px; border-radius: 4px; border: 1px solid var(--line); }
 
-.ranked { display: grid; gap: 0; }
-.rk { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 10px 4px; border-top: 1px solid var(--line); cursor: pointer; background: none; border-left: 0; border-right: 0; border-bottom: 0; color: inherit; font: inherit; text-align: left; width: 100%; }
+.lists { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+@media (max-width: 900px) { .lists { grid-template-columns: minmax(0, 1fr); } }
+.stack { display: grid; gap: 20px; min-width: 0; }
+.ranked { display: grid; }
+.rk { display: grid; grid-template-columns: 38px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 9px 6px; border: 0; border-top: 1px solid var(--line); cursor: pointer; background: none; color: inherit; font: inherit; text-align: left; width: 100%; border-radius: 0; }
 .rk:first-child { border-top: 0; }
-.rk:hover, .rk:focus-visible { background: var(--surface-2); outline: none; }
-.rk .ico { width: 34px; height: 34px; border-radius: 4px; background-image: var(--sprite); background-size: 600% 600%; }
-.rk .nm { font-weight: 600; }
+.rk:hover, .rk:focus-visible { background: var(--surface-2); outline: none; border-radius: 6px; }
+.rk .ico { width: 38px; height: 38px; border-radius: 5px; background-image: var(--sprite); background-size: 600% 600%; }
+.rk .nm { font-weight: 600; margin-right: 6px; }
 .rk .sub { color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
-.rk .ppl { text-align: right; font-size: 13px; color: var(--muted); white-space: nowrap; }
+.rk .ppl { text-align: right; font-size: 12px; color: var(--muted); white-space: nowrap; }
 .rk .ppl b { font-family: var(--font-display); font-size: 22px; color: var(--fg); font-weight: 700; display: block; line-height: 1; }
-
-.discord pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--font-mono); font-size: 12.5px; line-height: 1.55; background: var(--surface-2); border-radius: 8px; padding: 12px 14px; max-height: 360px; overflow: auto; }
-.btn { font: inherit; font-weight: 600; font-size: 13px; padding: 7px 14px; border-radius: 7px; border: 1px solid var(--line); background: var(--fg); color: var(--bg); cursor: pointer; }
-.btn:hover { opacity: .9; }
-.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.vsrow { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-display); font-size: 20px; font-weight: 700; line-height: 1; }
+.vsrow .r { color: var(--red); } .vsrow .g { color: var(--green); } .vsrow small { font-size: 11px; color: var(--muted); font-family: var(--font-body); }
+details.more { border-top: 1px solid var(--line); }
+details.more summary { cursor: pointer; padding: 10px 6px; color: var(--muted); font-size: 13px; font-weight: 600; }
+details.more summary:hover { color: var(--fg); }
+.claimed-groups { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
+.claimed-groups ul { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: 13px; }
+.claimed-groups li button { font: inherit; background: none; border: 0; padding: 0; color: inherit; cursor: pointer; text-align: left; }
+.claimed-groups li button:hover { text-decoration: underline; }
 
 .tablewrap { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: 13px; }
@@ -146,107 +218,136 @@ th { text-align: left; font-weight: 600; color: var(--muted); font-size: 11px; t
 td { padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
 td.r, th.r { text-align: right; }
 tr.stale td { color: var(--muted); }
-.how { font-size: 13px; color: var(--muted); display: grid; gap: 6px; max-width: 75ch; }
+.how { font-size: 13px; color: var(--muted); display: grid; gap: 8px; max-width: 80ch; }
 .how p { margin: 0; }
-.empty { padding: 28px 16px; text-align: center; color: var(--muted); }
-.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
-@media (max-width: 860px) { .two { grid-template-columns: minmax(0, 1fr); } }
+.how b { color: var(--fg); }
+.empty { padding: 24px 12px; text-align: center; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 </style>
 </head>
-<body>
-<div class="wrap">
-  <header class="top">
-    <div class="title">
-      <span class="eyebrow" id="compTitle">RNG Rejects bingo</span>
-      <h1><span class="team-dot"></span>Green Team Scout</h1>
-      <span class="muted">Which tiles Green is grinding, estimated from their Wise Old Man gains.</span>
+<body data-team="green">
+  <header class="hero">
+    <div class="hero-in">
+      <div class="title">
+        <span class="eyebrow" id="compTitle">RNG Rejects bingo</span>
+        <h1><span class="who" id="teamTitle">Green Team</span> scout</h1>
+        <span class="sub" id="teamSub">Which tiles this team is grinding, estimated from Wise Old Man gains, and which tiles each team has claimed.</span>
+      </div>
+      <div class="hero-actions">
+        <div class="toggle" role="group" aria-label="Team to view" id="toggle"></div>
+        <div class="row-actions">
+          <span class="fresh" id="fresh">Waiting for data</span>
+          <button class="btn" id="copyBtn" type="button" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+            <span>Copy update for Discord</span>
+          </button>
+        </div>
+      </div>
     </div>
-    <div class="fresh" id="fresh"><span class="muted">Waiting for data</span></div>
   </header>
+<div class="wrap">
 
   <div id="banner" class="banner" hidden></div>
 
-  <section class="stats" aria-label="Summary">
-    <div class="stat"><span class="v" id="stActive">–</span><span class="l">Green players with gains in the last 24h</span></div>
-    <div class="stat"><span class="v" id="stTiles">–</span><span class="l">Tiles with Green activity in the last 24h</span></div>
-    <div class="stat"><span class="v" id="stClose">–</span><span class="l">WOM tiles Green is 75%+ through</span></div>
-    <div class="stat"><span class="v" id="stStale">–</span><span class="l">Green players not updated on WOM for 24h+</span></div>
+  <section class="score" aria-label="Summary">
+    <div class="card claims" id="claimsCard">
+      <div class="claims-top">
+        <div class="side red"><span class="v" id="clRed">0</span><span class="eyebrow">Red claimed</span></div>
+        <div class="mid" id="clLeft">36 tiles open</div>
+        <div class="side green right"><span class="v" id="clGreen">0</span><span class="eyebrow">Green claimed</span></div>
+      </div>
+      <div class="split" id="split" aria-hidden="true"></div>
+    </div>
+    <div class="card stat contest"><span class="v" id="stContest">–</span><span class="l">Open tiles both teams worked on in the last 24h</span></div>
+    <div class="card stat"><span class="v" id="stActive">–</span><span class="l" id="stActiveL">Players with gains in the last 24h</span></div>
+    <div class="card stat"><span class="v" id="stStale">–</span><span class="l" id="stStaleL">Players not updated on WOM for 24h+</span></div>
   </section>
 
   <section class="main">
     <div>
       <div class="board" id="board" role="grid" aria-label="Bingo board"></div>
-      <div class="legend">
-        <span class="lg-claimed">Green hit the total</span>
-        <span class="lg-hot">Hot or nearly done</span>
-        <span class="lg-active">Active</span>
-        <span class="lg-possible">Guess from XP</span>
-        <span class="lg-quiet">Quiet</span>
-        <span class="lg-note">Badge = Green players on it in the last 24h</span>
+      <div class="legend" id="legend">
+        <span><i class="sw hot"></i>Hot</span>
+        <span><i class="sw active"></i>Active</span>
+        <span><i class="sw possible"></i>XP guess</span>
+        <span><i class="sw quiet"></i>Quiet</span>
+        <span><i class="sw cl"></i>Claimed</span>
+        <span><i class="sw sw-vs">VS</i>Both teams on it</span>
+        <span><i class="sw sw-badge">2</i><span id="lgBadge">Players on it in the last 24h</span></span>
       </div>
     </div>
-    <article class="panel" id="detail" aria-live="polite">
-      <div class="empty">Pick a tile to see who on Green is working on it.</div>
+    <article class="card panel" id="detail" aria-live="polite">
+      <div class="empty">Pick a tile to see who is working on it.</div>
     </article>
   </section>
 
-  <section class="two">
-    <article class="panel">
-      <div class="panel-head"><h2>Tiles Green is on</h2><span class="muted" id="rankedNote"></span></div>
-      <div class="ranked" id="ranked"><div class="empty">No data yet.</div></div>
-    </article>
-    <article class="panel discord">
-      <div class="panel-head">
-        <h2>Discord post</h2>
-        <button class="btn" id="copyBtn" type="button">Copy</button>
-      </div>
-      <pre id="discordText" tabindex="0">The summary appears here after the first update.</pre>
-      <span class="muted" style="font-size:12px">Timestamps use Discord's &lt;t:…&gt; format, so each reader sees their own time zone.</span>
-    </article>
-  </section>
-
-  <article class="panel">
-    <div class="panel-head"><h2>Green roster</h2><span class="muted" id="rosterNote"></span></div>
-    <div class="tablewrap">
-      <table>
-        <thead><tr><th>Player</th><th>Last WOM update</th><th class="r">XP, 24h</th><th>Top gains, 24h</th><th class="r">New clog slots</th></tr></thead>
-        <tbody id="roster"><tr><td colspan="5" class="empty">No data yet.</td></tr></tbody>
-      </table>
+  <section class="lists">
+    <div class="stack">
+      <article class="card panel" id="contestPanel">
+        <div class="panel-head"><h2>Both teams on it</h2><span class="muted" id="contestNote"></span></div>
+        <div class="ranked" id="contested"></div>
+      </article>
+      <article class="card panel">
+        <div class="panel-head"><h2 id="rankedTitle">Tiles this team is on</h2><span class="muted" id="rankedNote"></span></div>
+        <div class="ranked" id="ranked"><div class="empty">No data yet.</div></div>
+      </article>
     </div>
-  </article>
+    <div class="stack">
+      <article class="card panel">
+        <div class="panel-head"><h2>Claimed tiles</h2><a class="btn ghost" id="editClaims" target="_blank" rel="noopener">Edit claims</a></div>
+        <div class="claimed-groups" id="claimedGroups"></div>
+        <span class="muted" style="font-size:12px">XP and KC goal tiles count as claimed when a team's WOM total reaches the target. Everything else is entered by hand in <code>site/claims.json</code>, and edits show up here within about 5 minutes.</span>
+      </article>
+      <article class="card panel">
+        <div class="panel-head"><h2 id="rosterTitle">Roster</h2><span class="muted" id="rosterNote"></span></div>
+        <div class="tablewrap">
+          <table>
+            <thead><tr><th>Player</th><th>Last WOM update</th><th class="r">XP, 24h</th><th>Top gains, 24h</th><th class="r">New clog slots</th></tr></thead>
+            <tbody id="roster"><tr><td colspan="5" class="empty">No data yet.</td></tr></tbody>
+          </table>
+        </div>
+      </article>
+    </div>
+  </section>
 
   <section class="how">
     <h3 style="color:var(--fg)">How the estimate works</h3>
-    <p>Every hour a script pulls each Green player's gains from Wise Old Man for the last 24 hours and for the whole bingo, then maps them to tiles. A player counts toward a tile when their gains match it.</p>
-    <p><b>WOM tile</b> means the tile is itself a WOM total, such as 2m Thieving. <b>Boss KC</b> means kills that only fit that tile, such as Zulrah KC for Zulrah uniques. <b>Shared KC</b> means kills that also feed another tile, such as Cerberus for Any Jar. <b>Guess</b> means XP that could mean several tiles, such as slayer XP for Tormented Demons or Zenyte.</p>
+    <p>Every hour a script pulls each player's gains from Wise Old Man for the last 24 hours and for the whole bingo, then maps them to tiles. A player counts toward a tile when their gains match it. Use the toggle at the top to switch between Red Team (us) and Green Team.</p>
+    <p>Each piece of evidence has a label. <b>Counts toward total</b> means the gain counts directly toward an XP or KC goal tile, such as thieving XP for 2m Thieving. <b>Strong sign</b> means kills that only fit that tile, such as Zulrah KC for Zulrah uniques. <b>Shared sign</b> means kills that also fit another tile, such as Cerberus for Any Jar. <b>XP guess</b> means XP that could mean several tiles, such as slayer XP for Tormented Demons or Zenyte.</p>
+    <p><b>Both teams on it</b> means neither team has claimed the tile and both teams have players with matching boss KC or goal-tile gains in the last 24 hours, or both teams are at least a quarter of the way to an XP or KC goal.</p>
     <p>WOM only sees what the hiscores track, and only after a player updates (the RuneLite plugin does it on logout). Champion scrolls, revenants, gorillas and tormented demons have no hiscore, so those tiles are guesses at best. New collection log slots hint that someone got a new drop.</p>
     <p><b>Terms.</b> WOM is Wise Old Man, the stat tracker the bingo uses. KC is kill count. XP is experience. Clog is the in-game collection log.</p>
-    <p><b>Sources.</b> Gains come from the <a href="https://wiseoldman.net/competitions/168538" target="_blank" rel="noopener" style="color:inherit">WOM competition page</a> and each player's WOM profile. Tile rules come from the organizers' tile-by-tile doc.</p>
+    <p><b>Sources.</b> Gains come from the <a href="https://wiseoldman.net/competitions/168538" target="_blank" rel="noopener">WOM competition page</a> and each player's WOM profile. Tile rules come from the organizers' tile-by-tile doc.</p>
   </section>
 </div>
 
 <script>
 (function () {
   const SPRITE_POS = (r, c) => `${c * 20}% ${r * 20}%`;
-  const STATUS = {
-    claimed: "Green hit the total", close: "Green is close", hot: "Hot", active: "Active",
-    possible: "Guess", earlier: "Earlier only", quiet: "Quiet",
-  };
-  const STRENGTH = { tracked: "WOM tile", strong: "Boss KC", partial: "Shared KC", guess: "Guess" };
-  let snap = null, selected = null, dataNote = "";
+  const ACTIVITY = { close: "Close to total", hot: "Hot", active: "Active", possible: "XP guess only", earlier: "Earlier only", quiet: "Quiet" };
+  const STRENGTH = { tracked: "Counts toward total", strong: "Strong sign", partial: "Shared sign", guess: "XP guess" };
+  const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  const DATA_URL_META = document.querySelector('meta[name="scout-data"]').content;
+  const CLAIMS_URL_META = document.querySelector('meta[name="scout-claims"]').content;
+  const LOCAL = new URLSearchParams(location.search).has("local");
+  const DATA_URL = LOCAL ? "data/snapshot.json" : DATA_URL_META;
+  $("editClaims").href = document.querySelector('meta[name="scout-claims-edit"]').content;
 
+  let snap = null, claims = {}, selected = null, dataNote = "";
+  let view = pickInitialTeam();
+
+  function $(id) { return document.getElementById(id); }
   const el = (tag, attrs, ...kids) => {
     const n = document.createElement(tag);
     if (attrs) for (const [k, v] of Object.entries(attrs)) {
       if (v == null || v === false) continue;
       if (k === "class") n.className = v; else if (k === "style") n.style.cssText = v;
+      else if (k === "html") n.innerHTML = v;
       else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v === true ? "" : v);
     }
     for (const kid of kids.flat()) if (kid != null && kid !== false) n.append(kid.nodeType ? kid : String(kid));
     return n;
   };
-  const $ = (id) => document.getElementById(id);
   const fmt = (v) => {
     v = Number(v) || 0;
     if (Math.abs(v) >= 1e6) return (v / 1e6).toFixed(2).replace(/\.?0+$/, "") + "m";
@@ -263,120 +364,277 @@ tr.stale td { color: var(--muted); }
     return Math.round(s / 86400) + " days ago";
   };
   const when = (iso) => new Date(iso).toLocaleString([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+  const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+
+  function pickInitialTeam() {
+    const q = new URLSearchParams(location.search).get("team");
+    if (q === "red" || q === "green") return q;
+    try { const s = localStorage.getItem("scout-team"); if (s === "red" || s === "green") return s; } catch (e) {}
+    return "green";
+  }
+
+  // ---------------------------------------------------------------- model
+
+  const teams = () => snap.teams;
+  const team = (k) => snap.teams.find((t) => t.key === k);
+  const rivalKey = () => snap.teams.find((t) => t.key !== view).key;
+  const short = (k) => team(k).name.replace(/ Team$/, "");
+
+  function normTeam(v) {
+    if (v == null) return null;
+    const s = String(v).toLowerCase().trim();
+    if (s === "none" || s === "") return "none";
+    const t = snap.teams.find((x) => x.key === s || x.name.toLowerCase() === s || x.name.toLowerCase().replace(/ team$/, "") === s);
+    return t ? t.key : null;
+  }
+
+  function pct(t, k) { return t.target ? 100 * ((t.totals || {})[k] || 0) / t.target : 0; }
+
+  // Manual claims win; otherwise a goal tile is claimed by whichever team reached its target.
+  function claimOf(t) {
+    const raw = claims[t.id];
+    if (raw != null) {
+      const obj = typeof raw === "object" ? raw : { team: raw };
+      const k = normTeam(obj.team);
+      if (k === "none") return null;
+      if (k) return { team: k, note: obj.note || "", source: "manual" };
+    }
+    if (t.target) {
+      const done = teams().filter((x) => pct(t, x.key) >= 100).sort((a, z) => pct(t, z.key) - pct(t, a.key));
+      if (done.length) return { team: done[0].key, note: `Reached ${fmt(t.target)} ${t.unit} on WOM`, source: "auto" };
+    }
+    return null;
+  }
+
+  function status(t, k) {
+    const a = t.teams[k];
+    if (t.target && pct(t, k) >= 75) return "close";
+    return a.activity;
+  }
+  const onIt = (t, k) => ["hot", "active"].includes(t.teams[k].activity);
+  function contested(t) {
+    if (claimOf(t)) return false;
+    const [a, b] = teams().map((x) => x.key);
+    if (onIt(t, a) && onIt(t, b)) return true;
+    return !!t.target && pct(t, a) >= 25 && pct(t, b) >= 25;
+  }
+
+  // ---------------------------------------------------------------- render
+
+  function renderToggle() {
+    const box = $("toggle");
+    const list = snap ? snap.teams : [{ key: "red", name: "Red Team", ours: true }, { key: "green", name: "Green Team" }];
+    box.replaceChildren(...list.map((t) => el("button", {
+      type: "button", "aria-pressed": String(t.key === view), onclick: () => setView(t.key),
+    }, el("i", { class: `dot ${t.key}` }), t.name, t.ours ? el("span", { class: "tag" }, "us") : null)));
+  }
+
+  function setView(k) {
+    if (k === view) return;
+    view = k;
+    try { localStorage.setItem("scout-team", k); } catch (e) {}
+    const u = new URL(location.href); u.searchParams.set("team", k); history.replaceState(null, "", u);
+    selected = null;
+    render();
+  }
 
   function renderFresh() {
     const f = $("fresh");
-    f.replaceChildren();
-    if (!snap) { f.append(el("span", { class: "muted" }, dataNote || "Waiting for data")); return; }
+    if (!snap) { f.textContent = dataNote || "Waiting for data"; return; }
     const ageH = (Date.now() - new Date(snap.generatedAt).getTime()) / 3.6e6;
     f.className = "fresh" + (ageH > 2 ? " late" : "");
-    f.append(el("strong", null, "Updated " + ago(snap.generatedAt)), el("span", { class: "muted" }, when(snap.generatedAt)));
-    if (ageH > 2) f.append(el("span", { class: "muted" }, "Hourly updates look stuck"));
+    f.textContent = (ageH > 2 ? "Hourly updates look stuck. " : "") + "Updated " + ago(snap.generatedAt);
+    f.title = when(snap.generatedAt);
   }
 
   function render() {
+    document.body.dataset.team = view;
+    renderToggle();
     renderFresh();
     if (!snap) return;
-    const c = snap.competition, tiles = snap.tiles, players = snap.players;
+    const c = snap.competition, tiles = snap.tiles, me = team(view), rk = rivalKey();
+    const players = snap.players[view] || [];
+    const meName = me.name;
+    document.title = `${meName} scout`;
     $("compTitle").textContent = c.title;
+    $("teamTitle").textContent = meName + (me.ours ? " (us)" : "");
+    $("teamSub").textContent = me.ours
+      ? "What our team is grinding, estimated from Wise Old Man gains, next to what Green is doing."
+      : `Which tiles ${meName} is grinding, estimated from Wise Old Man gains, and where they overlap with us.`;
+    $("copyBtn").disabled = false;
+
     const b = $("banner");
+    const errs = (snap.errors || {})[view] || [];
     if (!c.started) {
       b.hidden = false; b.className = "banner";
-      b.textContent = `Bingo starts ${when(c.startsAt)}. Until then this shows Green's activity from the last 24 hours and last 7 days, and WOM tile totals stay at zero.`;
+      b.textContent = `Bingo starts ${when(c.startsAt)}. Until then this shows activity from the last 24 hours and last 7 days, and goal-tile totals stay at zero.`;
     } else if (c.finished) {
       b.hidden = false; b.className = "banner"; b.textContent = `Bingo ended ${when(c.endsAt)}.`;
-    } else if (snap.errors && snap.errors.length) {
+    } else if (errs.length) {
       b.hidden = false; b.className = "banner warn";
-      b.textContent = `WOM did not return data for ${snap.errors.length} Green player(s) this run, so counts may be low.`;
+      b.textContent = `WOM did not return data for ${plural(errs.length, meName + " player")} this run, so counts may be low.`;
     } else b.hidden = true;
 
+    // Scoreboard
+    const cl = tiles.map(claimOf);
+    const nRed = cl.filter((x) => x && x.team === "red").length, nGreen = cl.filter((x) => x && x.team === "green").length;
+    $("clRed").textContent = nRed; $("clGreen").textContent = nGreen;
+    $("clLeft").textContent = `${tiles.length - nRed - nGreen} of ${tiles.length} open`;
+    const cells = [...Array(nRed).fill("red"), ...Array(tiles.length - nRed - nGreen).fill(""), ...Array(nGreen).fill("green")];
+    $("split").replaceChildren(...cells.map((k) => el("i", { class: k })));
+    const cont = tiles.filter(contested);
+    $("stContest").textContent = cont.length;
     $("stActive").textContent = `${players.filter((p) => p.recentXp > 0 || p.recentTop.length).length}/${players.length}`;
-    $("stTiles").textContent = tiles.filter((t) => t.peopleNow > 0).length;
-    $("stClose").textContent = tiles.filter((t) => t.status === "close" || t.status === "claimed").length;
+    $("stActiveL").textContent = `${short(view)} players with gains in the last 24h`;
     $("stStale").textContent = players.filter((p) => p.stale).length;
+    $("stStaleL").textContent = `${short(view)} players not updated on WOM for 24h+`;
+    $("lgBadge").textContent = `${short(view)} players on it in the last 24h`;
 
     // Board
-    const board = $("board");
-    board.replaceChildren(...tiles.map((t) => {
-      const label = `${t.name}: ${STATUS[t.status]}, ${t.peopleNow} Green player${t.peopleNow === 1 ? "" : "s"} in the last 24h`;
+    $("board").replaceChildren(...tiles.map((t, i) => {
+      const claim = cl[i], a = t.teams[view], st = status(t, view), vs = contested(t);
+      const bits = [t.name];
+      if (claim) bits.push(`claimed by ${team(claim.team).name}`); else bits.push(ACTIVITY[st]);
+      if (vs) bits.push("both teams on it");
+      bits.push(`${plural(a.peopleNow, short(view) + " player")} in the last 24h`);
+      const label = bits.join(", ");
       const btn = el("button", {
-        class: `tile st-${t.status}${selected === t.id ? " sel" : ""}`, type: "button", title: label, "aria-label": label,
+        class: `tile a-${claim ? "claimed" : st}${claim ? " cl-" + claim.team : ""}${selected === t.id ? " sel" : ""}`,
+        type: "button", title: label, "aria-label": label,
         style: `background-position:${SPRITE_POS(t.row, t.col)}`, onclick: () => select(t.id),
       });
-      if (t.target) {
-        btn.append(el("span", { class: "bar" },
-          el("i", { class: "g", style: `width:${Math.min(100, t.greenPct)}%` }),
-          el("i", { class: "r", style: `width:${Math.min(100, t.redPct)}%` })));
+      if (claim) {
+        btn.append(el("span", { class: "shade" }), el("span", { class: "ribbon", html: CHECK + short(claim.team) }));
+        return btn;
       }
-      btn.append(el("span", { class: "badge" + (t.peopleNow ? "" : " zero") }, t.peopleNow));
+      if (t.target && (pct(t, view) > 0 || pct(t, rk) > 0)) {
+        btn.append(el("span", { class: "bars" },
+          el("span", { class: "me" }, el("i", { style: `width:${Math.min(100, pct(t, view))}%` })),
+          el("span", { class: "them" }, el("i", { style: `width:${Math.min(100, pct(t, rk))}%` }))));
+      }
+      if (vs) btn.append(el("span", { class: "vs" }, "VS"));
+      if (a.peopleNow) btn.append(el("span", { class: "badge" }, a.peopleNow));
       return btn;
     }));
 
-    // Ranked list
-    const order = { claimed: 0, close: 1, hot: 2, active: 3, possible: 4, earlier: 5, quiet: 6 };
-    const ranked = tiles.filter((t) => t.status !== "quiet")
-      .sort((a, z) => order[a.status] - order[z.status] || z.score - a.score);
-    $("rankedNote").textContent = `${ranked.length} of ${tiles.length}`;
-    $("ranked").replaceChildren(...(ranked.length ? ranked.map((t) => {
-      const first = t.evidence.slice(0, 2).map((e) => `${e.player} ${e.text}`).join(" · ");
-      const sub = t.target ? `Green ${fmt(t.green)}/${fmt(t.target)} (${Math.round(t.greenPct)}%) · Red ${Math.round(t.redPct)}%` : first;
+    // Both teams on it
+    const [ka, kb] = ["red", "green"].filter((k) => team(k));
+    $("contestNote").textContent = cont.length ? plural(cont.length, "tile") : "";
+    $("contested").replaceChildren(...(cont.length ? cont
+      .sort((x, y) => (y.teams[ka].peopleNow + y.teams[kb].peopleNow) - (x.teams[ka].peopleNow + x.teams[kb].peopleNow))
+      .map((t) => {
+        const sub = t.target
+          ? `Red ${Math.round(pct(t, "red"))}% · Green ${Math.round(pct(t, "green"))}% of ${fmt(t.target)} ${t.unit}`
+          : "Players with matching gains in the last 24h";
+        return el("button", { class: "rk", type: "button", onclick: () => select(t.id, true) },
+          el("span", { class: "ico", style: `background-position:${SPRITE_POS(t.row, t.col)}`, "aria-hidden": "true" }),
+          el("span", { style: "min-width:0" }, el("span", { class: "nm" }, t.name), el("div", { class: "sub" }, sub)),
+          el("span", { class: "vsrow", "aria-label": `Red ${t.teams.red.peopleNow}, Green ${t.teams.green.peopleNow}` },
+            el("span", { class: "r" }, t.teams.red.peopleNow), el("small", null, "vs"), el("span", { class: "g" }, t.teams.green.peopleNow)));
+      }) : [el("div", { class: "empty" }, "No open tile has both teams on it right now.")]));
+
+    // Ranked list for the viewed team (open tiles only)
+    const order = { close: 0, hot: 1, active: 2, possible: 3, earlier: 4, quiet: 5 };
+    const ranked = tiles.filter((t, i) => !cl[i] && status(t, view) !== "quiet")
+      .sort((x, y) => order[status(x, view)] - order[status(y, view)] || y.teams[view].score - x.teams[view].score);
+    $("rankedTitle").textContent = `Tiles ${short(view)} is on`;
+    $("rankedNote").textContent = `${ranked.length} open tiles with activity`;
+    const rankRow = (t) => {
+      const a = t.teams[view], st = status(t, view);
+      const first = a.evidence.slice(0, 2).map((e) => `${e.player} ${e.text}`).join(" · ");
+      const sub = t.target ? `${short(view)} ${fmt(t.totals[view])}/${fmt(t.target)} (${Math.round(pct(t, view))}%) · ${short(rk)} ${Math.round(pct(t, rk))}%` : first;
       return el("button", { class: "rk", type: "button", onclick: () => select(t.id, true) },
         el("span", { class: "ico", style: `background-position:${SPRITE_POS(t.row, t.col)}`, "aria-hidden": "true" }),
         el("span", { style: "min-width:0" },
-          el("span", { class: "nm" }, t.name, " "), el("span", { class: `chip c-${t.status}` }, STATUS[t.status]),
+          el("span", { class: "nm" }, t.name),
+          el("span", { class: `chip a-${st}` }, ACTIVITY[st]), " ",
+          contested(t) ? el("span", { class: "chip contest" }, "Both teams") : null,
           el("div", { class: "sub" }, sub || "")),
-        el("span", { class: "ppl" }, el("b", null, t.peopleNow), t.peopleLonger > t.peopleNow ? `${t.peopleLonger} total` : "now"));
-    }) : [el("div", { class: "empty" }, "No Green activity matched any tile yet.")]));
+        el("span", { class: "ppl" }, el("b", null, a.peopleNow), a.peopleLonger > a.peopleNow ? `${a.peopleLonger} total` : "now"));
+    };
+    // Tiles with only older activity sit behind a toggle to keep the list short.
+    const recentRanked = ranked.filter((t) => status(t, view) !== "earlier");
+    const earlierRanked = ranked.filter((t) => status(t, view) === "earlier");
+    $("ranked").replaceChildren(...(ranked.length ? [
+      ...(recentRanked.length ? recentRanked.map(rankRow) : [el("div", { class: "empty" }, `No ${short(view)} activity on open tiles in the last 24h.`)]),
+      earlierRanked.length ? el("details", { class: "more" },
+        el("summary", null, `${plural(earlierRanked.length, "more tile")} with older activity only`),
+        ...earlierRanked.map(rankRow)) : null,
+    ] : [el("div", { class: "empty" }, `No open tile matches ${short(view)}'s gains yet.`)]));
 
-    const here = location.origin + location.pathname.replace(/index\.html$/, "");
-    $("discordText").textContent = (snap.discord || "").split("{{SITE_URL}}").join(here);
+    // Claimed tiles
+    $("claimedGroups").replaceChildren(...["red", "green"].filter((k) => team(k)).map((k) => {
+      const mine = tiles.filter((t, i) => cl[i] && cl[i].team === k);
+      return el("div", null,
+        el("div", { class: "eyebrow", style: "display:flex;align-items:center;gap:6px" }, el("i", { class: `dot ${k}` }), `${team(k).name} · ${mine.length}`),
+        mine.length ? el("ul", null, ...mine.map((t) => el("li", null, el("button", { type: "button", onclick: () => select(t.id, true) }, t.name))))
+          : el("div", { class: "muted", style: "font-size:13px;margin-top:6px" }, "None yet"));
+    }));
 
     // Roster
     const stale = players.filter((p) => p.stale).length;
+    $("rosterTitle").textContent = `${meName} roster`;
     $("rosterNote").textContent = stale ? `${stale} not updated in 24h+` : "";
-    $("roster").replaceChildren(...players.map((p) => el("tr", { class: p.stale ? "stale" : "" },
-      el("td", null, el("a", { href: `https://wiseoldman.net/players/${encodeURIComponent(p.name)}`, target: "_blank", rel: "noopener", style: "color:inherit" }, p.name)),
+    $("roster").replaceChildren(...(players.length ? players.map((p) => el("tr", { class: p.stale ? "stale" : "" },
+      el("td", null, el("a", { href: `https://wiseoldman.net/players/${encodeURIComponent(p.name)}`, target: "_blank", rel: "noopener" }, p.name)),
       el("td", null, ago(p.updatedAt)),
       el("td", { class: "r num" }, p.recentXp ? fmt(p.recentXp) : "–"),
       el("td", null, p.recentTop.length ? p.recentTop.slice(0, 4).join(", ") : (p.stale ? "Not updated" : "Nothing tracked")),
-      el("td", { class: "r num" }, p.clogRecent ? `+${p.clogRecent}` : "–"))));
+      el("td", { class: "r num" }, p.clogRecent ? `+${p.clogRecent}` : "–")))
+      : [el("tr", null, el("td", { colspan: 5, class: "empty" }, "No players."))]));
 
-    if (!selected && ranked.length) selected = ranked[0].id;
+    if (!selected) selected = (cont[0] || ranked[0] || tiles[0]).id;
     renderDetail();
-    board.querySelectorAll(".tile").forEach((n, i) => n.classList.toggle("sel", tiles[i].id === selected));
   }
 
   function renderDetail() {
     const d = $("detail");
-    const t = snap && snap.tiles.find((x) => x.id === selected);
-    if (!t) { d.replaceChildren(el("div", { class: "empty" }, "Pick a tile to see who on Green is working on it.")); return; }
-    const kids = [el("div", { class: "panel-head" },
-      el("div", { style: "display:grid;gap:4px;min-width:0" },
-        el("span", { class: "eyebrow" }, `Row ${t.row + 1}, column ${t.col + 1}`), el("h2", null, t.name)),
-      el("span", { class: `chip c-${t.status}` }, STATUS[t.status]))];
+    document.querySelectorAll("#board .tile").forEach((n, i) => n.classList.toggle("sel", snap.tiles[i].id === selected));
+    const t = snap.tiles.find((x) => x.id === selected);
+    if (!t) { d.replaceChildren(el("div", { class: "empty" }, "Pick a tile to see who is working on it.")); return; }
+    const claim = claimOf(t), st = status(t, view), vs = contested(t), longLabel = snap.competition.started ? "this bingo" : "the last 7 days";
 
-    const nowMsg = `${t.peopleNow} Green player${t.peopleNow === 1 ? "" : "s"} in the last 24h`;
-    const longMsg = t.peopleLonger ? `, ${t.peopleLonger} over the ${snap.competition.started ? "whole bingo" : "last 7 days"}` : "";
-    kids.push(el("div", null, el("b", null, nowMsg), longMsg));
+    const chips = el("div", { class: "chips" },
+      claim ? el("span", { class: `chip cl-${claim.team}`, html: CHECK + `Claimed by ${team(claim.team).name}` })
+        : el("span", { class: `chip a-${st}` }, `${short(view)}: ${ACTIVITY[st]}`),
+      vs ? el("span", { class: "chip contest" }, "Both teams on it") : null);
 
-    if (t.target) {
-      const unit = t.unit === "xp" ? " xp" : " kc";
-      kids.push(el("div", { class: "race" },
-        el("div", { class: "eyebrow" }, `Team totals toward ${fmt(t.target)}${unit}`),
-        el("div", { class: "race-row" }, el("span", null, "Green"), el("span", { class: "track green" }, el("i", { style: `width:${Math.min(100, t.greenPct)}%` })), el("span", { class: "num" }, `${fmt(t.green)} · ${Math.round(t.greenPct)}%`)),
-        el("div", { class: "race-row" }, el("span", null, "Red"), el("span", { class: "track red" }, el("i", { style: `width:${Math.min(100, t.redPct)}%` })), el("span", { class: "num" }, `${fmt(t.red)} · ${Math.round(t.redPct)}%`))));
-    }
+    const kids = [el("div", { class: "detail-head" },
+      el("span", { class: "ico", style: `background-position:${SPRITE_POS(t.row, t.col)}`, "aria-hidden": "true" }),
+      el("div", { style: "display:grid;gap:6px;min-width:0" },
+        el("span", { class: "eyebrow" }, `Row ${t.row + 1}, column ${t.col + 1}`), el("h2", null, t.name), chips))];
+
+    // Head to head
+    const order = [view, rivalKey()];
+    kids.push(el("div", { class: "h2h" }, ...order.map((k) => {
+      const a = t.teams[k];
+      return el("div", { class: `side-card${k === view ? " viewing" : ""}` },
+        el("div", { class: "nm" }, el("i", { class: `dot ${k}` }), team(k).name, team(k).ours ? el("span", { class: "muted", style: "font-weight:400" }, "(us)") : null),
+        el("div", null, el("span", { class: "big" }, a.peopleNow), el("span", { class: "small" }, ` on it in the last 24h`)),
+        el("div", { class: "small" }, `${plural(a.peopleLonger, "player")} over ${longLabel}`),
+        t.target ? el("div", { style: "display:grid;gap:4px" },
+          el("span", { class: `track ${k}` }, el("i", { style: `width:${Math.min(100, pct(t, k))}%` })),
+          el("span", { class: "small num" }, `${fmt(t.totals[k])} / ${fmt(t.target)} ${t.unit} · ${Math.round(pct(t, k))}%`)) : null);
+    })));
+
+    // Claim info
+    kids.push(el("div", { class: "claim-box" },
+      el("span", null, claim
+        ? [el("b", null, `${team(claim.team).name} claimed this. `), claim.note || (claim.source === "manual" ? "Entered by hand." : "")]
+        : "Not claimed yet."),
+      el("span", { class: "muted" }, "Tile id ", el("code", null, t.id))));
 
     const group = (title, list) => list.length ? el("div", { class: "ev-group" },
       el("div", { class: "eyebrow" }, title),
       el("ul", { class: "ev" }, ...list.map((e) => el("li", null,
         el("span", null, el("span", { class: "who" }, e.player), " ", el("span", { class: "what" }, e.text)),
         el("span", { class: `chip s-${e.strength}` }, STRENGTH[e.strength]))))) : null;
-    const now = t.evidence.filter((e) => e.window === "24h");
-    const earlier = t.evidence.filter((e) => e.window !== "24h");
-    kids.push(group("Evidence, last 24h", now));
-    kids.push(group(snap.competition.started ? "Earlier in the bingo" : "Earlier this week", earlier));
-    if (!t.evidence.length) kids.push(el("div", { class: "muted" }, t.trackable ? "No Green gains match this tile." : "WOM has no data that maps to this tile."));
+    for (const k of order) {
+      const ev = t.teams[k].evidence;
+      kids.push(group(`${team(k).name}, last 24h`, ev.filter((e) => e.window === "24h")));
+      if (k === view) kids.push(group(`${team(k).name}, earlier in ${longLabel}`, ev.filter((e) => e.window !== "24h")));
+    }
+    if (!order.some((k) => t.teams[k].evidence.length)) kids.push(el("div", { class: "muted" }, t.trackable ? "No gains from either team match this tile." : "WOM has no data that maps to this tile."));
     if (t.note) kids.push(el("div", { class: "note" }, t.note));
     d.replaceChildren(...kids.filter(Boolean));
   }
@@ -384,41 +642,114 @@ tr.stale td { color: var(--muted); }
   function select(id, scroll) {
     selected = id;
     if (!snap) return;
-    document.querySelectorAll("#board .tile").forEach((n, i) => n.classList.toggle("sel", snap.tiles[i].id === id));
     renderDetail();
-    if (scroll && window.matchMedia("(max-width: 860px)").matches) $("detail").scrollIntoView({ block: "start", behavior: "smooth" });
+    if (scroll) $("detail").scrollIntoView({ block: "start", behavior: "smooth" });
+  }
+
+  // ---------------------------------------------------------------- Discord
+
+  function discordText() {
+    const s = snap, me = team(view), rk = rivalKey(), tiles = s.tiles;
+    const ts = Math.floor(new Date(s.generatedAt).getTime() / 1000);
+    const lines = [`**${me.name} scout** (updated <t:${ts}:R>)`];
+    if (!s.competition.started) {
+      lines.push(`_Bingo starts <t:${Math.floor(new Date(s.competition.startsAt).getTime() / 1000)}:F>. This is pre-bingo activity._`);
+    }
+    const cl = tiles.map(claimOf);
+    const claimedBy = (k) => tiles.filter((t, i) => cl[i] && cl[i].team === k);
+    const cr = claimedBy("red"), cg = claimedBy("green");
+    if (cr.length || cg.length) {
+      const part = (k, list) => `${short(k)} ${list.length}${list.length ? ` (${list.map((t) => t.name).join(", ")})` : ""}`;
+      lines.push(`**Claimed:** ${part("red", cr)} · ${part("green", cg)}`);
+    }
+    const who = (t, k, n = 3) => {
+      const seen = new Set(), bits = [];
+      for (const e of t.teams[k].evidence) {
+        if (e.window !== "24h" || seen.has(e.player)) continue;
+        seen.add(e.player); bits.push(`${e.player} ${e.text}`);
+      }
+      return bits.slice(0, n).join(", ") + (seen.size > n ? `, +${seen.size - n} more` : "");
+    };
+    const cont = tiles.filter(contested);
+    if (cont.length) {
+      lines.push("**Both teams on it:** " + cont.map((t) => t.target
+        ? `${t.name} (${short(view)} ${Math.round(pct(t, view))}%, ${short(rk)} ${Math.round(pct(t, rk))}%)`
+        : `${t.name} (${short(view)} ${t.teams[view].peopleNow}, ${short(rk)} ${t.teams[rk].peopleNow})`).join(", "));
+    }
+    const open = tiles.filter((t, i) => !cl[i]);
+    const close = open.filter((t) => status(t, view) === "close").sort((a, z) => pct(z, view) - pct(a, view));
+    if (close.length) {
+      lines.push(`**${short(view)} is close:** ` + close.map((t) => `${t.name} ${Math.round(pct(t, view))}% (${short(rk)} ${Math.round(pct(t, rk))}%)`).join(", "));
+    }
+    const hot = open.filter((t) => ["hot", "active", "close"].includes(status(t, view)) && t.teams[view].peopleNow > 0)
+      .sort((a, z) => z.teams[view].score - a.teams[view].score || z.teams[view].peopleNow - a.teams[view].peopleNow).slice(0, 6);
+    if (hot.length) {
+      lines.push(`**${short(view)} working on now (last 24h):**`);
+      for (const t of hot) {
+        const prog = t.target && s.competition.started ? ` [${Math.round(pct(t, view))}% done]` : "";
+        lines.push(`- ${t.name}: ${plural(t.teams[view].peopleNow, "player")}${prog} (${who(t, view)})`);
+      }
+    }
+    const guesses = open.filter((t) => status(t, view) === "possible").sort((a, z) => z.teams[view].score - a.teams[view].score).slice(0, 4);
+    if (guesses.length) lines.push("**Maybe (guesses from XP):** " + guesses.map((t) => `${t.name} (${t.teams[view].peopleNow})`).join(", "));
+    if (!hot.length && !guesses.length) lines.push(`No ${short(view)} activity on WOM in the last 24h.`);
+    const stale = (s.players[view] || []).filter((p) => p.stale).length;
+    if (stale) lines.push(`_${plural(stale, short(view) + " player")} not updated on WOM in 24h+, so their recent work is hidden._`);
+    const u = new URL(location.origin + location.pathname.replace(/index\.html$/, "")); u.searchParams.set("team", view);
+    lines.push(`Full board: <${u}>`);
+    return lines.join("\n").slice(0, 1990);
   }
 
   $("copyBtn").addEventListener("click", async () => {
-    const text = $("discordText").textContent;
-    const btn = $("copyBtn");
-    try { await navigator.clipboard.writeText(text); btn.textContent = "Copied"; }
+    if (!snap) return;
+    const text = discordText(), btn = $("copyBtn"), label = btn.querySelector("span");
+    let ok = false;
+    try { await navigator.clipboard.writeText(text); ok = true; }
     catch (e) {
-      const r = document.createRange(); r.selectNodeContents($("discordText"));
-      const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = "Selected, press Ctrl+C";
+      const ta = el("textarea", { style: "position:fixed;opacity:0;top:0;left:0" }); ta.value = text;
+      document.body.append(ta); ta.select();
+      try { ok = document.execCommand("copy"); } catch (e2) { ok = false; }
+      ta.remove();
     }
-    setTimeout(() => (btn.textContent = "Copy"), 2500);
+    label.textContent = ok ? "Copied, paste it in Discord" : "Copy failed, try again";
+    btn.classList.toggle("done", ok);
+    setTimeout(() => { label.textContent = "Copy update for Discord"; btn.classList.remove("done"); }, 2500);
   });
 
-  setInterval(renderFresh, 60000);
+  // ---------------------------------------------------------------- data
 
-  // Local dev: ?local reads site/data/snapshot.json written by the scout script.
-  const DATA_URL = new URLSearchParams(location.search).has("local")
-    ? "data/snapshot.json"
-    : document.querySelector('meta[name="scout-data"]').content;
+  async function getJSON(url) {
+    const res = await fetch(`${url}${url.includes("?") ? "&" : "?"}t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return res.json();
+  }
+
+  async function loadClaims() {
+    // GitHub copy first so an edit shows without a deploy; the deployed copy is the fallback.
+    for (const url of LOCAL ? ["claims.json"] : [CLAIMS_URL_META, "claims.json"]) {
+      try { const j = await getJSON(url); return (j && j.claims) || {}; } catch (e) {}
+    }
+    return claims;
+  }
 
   async function load() {
-    try {
-      const res = await fetch(`${DATA_URL}?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      const next = await res.json();
-      if (!snap || next.generatedAt !== snap.generatedAt) { snap = next; render(); }
-    } catch (e) {
-      if (!snap) { dataNote = "Couldn't load scout data (" + e.message + "). Retrying in 5 min."; renderFresh(); }
+    const [next, nextClaims] = await Promise.all([getJSON(DATA_URL).catch((e) => e), loadClaims()]);
+    const claimsChanged = JSON.stringify(nextClaims) !== JSON.stringify(claims);
+    claims = nextClaims;
+    if (next instanceof Error) {
+      if (!snap) { dataNote = `Couldn't load scout data (${next.message}). Retrying in 5 min.`; renderFresh(); }
+      return;
     }
+    if (next.version !== 2) {
+      if (!snap) { dataNote = "Data is still in the old format. The next hourly refresh fixes it."; renderFresh(); }
+      return;
+    }
+    if (!snap || next.generatedAt !== snap.generatedAt || claimsChanged) { snap = next; render(); }
   }
+  render();
   load();
   setInterval(load, 5 * 60 * 1000);
+  setInterval(renderFresh, 60000);
 })();
 </script>
 </body>

@@ -1,14 +1,24 @@
 # OSRS bingo team tracker
 
-Scouts which tiles Green Team is working on in the RNG Rejects bingo
+Scouts which tiles each team is working on in the RNG Rejects bingo
 ([WOM competition 168538](https://wiseoldman.net/competitions/168538)), using each
-Green player's Wise Old Man gains. The page also builds a Discord-ready summary.
+player's Wise Old Man gains. The page toggles between Red Team (us) and Green
+Team, shows which tiles each team has claimed, flags open tiles both teams are
+working on, and copies a Discord-ready update for the team in view.
 
 ## How it works
 
-- `scout/bingo_scout.py` pulls each Green player's gains for the last 24 hours and
-  for the whole bingo, maps them to tiles, and writes `snapshot.json`. The
-  tile-to-metric mapping is the `TILES` list at the top of the file.
+- `scout/bingo_scout.py` pulls every player's gains on both teams for the last
+  24 hours and for the whole bingo, maps them to tiles, and writes
+  `snapshot.json`. The tile-to-metric mapping is the `TILES` list at the top of
+  the file, and the teams are the `TEAMS` list.
+- `site/claims.json` lists claimed tiles, edited by hand (the page's "Edit
+  claims" button opens it on GitHub). Each entry is a tile id and a team, such
+  as `"zulrah": {"team": "red", "note": "Tanzanite fang"}`. XP and KC goal
+  tiles count as claimed automatically once a team's WOM total reaches the
+  target; list one with `"team": "none"` to undo that. The page reads this file
+  from GitHub, and `netlify.toml` skips the Netlify deploy when a push changes
+  only this file.
 - `.github/workflows/refresh.yml` runs the scout every hour on GitHub Actions and
   commits `snapshot.json` (plus run history in `state/`) to the `data` branch.
   Run it on demand from the Actions tab. `scripts/refresh.sh` does the same
