@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T18:20:35.000Z",
+ "generatedAt": "2026-12-02T18:30:39.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T18:20:35.000Z",
-   "end": "2026-12-02T18:20:35.000Z"
+   "start": "2026-12-01T18:30:39.000Z",
+   "end": "2026-12-02T18:30:39.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T18:20:35.000Z",
-   "end": "2026-12-02T18:20:35.000Z"
+   "start": "2026-11-25T18:30:39.000Z",
+   "end": "2026-12-02T18:30:39.000Z"
   }
  },
  "players": {
@@ -342,19 +342,19 @@
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-11-29T21:58:49.921Z",
-    "lastChangedAt": "2026-11-29T21:58:49.921Z",
-    "stale": true,
+    "updatedAt": "2026-12-02T18:21:00.438Z",
+    "lastChangedAt": "2026-12-02T18:21:00.438Z",
+    "stale": false,
     "recentXp": 0,
-    "longerXp": 771764,
+    "longerXp": 1087443,
     "recentTop": [],
     "longerTop": [
-     "27 Royal Titans",
+     "36 Royal Titans",
      "6 Dagannoth Supreme",
      "1 Moons chests",
-     "271k xp strength",
-     "150k xp hitpoints",
-     "137k xp ranged"
+     "318k xp strength",
+     "198k xp ranged",
+     "196k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 3
@@ -395,7 +395,7 @@
     "lastChangedAt": "2026-12-01T23:31:32.859Z",
     "stale": false,
     "recentXp": 453081,
-    "longerXp": 1385918,
+    "longerXp": 1366269,
     "recentTop": [
      "110k xp magic",
      "103k xp hitpoints",
@@ -403,9 +403,9 @@
     ],
     "longerTop": [
      "7 Calvarion",
-     "248k xp agility",
-     "229k xp strength",
-     "217k xp hitpoints"
+     "246k xp agility",
+     "219k xp strength",
+     "213k xp hitpoints"
     ],
     "clogRecent": 2,
     "clogLonger": 6
@@ -673,8 +673,8 @@
    "teams": {
     "red": {
      "peopleNow": 5,
-     "peopleLonger": 8,
-     "score": 7.4,
+     "peopleLonger": 9,
+     "score": 7.7,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -721,6 +721,12 @@
        "text": "37k xp agility"
       },
       {
+       "player": "liymxd",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "23k xp agility"
+      },
+      {
        "player": "Reinagayde",
        "window": "longer",
        "strength": "tracked",
@@ -739,7 +745,7 @@
        "player": "air5wolf",
        "window": "longer",
        "strength": "tracked",
-       "text": "248k xp agility"
+       "text": "246k xp agility"
       },
       {
        "player": "i like plant",
@@ -1216,7 +1222,7 @@
        "player": "liymxd",
        "window": "longer",
        "strength": "tracked",
-       "text": "27 Royal Titans"
+       "text": "36 Royal Titans"
       }
      ]
     },
@@ -2005,8 +2011,8 @@
    "teams": {
     "red": {
      "peopleNow": 2,
-     "peopleLonger": 7,
-     "score": 4.1,
+     "peopleLonger": 8,
+     "score": 4.4,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2027,6 +2033,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "135k xp farming"
+      },
+      {
+       "player": "liymxd",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "18k xp farming"
       },
       {
        "player": "matut0",
@@ -2447,7 +2459,7 @@
        "player": "air5wolf",
        "window": "longer",
        "strength": "guess",
-       "text": "36k xp sailing"
+       "text": "35k xp sailing"
       },
       {
        "player": "hoilmion",
