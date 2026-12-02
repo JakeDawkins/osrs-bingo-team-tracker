@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T15:07:01.000Z",
+ "generatedAt": "2026-12-02T15:50:13.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T15:07:01.000Z",
-   "end": "2026-12-02T15:07:01.000Z"
+   "start": "2026-12-01T15:50:13.000Z",
+   "end": "2026-12-02T15:50:13.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
-   "start": "2026-11-25T15:07:01.000Z",
-   "end": "2026-12-02T15:07:01.000Z"
+   "sliding": true,
+   "start": "2026-11-25T15:50:13.000Z",
+   "end": "2026-12-02T15:50:13.000Z"
   }
  },
  "players": {
@@ -133,31 +134,6 @@
     "clogLonger": 8
    },
    {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-01T21:09:47.868Z",
-    "lastChangedAt": "2026-12-01T21:09:47.868Z",
-    "stale": false,
-    "recentXp": 150673,
-    "longerXp": 4360642,
-    "recentTop": [
-     "3 Grotesque Guardians",
-     "74k xp agility",
-     "48k xp prayer",
-     "5.5k xp defence"
-    ],
-    "longerTop": [
-     "17 Grotesque Guardians",
-     "14 Barrows chests",
-     "5 Moons chests",
-     "2 Hespori",
-     "703k xp hitpoints",
-     "529k xp slayer",
-     "523k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 13
-   },
-   {
     "name": "Girt",
     "updatedAt": "2026-12-02T06:43:11.008Z",
     "lastChangedAt": "2026-12-02T06:43:11.008Z",
@@ -178,6 +154,31 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-01T21:09:47.868Z",
+    "lastChangedAt": "2026-12-01T21:09:47.868Z",
+    "stale": false,
+    "recentXp": 113785,
+    "longerXp": 4360642,
+    "recentTop": [
+     "3 Grotesque Guardians",
+     "48k xp prayer",
+     "39k xp agility",
+     "5.5k xp defence"
+    ],
+    "longerTop": [
+     "17 Grotesque Guardians",
+     "14 Barrows chests",
+     "5 Moons chests",
+     "2 Hespori",
+     "703k xp hitpoints",
+     "529k xp slayer",
+     "523k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 13
    },
    {
     "name": "IR0N RYAN",
@@ -368,27 +369,27 @@
   "green": [
    {
     "name": "J usti",
-    "updatedAt": "2026-12-02T07:05:21.537Z",
-    "lastChangedAt": "2026-12-02T07:05:21.537Z",
+    "updatedAt": "2026-12-02T15:25:16.063Z",
+    "lastChangedAt": "2026-12-02T15:25:16.063Z",
     "stale": false,
-    "recentXp": 509083,
-    "longerXp": 3305596,
+    "recentXp": 543962,
+    "longerXp": 3340475,
     "recentTop": [
      "11 KQ",
      "3 Araxxor",
      "1 Hespori",
      "1 Sol Heredit",
      "135k xp strength",
-     "86k xp ranged",
-     "81k xp hitpoints"
+     "107k xp ranged",
+     "88k xp hitpoints"
     ],
     "longerTop": [
      "117 Alchemical Hydra",
      "15 Mad Angel",
      "11 KQ",
      "6 The Fractured Archive",
-     "1m xp ranged",
-     "550k xp hitpoints",
+     "1.03m xp ranged",
+     "557k xp hitpoints",
      "496k xp strength"
     ],
     "clogRecent": 0,
@@ -694,7 +695,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "74k xp agility"
+       "text": "39k xp agility"
       },
       {
        "player": "Mobbiinn",
@@ -921,7 +922,7 @@
        "player": "J usti",
        "window": "24h",
        "strength": "guess",
-       "text": "21k xp slayer"
+       "text": "27k xp slayer"
       },
       {
        "player": "i like plant",
@@ -1115,7 +1116,7 @@
        "player": "J usti",
        "window": "24h",
        "strength": "guess",
-       "text": "21k xp slayer"
+       "text": "27k xp slayer"
       },
       {
        "player": "i like plant",
@@ -2248,7 +2249,7 @@
        "player": "J usti",
        "window": "24h",
        "strength": "guess",
-       "text": "21k xp slayer"
+       "text": "27k xp slayer"
       },
       {
        "player": "i like plant",
