@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T19:40:38.000Z",
+ "generatedAt": "2026-12-02T19:50:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T19:40:38.000Z",
-   "end": "2026-12-02T19:40:38.000Z"
+   "start": "2026-12-01T19:50:31.000Z",
+   "end": "2026-12-02T19:50:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T19:40:38.000Z",
-   "end": "2026-12-02T19:40:38.000Z"
+   "start": "2026-11-25T19:50:31.000Z",
+   "end": "2026-12-02T19:50:31.000Z"
   }
  },
  "players": {
@@ -89,12 +89,12 @@
     "updatedAt": "2026-12-02T17:56:19.223Z",
     "lastChangedAt": "2026-12-02T17:56:19.223Z",
     "stale": false,
-    "recentXp": 325228,
+    "recentXp": 289523,
     "longerXp": 3171162,
     "recentTop": [
      "188k xp fletching",
-     "113k xp agility",
-     "24k xp magic"
+     "91k xp agility",
+     "10k xp magic"
     ],
     "longerTop": [
      "595 Calvarion",
@@ -359,16 +359,16 @@
     "updatedAt": "2026-12-02T15:25:16.063Z",
     "lastChangedAt": "2026-12-02T15:25:16.063Z",
     "stale": false,
-    "recentXp": 543962,
+    "recentXp": 499023,
     "longerXp": 3307310,
     "recentTop": [
      "11 KQ",
      "3 Araxxor",
      "1 Hespori",
      "1 Sol Heredit",
-     "135k xp strength",
-     "107k xp ranged",
-     "88k xp hitpoints"
+     "130k xp strength",
+     "105k xp ranged",
+     "83k xp hitpoints"
     ],
     "longerTop": [
      "117 Alchemical Hydra",
@@ -413,7 +413,7 @@
     "lastChangedAt": "2026-12-02T15:03:44.358Z",
     "stale": false,
     "recentXp": 286953,
-    "longerXp": 4727334,
+    "longerXp": 4588287,
     "recentTop": [
      "25 Phantom Muspah",
      "174k xp ranged",
@@ -423,11 +423,11 @@
     "longerTop": [
      "191 Cerberus",
      "111 Vorkath",
-     "71 Abyssal Sire",
      "44 Royal Titans",
-     "1.09m xp ranged",
-     "818k xp hitpoints",
-     "745k xp attack"
+     "43 Vardorvis",
+     "1.06m xp ranged",
+     "789k xp hitpoints",
+     "694k xp attack"
     ],
     "clogRecent": 1,
     "clogLonger": 5
@@ -459,7 +459,7 @@
     "lastChangedAt": "2026-12-02T07:13:17.618Z",
     "stale": false,
     "recentXp": 220093,
-    "longerXp": 2767643,
+    "longerXp": 2668135,
     "recentTop": [
      "2 Tempoross",
      "1 Corrupted Gauntlet",
@@ -468,14 +468,14 @@
      "4.5k xp strength"
     ],
     "longerTop": [
-     "27 Corrupted Gauntlet",
+     "17 Corrupted Gauntlet",
      "2 Tempoross",
      "806k xp sailing",
-     "611k xp woodcutting",
-     "384k xp agility"
+     "610k xp woodcutting",
+     "376k xp agility"
     ],
     "clogRecent": 0,
-    "clogLonger": 5
+    "clogLonger": 4
    },
    {
     "name": "oDapperDano",
@@ -687,7 +687,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "tracked",
-       "text": "113k xp agility"
+       "text": "91k xp agility"
       },
       {
        "player": "surelythiskc",
@@ -744,7 +744,7 @@
        "player": "i like plant",
        "window": "longer",
        "strength": "tracked",
-       "text": "384k xp agility"
+       "text": "376k xp agility"
       },
       {
        "player": "J usti",
@@ -944,7 +944,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "385k xp slayer"
+       "text": "365k xp slayer"
       }
      ]
     }
@@ -1144,7 +1144,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "385k xp slayer"
+       "text": "365k xp slayer"
       }
      ]
     }
@@ -1455,7 +1455,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "partial",
-       "text": "71 Abyssal Sire"
+       "text": "41 Abyssal Sire"
       },
       {
        "player": "VitamineMe",
@@ -1729,7 +1729,7 @@
        "player": "J usti",
        "window": "24h",
        "strength": "guess",
-       "text": "31k xp woodcutting"
+       "text": "30k xp woodcutting"
       },
       {
        "player": "hoilmion",
@@ -1955,7 +1955,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "partial",
-       "text": "71 Abyssal Sire"
+       "text": "41 Abyssal Sire"
       },
       {
        "player": "VitamineMe",
@@ -2295,7 +2295,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "385k xp slayer"
+       "text": "365k xp slayer"
       }
      ]
     }
@@ -2378,9 +2378,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 2,
-     "score": 2.6,
+     "score": 1.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2392,7 +2392,7 @@
       },
       {
        "player": "J usti",
-       "window": "24h",
+       "window": "longer",
        "strength": "strong",
        "text": "1 Corrupted Gauntlet"
       }
@@ -2718,7 +2718,7 @@
        "player": "i like plant",
        "window": "longer",
        "strength": "tracked",
-       "text": "39k xp crafting"
+       "text": "37k xp crafting"
       },
       {
        "player": "J usti",
