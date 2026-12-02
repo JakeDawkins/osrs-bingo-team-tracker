@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T17:00:42.000Z",
+ "generatedAt": "2026-12-02T17:10:42.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T17:00:42.000Z",
-   "end": "2026-12-02T17:00:42.000Z"
+   "start": "2026-12-01T17:10:42.000Z",
+   "end": "2026-12-02T17:10:42.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T17:00:42.000Z",
-   "end": "2026-12-02T17:00:42.000Z"
+   "start": "2026-11-25T17:10:42.000Z",
+   "end": "2026-12-02T17:10:42.000Z"
   }
  },
  "players": {
@@ -66,11 +66,11 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-02T15:56:24.896Z",
-    "lastChangedAt": "2026-12-02T15:56:24.896Z",
+    "updatedAt": "2026-12-02T17:08:03.508Z",
+    "lastChangedAt": "2026-12-02T17:08:03.508Z",
     "stale": false,
-    "recentXp": 819072,
-    "longerXp": 2215452,
+    "recentXp": 833063,
+    "longerXp": 2229443,
     "recentTop": [
      "258k xp cooking",
      "110k xp ranged",
@@ -82,8 +82,8 @@
      "369k xp hitpoints",
      "348k xp attack"
     ],
-    "clogRecent": 0,
-    "clogLonger": 3
+    "clogRecent": 6,
+    "clogLonger": 9
    },
    {
     "name": "Reinagayde",
@@ -185,22 +185,22 @@
     "updatedAt": "2026-12-02T16:57:58.667Z",
     "lastChangedAt": "2026-12-01T21:45:54.948Z",
     "stale": false,
-    "recentXp": 111972,
-    "longerXp": 1811665,
+    "recentXp": 102866,
+    "longerXp": 1490118,
     "recentTop": [
      "7 Grotesque Guardians",
-     "46k xp agility",
+     "37k xp agility",
      "14k xp strength",
      "11k xp slayer"
     ],
     "longerTop": [
      "1225 Brutus",
-     "34 Grotesque Guardians",
-     "682k xp attack",
-     "399k xp hitpoints",
-     "212k xp ranged"
+     "28 Grotesque Guardians",
+     "495k xp attack",
+     "333k xp hitpoints",
+     "201k xp ranged"
     ],
-    "clogRecent": 1,
+    "clogRecent": 0,
     "clogLonger": 3
    },
    {
@@ -689,13 +689,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "tracked",
-       "text": "62k xp agility"
+       "text": "76k xp agility"
       },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
-       "text": "46k xp agility"
+       "text": "37k xp agility"
       },
       {
        "player": "kendarthe0rc",
@@ -877,7 +877,7 @@
        "player": "IR0N RYAN",
        "window": "longer",
        "strength": "guess",
-       "text": "98k xp slayer"
+       "text": "41k xp slayer"
       },
       {
        "player": "liymxd",
@@ -1071,7 +1071,7 @@
        "player": "IR0N RYAN",
        "window": "longer",
        "strength": "guess",
-       "text": "98k xp slayer"
+       "text": "41k xp slayer"
       },
       {
        "player": "liymxd",
@@ -2204,7 +2204,7 @@
        "player": "IR0N RYAN",
        "window": "longer",
        "strength": "guess",
-       "text": "98k xp slayer"
+       "text": "41k xp slayer"
       },
       {
        "player": "liymxd",
