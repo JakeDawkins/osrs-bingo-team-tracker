@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T15:52:30.000Z",
+ "generatedAt": "2026-12-02T16:00:38.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,29 +27,29 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T15:52:30.000Z",
-   "end": "2026-12-02T15:52:30.000Z"
+   "start": "2026-12-01T16:00:38.000Z",
+   "end": "2026-12-02T16:00:38.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T15:52:30.000Z",
-   "end": "2026-12-02T15:52:30.000Z"
+   "start": "2026-11-25T16:00:38.000Z",
+   "end": "2026-12-02T16:00:38.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-02T10:20:12.898Z",
-    "lastChangedAt": "2026-12-02T10:17:18.537Z",
+    "updatedAt": "2026-12-02T15:56:24.896Z",
+    "lastChangedAt": "2026-12-02T15:56:24.896Z",
     "stale": false,
-    "recentXp": 617977,
-    "longerXp": 1970487,
+    "recentXp": 858843,
+    "longerXp": 2251471,
     "recentTop": [
-     "134k xp ranged",
-     "107k xp attack",
-     "102k xp hitpoints"
+     "258k xp cooking",
+     "123k xp ranged",
+     "94k xp attack"
     ],
     "longerTop": [
      "152 Kraken",
@@ -679,12 +679,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
-     "peopleLonger": 7,
-     "score": 7.1,
+     "peopleNow": 6,
+     "peopleLonger": 8,
+     "score": 8.4,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
+      {
+       "player": "DiscoSnail",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "62k xp agility"
+      },
       {
        "player": "IR0N RYAN",
        "window": "24h",
@@ -823,13 +829,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "77k xp slayer"
+       "text": "70k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "421k xp combat, no boss KC"
+       "text": "387k xp combat, no boss KC"
       },
       {
        "player": "dr loads",
@@ -1017,13 +1023,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "77k xp slayer"
+       "text": "70k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "421k xp combat, no boss KC"
+       "text": "387k xp combat, no boss KC"
       },
       {
        "player": "dr loads",
@@ -2003,7 +2009,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "tracked",
-       "text": "18k xp farming"
+       "text": "81k xp farming"
       },
       {
        "player": "Girt",
@@ -2150,13 +2156,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "77k xp slayer"
+       "text": "70k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "421k xp combat, no boss KC"
+       "text": "387k xp combat, no boss KC"
       },
       {
        "player": "dr loads",
@@ -2740,7 +2746,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "421k xp combat, no boss KC"
+       "text": "387k xp combat, no boss KC"
       },
       {
        "player": "dr loads",
