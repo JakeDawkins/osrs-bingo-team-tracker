@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T20:50:35.000Z",
+ "generatedAt": "2026-12-02T21:00:43.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T20:50:35.000Z",
-   "end": "2026-12-02T20:50:35.000Z"
+   "start": "2026-12-01T21:00:43.000Z",
+   "end": "2026-12-02T21:00:43.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T20:50:35.000Z",
-   "end": "2026-12-02T20:50:35.000Z"
+   "start": "2026-11-25T21:00:43.000Z",
+   "end": "2026-12-02T21:00:43.000Z"
   }
  },
  "players": {
@@ -221,7 +221,7 @@
     "name": "Menasos",
     "updatedAt": "2026-12-01T20:57:21.792Z",
     "lastChangedAt": "2026-12-01T20:57:21.792Z",
-    "stale": false,
+    "stale": true,
     "recentXp": 0,
     "longerXp": 14806,
     "recentTop": [],
@@ -431,7 +431,7 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-02T07:06:51.805Z",
+    "updatedAt": "2026-12-02T20:57:42.389Z",
     "lastChangedAt": "2026-12-02T07:06:51.805Z",
     "stale": false,
     "recentXp": 184645,
