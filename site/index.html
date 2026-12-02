@@ -9,6 +9,7 @@
 <meta name="scout-data" content="https://raw.githubusercontent.com/jakedawkins/osrs-bingo-team-tracker/data/snapshot.json">
 <!-- Claims are read from main on GitHub so an edit shows up without a Netlify deploy. -->
 <meta name="scout-claims" content="https://raw.githubusercontent.com/jakedawkins/osrs-bingo-team-tracker/main/site/claims.json">
+<meta name="scout-links" content="https://raw.githubusercontent.com/jakedawkins/osrs-bingo-team-tracker/main/site/links.json">
 <meta name="scout-claims-edit" content="https://github.com/jakedawkins/osrs-bingo-team-tracker/edit/main/site/claims.json">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
@@ -67,6 +68,12 @@ h3 { font-size: 18px; }
 .hero .title { display: grid; gap: 6px; min-width: 0; }
 .hero h1 .who { color: var(--team); }
 .hero .sub { color: var(--muted); max-width: 60ch; }
+.docs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.docs a { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; text-decoration: none;
+  background: var(--surface); border: 1px solid var(--line); color: var(--fg); }
+.docs a:hover { border-color: var(--team); color: var(--team); }
+.docs a:focus-visible { outline: 2px solid var(--team); outline-offset: 1px; }
+.docs svg { width: 12px; height: 12px; flex: none; opacity: .7; }
 .hero-actions { display: grid; gap: 10px; justify-items: end; }
 @media (max-width: 640px) { .hero-actions { justify-items: start; width: 100%; } h1 { font-size: 32px; } }
 .toggle { display: inline-flex; padding: 3px; gap: 3px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); }
@@ -232,6 +239,7 @@ tr.stale td { color: var(--muted); }
         <span class="eyebrow" id="compTitle">RNG Rejects bingo</span>
         <h1><span class="who" id="teamTitle">Green Team</span> scout</h1>
         <span class="sub" id="teamSub">Which tiles this team is grinding, estimated from Wise Old Man gains, and which tiles each team has claimed.</span>
+        <nav class="docs" id="docs" aria-label="Bingo docs" hidden></nav>
       </div>
       <div class="hero-actions">
         <div class="toggle" role="group" aria-label="Team to view" id="toggle"></div>
@@ -724,6 +732,21 @@ tr.stale td { color: var(--muted); }
     return res.json();
   }
 
+  const LINK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
+  async function loadLinks() {
+    const metaUrl = document.querySelector('meta[name="scout-links"]').content;
+    for (const url of LOCAL ? ["links.json"] : [metaUrl, "links.json"]) {
+      try {
+        const j = await getJSON(url);
+        const list = ((j && j.links) || []).filter((l) => l && l.label && /^https?:\/\//.test(l.url || ""));
+        const nav = $("docs");
+        nav.replaceChildren(...list.map((l) => el("a", { href: l.url, target: "_blank", rel: "noopener", html: LINK_ICON }, l.label)));
+        nav.hidden = !list.length;
+        return;
+      } catch (e) {}
+    }
+  }
+
   async function loadClaims() {
     // GitHub copy first so an edit shows without a deploy; the deployed copy is the fallback.
     for (const url of LOCAL ? ["claims.json"] : [CLAIMS_URL_META, "claims.json"]) {
@@ -748,7 +771,9 @@ tr.stale td { color: var(--muted); }
   }
   render();
   load();
+  loadLinks();
   setInterval(load, 5 * 60 * 1000);
+  setInterval(loadLinks, 5 * 60 * 1000);
   setInterval(renderFresh, 60000);
 })();
 </script>

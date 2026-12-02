@@ -19,6 +19,9 @@ working on, and copies a Discord-ready update for the team in view.
   target; list one with `"team": "none"` to undo that. The page reads this file
   from GitHub, and `netlify.toml` skips the Netlify deploy when a push changes
   only this file.
+- `site/links.json` lists the docs linked under the page title (rules, plans
+  and so on). It works like `claims.json`: edit it on GitHub, and the page picks
+  it up without a deploy.
 - `.github/workflows/refresh.yml` runs the scout every hour on GitHub Actions and
   commits `snapshot.json` (plus run history in `state/`) to the `data` branch.
   Run it on demand from the Actions tab. `scripts/refresh.sh` does the same

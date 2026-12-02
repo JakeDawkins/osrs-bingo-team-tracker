@@ -1,0 +1,6 @@
+{
+  "_how": "Links shown under the page title. Add one entry per doc with a label and a url, in the order they should appear. The page picks up changes within about 5 minutes.",
+  "links": [
+    {"label": "WOM competition", "url": "https://wiseoldman.net/competitions/168538"}
+  ]
+}

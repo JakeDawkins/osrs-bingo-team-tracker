@@ -2,6 +2,6 @@
 # hourly data goes to the "data" branch and is fetched by the page at runtime.
 [build]
   publish = "site"
-  # Skip the deploy when a push only edits site/claims.json. The page reads
-  # claims from GitHub directly, so it picks them up without a deploy.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)site/claims.json'"
+  # Skip the deploy when a push only edits site/claims.json or site/links.json.
+  # The page reads both from GitHub directly, so it picks them up without a deploy.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)site/claims.json' ':(exclude)site/links.json'"
