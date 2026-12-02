@@ -1,5 +1,5 @@
 # Static site, no build step. Netlify deploys only when main changes;
-# hourly data goes to the "data" branch and is fetched by the page at runtime.
+# scout data goes to the "data" branch and is fetched by the page at runtime.
 [build]
   publish = "site"
   # Skip the deploy when a push only edits site/claims.json or site/links.json.

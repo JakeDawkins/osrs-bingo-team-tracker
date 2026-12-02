@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Bingo Team Scout</title>
-<meta name="description" content="Which RNG Rejects bingo tiles each team is working on, estimated hourly from Wise Old Man gains, plus which tiles are claimed.">
-<!-- Hourly data lives on the repo's "data" branch so data updates never need a Netlify redeploy. -->
+<meta name="description" content="Which RNG Rejects bingo tiles each team is working on, estimated every 10 minutes from Wise Old Man gains, plus which tiles are claimed.">
+<!-- Scout data lives on the repo's "data" branch so data updates never need a Netlify redeploy. -->
 <meta name="scout-data" content="https://raw.githubusercontent.com/jakedawkins/osrs-bingo-team-tracker/data/snapshot.json">
 <!-- Claims are read from main on GitHub so an edit shows up without a Netlify deploy. -->
 <meta name="scout-claims" content="https://raw.githubusercontent.com/jakedawkins/osrs-bingo-team-tracker/main/site/claims.json">
@@ -445,8 +445,9 @@ tr.stale td { color: var(--muted); }
     const f = $("fresh");
     if (!snap) { f.textContent = dataNote || "Waiting for data"; return; }
     const ageH = (Date.now() - new Date(snap.generatedAt).getTime()) / 3.6e6;
-    f.className = "fresh" + (ageH > 2 ? " late" : "");
-    f.textContent = (ageH > 2 ? "Hourly updates look stuck. " : "") + "Updated " + ago(snap.generatedAt);
+    const late = ageH > 0.75; // updates run every 10 minutes
+    f.className = "fresh" + (late ? " late" : "");
+    f.textContent = (late ? "Updates look stuck. " : "") + "Updated " + ago(snap.generatedAt);
     f.title = when(snap.generatedAt);
   }
 
@@ -472,7 +473,7 @@ tr.stale td { color: var(--muted); }
       b.hidden = false; b.className = "banner"; b.textContent = `Bingo ended ${when(c.endsAt)}.`;
     } else if (errs.length) {
       b.hidden = false; b.className = "banner warn";
-      b.textContent = `WOM did not return data for ${plural(errs.length, meName + " player")} this run, so counts may be low.`;
+      b.textContent = `WOM did not return data for ${plural(errs.length, meName + " player")} this run, so their numbers may be out of date.`;
     } else b.hidden = true;
 
     // Scoreboard
@@ -764,7 +765,7 @@ tr.stale td { color: var(--muted); }
       return;
     }
     if (next.version !== 2) {
-      if (!snap) { dataNote = "Data is still in the old format. The next hourly refresh fixes it."; renderFresh(); }
+      if (!snap) { dataNote = "Data is still in the old format. The next refresh fixes it."; renderFresh(); }
       return;
     }
     if (!snap || next.generatedAt !== snap.generatedAt || claimsChanged) { snap = next; render(); }

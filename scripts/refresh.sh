@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Manual refresh from a laptop: same as .github/workflows/refresh.yml, which
-# runs this hourly on GitHub. Pulls both teams' WOM gains, writes
+# runs this every 10 minutes on GitHub. Pulls both teams' WOM gains, writes
 # snapshot.json, and pushes it to the "data" branch.
 set -euo pipefail
 

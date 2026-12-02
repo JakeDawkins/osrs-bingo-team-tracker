@@ -274,26 +274,197 @@ def evidence_text(metric: str, gained: float) -> str:
 
 
 
-def scout_team(members: list[dict], now: datetime, recent: dict, longer: dict) -> dict:
+# ---------------------------------------------------------------- snapshot cache
+#
+# WOM's /gained endpoint compares two snapshots: the first one at or after the
+# window start, and the latest one at or before the window end
+# (FindPlayerDeltasService.ts in the wise-old-man repo). Instead of asking for
+# gains for every player on every run, we keep each player's recent snapshots
+# on the data branch and do the same comparison here. A player is only fetched
+# again when WOM has a snapshot we have not seen: WOM sets player.updatedAt to
+# the newest snapshot's createdAt (UpdatePlayerService.ts), and the competition
+# endpoint returns updatedAt for every participant in one request.
+
+FULL_SYNC_HOURS = 6  # re-download every player this often, in case WOM edits history
+
+
+def snapshot_values(snap: dict) -> dict[str, float]:
+    """WOM snapshot -> {metric: value}. Values of 0 or -1 are dropped; WOM treats both as -1."""
+    out: dict[str, float] = {}
+    data = snap.get("data", {})
+    for group, key in (("skills", "experience"), ("bosses", "kills"), ("activities", "score")):
+        for name, row in data.get(group, {}).items():
+            v = row.get(key)
+            if v and v > 0:
+                out[name] = v
+    return out
+
+
+def gains_between(snaps: list[dict], start: str, end: str) -> dict[str, float]:
+    """Same result as WOM's /players/:name/gained?startDate=start&endDate=end.
+
+    snaps: [{"t": createdAt, "v": {metric: value}}] sorted oldest first.
+    Mirrors calculateValueDiff in WOM's delta.utils.ts.
+    """
+    s_dt, e_dt = parse_iso(start), parse_iso(end)
+    first = next((x for x in snaps if parse_iso(x["t"]) >= s_dt), None)
+    last = next((x for x in reversed(snaps) if parse_iso(x["t"]) <= e_dt), None)
+    out = {m: 0 for m in ALL_METRICS}
+    if not first or not last:
+        return out  # no snapshot in the window: WOM returns all zeros
+    for m in ALL_METRICS:
+        sv = first["v"].get(m, -1)
+        ev = last["v"].get(m, -1)
+        g = max(0, ev - max(sv, 0))
+        if m == "overall" and sv == -1:
+            g = 0
+        out[m] = g
+    return out
+
+
+ALL_METRICS: list[str] = []
+
+
+class SnapshotCache:
+    """Per-player snapshot files in <state>/players/<playerId>.json."""
+
+    def __init__(self, state_dir: Path, full_sync: bool = False):
+        self.dir = state_dir / "players"
+        self.meta_path = state_dir / "metrics.json"
+        self.force_full = full_sync
+        self.fetched_full = 0
+        self.fetched_new = 0
+        self.requests = 0
+        self.seen: set[str] = set()
+        if self.meta_path.exists():
+            meta = json.loads(self.meta_path.read_text())
+            self._set_metrics(meta)
+        else:
+            self.force_full = True  # first run, or the metric list was lost
+
+    def _set_metrics(self, meta: dict) -> None:
+        SKILL_METRICS.clear(); SKILL_METRICS.update(meta["skills"])
+        BOSS_METRICS.clear(); BOSS_METRICS.update(meta["bosses"])
+        ALL_METRICS[:] = meta["skills"] + meta["bosses"] + meta["activities"]
+
+    def _path(self, pl: dict) -> Path:
+        return self.dir / f"{pl['id']}.json"
+
+    def _load(self, pl: dict) -> dict | None:
+        path = self._path(pl)
+        if not path.exists():
+            return None
+        try:
+            return json.loads(path.read_text())
+        except json.JSONDecodeError:
+            return None
+
+    def cached_snapshots(self, pl: dict) -> list[dict] | None:
+        c = self._load(pl)
+        return c["snapshots"] if c else None
+
+    def _fetch(self, username: str, start: str, end: str) -> list[dict]:
+        """All snapshots with start <= createdAt <= end, oldest first."""
+        out, offset, limit = [], 0, 200
+        while True:
+            page = wom_get(f"/players/{urllib.parse.quote(username)}/snapshots",
+                           {"startDate": start, "endDate": end, "limit": limit, "offset": offset})
+            self.requests += 1
+            if page and not ALL_METRICS:
+                d = page[0]["data"]
+                meta = {"skills": list(d["skills"]), "bosses": list(d["bosses"]),
+                        "activities": list(d["activities"])}
+                self._set_metrics(meta)
+                self.meta_path.parent.mkdir(parents=True, exist_ok=True)
+                self.meta_path.write_text(json.dumps(meta))
+            out += [{"t": x["createdAt"], "v": snapshot_values(x)} for x in page]
+            if len(page) < limit:
+                break
+            offset += limit
+        return sorted(out, key=lambda x: parse_iso(x["t"]))
+
+    def snapshots_for(self, pl: dict, now: datetime, recent: dict, longer: dict) -> list[dict]:
+        """Bring one player's cache up to date and return its snapshots."""
+        self.seen.add(str(pl["id"]))
+        cache = self._load(pl)
+        updated = parse_iso(pl.get("updatedAt"))
+        need_from = min(parse_iso(recent["start"]), parse_iso(longer["start"]))
+        fetch_end = iso(now + timedelta(minutes=5))  # a snapshot made mid-run is fine to include
+        latest = parse_iso(cache["snapshots"][-1]["t"]) if cache and cache["snapshots"] else None
+        # Newest updatedAt we have already synced to. Players with no snapshot in
+        # the window have no "latest", so this is what stops refetching them.
+        seen = parse_iso(cache.get("seenUpdatedAt")) if cache else None
+
+        full = (self.force_full or cache is None
+                or cache.get("lastImportedAt") != pl.get("lastImportedAt")  # WOM back-filled history
+                or parse_iso(cache.get("syncedAt")) is None
+                or now - parse_iso(cache["syncedAt"]) >= timedelta(hours=FULL_SYNC_HOURS)
+                or parse_iso(cache.get("from")) is None
+                or parse_iso(cache["from"]) > need_from  # cache does not reach back far enough
+                # WOM deleted snapshots. The slack covers a snapshot made mid-run that a
+                # briefly cached competition response does not show yet.
+                or (latest and updated and latest > updated + timedelta(minutes=30)))
+        if full:
+            snaps = self._fetch(pl["username"], iso(need_from), fetch_end)
+            cache = {"syncedAt": iso(now), "from": iso(need_from)}
+            self.fetched_full += 1
+        elif updated and (seen is None or updated > seen):
+            # Inclusive of our newest snapshot so a shared timestamp is never skipped.
+            since = cache["snapshots"][-1]["t"] if cache["snapshots"] else cache["from"]
+            new = self._fetch(pl["username"], since, fetch_end)
+            have = {x["t"] for x in cache["snapshots"]}
+            snaps = sorted(cache["snapshots"] + [x for x in new if x["t"] not in have],
+                           key=lambda x: parse_iso(x["t"]))
+            self.fetched_new += 1
+        else:
+            return cache["snapshots"]
+
+        snaps = self._prune(snaps, recent, longer)
+        cache.update(username=pl["username"], lastImportedAt=pl.get("lastImportedAt"),
+                     seenUpdatedAt=pl.get("updatedAt"), snapshots=snaps)
+        self.dir.mkdir(parents=True, exist_ok=True)
+        self._path(pl).write_text(json.dumps(cache, separators=(",", ":")))
+        return snaps
+
+    @staticmethod
+    def _prune(snaps: list[dict], recent: dict, longer: dict) -> list[dict]:
+        """Keep only snapshots a current or later window can still use.
+
+        Window starts only move forward, so anything older than the earliest
+        start is never needed again, except the first snapshot of a fixed
+        window (the bingo itself) and the newest snapshot.
+        """
+        r_start, l_start = parse_iso(recent["start"]), parse_iso(longer["start"])
+        keep_from = min(r_start, l_start) if longer.get("sliding") else r_start
+        first_long = next((x for x in snaps if parse_iso(x["t"]) >= l_start), None)
+        return [x for i, x in enumerate(snaps)
+                if parse_iso(x["t"]) >= keep_from or x is first_long or i == len(snaps) - 1]
+
+    def drop_unseen(self) -> None:
+        """Remove files for players who left the competition."""
+        if self.dir.exists():
+            for f in self.dir.glob("*.json"):
+                if f.stem not in self.seen:
+                    f.unlink()
+
+
+def scout_team(members: list[dict], now: datetime, recent: dict, longer: dict,
+               cache: "SnapshotCache") -> dict:
     """Pull gains for one team and score every tile from them."""
     players_out, errors = [], []
     per_player_hits: dict[str, dict[str, list]] = {}
     for p in members:
         pl = p["player"]
         name = pl["displayName"]
-        uname = urllib.parse.quote(pl["username"])
         try:
-            rgain = wom_get(f"/players/{uname}/gained",
-                            {"startDate": recent["start"], "endDate": recent["end"]})
-            lgain = wom_get(f"/players/{uname}/gained",
-                            {"startDate": longer["start"], "endDate": longer["end"]})
+            snaps = cache.snapshots_for(pl, now, recent, longer)
         except Exception as e:  # keep going; one bad player should not sink the run
             errors.append(f"{name}: {e}")
-            continue
-        if not SKILL_METRICS:
-            SKILL_METRICS.update(rgain["data"]["skills"].keys())
-            BOSS_METRICS.update(rgain["data"]["bosses"].keys())
-        rg, lg = flatten_gains(rgain), flatten_gains(lgain)
+            snaps = cache.cached_snapshots(pl)
+            if snaps is None:
+                continue  # nothing cached either, so leave this player out
+        rg = gains_between(snaps, recent["start"], recent["end"])
+        lg = gains_between(snaps, longer["start"], longer["end"])
         updated = parse_iso(pl.get("updatedAt"))
         stale = updated is None or (now - updated) > timedelta(hours=STALE_HOURS)
         per_player_hits[name] = {"recent": evidence_for(rg), "longer": evidence_for(lg)}
@@ -372,7 +543,11 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
     ap.add_argument("--state", type=Path, default=DEFAULT_STATE,
-                    help="where run history is kept")
+                    help="where run history and the snapshot cache are kept")
+    ap.add_argument("--full-sync", action="store_true",
+                    help="re-download every player's snapshots instead of only new ones")
+    ap.add_argument("--verify", action="store_true",
+                    help="also ask WOM for each player's gains and fail if ours differ")
     args = ap.parse_args()
     out_path, state_dir = args.out.resolve(), args.state.resolve()
     now = datetime.now(timezone.utc)
@@ -387,8 +562,10 @@ def main() -> int:
     if started:
         longer = {"label": "Since bingo start", "start": iso(starts), "end": iso(recent_end)}
     else:
-        longer = {"label": "Last 7 days (before bingo start)",
+        longer = {"label": "Last 7 days (before bingo start)", "sliding": True,
                   "start": iso(now - timedelta(days=7)), "end": iso(now)}
+    state_dir.mkdir(parents=True, exist_ok=True)
+    cache = SnapshotCache(state_dir, full_sync=args.full_sync)
 
     parts = comp["participations"]
     teams_out, team_data, totals = [], {}, {}
@@ -400,8 +577,10 @@ def main() -> int:
             for d in p.get("deltas", []):
                 tot[d["metric"]] = tot.get(d["metric"], 0) + max(d["values"]["gained"], 0)
         totals[team["key"]] = tot
-        team_data[team["key"]] = scout_team(members, now, recent, longer)
+        team_data[team["key"]] = scout_team(members, now, recent, longer, cache)
         teams_out.append({**team, "size": len(members)})
+    cache.drop_unseen()
+    mismatches = verify_against_wom(parts, cache, recent, longer) if args.verify else []
 
     tiles_out = []
     for idx, tile in enumerate(TILES):
@@ -431,18 +610,41 @@ def main() -> int:
         "tiles": tiles_out,
     }
 
+    fetch_stats = {"full": cache.fetched_full, "new": cache.fetched_new, "requests": 1 + cache.requests}
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    state_dir.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(snapshot, indent=1))
     (state_dir / "last_tiles.json").unlink(missing_ok=True)  # no longer used
     with (state_dir / "history.jsonl").open("a") as f:
-        f.write(json.dumps({"at": snapshot["generatedAt"], "v": 2, "tiles": {
+        f.write(json.dumps({"at": snapshot["generatedAt"], "v": 2, "fetch": fetch_stats, "tiles": {
             t["id"]: {k: [t["teams"][k]["peopleNow"], (t.get("totals") or {}).get(k)] for k in team_data}
             for t in tiles_out}}) + "\n")
     n_players = sum(len(d["players"]) for d in team_data.values())
     n_errors = sum(len(d["errors"]) for d in team_data.values())
-    print(f"wrote {out_path}: {n_players} players, {n_errors} errors")
+    print(f"wrote {out_path}: {n_players} players, {n_errors} errors; "
+          f"WOM requests {fetch_stats['requests']} ({cache.fetched_full} full syncs, "
+          f"{cache.fetched_new} players with new snapshots)")
+    if args.verify:
+        for m in mismatches:
+            print("MISMATCH", m)
+        print(f"verify: {len(mismatches)} mismatches")
+        return 1 if mismatches else 0
     return 0
+
+
+def verify_against_wom(parts: list[dict], cache: SnapshotCache, recent: dict, longer: dict) -> list[str]:
+    """Compare locally computed gains with WOM's /gained for every player and both windows."""
+    out = []
+    for p in parts:
+        pl = p["player"]
+        snaps = cache.cached_snapshots(pl) or []
+        for label, w in (("24h", recent), ("longer", longer)):
+            theirs = flatten_gains(wom_get(f"/players/{urllib.parse.quote(pl['username'])}/gained",
+                                           {"startDate": w["start"], "endDate": w["end"]}))
+            ours = gains_between(snaps, w["start"], w["end"])
+            for m in sorted(set(theirs) | set(ours)):
+                if round(theirs.get(m, 0), 3) != round(ours.get(m, 0), 3):
+                    out.append(f"{pl['displayName']} {label} {m}: WOM {theirs.get(m)} vs ours {ours.get(m)}")
+    return out
 
 
 if __name__ == "__main__":

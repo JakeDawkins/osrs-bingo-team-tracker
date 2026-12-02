@@ -1,4 +1,4 @@
-// Hourly trigger for .github/workflows/refresh.yml. GitHub never started that
+// Every-10-minutes trigger for .github/workflows/refresh.yml. GitHub never started that
 // workflow's own cron schedule, so Netlify starts it through the API instead.
 // Needs GITHUB_DISPATCH_TOKEN: a fine-grained token with Actions read/write on
 // this repo only.
@@ -25,4 +25,4 @@ export default async () => {
   console.log("Started refresh workflow");
 };
 
-export const config = { schedule: "@hourly" };
+export const config = { schedule: "*/10 * * * *" };

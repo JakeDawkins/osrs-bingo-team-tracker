@@ -8,9 +8,15 @@ working on, and copies a Discord-ready update for the team in view.
 
 ## How it works
 
-- `scout/bingo_scout.py` pulls every player's gains on both teams for the last
-  24 hours and for the whole bingo, maps them to tiles, and writes
-  `snapshot.json`. The tile-to-metric mapping is the `TILES` list at the top of
+- `scout/bingo_scout.py` works out every player's gains on both teams for the
+  last 24 hours and for the whole bingo, maps them to tiles, and writes
+  `snapshot.json`. It caches each player's WOM snapshots in `state/players/`
+  and computes gains the same way WOM's `/gained` endpoint does, so each run
+  only downloads players whose WOM update time moved since the last run (WOM
+  sets it to the newest snapshot's time). Every player is re-downloaded in full
+  every 6 hours, and when WOM reports imported history, as a safety net.
+  `--verify` also asks WOM for every player's gains and fails on any difference.
+  The tile-to-metric mapping is the `TILES` list at the top of
   the file, and the teams are the `TEAMS` list.
 - `site/claims.json` lists claimed tiles, edited by hand (the page's "Edit
   claims" button opens it on GitHub). Each entry is a tile id and a team, such
@@ -23,12 +29,12 @@ working on, and copies a Discord-ready update for the team in view.
   and so on). It works like `claims.json`: edit it on GitHub, and the page picks
   it up without a deploy. A link with `"team": "red"` shows only in the Red
   view, but it is still public in the file and the page source.
-- `.github/workflows/refresh.yml` runs the scout every hour on GitHub Actions and
+- `.github/workflows/refresh.yml` runs the scout every 10 minutes on GitHub Actions and
   commits `snapshot.json` (plus run history in `state/`) to the `data` branch.
   Run it on demand from the Actions tab. `scripts/refresh.sh` does the same
   from a laptop.
 - `netlify/functions/trigger-refresh.mjs` is a Netlify scheduled function that
-  starts that workflow every hour through the GitHub API, because GitHub never
+  starts that workflow every 10 minutes through the GitHub API, because GitHub never
   ran the workflow's own cron. It needs the `GITHUB_DISPATCH_TOKEN` env var in
   Netlify (fine-grained token, Actions read/write on this repo).
 - `site/` is the static page Netlify serves from `main`. It fetches
@@ -39,6 +45,7 @@ working on, and copies a Discord-ready update for the team in view.
 ## Run locally
 
 ```sh
-uv run scout/bingo_scout.py          # writes site/data/snapshot.json and state/ (takes ~2 min, WOM allows 20 req/min)
+uv run scout/bingo_scout.py          # writes site/data/snapshot.json and state/ (first run ~2 min, WOM allows 20 req/min)
+uv run scout/bingo_scout.py --verify # same, then checks every player's gains against WOM's own numbers
 python3 -m http.server -d site 8000  # open http://localhost:8000/?local
 ```
