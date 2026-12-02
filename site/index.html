@@ -67,7 +67,6 @@ h3 { font-size: 18px; }
   display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: end; justify-content: space-between; }
 .hero .title { display: grid; gap: 6px; min-width: 0; }
 .hero h1 .who { color: var(--team); }
-.hero .sub { color: var(--muted); max-width: 60ch; }
 .docs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
 .docs a { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; text-decoration: none;
   background: var(--surface); border: 1px solid var(--line); color: var(--fg); }
@@ -236,9 +235,7 @@ tr.stale td { color: var(--muted); }
   <header class="hero">
     <div class="hero-in">
       <div class="title">
-        <span class="eyebrow" id="compTitle">RNG Rejects bingo</span>
         <h1><span class="who" id="teamTitle">Green Team</span> scout</h1>
-        <span class="sub" id="teamSub">Which tiles this team is grinding, estimated from Wise Old Man gains, and which tiles each team has claimed.</span>
         <nav class="docs" id="docs" aria-label="Bingo docs" hidden></nav>
       </div>
       <div class="hero-actions">
@@ -320,12 +317,11 @@ tr.stale td { color: var(--muted); }
 
   <section class="how">
     <h3 style="color:var(--fg)">How the estimate works</h3>
-    <p>Every hour a script pulls each player's gains from Wise Old Man for the last 24 hours and for the whole bingo, then maps them to tiles. A player counts toward a tile when their gains match it. Use the toggle at the top to switch between Red Team (us) and Green Team.</p>
+    <p>Every hour a script pulls each player's gains from Wise Old Man for the last 24 hours and for the whole bingo, then maps them to tiles. A player counts toward a tile when their gains match it.</p>
     <p>Each piece of evidence has a label. <b>Counts toward total</b> means the gain counts directly toward an XP or KC goal tile, such as thieving XP for 2m Thieving. <b>Strong sign</b> means kills that only fit that tile, such as Zulrah KC for Zulrah uniques. <b>Shared sign</b> means kills that also fit another tile, such as Cerberus for Any Jar. <b>XP guess</b> means XP that could mean several tiles, such as slayer XP for Tormented Demons or Zenyte.</p>
     <p><b>Both teams on it</b> means neither team has claimed the tile and both teams have players with matching boss KC or goal-tile gains in the last 24 hours, or both teams are at least a quarter of the way to an XP or KC goal.</p>
     <p>WOM only sees what the hiscores track, and only after a player updates (the RuneLite plugin does it on logout). Champion scrolls, revenants, gorillas and tormented demons have no hiscore, so those tiles are guesses at best. New collection log slots hint that someone got a new drop.</p>
     <p><b>Terms.</b> WOM is Wise Old Man, the stat tracker the bingo uses. KC is kill count. XP is experience. Clog is the in-game collection log.</p>
-    <p><b>Sources.</b> Gains come from the <a href="https://wiseoldman.net/competitions/168538" target="_blank" rel="noopener">WOM competition page</a> and each player's WOM profile. Tile rules come from the organizers' tile-by-tile doc.</p>
   </section>
 </div>
 
@@ -465,11 +461,7 @@ tr.stale td { color: var(--muted); }
     const players = snap.players[view] || [];
     const meName = me.name;
     document.title = `${meName} scout`;
-    $("compTitle").textContent = c.title;
     $("teamTitle").textContent = meName + (me.ours ? " (us)" : "");
-    $("teamSub").textContent = me.ours
-      ? "What our team is grinding, estimated from Wise Old Man gains, next to what Green is doing."
-      : `Which tiles ${meName} is grinding, estimated from Wise Old Man gains, and where they overlap with us.`;
     $("copyBtn").disabled = false;
 
     const b = $("banner");
@@ -534,7 +526,7 @@ tr.stale td { color: var(--muted); }
       .map((t) => {
         const sub = t.target
           ? `Red ${Math.round(pct(t, "red"))}% · Green ${Math.round(pct(t, "green"))}% of ${fmt(t.target)} ${t.unit}`
-          : "Players with matching gains in the last 24h";
+          : ["red", "green"].map((k) => `${short(k)}: ${recentNames(t, k).join(", ")}`).join(" · ");
         return el("button", { class: "rk", type: "button", onclick: () => select(t.id, true) },
           el("span", { class: "ico", style: `background-position:${SPRITE_POS(t.row, t.col)}`, "aria-hidden": "true" }),
           el("span", { style: "min-width:0" }, el("span", { class: "nm" }, t.name), el("div", { class: "sub" }, sub)),
@@ -596,6 +588,9 @@ tr.stale td { color: var(--muted); }
     renderDetail();
   }
 
+  // Players on a team with gains matching the tile in the last 24h.
+  const recentNames = (t, k) => [...new Set(t.teams[k].evidence.filter((e) => e.window === "24h").map((e) => e.player))];
+
   function renderDetail() {
     const d = $("detail");
     document.querySelectorAll("#board .tile").forEach((n, i) => n.classList.toggle("sel", snap.tiles[i].id === selected));
@@ -610,8 +605,7 @@ tr.stale td { color: var(--muted); }
 
     const kids = [el("div", { class: "detail-head" },
       el("span", { class: "ico", style: `background-position:${SPRITE_POS(t.row, t.col)}`, "aria-hidden": "true" }),
-      el("div", { style: "display:grid;gap:6px;min-width:0" },
-        el("span", { class: "eyebrow" }, `Row ${t.row + 1}, column ${t.col + 1}`), el("h2", null, t.name), chips))];
+      el("div", { style: "display:grid;gap:6px;min-width:0" }, el("h2", null, t.name), chips))];
 
     // Head to head
     const order = [view, rivalKey()];
