@@ -13,6 +13,10 @@ Green player's Wise Old Man gains. The page also builds a Discord-ready summary.
   commits `snapshot.json` (plus run history in `state/`) to the `data` branch.
   Run it on demand from the Actions tab. `scripts/refresh.sh` does the same
   from a laptop.
+- `netlify/functions/trigger-refresh.mjs` is a Netlify scheduled function that
+  starts that workflow every hour through the GitHub API, because GitHub never
+  ran the workflow's own cron. It needs the `GITHUB_DISPATCH_TOKEN` env var in
+  Netlify (fine-grained token, Actions read/write on this repo).
 - `site/` is the static page Netlify serves from `main`. It fetches
   `snapshot.json` from the `data` branch on GitHub every 5 minutes, so data
   updates don't need a Netlify deploy. (Netlify's Free plan charges credits per
