@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-02T22:10:28.000Z",
+ "generatedAt": "2026-12-02T22:20:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-01T22:10:28.000Z",
-   "end": "2026-12-02T22:10:28.000Z"
+   "start": "2026-12-01T22:20:36.000Z",
+   "end": "2026-12-02T22:20:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-25T22:10:28.000Z",
-   "end": "2026-12-02T22:10:28.000Z"
+   "start": "2026-11-25T22:20:36.000Z",
+   "end": "2026-12-02T22:20:36.000Z"
   }
  },
  "players": {
@@ -59,6 +59,31 @@
     ],
     "clogRecent": 8,
     "clogLonger": 11
+   },
+   {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-02T22:13:01.233Z",
+    "lastChangedAt": "2026-12-02T22:13:01.233Z",
+    "stale": false,
+    "recentXp": 446907,
+    "longerXp": 2655506,
+    "recentTop": [
+     "7 GotR games",
+     "377k xp crafting",
+     "53k xp runecrafting",
+     "13k xp mining"
+    ],
+    "longerTop": [
+     "24 Grotesque Guardians",
+     "22 Abyssal Sire",
+     "7 GotR games",
+     "1 Hespori",
+     "571k xp strength",
+     "397k xp crafting",
+     "303k xp hitpoints"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 10
    },
    {
     "name": "Mobbiinn",
@@ -155,6 +180,27 @@
     "clogLonger": 13
    },
    {
+    "name": "matut0",
+    "updatedAt": "2026-12-02T22:20:10.686Z",
+    "lastChangedAt": "2026-12-02T22:20:10.686Z",
+    "stale": false,
+    "recentXp": 104118,
+    "longerXp": 264233,
+    "recentTop": [
+     "61k xp woodcutting",
+     "24k xp hunter",
+     "13k xp farming"
+    ],
+    "longerTop": [
+     "2 Hespori",
+     "133k xp woodcutting",
+     "65k xp farming",
+     "55k xp hunter"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "ImChill",
     "updatedAt": "2026-12-02T20:00:50.710Z",
     "lastChangedAt": "2026-12-02T20:00:50.710Z",
@@ -179,27 +225,6 @@
     "clogLonger": 1
    },
    {
-    "name": "matut0",
-    "updatedAt": "2026-12-02T21:18:36.597Z",
-    "lastChangedAt": "2026-12-02T21:18:36.597Z",
-    "stale": false,
-    "recentXp": 77071,
-    "longerXp": 237186,
-    "recentTop": [
-     "42k xp woodcutting",
-     "19k xp hunter",
-     "12k xp farming"
-    ],
-    "longerTop": [
-     "2 Hespori",
-     "114k xp woodcutting",
-     "64k xp farming",
-     "50k xp hunter"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "surelythiskc",
     "updatedAt": "2026-12-02T04:59:12.970Z",
     "lastChangedAt": "2026-12-02T04:59:12.970Z",
@@ -221,25 +246,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 3
-   },
-   {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-02T04:11:49.642Z",
-    "lastChangedAt": "2026-12-02T04:11:49.642Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 2208599,
-    "recentTop": [],
-    "longerTop": [
-     "24 Grotesque Guardians",
-     "22 Abyssal Sire",
-     "1 Hespori",
-     "571k xp strength",
-     "303k xp hitpoints",
-     "254k xp slayer"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 9
    },
    {
     "name": "Menasos",
@@ -391,37 +397,12 @@
     "clogLonger": 1
    },
    {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-02T15:03:44.358Z",
-    "lastChangedAt": "2026-12-02T15:03:44.358Z",
-    "stale": false,
-    "recentXp": 266172,
-    "longerXp": 4588287,
-    "recentTop": [
-     "23 Phantom Muspah",
-     "162k xp ranged",
-     "72k xp hitpoints",
-     "32k xp magic"
-    ],
-    "longerTop": [
-     "191 Cerberus",
-     "111 Vorkath",
-     "44 Royal Titans",
-     "43 Vardorvis",
-     "1.06m xp ranged",
-     "789k xp hitpoints",
-     "694k xp attack"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 5
-   },
-   {
     "name": "hoilmion",
     "updatedAt": "2026-12-02T20:57:42.389Z",
     "lastChangedAt": "2026-12-02T07:06:51.805Z",
     "stale": false,
     "recentXp": 184645,
-    "longerXp": 1485534,
+    "longerXp": 1468272,
     "recentTop": [
      "106k xp mining",
      "72k xp prayer",
@@ -434,7 +415,7 @@
      "4 Crazy Archaeologist",
      "349k xp mining",
      "254k xp strength",
-     "192k xp cooking"
+     "191k xp cooking"
     ],
     "clogRecent": 0,
     "clogLonger": 28
@@ -524,6 +505,26 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-02T15:03:44.358Z",
+    "lastChangedAt": "2026-12-02T15:03:44.358Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 4588287,
+    "recentTop": [],
+    "longerTop": [
+     "191 Cerberus",
+     "111 Vorkath",
+     "44 Royal Titans",
+     "43 Vardorvis",
+     "1.06m xp ranged",
+     "789k xp hitpoints",
+     "694k xp attack"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 5
    },
    {
     "name": "langilly",
@@ -725,7 +726,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "tracked",
-       "text": "226k xp agility"
+       "text": "229k xp agility"
       }
      ]
     },
@@ -1334,17 +1335,17 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 1,
-     "score": 1.3,
+     "score": 0.3,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "VitamineMe",
-       "window": "24h",
+       "window": "longer",
        "strength": "tracked",
-       "text": "23 Phantom Muspah"
+       "text": "27 Phantom Muspah"
       }
      ]
     }
@@ -1596,12 +1597,19 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "active",
+     "evidence": [
+      {
+       "player": "Reinagayde",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "7 GotR games"
+      }
+     ]
     },
     "green": {
      "peopleNow": 0,
@@ -1705,7 +1713,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
-       "text": "42k xp woodcutting"
+       "text": "61k xp woodcutting"
       },
       {
        "player": "surelythiskc",
@@ -2046,7 +2054,7 @@
        "player": "matut0",
        "window": "longer",
        "strength": "tracked",
-       "text": "64k xp farming"
+       "text": "65k xp farming"
       },
       {
        "player": "Mobbiinn",
@@ -2677,9 +2685,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 3,
-     "score": 1.9,
+     "score": 2.9,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2691,9 +2699,9 @@
       },
       {
        "player": "Reinagayde",
-       "window": "longer",
+       "window": "24h",
        "strength": "tracked",
-       "text": "20k xp crafting"
+       "text": "377k xp crafting"
       },
       {
        "player": "surelythiskc",
@@ -2851,17 +2859,11 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleLonger": 1,
+     "score": 0.3,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
-      {
-       "player": "hoilmion",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "3 Tempoross"
-      },
       {
        "player": "i like plant",
        "window": "longer",
