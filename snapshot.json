@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T07:30:30.000Z",
+ "generatedAt": "2026-12-03T07:40:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T07:30:30.000Z",
-   "end": "2026-12-03T07:30:30.000Z"
+   "start": "2026-12-02T07:40:31.000Z",
+   "end": "2026-12-03T07:40:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T07:30:30.000Z",
-   "end": "2026-12-03T07:30:30.000Z"
+   "start": "2026-11-26T07:40:31.000Z",
+   "end": "2026-12-03T07:40:31.000Z"
   }
  },
  "players": {
@@ -109,7 +109,7 @@
     "lastChangedAt": "2026-12-03T07:28:55.924Z",
     "stale": false,
     "recentXp": 399254,
-    "longerXp": 3127605,
+    "longerXp": 3078687,
     "recentTop": [
      "59 Royal Titans",
      "159k xp strength",
@@ -117,12 +117,12 @@
      "69k xp hitpoints"
     ],
     "longerTop": [
-     "567 Calvarion",
+     "548 Calvarion",
      "160 Thermy",
      "64 Artio",
      "59 Royal Titans",
-     "1.24m xp defence",
-     "597k xp hitpoints",
+     "1.2m xp defence",
+     "585k xp hitpoints",
      "297k xp strength"
     ],
     "clogRecent": 2,
@@ -471,19 +471,19 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-03T00:58:24.154Z",
-    "lastChangedAt": "2026-12-03T00:58:24.154Z",
+    "updatedAt": "2026-12-03T07:31:00.777Z",
+    "lastChangedAt": "2026-12-03T07:31:00.777Z",
     "stale": false,
-    "recentXp": 129825,
-    "longerXp": 4358330,
+    "recentXp": 189223,
+    "longerXp": 4417728,
     "recentTop": [
+     "7 Moons chests",
      "7 Phantom Muspah",
      "2 Gauntlet",
-     "1 Moons chests",
      "1 Corrupted Gauntlet",
      "60k xp ranged",
-     "34k xp hitpoints",
-     "16k xp magic"
+     "49k xp attack",
+     "48k xp hitpoints"
     ],
     "longerTop": [
      "191 Cerberus",
@@ -491,8 +491,8 @@
      "44 Royal Titans",
      "43 Vardorvis",
      "1.07m xp ranged",
-     "749k xp hitpoints",
-     "651k xp attack"
+     "763k xp hitpoints",
+     "689k xp attack"
     ],
     "clogRecent": 1,
     "clogLonger": 6
@@ -2135,7 +2135,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "strong",
-       "text": "1 Moons chests"
+       "text": "7 Moons chests"
       },
       {
        "player": "hoilmion",
@@ -2597,7 +2597,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "strong",
-       "text": "567 Calvarion"
+       "text": "548 Calvarion"
       }
      ]
     },
