@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T17:00:39.000Z",
+ "generatedAt": "2026-12-03T17:10:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T17:00:39.000Z",
-   "end": "2026-12-03T17:00:39.000Z"
+   "start": "2026-12-02T17:10:33.000Z",
+   "end": "2026-12-03T17:10:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T17:00:39.000Z",
-   "end": "2026-12-03T17:00:39.000Z"
+   "start": "2026-11-26T17:10:33.000Z",
+   "end": "2026-12-03T17:10:33.000Z"
   }
  },
  "players": {
@@ -112,16 +112,16 @@
     "updatedAt": "2026-12-03T13:23:18.036Z",
     "lastChangedAt": "2026-12-03T13:23:18.036Z",
     "stale": false,
-    "recentXp": 317510,
+    "recentXp": 116921,
     "longerXp": 2546953,
     "recentTop": [
      "2 Giant Mole",
      "1 Barrows chests",
      "1 Scurrius",
      "1 Hueycoatl",
-     "147k xp hunter",
      "38k xp agility",
-     "25k xp crafting"
+     "22k xp magic",
+     "22k xp firemaking"
     ],
     "longerTop": [
      "152 Kraken",
@@ -132,7 +132,7 @@
      "380k xp hitpoints",
      "359k xp attack"
     ],
-    "clogRecent": 2,
+    "clogRecent": 0,
     "clogLonger": 11
    },
    {
@@ -2735,18 +2735,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 3,
-     "score": 3.9,
+     "score": 2.9,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
-      {
-       "player": "DiscoSnail",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "25k xp crafting"
-      },
       {
        "player": "Girt",
        "window": "24h",
@@ -2758,6 +2752,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "584k xp crafting"
+      },
+      {
+       "player": "DiscoSnail",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "25k xp crafting"
       }
      ]
     },
