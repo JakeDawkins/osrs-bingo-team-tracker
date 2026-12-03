@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T00:50:31.000Z",
+ "generatedAt": "2026-12-03T01:00:37.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T00:50:31.000Z",
-   "end": "2026-12-03T00:50:31.000Z"
+   "start": "2026-12-02T01:00:37.000Z",
+   "end": "2026-12-03T01:00:37.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T00:50:31.000Z",
-   "end": "2026-12-03T00:50:31.000Z"
+   "start": "2026-11-26T01:00:37.000Z",
+   "end": "2026-12-03T01:00:37.000Z"
   }
  },
  "players": {
@@ -66,7 +66,7 @@
     "lastChangedAt": "2026-12-02T22:13:01.233Z",
     "stale": false,
     "recentXp": 446907,
-    "longerXp": 2615136,
+    "longerXp": 2360480,
     "recentTop": [
      "7 GotR games",
      "377k xp crafting",
@@ -75,12 +75,11 @@
     ],
     "longerTop": [
      "22 Abyssal Sire",
-     "20 Grotesque Guardians",
      "7 GotR games",
      "1 Hespori",
-     "557k xp strength",
+     "407k xp strength",
      "382k xp crafting",
-     "299k xp hitpoints"
+     "248k xp hitpoints"
     ],
     "clogRecent": 1,
     "clogLonger": 10
@@ -249,7 +248,7 @@
     "lastChangedAt": "2026-12-02T04:59:12.970Z",
     "stale": false,
     "recentXp": 29020,
-    "longerXp": 3062052,
+    "longerXp": 3051720,
     "recentTop": [
      "17k xp agility",
      "12k xp fletching"
@@ -425,6 +424,33 @@
     "clogLonger": 2
    },
    {
+    "name": "oDapperDano",
+    "updatedAt": "2026-12-03T00:53:37.224Z",
+    "lastChangedAt": "2026-12-03T00:53:37.224Z",
+    "stale": false,
+    "recentXp": 235290,
+    "longerXp": 1562204,
+    "recentTop": [
+     "14 Brutus",
+     "3 Barrows chests",
+     "1 Amoxliatl",
+     "74k xp defence",
+     "43k xp hitpoints",
+     "43k xp ranged"
+    ],
+    "longerTop": [
+     "69 Brutus",
+     "11 Hueycoatl",
+     "7 Barrows chests",
+     "2 Amoxliatl",
+     "327k xp attack",
+     "243k xp hitpoints",
+     "175k xp ranged"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 6
+   },
+   {
     "name": "hoilmion",
     "updatedAt": "2026-12-02T20:57:42.389Z",
     "lastChangedAt": "2026-12-02T07:06:51.805Z",
@@ -449,28 +475,29 @@
     "clogLonger": 28
    },
    {
-    "name": "oDapperDano",
-    "updatedAt": "2026-12-02T23:35:10.731Z",
-    "lastChangedAt": "2026-12-02T23:35:10.731Z",
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-03T00:58:24.154Z",
+    "lastChangedAt": "2026-12-03T00:58:24.154Z",
     "stale": false,
-    "recentXp": 174498,
-    "longerXp": 1501412,
+    "recentXp": 129825,
+    "longerXp": 4358330,
     "recentTop": [
-     "14 Brutus",
-     "3 Barrows chests",
-     "1 Amoxliatl",
-     "43k xp ranged",
-     "36k xp defence",
-     "30k xp hitpoints"
+     "7 Phantom Muspah",
+     "2 Gauntlet",
+     "1 Moons chests",
+     "1 Corrupted Gauntlet",
+     "60k xp ranged",
+     "34k xp hitpoints",
+     "16k xp magic"
     ],
     "longerTop": [
-     "69 Brutus",
-     "11 Hueycoatl",
-     "7 Barrows chests",
-     "2 Amoxliatl",
-     "327k xp attack",
-     "230k xp hitpoints",
-     "175k xp ranged"
+     "191 Cerberus",
+     "111 Vorkath",
+     "44 Royal Titans",
+     "43 Vardorvis",
+     "1.07m xp ranged",
+     "749k xp hitpoints",
+     "651k xp attack"
     ],
     "clogRecent": 1,
     "clogLonger": 6
@@ -494,26 +521,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
-   },
-   {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-02T15:03:44.358Z",
-    "lastChangedAt": "2026-12-02T15:03:44.358Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 4228505,
-    "recentTop": [],
-    "longerTop": [
-     "191 Cerberus",
-     "111 Vorkath",
-     "44 Royal Titans",
-     "43 Vardorvis",
-     "1.01m xp ranged",
-     "715k xp hitpoints",
-     "640k xp attack"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 5
    },
    {
     "name": "langilly",
@@ -547,9 +554,9 @@
    },
    {
     "name": "bbycakes",
-    "updatedAt": "2026-11-22T02:59:31.057Z",
-    "lastChangedAt": "2026-11-22T02:59:31.057Z",
-    "stale": true,
+    "updatedAt": "2026-12-03T00:54:23.745Z",
+    "lastChangedAt": "2026-12-03T00:54:23.745Z",
+    "stale": false,
     "recentXp": 0,
     "longerXp": 0,
     "recentTop": [],
@@ -889,7 +896,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "248k xp slayer"
+       "text": "198k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -922,7 +929,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "guess",
-       "text": "23k xp slayer"
+       "text": "32k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1083,7 +1090,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "248k xp slayer"
+       "text": "198k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1116,7 +1123,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "guess",
-       "text": "23k xp slayer"
+       "text": "32k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1334,17 +1341,17 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 1,
-     "score": 0.3,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
       {
        "player": "VitamineMe",
-       "window": "longer",
+       "window": "24h",
        "strength": "tracked",
-       "text": "27 Phantom Muspah"
+       "text": "7 Phantom Muspah"
       }
      ]
     }
@@ -1407,12 +1414,6 @@
        "window": "longer",
        "strength": "partial",
        "text": "22 Abyssal Sire"
-      },
-      {
-       "player": "Reinagayde",
-       "window": "longer",
-       "strength": "partial",
-       "text": "20 Grotesque Guardians"
       },
       {
        "player": "surelythiskc",
@@ -1745,7 +1746,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "450k xp woodcutting"
+       "text": "451k xp woodcutting"
       }
      ]
     }
@@ -2135,12 +2136,18 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 1,
-     "score": 0.3,
+     "peopleNow": 1,
+     "peopleLonger": 2,
+     "score": 1.6,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "strong",
+       "text": "1 Moons chests"
+      },
       {
        "player": "hoilmion",
        "window": "longer",
@@ -2230,7 +2237,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "248k xp slayer"
+       "text": "198k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2263,7 +2270,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "guess",
-       "text": "23k xp slayer"
+       "text": "32k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -2370,12 +2377,24 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleNow": 1,
+     "peopleLonger": 3,
+     "score": 1.9,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "strong",
+       "text": "2 Gauntlet"
+      },
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "strong",
+       "text": "1 Corrupted Gauntlet"
+      },
       {
        "player": "i like plant",
        "window": "longer",
