@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T22:30:30.000Z",
+ "generatedAt": "2026-12-03T22:40:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T22:30:30.000Z",
-   "end": "2026-12-03T22:30:30.000Z"
+   "start": "2026-12-02T22:40:30.000Z",
+   "end": "2026-12-03T22:40:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T22:30:30.000Z",
-   "end": "2026-12-03T22:30:30.000Z"
+   "start": "2026-11-26T22:40:30.000Z",
+   "end": "2026-12-03T22:40:30.000Z"
   }
  },
  "players": {
@@ -87,6 +87,30 @@
     "clogLonger": 11
    },
    {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-03T22:38:48.318Z",
+    "lastChangedAt": "2026-12-03T22:38:48.318Z",
+    "stale": false,
+    "recentXp": 168214,
+    "longerXp": 1786482,
+    "recentTop": [
+     "1 Royal Titans",
+     "79k xp attack",
+     "28k xp hitpoints",
+     "26k xp magic"
+    ],
+    "longerTop": [
+     "1225 Brutus",
+     "47 Royal Titans",
+     "21 Grotesque Guardians",
+     "607k xp attack",
+     "401k xp hitpoints",
+     "252k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 5
+   },
+   {
     "name": "prae rafras",
     "updatedAt": "2026-12-03T07:04:52.637Z",
     "lastChangedAt": "2026-12-03T07:04:52.637Z",
@@ -105,6 +129,32 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "ImChill",
+    "updatedAt": "2026-12-03T22:32:27.374Z",
+    "lastChangedAt": "2026-12-03T22:32:27.374Z",
+    "stale": false,
+    "recentXp": 131694,
+    "longerXp": 232496,
+    "recentTop": [
+     "13 Amoxliatl",
+     "7 Royal Titans",
+     "3 Corrupted Gauntlet",
+     "33k xp attack",
+     "28k xp agility",
+     "25k xp hitpoints"
+    ],
+    "longerTop": [
+     "29 Amoxliatl",
+     "7 Royal Titans",
+     "6 Corrupted Gauntlet",
+     "71k xp attack",
+     "46k xp hitpoints",
+     "42k xp agility"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 2
    },
    {
     "name": "matut0",
@@ -182,51 +232,6 @@
     "clogLonger": 11
    },
    {
-    "name": "ImChill",
-    "updatedAt": "2026-12-03T20:36:17.445Z",
-    "lastChangedAt": "2026-12-03T18:47:02.507Z",
-    "stale": false,
-    "recentXp": 76664,
-    "longerXp": 177466,
-    "recentTop": [
-     "13 Amoxliatl",
-     "28k xp agility",
-     "18k xp strength",
-     "15k xp attack"
-    ],
-    "longerTop": [
-     "29 Amoxliatl",
-     "3 Corrupted Gauntlet",
-     "53k xp attack",
-     "42k xp agility",
-     "32k xp hitpoints"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 2
-   },
-   {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-03T21:55:15.172Z",
-    "lastChangedAt": "2026-12-03T21:55:15.172Z",
-    "stale": false,
-    "recentXp": 53812,
-    "longerXp": 2645594,
-    "recentTop": [
-     "54k xp agility"
-    ],
-    "longerTop": [
-     "96 Cerberus",
-     "42 KBD",
-     "21 Hueycoatl",
-     "10 Shellbane Gryphon",
-     "356k xp herblore",
-     "339k xp strength",
-     "313k xp woodcutting"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Girt",
     "updatedAt": "2026-12-03T17:24:29.360Z",
     "lastChangedAt": "2026-12-03T05:55:04.747Z",
@@ -262,25 +267,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
-   },
-   {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-03T18:11:29.941Z",
-    "lastChangedAt": "2026-12-03T18:11:29.941Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 1618268,
-    "recentTop": [],
-    "longerTop": [
-     "1225 Brutus",
-     "46 Royal Titans",
-     "21 Grotesque Guardians",
-     "528k xp attack",
-     "373k xp hitpoints",
-     "251k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 5
    },
    {
     "name": "bigswifty69",
@@ -323,6 +309,26 @@
     ],
     "clogRecent": 0,
     "clogLonger": 9
+   },
+   {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-03T21:55:15.172Z",
+    "lastChangedAt": "2026-12-03T21:55:15.172Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 2645594,
+    "recentTop": [],
+    "longerTop": [
+     "96 Cerberus",
+     "42 KBD",
+     "21 Hueycoatl",
+     "10 Shellbane Gryphon",
+     "356k xp herblore",
+     "339k xp strength",
+     "313k xp woodcutting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "eileenie",
@@ -694,6 +700,12 @@
        "text": "28k xp agility"
       },
       {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "15k xp agility"
+      },
+      {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
@@ -712,22 +724,10 @@
        "text": "32k xp agility"
       },
       {
-       "player": "surelythiskc",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "54k xp agility"
-      },
-      {
        "player": "eileenie",
        "window": "longer",
        "strength": "tracked",
        "text": "37k xp agility"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "46k xp agility"
       },
       {
        "player": "liymxd",
@@ -740,6 +740,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "229k xp agility"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "144k xp agility"
       }
      ]
     },
@@ -828,12 +834,24 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 9,
-     "score": 1.29,
+     "score": 1.65,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "guess",
+       "text": "20k xp slayer"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "guess",
+       "text": "133k xp combat, no boss KC"
+      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -869,12 +887,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "180k xp combat, no boss KC"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "longer",
-       "strength": "guess",
-       "text": "32k xp slayer"
       },
       {
        "player": "liymxd",
@@ -1034,12 +1046,24 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 9,
-     "score": 1.29,
+     "score": 1.65,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "guess",
+       "text": "20k xp slayer"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "guess",
+       "text": "133k xp combat, no boss KC"
+      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -1075,12 +1099,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "180k xp combat, no boss KC"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "longer",
-       "strength": "guess",
-       "text": "32k xp slayer"
       },
       {
        "player": "liymxd",
@@ -1228,12 +1246,24 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
-     "peopleLonger": 4,
-     "score": 3.2,
+     "peopleNow": 4,
+     "peopleLonger": 5,
+     "score": 5.5,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
+      {
+       "player": "ImChill",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "7 Royal Titans"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "1 Royal Titans"
+      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -1245,12 +1275,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "59 Royal Titans"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "46 Royal Titans"
       },
       {
        "player": "liymxd",
@@ -2188,12 +2212,24 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 9,
-     "score": 1.29,
+     "score": 1.65,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "guess",
+       "text": "20k xp slayer"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "guess",
+       "text": "133k xp combat, no boss KC"
+      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -2229,12 +2265,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "180k xp combat, no boss KC"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "longer",
-       "strength": "guess",
-       "text": "32k xp slayer"
       },
       {
        "player": "liymxd",
@@ -2389,15 +2419,15 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 1,
-     "score": 0.3,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
       {
        "player": "ImChill",
-       "window": "longer",
+       "window": "24h",
        "strength": "strong",
        "text": "3 Corrupted Gauntlet"
       }
@@ -2778,12 +2808,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 4,
-     "score": 1.12,
+     "score": 1.47,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "guess",
+       "text": "133k xp combat, no boss KC"
+      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
