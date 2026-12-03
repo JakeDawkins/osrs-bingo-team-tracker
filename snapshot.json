@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T02:20:31.000Z",
+ "generatedAt": "2026-12-03T02:30:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,18 +27,42 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T02:20:31.000Z",
-   "end": "2026-12-03T02:20:31.000Z"
+   "start": "2026-12-02T02:30:33.000Z",
+   "end": "2026-12-03T02:30:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T02:20:31.000Z",
-   "end": "2026-12-03T02:20:31.000Z"
+   "start": "2026-11-26T02:30:33.000Z",
+   "end": "2026-12-03T02:30:33.000Z"
   }
  },
  "players": {
   "red": [
+   {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-03T02:25:37.117Z",
+    "lastChangedAt": "2026-12-03T02:25:37.117Z",
+    "stale": false,
+    "recentXp": 848452,
+    "longerXp": 2762025,
+    "recentTop": [
+     "7 GotR games",
+     "767k xp crafting",
+     "55k xp runecrafting",
+     "24k xp mining"
+    ],
+    "longerTop": [
+     "22 Abyssal Sire",
+     "7 GotR games",
+     "1 Hespori",
+     "772k xp crafting",
+     "407k xp strength",
+     "248k xp hitpoints"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 11
+   },
    {
     "name": "DiscoSnail",
     "updatedAt": "2026-12-02T21:17:09.196Z",
@@ -59,30 +83,6 @@
     ],
     "clogRecent": 8,
     "clogLonger": 11
-   },
-   {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-02T22:13:01.233Z",
-    "lastChangedAt": "2026-12-02T22:13:01.233Z",
-    "stale": false,
-    "recentXp": 446907,
-    "longerXp": 2360480,
-    "recentTop": [
-     "7 GotR games",
-     "377k xp crafting",
-     "53k xp runecrafting",
-     "13k xp mining"
-    ],
-    "longerTop": [
-     "22 Abyssal Sire",
-     "7 GotR games",
-     "1 Hespori",
-     "407k xp strength",
-     "382k xp crafting",
-     "248k xp hitpoints"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 10
    },
    {
     "name": "Mobbiinn",
@@ -428,16 +428,14 @@
     "updatedAt": "2026-12-03T01:28:10.066Z",
     "lastChangedAt": "2026-12-03T01:28:10.066Z",
     "stale": false,
-    "recentXp": 257716,
+    "recentXp": 200007,
     "longerXp": 1584630,
     "recentTop": [
-     "14 Brutus",
      "7 Scurrius",
-     "3 Barrows chests",
      "1 Amoxliatl",
-     "75k xp defence",
-     "48k xp hitpoints",
-     "43k xp ranged"
+     "52k xp defence",
+     "40k xp ranged",
+     "37k xp hitpoints"
     ],
     "longerTop": [
      "69 Brutus",
@@ -930,7 +928,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "guess",
-       "text": "32k xp slayer"
+       "text": "28k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1124,7 +1122,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "guess",
-       "text": "32k xp slayer"
+       "text": "28k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1283,17 +1281,17 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 1,
-     "score": 1.3,
+     "score": 0.3,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "oDapperDano",
-       "window": "24h",
+       "window": "longer",
        "strength": "strong",
-       "text": "3 Barrows chests"
+       "text": "7 Barrows chests"
       }
      ]
     }
@@ -2271,7 +2269,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "guess",
-       "text": "32k xp slayer"
+       "text": "28k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -2720,7 +2718,7 @@
        "player": "Reinagayde",
        "window": "24h",
        "strength": "tracked",
-       "text": "377k xp crafting"
+       "text": "767k xp crafting"
       }
      ]
     },
