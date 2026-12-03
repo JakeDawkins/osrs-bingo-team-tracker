@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T17:50:34.000Z",
+ "generatedAt": "2026-12-03T18:00:40.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T17:50:34.000Z",
-   "end": "2026-12-03T17:50:34.000Z"
+   "start": "2026-12-02T18:00:40.000Z",
+   "end": "2026-12-03T18:00:40.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T17:50:34.000Z",
-   "end": "2026-12-03T17:50:34.000Z"
+   "start": "2026-11-26T18:00:40.000Z",
+   "end": "2026-12-03T18:00:40.000Z"
   }
  },
  "players": {
@@ -87,13 +87,13 @@
     "updatedAt": "2026-12-03T07:28:55.924Z",
     "lastChangedAt": "2026-12-03T07:28:55.924Z",
     "stale": false,
-    "recentXp": 399254,
+    "recentXp": 352074,
     "longerXp": 2649970,
     "recentTop": [
      "59 Royal Titans",
      "159k xp strength",
-     "73k xp agility",
-     "69k xp hitpoints"
+     "69k xp hitpoints",
+     "45k xp ranged"
     ],
     "longerTop": [
      "447 Calvarion",
@@ -708,7 +708,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "tracked",
-       "text": "73k xp agility"
+       "text": "32k xp agility"
       },
       {
        "player": "eileenie",
