@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T05:10:29.000Z",
+ "generatedAt": "2026-12-03T05:20:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T05:10:29.000Z",
-   "end": "2026-12-03T05:10:29.000Z"
+   "start": "2026-12-02T05:20:30.000Z",
+   "end": "2026-12-03T05:20:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T05:10:29.000Z",
-   "end": "2026-12-03T05:10:29.000Z"
+   "start": "2026-11-26T05:20:30.000Z",
+   "end": "2026-12-03T05:20:30.000Z"
   }
  },
  "players": {
@@ -128,28 +128,6 @@
     "clogLonger": 5
    },
    {
-    "name": "Girt",
-    "updatedAt": "2026-12-03T03:09:38.587Z",
-    "lastChangedAt": "2026-12-02T22:49:22.753Z",
-    "stale": false,
-    "recentXp": 159568,
-    "longerXp": 450384,
-    "recentTop": [
-     "1 Hespori",
-     "91k xp farming",
-     "19k xp crafting",
-     "8k xp agility"
-    ],
-    "longerTop": [
-     "1 Hespori",
-     "131k xp farming",
-     "122k xp ranged",
-     "42k xp slayer"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 2
-   },
-   {
     "name": "matut0",
     "updatedAt": "2026-12-03T01:45:55.732Z",
     "lastChangedAt": "2026-12-03T01:45:55.732Z",
@@ -239,6 +217,27 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
+   },
+   {
+    "name": "Girt",
+    "updatedAt": "2026-12-03T03:09:38.587Z",
+    "lastChangedAt": "2026-12-02T22:49:22.753Z",
+    "stale": false,
+    "recentXp": 55291,
+    "longerXp": 450384,
+    "recentTop": [
+     "30k xp farming",
+     "19k xp crafting",
+     "1.9k xp woodcutting"
+    ],
+    "longerTop": [
+     "1 Hespori",
+     "131k xp farming",
+     "122k xp ranged",
+     "42k xp slayer"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 2
    },
    {
     "name": "Menasos",
@@ -373,7 +372,7 @@
     "lastChangedAt": "2026-12-03T04:40:12.389Z",
     "stale": false,
     "recentXp": 371736,
-    "longerXp": 1783533,
+    "longerXp": 1742187,
     "recentTop": [
      "258k xp mining",
      "102k xp prayer",
@@ -1733,7 +1732,7 @@
        "player": "hoilmion",
        "window": "longer",
        "strength": "guess",
-       "text": "123k xp woodcutting"
+       "text": "83k xp woodcutting"
       },
       {
        "player": "J usti",
@@ -2035,7 +2034,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "91k xp farming"
+       "text": "30k xp farming"
       },
       {
        "player": "kendarthe0rc",
