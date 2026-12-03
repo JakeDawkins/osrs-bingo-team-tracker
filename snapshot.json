@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T16:00:39.000Z",
+ "generatedAt": "2026-12-03T16:10:44.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T16:00:39.000Z",
-   "end": "2026-12-03T16:00:39.000Z"
+   "start": "2026-12-02T16:10:44.000Z",
+   "end": "2026-12-03T16:10:44.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T16:00:39.000Z",
-   "end": "2026-12-03T16:00:39.000Z"
+   "start": "2026-11-26T16:10:44.000Z",
+   "end": "2026-12-03T16:10:44.000Z"
   }
  },
  "players": {
@@ -61,33 +61,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 11
-   },
-   {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-03T13:31:09.759Z",
-    "lastChangedAt": "2026-12-03T13:31:09.759Z",
-    "stale": false,
-    "recentXp": 529011,
-    "longerXp": 6237438,
-    "recentTop": [
-     "6 Giant Mole",
-     "4 Amoxliatl",
-     "2 Royal Titans",
-     "183k xp prayer",
-     "93k xp agility",
-     "65k xp magic"
-    ],
-    "longerTop": [
-     "14 Barrows chests",
-     "11 Grotesque Guardians",
-     "6 Giant Mole",
-     "5 Moons chests",
-     "990k xp cooking",
-     "831k xp hitpoints",
-     "688k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 13
    },
    {
     "name": "prae rafras",
@@ -133,6 +106,33 @@
     ],
     "clogRecent": 2,
     "clogLonger": 7
+   },
+   {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-03T13:31:09.759Z",
+    "lastChangedAt": "2026-12-03T13:31:09.759Z",
+    "stale": false,
+    "recentXp": 398101,
+    "longerXp": 6237438,
+    "recentTop": [
+     "6 Giant Mole",
+     "4 Amoxliatl",
+     "2 Royal Titans",
+     "182k xp prayer",
+     "93k xp agility",
+     "26k xp hitpoints"
+    ],
+    "longerTop": [
+     "14 Barrows chests",
+     "11 Grotesque Guardians",
+     "6 Giant Mole",
+     "5 Moons chests",
+     "990k xp cooking",
+     "831k xp hitpoints",
+     "688k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 13
    },
    {
     "name": "DiscoSnail",
@@ -191,12 +191,12 @@
     "updatedAt": "2026-12-03T15:03:14.380Z",
     "lastChangedAt": "2026-12-03T15:03:14.380Z",
     "stale": false,
-    "recentXp": 157818,
+    "recentXp": 100572,
     "longerXp": 337758,
     "recentTop": [
-     "92k xp woodcutting",
-     "34k xp hunter",
-     "26k xp farming"
+     "63k xp woodcutting",
+     "20k xp hunter",
+     "14k xp farming"
     ],
     "longerTop": [
      "2 Hespori",
@@ -833,18 +833,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 9,
-     "score": 1.29,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.95,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "kendarthe0rc",
-       "window": "24h",
-       "strength": "guess",
-       "text": "45k xp slayer"
-      },
       {
        "player": "DiscoSnail",
        "window": "longer",
@@ -880,6 +874,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "42k xp slayer"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "longer",
+       "strength": "guess",
+       "text": "638k xp slayer"
       },
       {
        "player": "liymxd",
@@ -1039,18 +1039,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 9,
-     "score": 1.29,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.95,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "kendarthe0rc",
-       "window": "24h",
-       "strength": "guess",
-       "text": "45k xp slayer"
-      },
       {
        "player": "DiscoSnail",
        "window": "longer",
@@ -1086,6 +1080,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "42k xp slayer"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "longer",
+       "strength": "guess",
+       "text": "638k xp slayer"
       },
       {
        "player": "liymxd",
@@ -1744,7 +1744,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
-       "text": "92k xp woodcutting"
+       "text": "63k xp woodcutting"
       },
       {
        "player": "surelythiskc",
@@ -2052,9 +2052,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 8,
-     "score": 4.4,
+     "score": 3.4,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2063,12 +2063,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "30k xp farming"
-      },
-      {
-       "player": "matut0",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "26k xp farming"
       },
       {
        "player": "DiscoSnail",
@@ -2087,6 +2081,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "18k xp farming"
+      },
+      {
+       "player": "matut0",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "78k xp farming"
       },
       {
        "player": "Mobbiinn",
@@ -2205,18 +2205,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 9,
-     "score": 1.29,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.95,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "kendarthe0rc",
-       "window": "24h",
-       "strength": "guess",
-       "text": "45k xp slayer"
-      },
       {
        "player": "DiscoSnail",
        "window": "longer",
@@ -2252,6 +2246,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "42k xp slayer"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "longer",
+       "strength": "guess",
+       "text": "638k xp slayer"
       },
       {
        "player": "liymxd",
