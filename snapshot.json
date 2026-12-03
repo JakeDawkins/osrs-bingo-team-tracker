@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T05:00:34.000Z",
+ "generatedAt": "2026-12-03T05:10:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,18 +27,41 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T05:00:34.000Z",
-   "end": "2026-12-03T05:00:34.000Z"
+   "start": "2026-12-02T05:10:29.000Z",
+   "end": "2026-12-03T05:10:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T05:00:34.000Z",
-   "end": "2026-12-03T05:00:34.000Z"
+   "start": "2026-11-26T05:10:29.000Z",
+   "end": "2026-12-03T05:10:29.000Z"
   }
  },
  "players": {
   "red": [
+   {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-03T05:07:28.190Z",
+    "lastChangedAt": "2026-12-03T05:07:28.190Z",
+    "stale": false,
+    "recentXp": 601290,
+    "longerXp": 2751527,
+    "recentTop": [
+     "584k xp crafting",
+     "16k xp mining",
+     "1.5k xp runecrafting"
+    ],
+    "longerTop": [
+     "22 Abyssal Sire",
+     "7 GotR games",
+     "1 Hespori",
+     "966k xp crafting",
+     "373k xp strength",
+     "229k xp agility"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 11
+   },
    {
     "name": "DiscoSnail",
     "updatedAt": "2026-12-02T21:17:09.196Z",
@@ -58,29 +81,6 @@
      "349k xp attack"
     ],
     "clogRecent": 8,
-    "clogLonger": 11
-   },
-   {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-03T02:25:37.117Z",
-    "lastChangedAt": "2026-12-03T02:25:37.117Z",
-    "stale": false,
-    "recentXp": 401545,
-    "longerXp": 2551782,
-    "recentTop": [
-     "390k xp crafting",
-     "10k xp mining",
-     "1.5k xp runecrafting"
-    ],
-    "longerTop": [
-     "22 Abyssal Sire",
-     "7 GotR games",
-     "1 Hespori",
-     "772k xp crafting",
-     "373k xp strength",
-     "229k xp agility"
-    ],
-    "clogRecent": 1,
     "clogLonger": 11
    },
    {
@@ -368,34 +368,6 @@
   ],
   "green": [
    {
-    "name": "J usti",
-    "updatedAt": "2026-12-03T04:11:25.190Z",
-    "lastChangedAt": "2026-12-03T04:11:25.190Z",
-    "stale": false,
-    "recentXp": 401186,
-    "longerXp": 3396888,
-    "recentTop": [
-     "5 KQ",
-     "1 Hespori",
-     "1 Sol Heredit",
-     "1 The Fractured Archive",
-     "123k xp ranged",
-     "119k xp strength",
-     "88k xp hitpoints"
-    ],
-    "longerTop": [
-     "117 Alchemical Hydra",
-     "15 Mad Angel",
-     "11 KQ",
-     "6 The Fractured Archive",
-     "1.05m xp ranged",
-     "575k xp hitpoints",
-     "508k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "hoilmion",
     "updatedAt": "2026-12-03T04:59:30.313Z",
     "lastChangedAt": "2026-12-03T04:40:12.389Z",
@@ -447,7 +419,7 @@
     "lastChangedAt": "2026-12-03T02:39:06.988Z",
     "stale": false,
     "recentXp": 237572,
-    "longerXp": 1622195,
+    "longerXp": 1586142,
     "recentTop": [
      "7 Scurrius",
      "1 Amoxliatl",
@@ -456,12 +428,12 @@
      "46k xp hitpoints"
     ],
     "longerTop": [
-     "69 Brutus",
+     "29 Brutus",
      "11 Hueycoatl",
      "7 Barrows chests",
      "7 Scurrius",
-     "343k xp attack",
-     "257k xp hitpoints",
+     "324k xp attack",
+     "251k xp hitpoints",
      "182k xp ranged"
     ],
     "clogRecent": 2,
@@ -494,6 +466,30 @@
     ],
     "clogRecent": 1,
     "clogLonger": 6
+   },
+   {
+    "name": "J usti",
+    "updatedAt": "2026-12-03T04:11:25.190Z",
+    "lastChangedAt": "2026-12-03T04:11:25.190Z",
+    "stale": false,
+    "recentXp": 124457,
+    "longerXp": 3396888,
+    "recentTop": [
+     "51k xp ranged",
+     "24k xp hitpoints",
+     "15k xp mining"
+    ],
+    "longerTop": [
+     "117 Alchemical Hydra",
+     "15 Mad Angel",
+     "11 KQ",
+     "6 The Fractured Archive",
+     "1.05m xp ranged",
+     "575k xp hitpoints",
+     "508k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
    },
    {
     "name": "langilly",
@@ -904,9 +900,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 5,
-     "score": 1.23,
+     "score": 1.57,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -921,6 +917,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "156k xp combat, no boss KC"
+      },
+      {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "guess",
+       "text": "95k xp combat, no boss KC"
       },
       {
        "player": "oDapperDano",
@@ -939,12 +941,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
-      },
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "guess",
-       "text": "189k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1098,9 +1094,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 5,
-     "score": 1.23,
+     "score": 1.57,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1115,6 +1111,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "156k xp combat, no boss KC"
+      },
+      {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "guess",
+       "text": "95k xp combat, no boss KC"
       },
       {
        "player": "oDapperDano",
@@ -1133,12 +1135,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
-      },
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "guess",
-       "text": "189k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1415,17 +1411,29 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 0.8,
+     "score": 0.3,
      "guessOnly": false,
-     "activity": "possible",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "J usti",
-       "window": "24h",
+       "window": "longer",
        "strength": "partial",
-       "text": "5 KQ"
+       "text": "117 Alchemical Hydra"
+      },
+      {
+       "player": "J usti",
+       "window": "longer",
+       "strength": "partial",
+       "text": "11 KQ"
+      },
+      {
+       "player": "J usti",
+       "window": "longer",
+       "strength": "partial",
+       "text": "3 Araxxor"
       },
       {
        "player": "VitamineMe",
@@ -1935,17 +1943,29 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 0.8,
+     "score": 0.3,
      "guessOnly": false,
-     "activity": "possible",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "J usti",
-       "window": "24h",
+       "window": "longer",
        "strength": "partial",
-       "text": "5 KQ"
+       "text": "11 KQ"
+      },
+      {
+       "player": "J usti",
+       "window": "longer",
+       "strength": "partial",
+       "text": "117 Alchemical Hydra"
+      },
+      {
+       "player": "J usti",
+       "window": "longer",
+       "strength": "partial",
+       "text": "3 Araxxor"
       },
       {
        "player": "VitamineMe",
@@ -2239,9 +2259,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 5,
-     "score": 1.23,
+     "score": 1.57,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2256,6 +2276,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "156k xp combat, no boss KC"
+      },
+      {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "guess",
+       "text": "95k xp combat, no boss KC"
       },
       {
        "player": "oDapperDano",
@@ -2274,12 +2300,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
-      },
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "guess",
-       "text": "189k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -2716,7 +2736,7 @@
        "player": "Reinagayde",
        "window": "24h",
        "strength": "tracked",
-       "text": "390k xp crafting"
+       "text": "584k xp crafting"
       }
      ]
     },
@@ -2810,9 +2830,9 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 5,
-     "score": 0.88,
+     "score": 1.23,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2823,16 +2843,16 @@
        "text": "156k xp combat, no boss KC"
       },
       {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "guess",
+       "text": "95k xp combat, no boss KC"
+      },
+      {
        "player": "air5wolf",
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
-      },
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "guess",
-       "text": "16k xp thieving"
       },
       {
        "player": "oDapperDano",
