@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T18:10:33.000Z",
+ "generatedAt": "2026-12-03T18:20:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T18:10:33.000Z",
-   "end": "2026-12-03T18:10:33.000Z"
+   "start": "2026-12-02T18:20:29.000Z",
+   "end": "2026-12-03T18:20:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T18:10:33.000Z",
-   "end": "2026-12-03T18:10:33.000Z"
+   "start": "2026-11-26T18:20:29.000Z",
+   "end": "2026-12-03T18:20:29.000Z"
   }
  },
  "players": {
@@ -248,6 +248,27 @@
     "clogLonger": 1
    },
    {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-03T18:11:29.941Z",
+    "lastChangedAt": "2026-12-03T18:11:29.941Z",
+    "stale": false,
+    "recentXp": 5915,
+    "longerXp": 1618268,
+    "recentTop": [
+     "5.9k xp magic"
+    ],
+    "longerTop": [
+     "1225 Brutus",
+     "46 Royal Titans",
+     "21 Grotesque Guardians",
+     "528k xp attack",
+     "373k xp hitpoints",
+     "251k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 5
+   },
+   {
     "name": "Menasos",
     "updatedAt": "2026-12-01T20:57:21.792Z",
     "lastChangedAt": "2026-12-01T20:57:21.792Z",
@@ -262,25 +283,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
-   },
-   {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-02T21:49:33.426Z",
-    "lastChangedAt": "2026-12-02T21:49:33.426Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 1612353,
-    "recentTop": [],
-    "longerTop": [
-     "1225 Brutus",
-     "46 Royal Titans",
-     "21 Grotesque Guardians",
-     "528k xp attack",
-     "373k xp hitpoints",
-     "251k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 5
    },
    {
     "name": "bigswifty69",
@@ -405,7 +407,7 @@
     "lastChangedAt": "2026-12-03T06:21:25.652Z",
     "stale": false,
     "recentXp": 386976,
-    "longerXp": 3290060,
+    "longerXp": 3177529,
     "recentTop": [
      "4 The Fractured Archive",
      "150k xp ranged",
@@ -413,13 +415,13 @@
      "94k xp hitpoints"
     ],
     "longerTop": [
-     "71 Alchemical Hydra",
+     "67 Alchemical Hydra",
      "15 Mad Angel",
      "11 KQ",
      "10 The Fractured Archive",
-     "954k xp ranged",
+     "932k xp ranged",
      "623k xp strength",
-     "585k xp hitpoints"
+     "578k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -765,7 +767,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
-       "text": "250k xp agility"
+       "text": "223k xp agility"
       },
       {
        "player": "oDapperDano",
@@ -954,7 +956,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
-       "text": "129k xp slayer"
+       "text": "123k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -1160,7 +1162,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
-       "text": "129k xp slayer"
+       "text": "123k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -1471,7 +1473,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "partial",
-       "text": "71 Alchemical Hydra"
+       "text": "67 Alchemical Hydra"
       },
       {
        "player": "J usti",
@@ -1992,7 +1994,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "partial",
-       "text": "71 Alchemical Hydra"
+       "text": "67 Alchemical Hydra"
       },
       {
        "player": "J usti",
@@ -2326,7 +2328,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
-       "text": "129k xp slayer"
+       "text": "123k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -2779,7 +2781,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
-       "text": "41k xp crafting"
+       "text": "35k xp crafting"
       },
       {
        "player": "oDapperDano",
