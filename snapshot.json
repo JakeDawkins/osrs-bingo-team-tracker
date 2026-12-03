@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T06:00:32.000Z",
+ "generatedAt": "2026-12-03T06:10:40.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T06:00:32.000Z",
-   "end": "2026-12-03T06:00:32.000Z"
+   "start": "2026-12-02T06:10:40.000Z",
+   "end": "2026-12-03T06:10:40.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T06:00:32.000Z",
-   "end": "2026-12-03T06:00:32.000Z"
+   "start": "2026-11-26T06:10:40.000Z",
+   "end": "2026-12-03T06:10:40.000Z"
   }
  },
  "players": {
@@ -221,13 +221,13 @@
     "updatedAt": "2026-12-02T22:44:08.234Z",
     "lastChangedAt": "2026-12-02T22:44:08.234Z",
     "stale": false,
-    "recentXp": 65084,
+    "recentXp": 56409,
     "longerXp": 100802,
     "recentTop": [
      "16 Amoxliatl",
      "38k xp attack",
-     "14k xp agility",
-     "13k xp hitpoints"
+     "13k xp hitpoints",
+     "5.6k xp agility"
     ],
     "longerTop": [
      "16 Amoxliatl",
@@ -236,7 +236,7 @@
      "21k xp hitpoints",
      "14k xp ranged"
     ],
-    "clogRecent": 1,
+    "clogRecent": 0,
     "clogLonger": 1
    },
    {
@@ -496,18 +496,18 @@
     "lastChangedAt": "2026-12-03T04:24:43.406Z",
     "stale": false,
     "recentXp": 38627,
-    "longerXp": 1015451,
+    "longerXp": 777899,
     "recentTop": [
      "13k xp crafting",
      "13k xp smithing",
      "13k xp mining"
     ],
     "longerTop": [
-     "531 Giant Mole",
+     "328 Giant Mole",
      "6 Scorpia",
-     "564k xp attack",
-     "197k xp hitpoints",
-     "194k xp mining"
+     "389k xp attack",
+     "194k xp mining",
+     "138k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -1905,7 +1905,7 @@
        "player": "langilly",
        "window": "longer",
        "strength": "tracked",
-       "text": "531 Giant Mole"
+       "text": "328 Giant Mole"
       }
      ]
     }
