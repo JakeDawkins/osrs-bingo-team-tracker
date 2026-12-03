@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T07:20:35.000Z",
+ "generatedAt": "2026-12-03T07:30:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T07:20:35.000Z",
-   "end": "2026-12-03T07:20:35.000Z"
+   "start": "2026-12-02T07:30:30.000Z",
+   "end": "2026-12-03T07:30:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T07:20:35.000Z",
-   "end": "2026-12-03T07:20:35.000Z"
+   "start": "2026-11-26T07:30:30.000Z",
+   "end": "2026-12-03T07:30:30.000Z"
   }
  },
  "players": {
@@ -102,6 +102,31 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "Mobbiinn",
+    "updatedAt": "2026-12-03T07:28:55.924Z",
+    "lastChangedAt": "2026-12-03T07:28:55.924Z",
+    "stale": false,
+    "recentXp": 399254,
+    "longerXp": 3127605,
+    "recentTop": [
+     "59 Royal Titans",
+     "159k xp strength",
+     "73k xp agility",
+     "69k xp hitpoints"
+    ],
+    "longerTop": [
+     "567 Calvarion",
+     "160 Thermy",
+     "64 Artio",
+     "59 Royal Titans",
+     "1.24m xp defence",
+     "597k xp hitpoints",
+     "297k xp strength"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 8
    },
    {
     "name": "IR0N RYAN",
@@ -173,29 +198,6 @@
     "clogLonger": 13
    },
    {
-    "name": "Mobbiinn",
-    "updatedAt": "2026-12-03T02:06:33.825Z",
-    "lastChangedAt": "2026-12-03T02:06:33.825Z",
-    "stale": false,
-    "recentXp": 91959,
-    "longerXp": 2820310,
-    "recentTop": [
-     "59k xp agility",
-     "33k xp fletching"
-    ],
-    "longerTop": [
-     "567 Calvarion",
-     "160 Thermy",
-     "64 Artio",
-     "3 Zulrah",
-     "1.24m xp defence",
-     "528k xp hitpoints",
-     "221k xp fletching"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 6
-   },
-   {
     "name": "Girt",
     "updatedAt": "2026-12-03T05:55:04.747Z",
     "lastChangedAt": "2026-12-03T05:55:04.747Z",
@@ -235,6 +237,28 @@
      "38k xp attack",
      "21k xp hitpoints",
      "14k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
+    "name": "liymxd",
+    "updatedAt": "2026-12-03T07:23:13.148Z",
+    "lastChangedAt": "2026-12-03T07:23:13.148Z",
+    "stale": false,
+    "recentXp": 9001,
+    "longerXp": 860446,
+    "recentTop": [
+     "8.6k xp agility",
+     "240 xp strength",
+     "80 xp hitpoints"
+    ],
+    "longerTop": [
+     "18 Royal Titans",
+     "1 Moons chests",
+     "258k xp strength",
+     "192k xp ranged",
+     "167k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -345,24 +369,6 @@
     "longerTop": [],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "liymxd",
-    "updatedAt": "2026-12-02T18:21:00.438Z",
-    "lastChangedAt": "2026-12-02T18:21:00.438Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 851445,
-    "recentTop": [],
-    "longerTop": [
-     "18 Royal Titans",
-     "1 Moons chests",
-     "257k xp strength",
-     "192k xp ranged",
-     "167k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
    }
   ],
   "green": [
@@ -691,7 +697,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "tracked",
-       "text": "59k xp agility"
+       "text": "73k xp agility"
       },
       {
        "player": "dr loads",
@@ -721,7 +727,7 @@
        "player": "liymxd",
        "window": "longer",
        "strength": "tracked",
-       "text": "23k xp agility"
+       "text": "31k xp agility"
       },
       {
        "player": "Reinagayde",
@@ -1203,9 +1209,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 2,
-     "score": 1.6,
+     "peopleNow": 2,
+     "peopleLonger": 3,
+     "score": 2.9,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -1214,6 +1220,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "46 Royal Titans"
+      },
+      {
+       "player": "Mobbiinn",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "59 Royal Titans"
       },
       {
        "player": "liymxd",
