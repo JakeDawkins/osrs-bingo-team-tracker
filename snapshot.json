@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T01:10:31.000Z",
+ "generatedAt": "2026-12-03T01:20:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T01:10:31.000Z",
-   "end": "2026-12-03T01:10:31.000Z"
+   "start": "2026-12-02T01:20:33.000Z",
+   "end": "2026-12-03T01:20:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T01:10:31.000Z",
-   "end": "2026-12-03T01:10:31.000Z"
+   "start": "2026-11-26T01:20:33.000Z",
+   "end": "2026-12-03T01:20:33.000Z"
   }
  },
  "players": {
@@ -85,6 +85,29 @@
     "clogLonger": 10
    },
    {
+    "name": "Mobbiinn",
+    "updatedAt": "2026-12-03T01:20:29.306Z",
+    "lastChangedAt": "2026-12-03T01:20:29.306Z",
+    "stale": false,
+    "recentXp": 312300,
+    "longerXp": 2882710,
+    "recentTop": [
+     "203k xp fletching",
+     "109k xp agility"
+    ],
+    "longerTop": [
+     "595 Calvarion",
+     "160 Thermy",
+     "64 Artio",
+     "3 Zulrah",
+     "1.29m xp defence",
+     "545k xp hitpoints",
+     "208k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 6
+   },
+   {
     "name": "prae rafras",
     "updatedAt": "2026-12-03T00:38:08.530Z",
     "lastChangedAt": "2026-12-03T00:38:08.530Z",
@@ -103,29 +126,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "Mobbiinn",
-    "updatedAt": "2026-12-03T00:30:30.118Z",
-    "lastChangedAt": "2026-12-03T00:30:30.118Z",
-    "stale": false,
-    "recentXp": 296650,
-    "longerXp": 2867060,
-    "recentTop": [
-     "194k xp fletching",
-     "103k xp agility"
-    ],
-    "longerTop": [
-     "595 Calvarion",
-     "160 Thermy",
-     "64 Artio",
-     "3 Zulrah",
-     "1.29m xp defence",
-     "545k xp hitpoints",
-     "202k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 6
    },
    {
     "name": "IR0N RYAN",
@@ -696,7 +696,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "tracked",
-       "text": "103k xp agility"
+       "text": "109k xp agility"
       },
       {
        "player": "surelythiskc",
