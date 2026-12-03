@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T22:10:32.000Z",
+ "generatedAt": "2026-12-03T22:20:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,41 +27,18 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T22:10:32.000Z",
-   "end": "2026-12-03T22:10:32.000Z"
+   "start": "2026-12-02T22:20:28.000Z",
+   "end": "2026-12-03T22:20:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T22:10:32.000Z",
-   "end": "2026-12-03T22:10:32.000Z"
+   "start": "2026-11-26T22:20:28.000Z",
+   "end": "2026-12-03T22:20:28.000Z"
   }
  },
  "players": {
   "red": [
-   {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-03T05:07:28.190Z",
-    "lastChangedAt": "2026-12-03T05:07:28.190Z",
-    "stale": false,
-    "recentXp": 601290,
-    "longerXp": 2547712,
-    "recentTop": [
-     "584k xp crafting",
-     "16k xp mining",
-     "1.5k xp runecrafting"
-    ],
-    "longerTop": [
-     "22 Abyssal Sire",
-     "7 GotR games",
-     "1 Hespori",
-     "966k xp crafting",
-     "335k xp strength",
-     "229k xp agility"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 11
-   },
    {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-03T07:28:55.924Z",
@@ -88,26 +65,26 @@
     "clogLonger": 7
    },
    {
-    "name": "matut0",
-    "updatedAt": "2026-12-03T21:05:19.206Z",
-    "lastChangedAt": "2026-12-03T21:05:19.206Z",
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-03T05:07:28.190Z",
+    "lastChangedAt": "2026-12-03T05:07:28.190Z",
     "stale": false,
-    "recentXp": 166508,
-    "longerXp": 430741,
+    "recentXp": 199745,
+    "longerXp": 2547712,
     "recentTop": [
-     "1 Hespori",
-     "72k xp agility",
-     "44k xp woodcutting",
-     "25k xp farming"
+     "195k xp crafting",
+     "5.2k xp mining"
     ],
     "longerTop": [
-     "3 Hespori",
-     "177k xp woodcutting",
-     "90k xp farming",
-     "74k xp hunter"
+     "22 Abyssal Sire",
+     "7 GotR games",
+     "1 Hespori",
+     "966k xp crafting",
+     "335k xp strength",
+     "229k xp agility"
     ],
     "clogRecent": 0,
-    "clogLonger": 0
+    "clogLonger": 11
    },
    {
     "name": "prae rafras",
@@ -125,6 +102,28 @@
      "408k xp thieving",
      "16k xp strength",
      "16k xp runecrafting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
+    "name": "matut0",
+    "updatedAt": "2026-12-03T21:05:19.206Z",
+    "lastChangedAt": "2026-12-03T21:05:19.206Z",
+    "stale": false,
+    "recentXp": 125234,
+    "longerXp": 430741,
+    "recentTop": [
+     "1 Hespori",
+     "72k xp agility",
+     "25k xp farming",
+     "14k xp woodcutting"
+    ],
+    "longerTop": [
+     "3 Hespori",
+     "177k xp woodcutting",
+     "90k xp farming",
+     "74k xp hunter"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -468,16 +467,16 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-03T20:48:00.666Z",
-    "lastChangedAt": "2026-12-03T20:48:00.666Z",
+    "updatedAt": "2026-12-03T22:16:53.101Z",
+    "lastChangedAt": "2026-12-03T22:16:53.101Z",
     "stale": false,
-    "recentXp": 123889,
-    "longerXp": 3674578,
+    "recentXp": 183291,
+    "longerXp": 3733980,
     "recentTop": [
-     "12 Moons chests",
-     "80k xp attack",
-     "30k xp hitpoints",
-     "6k xp strength"
+     "17 Moons chests",
+     "120k xp attack",
+     "45k xp hitpoints",
+     "8.8k xp strength"
     ],
     "longerTop": [
      "191 Cerberus",
@@ -485,11 +484,11 @@
      "44 Royal Titans",
      "43 Vardorvis",
      "971k xp ranged",
-     "697k xp hitpoints",
-     "696k xp attack"
+     "736k xp attack",
+     "712k xp hitpoints"
     ],
-    "clogRecent": 0,
-    "clogLonger": 6
+    "clogRecent": 1,
+    "clogLonger": 7
    },
    {
     "name": "hoilmion",
@@ -1730,17 +1729,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 0.56,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.21,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
       {
        "player": "matut0",
-       "window": "24h",
+       "window": "longer",
        "strength": "guess",
-       "text": "44k xp woodcutting"
+       "text": "177k xp woodcutting"
       },
       {
        "player": "surelythiskc",
@@ -2168,7 +2167,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "strong",
-       "text": "12 Moons chests"
+       "text": "17 Moons chests"
       },
       {
        "player": "hoilmion",
@@ -2718,7 +2717,7 @@
        "player": "Reinagayde",
        "window": "24h",
        "strength": "tracked",
-       "text": "584k xp crafting"
+       "text": "195k xp crafting"
       },
       {
        "player": "DiscoSnail",
