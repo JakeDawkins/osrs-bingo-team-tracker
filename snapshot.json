@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T21:00:35.000Z",
+ "generatedAt": "2026-12-03T21:10:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T21:00:35.000Z",
-   "end": "2026-12-03T21:00:35.000Z"
+   "start": "2026-12-02T21:10:32.000Z",
+   "end": "2026-12-03T21:10:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T21:00:35.000Z",
-   "end": "2026-12-03T21:00:35.000Z"
+   "start": "2026-11-26T21:10:32.000Z",
+   "end": "2026-12-03T21:10:32.000Z"
   }
  },
  "players": {
@@ -63,26 +63,6 @@
     "clogLonger": 11
    },
    {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-03T07:04:52.637Z",
-    "lastChangedAt": "2026-12-03T07:04:52.637Z",
-    "stale": false,
-    "recentXp": 466283,
-    "longerXp": 466283,
-    "recentTop": [
-     "408k xp thieving",
-     "16k xp strength",
-     "16k xp runecrafting"
-    ],
-    "longerTop": [
-     "408k xp thieving",
-     "16k xp strength",
-     "16k xp runecrafting"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-03T07:28:55.924Z",
     "lastChangedAt": "2026-12-03T07:28:55.924Z",
@@ -109,22 +89,42 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-03T17:48:08.366Z",
-    "lastChangedAt": "2026-12-03T17:48:08.366Z",
+    "updatedAt": "2026-12-03T21:05:19.206Z",
+    "lastChangedAt": "2026-12-03T21:05:19.206Z",
     "stale": false,
-    "recentXp": 130878,
-    "longerXp": 368064,
+    "recentXp": 193555,
+    "longerXp": 430741,
     "recentTop": [
      "1 Hespori",
+     "72k xp agility",
      "63k xp woodcutting",
-     "27k xp farming",
-     "25k xp hunter"
+     "27k xp farming"
     ],
     "longerTop": [
      "3 Hespori",
      "177k xp woodcutting",
      "90k xp farming",
      "74k xp hunter"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-03T07:04:52.637Z",
+    "lastChangedAt": "2026-12-03T07:04:52.637Z",
+    "stale": false,
+    "recentXp": 156636,
+    "longerXp": 466283,
+    "recentTop": [
+     "126k xp thieving",
+     "11k xp mining",
+     "7.3k xp ranged"
+    ],
+    "longerTop": [
+     "408k xp thieving",
+     "16k xp strength",
+     "16k xp runecrafting"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -670,9 +670,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
-     "peopleLonger": 10,
-     "score": 8.0,
+     "peopleNow": 6,
+     "peopleLonger": 11,
+     "score": 9.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -699,6 +699,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "35k xp agility"
+      },
+      {
+       "player": "matut0",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "72k xp agility"
       },
       {
        "player": "Mobbiinn",
@@ -1510,7 +1516,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "tracked",
-       "text": "408k xp thieving"
+       "text": "126k xp thieving"
       },
       {
        "player": "surelythiskc",
@@ -1844,7 +1850,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "guess",
-       "text": "408k xp thieving"
+       "text": "126k xp thieving"
       },
       {
        "player": "surelythiskc",
@@ -2789,7 +2795,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "guess",
-       "text": "408k xp thieving"
+       "text": "126k xp thieving"
       },
       {
        "player": "eileenie",
