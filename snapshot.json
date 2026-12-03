@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T05:50:31.000Z",
+ "generatedAt": "2026-12-03T06:00:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T05:50:31.000Z",
-   "end": "2026-12-03T05:50:31.000Z"
+   "start": "2026-12-02T06:00:32.000Z",
+   "end": "2026-12-03T06:00:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T05:50:31.000Z",
-   "end": "2026-12-03T05:50:31.000Z"
+   "start": "2026-11-26T06:00:32.000Z",
+   "end": "2026-12-03T06:00:32.000Z"
   }
  },
  "players": {
@@ -196,6 +196,27 @@
     "clogLonger": 6
    },
    {
+    "name": "Girt",
+    "updatedAt": "2026-12-03T05:55:04.747Z",
+    "lastChangedAt": "2026-12-03T05:55:04.747Z",
+    "stale": false,
+    "recentXp": 85174,
+    "longerXp": 480267,
+    "recentTop": [
+     "30k xp farming",
+     "21k xp crafting",
+     "20k xp agility"
+    ],
+    "longerTop": [
+     "1 Hespori",
+     "132k xp farming",
+     "122k xp ranged",
+     "42k xp slayer"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 4
+   },
+   {
     "name": "ImChill",
     "updatedAt": "2026-12-02T22:44:08.234Z",
     "lastChangedAt": "2026-12-02T22:44:08.234Z",
@@ -217,27 +238,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
-   },
-   {
-    "name": "Girt",
-    "updatedAt": "2026-12-03T03:09:38.587Z",
-    "lastChangedAt": "2026-12-02T22:49:22.753Z",
-    "stale": false,
-    "recentXp": 55291,
-    "longerXp": 450384,
-    "recentTop": [
-     "30k xp farming",
-     "19k xp crafting",
-     "1.9k xp woodcutting"
-    ],
-    "longerTop": [
-     "1 Hespori",
-     "131k xp farming",
-     "122k xp ranged",
-     "42k xp slayer"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 2
    },
    {
     "name": "Menasos",
@@ -672,17 +672,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
-     "peopleLonger": 9,
-     "score": 4.7,
+     "peopleNow": 3,
+     "peopleLonger": 10,
+     "score": 6.0,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "tracked",
        "text": "62k xp agility"
+      },
+      {
+       "player": "Girt",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "20k xp agility"
       },
       {
        "player": "Mobbiinn",
@@ -2729,7 +2735,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "19k xp crafting"
+       "text": "21k xp crafting"
       },
       {
        "player": "Reinagayde",
