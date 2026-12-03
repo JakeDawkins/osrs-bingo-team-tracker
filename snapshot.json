@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T15:30:36.000Z",
+ "generatedAt": "2026-12-03T15:40:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T15:30:36.000Z",
-   "end": "2026-12-03T15:30:36.000Z"
+   "start": "2026-12-02T15:40:35.000Z",
+   "end": "2026-12-03T15:40:35.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T15:30:36.000Z",
-   "end": "2026-12-03T15:30:36.000Z"
+   "start": "2026-11-26T15:40:35.000Z",
+   "end": "2026-12-03T15:40:35.000Z"
   }
  },
  "players": {
@@ -68,7 +68,7 @@
     "lastChangedAt": "2026-12-03T13:31:09.759Z",
     "stale": false,
     "recentXp": 529011,
-    "longerXp": 6276499,
+    "longerXp": 6237438,
     "recentTop": [
      "6 Giant Mole",
      "4 Amoxliatl",
@@ -78,13 +78,13 @@
      "65k xp magic"
     ],
     "longerTop": [
-     "17 Grotesque Guardians",
      "14 Barrows chests",
+     "11 Grotesque Guardians",
      "6 Giant Mole",
      "5 Moons chests",
      "990k xp cooking",
-     "839k xp hitpoints",
-     "693k xp strength"
+     "831k xp hitpoints",
+     "688k xp strength"
     ],
     "clogRecent": 0,
     "clogLonger": 13
@@ -257,18 +257,17 @@
     "lastChangedAt": "2026-12-03T07:23:13.148Z",
     "stale": false,
     "recentXp": 9001,
-    "longerXp": 860446,
+    "longerXp": 825657,
     "recentTop": [
      "8.6k xp agility",
      "240 xp strength",
      "80 xp hitpoints"
     ],
     "longerTop": [
-     "18 Royal Titans",
-     "1 Moons chests",
-     "258k xp strength",
+     "17 Royal Titans",
+     "238k xp strength",
      "192k xp ranged",
-     "167k xp hitpoints"
+     "159k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -1262,7 +1261,7 @@
        "player": "liymxd",
        "window": "longer",
        "strength": "tracked",
-       "text": "18 Royal Titans"
+       "text": "17 Royal Titans"
       }
      ]
     },
@@ -1433,7 +1432,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "partial",
-       "text": "17 Grotesque Guardians"
+       "text": "11 Grotesque Guardians"
       },
       {
        "player": "Mobbiinn",
@@ -2161,8 +2160,8 @@
    "teams": {
     "red": {
      "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleLonger": 1,
+     "score": 0.3,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
@@ -2171,12 +2170,6 @@
        "window": "longer",
        "strength": "strong",
        "text": "5 Moons chests"
-      },
-      {
-       "player": "liymxd",
-       "window": "longer",
-       "strength": "strong",
-       "text": "1 Moons chests"
       }
      ]
     },
