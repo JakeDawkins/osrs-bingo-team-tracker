@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T15:20:33.000Z",
+ "generatedAt": "2026-12-03T15:30:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T15:20:33.000Z",
-   "end": "2026-12-03T15:20:33.000Z"
+   "start": "2026-12-02T15:30:36.000Z",
+   "end": "2026-12-03T15:30:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T15:20:33.000Z",
-   "end": "2026-12-03T15:20:33.000Z"
+   "start": "2026-11-26T15:30:36.000Z",
+   "end": "2026-12-03T15:30:36.000Z"
   }
  },
  "players": {
@@ -411,13 +411,13 @@
     "updatedAt": "2026-12-03T06:21:25.652Z",
     "lastChangedAt": "2026-12-03T06:21:25.652Z",
     "stale": false,
-    "recentXp": 442289,
+    "recentXp": 386976,
     "longerXp": 3290060,
     "recentTop": [
      "4 The Fractured Archive",
-     "158k xp ranged",
-     "127k xp strength",
-     "104k xp hitpoints"
+     "150k xp ranged",
+     "115k xp strength",
+     "94k xp hitpoints"
     ],
     "longerTop": [
      "71 Alchemical Hydra",
