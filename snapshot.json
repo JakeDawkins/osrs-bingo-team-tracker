@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T04:50:33.000Z",
+ "generatedAt": "2026-12-03T05:00:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T04:50:33.000Z",
-   "end": "2026-12-03T04:50:33.000Z"
+   "start": "2026-12-02T05:00:34.000Z",
+   "end": "2026-12-03T05:00:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T04:50:33.000Z",
-   "end": "2026-12-03T04:50:33.000Z"
+   "start": "2026-11-26T05:00:34.000Z",
+   "end": "2026-12-03T05:00:34.000Z"
   }
  },
  "players": {
@@ -133,7 +133,7 @@
     "lastChangedAt": "2026-12-02T22:49:22.753Z",
     "stale": false,
     "recentXp": 159568,
-    "longerXp": 467287,
+    "longerXp": 450384,
     "recentTop": [
      "1 Hespori",
      "91k xp farming",
@@ -142,7 +142,7 @@
     ],
     "longerTop": [
      "1 Hespori",
-     "132k xp farming",
+     "131k xp farming",
      "122k xp ranged",
      "42k xp slayer"
     ],
@@ -397,7 +397,7 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-03T04:40:12.389Z",
+    "updatedAt": "2026-12-03T04:59:30.313Z",
     "lastChangedAt": "2026-12-03T04:40:12.389Z",
     "stale": false,
     "recentXp": 371736,
@@ -869,7 +869,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "182k xp combat, no boss KC"
+       "text": "180k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -1063,7 +1063,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "182k xp combat, no boss KC"
+       "text": "180k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -2204,7 +2204,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "182k xp combat, no boss KC"
+       "text": "180k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -2439,7 +2439,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "33k xp sailing"
+       "text": "23k xp sailing"
       },
       {
        "player": "Mobbiinn",
@@ -2799,7 +2799,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "182k xp combat, no boss KC"
+       "text": "180k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
