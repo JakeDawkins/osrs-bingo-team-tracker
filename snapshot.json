@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T22:50:32.000Z",
+ "generatedAt": "2026-12-03T23:00:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T22:50:32.000Z",
-   "end": "2026-12-03T22:50:32.000Z"
+   "start": "2026-12-02T23:00:36.000Z",
+   "end": "2026-12-03T23:00:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T22:50:32.000Z",
-   "end": "2026-12-03T22:50:32.000Z"
+   "start": "2026-11-26T23:00:36.000Z",
+   "end": "2026-12-03T23:00:36.000Z"
   }
  },
  "players": {
@@ -70,7 +70,7 @@
     "lastChangedAt": "2026-12-03T05:07:28.190Z",
     "stale": false,
     "recentXp": 199745,
-    "longerXp": 2547712,
+    "longerXp": 2272734,
     "recentTop": [
      "195k xp crafting",
      "5.2k xp mining"
@@ -80,11 +80,11 @@
      "7 GotR games",
      "1 Hespori",
      "966k xp crafting",
-     "335k xp strength",
-     "229k xp agility"
+     "229k xp agility",
+     "201k xp strength"
     ],
     "clogRecent": 0,
-    "clogLonger": 11
+    "clogLonger": 8
    },
    {
     "name": "IR0N RYAN",
@@ -336,15 +336,11 @@
     "lastChangedAt": "2026-11-27T09:00:44.296Z",
     "stale": true,
     "recentXp": 0,
-    "longerXp": 615165,
+    "longerXp": 0,
     "recentTop": [],
-    "longerTop": [
-     "189k xp ranged",
-     "162k xp prayer",
-     "69k xp hitpoints"
-    ],
+    "longerTop": [],
     "clogRecent": 0,
-    "clogLonger": 1
+    "clogLonger": 0
    },
    {
     "name": "Bird Baff",
@@ -477,7 +473,7 @@
     "lastChangedAt": "2026-12-03T22:16:53.101Z",
     "stale": false,
     "recentXp": 183291,
-    "longerXp": 3733980,
+    "longerXp": 3588914,
     "recentTop": [
      "17 Moons chests",
      "120k xp attack",
@@ -676,8 +672,8 @@
    "teams": {
     "red": {
      "peopleNow": 6,
-     "peopleLonger": 11,
-     "score": 9.3,
+     "peopleLonger": 10,
+     "score": 9.0,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -716,12 +712,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "32k xp agility"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "37k xp agility"
       },
       {
        "player": "ImChill",
@@ -835,8 +825,8 @@
    "teams": {
     "red": {
      "peopleNow": 2,
-     "peopleLonger": 9,
-     "score": 1.65,
+     "peopleLonger": 8,
+     "score": 1.54,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -863,18 +853,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "guess",
-       "text": "57k xp slayer"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "guess",
-       "text": "281k xp combat, no boss KC"
       },
       {
        "player": "Girt",
@@ -904,7 +882,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "114k xp slayer"
+       "text": "56k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1047,8 +1025,8 @@
    "teams": {
     "red": {
      "peopleNow": 2,
-     "peopleLonger": 9,
-     "score": 1.65,
+     "peopleLonger": 8,
+     "score": 1.54,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1075,18 +1053,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "guess",
-       "text": "57k xp slayer"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "guess",
-       "text": "281k xp combat, no boss KC"
       },
       {
        "player": "Girt",
@@ -1116,7 +1082,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "114k xp slayer"
+       "text": "56k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1802,7 +1768,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "190k xp woodcutting"
+       "text": "109k xp woodcutting"
       }
      ]
     }
@@ -2213,8 +2179,8 @@
    "teams": {
     "red": {
      "peopleNow": 2,
-     "peopleLonger": 9,
-     "score": 1.65,
+     "peopleLonger": 8,
+     "score": 1.54,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2241,18 +2207,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "guess",
-       "text": "57k xp slayer"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "guess",
-       "text": "281k xp combat, no boss KC"
       },
       {
        "player": "Girt",
@@ -2282,7 +2236,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "114k xp slayer"
+       "text": "56k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2478,17 +2432,11 @@
    "teams": {
     "red": {
      "peopleNow": 0,
-     "peopleLonger": 4,
-     "score": 0.42,
+     "peopleLonger": 3,
+     "score": 0.31,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "guess",
-       "text": "35k xp sailing"
-      },
       {
        "player": "Girt",
        "window": "longer",
@@ -2809,8 +2757,8 @@
    "teams": {
     "red": {
      "peopleNow": 3,
-     "peopleLonger": 4,
-     "score": 1.47,
+     "peopleLonger": 3,
+     "score": 1.36,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2831,12 +2779,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "126k xp thieving"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "guess",
-       "text": "281k xp combat, no boss KC"
       },
       {
        "player": "Girt",
