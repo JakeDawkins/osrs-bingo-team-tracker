@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T23:30:32.000Z",
+ "generatedAt": "2026-12-03T23:40:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T23:30:32.000Z",
-   "end": "2026-12-03T23:30:32.000Z"
+   "start": "2026-12-02T23:40:32.000Z",
+   "end": "2026-12-03T23:40:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T23:30:32.000Z",
-   "end": "2026-12-03T23:30:32.000Z"
+   "start": "2026-11-26T23:40:32.000Z",
+   "end": "2026-12-03T23:40:32.000Z"
   }
  },
  "players": {
@@ -405,12 +405,12 @@
     "updatedAt": "2026-12-03T22:29:47.214Z",
     "lastChangedAt": "2026-12-03T22:29:47.214Z",
     "stale": false,
-    "recentXp": 472857,
+    "recentXp": 412065,
     "longerXp": 1799174,
     "recentTop": [
      "11 Scurrius",
      "189k xp ranged",
-     "96k xp hitpoints",
+     "83k xp hitpoints",
      "48k xp cooking"
     ],
     "longerTop": [
