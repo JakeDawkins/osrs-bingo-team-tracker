@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T00:30:37.000Z",
+ "generatedAt": "2026-12-03T00:40:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T00:30:37.000Z",
-   "end": "2026-12-03T00:30:37.000Z"
+   "start": "2026-12-02T00:40:33.000Z",
+   "end": "2026-12-03T00:40:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T00:30:37.000Z",
-   "end": "2026-12-03T00:30:37.000Z"
+   "start": "2026-11-26T00:40:33.000Z",
+   "end": "2026-12-03T00:40:33.000Z"
   }
  },
  "players": {
@@ -84,6 +84,26 @@
     ],
     "clogRecent": 1,
     "clogLonger": 10
+   },
+   {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-03T00:38:08.530Z",
+    "lastChangedAt": "2026-12-03T00:38:08.530Z",
+    "stale": false,
+    "recentXp": 309647,
+    "longerXp": 309647,
+    "recentTop": [
+     "282k xp thieving",
+     "16k xp runecrafting",
+     "11k xp strength"
+    ],
+    "longerTop": [
+     "282k xp thieving",
+     "16k xp runecrafting",
+     "11k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "Mobbiinn",
@@ -320,18 +340,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
-   },
-   {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-02T21:07:04.845Z",
-    "lastChangedAt": "2026-12-02T21:07:04.845Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 0,
-    "recentTop": [],
-    "longerTop": [],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "Bird Baff",
@@ -1440,12 +1448,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleNow": 1,
+     "peopleLonger": 3,
+     "score": 1.9,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "prae rafras",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "282k xp thieving"
+      },
       {
        "player": "dr loads",
        "window": "longer",
@@ -1786,12 +1800,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.21,
-     "guessOnly": false,
-     "activity": "earlier",
+     "peopleNow": 1,
+     "peopleLonger": 3,
+     "score": 0.66,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "prae rafras",
+       "window": "24h",
+       "strength": "guess",
+       "text": "282k xp thieving"
+      },
       {
        "player": "dr loads",
        "window": "longer",
@@ -2705,9 +2725,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 4,
-     "score": 0.77,
+     "peopleNow": 2,
+     "peopleLonger": 5,
+     "score": 1.23,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2716,6 +2736,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "94k xp combat, no boss KC"
+      },
+      {
+       "player": "prae rafras",
+       "window": "24h",
+       "strength": "guess",
+       "text": "282k xp thieving"
       },
       {
        "player": "dr loads",
