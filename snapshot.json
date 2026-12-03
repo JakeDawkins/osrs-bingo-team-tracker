@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T21:50:40.000Z",
+ "generatedAt": "2026-12-03T22:00:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T21:50:40.000Z",
-   "end": "2026-12-03T21:50:40.000Z"
+   "start": "2026-12-02T22:00:32.000Z",
+   "end": "2026-12-03T22:00:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T21:50:40.000Z",
-   "end": "2026-12-03T21:50:40.000Z"
+   "start": "2026-11-26T22:00:32.000Z",
+   "end": "2026-12-03T22:00:32.000Z"
   }
  },
  "players": {
@@ -206,6 +206,28 @@
     "clogLonger": 11
    },
    {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-03T21:55:15.172Z",
+    "lastChangedAt": "2026-12-03T21:55:15.172Z",
+    "stale": false,
+    "recentXp": 53812,
+    "longerXp": 2645594,
+    "recentTop": [
+     "54k xp agility"
+    ],
+    "longerTop": [
+     "96 Cerberus",
+     "42 KBD",
+     "21 Hueycoatl",
+     "10 Shellbane Gryphon",
+     "356k xp herblore",
+     "339k xp strength",
+     "313k xp woodcutting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "Girt",
     "updatedAt": "2026-12-03T17:24:29.360Z",
     "lastChangedAt": "2026-12-03T05:55:04.747Z",
@@ -302,26 +324,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 9
-   },
-   {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-02T22:40:19.852Z",
-    "lastChangedAt": "2026-12-02T04:59:12.970Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 2591782,
-    "recentTop": [],
-    "longerTop": [
-     "96 Cerberus",
-     "42 KBD",
-     "21 Hueycoatl",
-     "10 Shellbane Gryphon",
-     "356k xp herblore",
-     "339k xp strength",
-     "313k xp woodcutting"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "eileenie",
@@ -421,6 +423,28 @@
     "clogLonger": 7
    },
    {
+    "name": "i like plant",
+    "updatedAt": "2026-12-03T21:54:07.752Z",
+    "lastChangedAt": "2026-12-03T21:54:07.752Z",
+    "stale": false,
+    "recentXp": 260268,
+    "longerXp": 2351495,
+    "recentTop": [
+     "65k xp ranged",
+     "52k xp sailing",
+     "44k xp defence"
+    ],
+    "longerTop": [
+     "17 Corrupted Gauntlet",
+     "2 Tempoross",
+     "836k xp sailing",
+     "620k xp woodcutting",
+     "322k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
     "name": "langilly",
     "updatedAt": "2026-12-03T17:14:14.344Z",
     "lastChangedAt": "2026-12-03T17:14:14.344Z",
@@ -438,28 +462,6 @@
      "420k xp attack",
      "288k xp mining",
      "148k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
-    "name": "i like plant",
-    "updatedAt": "2026-12-03T21:22:07.820Z",
-    "lastChangedAt": "2026-12-03T00:41:39.808Z",
-    "stale": false,
-    "recentXp": 196289,
-    "longerXp": 2308665,
-    "recentTop": [
-     "53k xp ranged",
-     "44k xp defence",
-     "39k xp hitpoints"
-    ],
-    "longerTop": [
-     "17 Corrupted Gauntlet",
-     "2 Tempoross",
-     "806k xp sailing",
-     "620k xp woodcutting",
-     "310k xp ranged"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -668,9 +670,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 6,
+     "peopleNow": 7,
      "peopleLonger": 11,
-     "score": 9.3,
+     "score": 10.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -711,6 +713,12 @@
        "text": "32k xp agility"
       },
       {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "54k xp agility"
+      },
+      {
        "player": "eileenie",
        "window": "longer",
        "strength": "tracked",
@@ -733,12 +741,6 @@
        "window": "longer",
        "strength": "tracked",
        "text": "229k xp agility"
-      },
-      {
-       "player": "surelythiskc",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "90k xp agility"
       }
      ]
     },
@@ -918,7 +920,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "156k xp combat, no boss KC"
+       "text": "168k xp combat, no boss KC"
       },
       {
        "player": "J usti",
@@ -1124,7 +1126,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "156k xp combat, no boss KC"
+       "text": "168k xp combat, no boss KC"
       },
       {
        "player": "J usti",
@@ -2278,7 +2280,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "156k xp combat, no boss KC"
+       "text": "168k xp combat, no boss KC"
       },
       {
        "player": "J usti",
@@ -2479,23 +2481,23 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 3,
-     "score": 0.31,
-     "guessOnly": false,
-     "activity": "earlier",
+     "score": 0.66,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "guess",
+       "text": "52k xp sailing"
+      },
       {
        "player": "air5wolf",
        "window": "longer",
        "strength": "guess",
        "text": "35k xp sailing"
-      },
-      {
-       "player": "i like plant",
-       "window": "longer",
-       "strength": "guess",
-       "text": "806k xp sailing"
       },
       {
        "player": "wetcarr0t",
@@ -2826,7 +2828,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "156k xp combat, no boss KC"
+       "text": "168k xp combat, no boss KC"
       },
       {
        "player": "langilly",
