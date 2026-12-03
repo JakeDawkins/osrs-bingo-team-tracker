@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T17:40:32.000Z",
+ "generatedAt": "2026-12-03T17:50:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T17:40:32.000Z",
-   "end": "2026-12-03T17:40:32.000Z"
+   "start": "2026-12-02T17:50:34.000Z",
+   "end": "2026-12-03T17:50:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T17:40:32.000Z",
-   "end": "2026-12-03T17:40:32.000Z"
+   "start": "2026-11-26T17:50:34.000Z",
+   "end": "2026-12-03T17:50:34.000Z"
   }
  },
  "players": {
@@ -109,11 +109,11 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-03T17:17:48.602Z",
-    "lastChangedAt": "2026-12-03T17:17:48.602Z",
+    "updatedAt": "2026-12-03T17:48:08.366Z",
+    "lastChangedAt": "2026-12-03T17:48:08.366Z",
     "stale": false,
-    "recentXp": 120351,
-    "longerXp": 357537,
+    "recentXp": 130878,
+    "longerXp": 368064,
     "recentTop": [
      "1 Hespori",
      "63k xp woodcutting",
