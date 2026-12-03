@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T02:00:37.000Z",
+ "generatedAt": "2026-12-03T02:10:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T02:00:37.000Z",
-   "end": "2026-12-03T02:00:37.000Z"
+   "start": "2026-12-02T02:10:33.000Z",
+   "end": "2026-12-03T02:10:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T02:00:37.000Z",
-   "end": "2026-12-03T02:00:37.000Z"
+   "start": "2026-11-26T02:10:33.000Z",
+   "end": "2026-12-03T02:10:33.000Z"
   }
  },
  "players": {
@@ -86,14 +86,14 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-03T01:20:29.306Z",
-    "lastChangedAt": "2026-12-03T01:20:29.306Z",
+    "updatedAt": "2026-12-03T02:06:33.825Z",
+    "lastChangedAt": "2026-12-03T02:06:33.825Z",
     "stale": false,
-    "recentXp": 312300,
-    "longerXp": 2882710,
+    "recentXp": 341429,
+    "longerXp": 2911839,
     "recentTop": [
-     "203k xp fletching",
-     "109k xp agility"
+     "221k xp fletching",
+     "120k xp agility"
     ],
     "longerTop": [
      "595 Calvarion",
@@ -102,7 +102,7 @@
      "3 Zulrah",
      "1.29m xp defence",
      "545k xp hitpoints",
-     "208k xp agility"
+     "221k xp fletching"
     ],
     "clogRecent": 0,
     "clogLonger": 6
@@ -697,7 +697,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "tracked",
-       "text": "109k xp agility"
+       "text": "120k xp agility"
       },
       {
        "player": "surelythiskc",
