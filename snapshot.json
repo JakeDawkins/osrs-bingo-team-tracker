@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T14:40:33.000Z",
+ "generatedAt": "2026-12-03T14:50:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T14:40:33.000Z",
-   "end": "2026-12-03T14:40:33.000Z"
+   "start": "2026-12-02T14:50:35.000Z",
+   "end": "2026-12-03T14:50:35.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T14:40:33.000Z",
-   "end": "2026-12-03T14:40:33.000Z"
+   "start": "2026-11-26T14:50:35.000Z",
+   "end": "2026-12-03T14:50:35.000Z"
   }
  },
  "players": {
@@ -191,11 +191,11 @@
     "updatedAt": "2026-12-03T14:16:26.080Z",
     "lastChangedAt": "2026-12-03T14:16:26.080Z",
     "stale": false,
-    "recentXp": 165033,
+    "recentXp": 145208,
     "longerXp": 325148,
     "recentTop": [
-     "93k xp woodcutting",
-     "38k xp hunter",
+     "80k xp woodcutting",
+     "34k xp hunter",
      "26k xp farming"
     ],
     "longerTop": [
@@ -1748,7 +1748,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
-       "text": "93k xp woodcutting"
+       "text": "80k xp woodcutting"
       },
       {
        "player": "surelythiskc",
