@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T03:50:35.000Z",
+ "generatedAt": "2026-12-03T04:00:42.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T03:50:35.000Z",
-   "end": "2026-12-03T03:50:35.000Z"
+   "start": "2026-12-02T04:00:42.000Z",
+   "end": "2026-12-03T04:00:42.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T03:50:35.000Z",
-   "end": "2026-12-03T03:50:35.000Z"
+   "start": "2026-11-26T04:00:42.000Z",
+   "end": "2026-12-03T04:00:42.000Z"
   }
  },
  "players": {
@@ -288,7 +288,7 @@
     "lastChangedAt": "2026-11-30T22:35:20.331Z",
     "stale": true,
     "recentXp": 0,
-    "longerXp": 4228355,
+    "longerXp": 4210997,
     "recentTop": [],
     "longerTop": [
      "188 Vardorvis",
@@ -2415,7 +2415,7 @@
        "player": "dr loads",
        "window": "longer",
        "strength": "guess",
-       "text": "45k xp sailing"
+       "text": "28k xp sailing"
       },
       {
        "player": "eileenie",
