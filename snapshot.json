@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T12:00:33.000Z",
+ "generatedAt": "2026-12-03T12:10:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T12:00:33.000Z",
-   "end": "2026-12-03T12:00:33.000Z"
+   "start": "2026-12-02T12:10:31.000Z",
+   "end": "2026-12-03T12:10:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T12:00:33.000Z",
-   "end": "2026-12-03T12:00:33.000Z"
+   "start": "2026-11-26T12:10:31.000Z",
+   "end": "2026-12-03T12:10:31.000Z"
   }
  },
  "players": {
@@ -63,6 +63,33 @@
     "clogLonger": 11
    },
    {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-03T12:08:40.368Z",
+    "lastChangedAt": "2026-12-03T12:08:40.368Z",
+    "stale": false,
+    "recentXp": 496874,
+    "longerXp": 6244362,
+    "recentTop": [
+     "6 Giant Mole",
+     "4 Amoxliatl",
+     "2 Royal Titans",
+     "183k xp prayer",
+     "65k xp magic",
+     "61k xp agility"
+    ],
+    "longerTop": [
+     "17 Grotesque Guardians",
+     "14 Barrows chests",
+     "6 Giant Mole",
+     "5 Moons chests",
+     "990k xp cooking",
+     "839k xp hitpoints",
+     "693k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 13
+   },
+   {
     "name": "prae rafras",
     "updatedAt": "2026-12-03T07:04:52.637Z",
     "lastChangedAt": "2026-12-03T07:04:52.637Z",
@@ -81,32 +108,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-03T08:52:01.429Z",
-    "lastChangedAt": "2026-12-03T08:52:01.429Z",
-    "stale": false,
-    "recentXp": 463773,
-    "longerXp": 6211261,
-    "recentTop": [
-     "6 Giant Mole",
-     "4 Amoxliatl",
-     "183k xp prayer",
-     "58k xp agility",
-     "55k xp magic"
-    ],
-    "longerTop": [
-     "17 Grotesque Guardians",
-     "14 Barrows chests",
-     "6 Giant Mole",
-     "5 Moons chests",
-     "990k xp cooking",
-     "832k xp hitpoints",
-     "688k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 13
    },
    {
     "name": "Mobbiinn",
@@ -701,7 +702,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "58k xp agility"
+       "text": "61k xp agility"
       },
       {
        "player": "Mobbiinn",
@@ -1219,17 +1220,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
-     "peopleLonger": 3,
-     "score": 2.9,
+     "peopleNow": 3,
+     "peopleLonger": 4,
+     "score": 4.2,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
        "text": "46 Royal Titans"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "2 Royal Titans"
       },
       {
        "player": "Mobbiinn",
