@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T00:00:34.000Z",
+ "generatedAt": "2026-12-03T00:10:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T00:00:34.000Z",
-   "end": "2026-12-03T00:00:34.000Z"
+   "start": "2026-12-02T00:10:33.000Z",
+   "end": "2026-12-03T00:10:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T00:00:34.000Z",
-   "end": "2026-12-03T00:00:34.000Z"
+   "start": "2026-11-26T00:10:33.000Z",
+   "end": "2026-12-03T00:10:33.000Z"
   }
  },
  "players": {
@@ -66,7 +66,7 @@
     "lastChangedAt": "2026-12-02T22:13:01.233Z",
     "stale": false,
     "recentXp": 446907,
-    "longerXp": 2655506,
+    "longerXp": 2640458,
     "recentTop": [
      "7 GotR games",
      "377k xp crafting",
@@ -79,7 +79,7 @@
      "7 GotR games",
      "1 Hespori",
      "571k xp strength",
-     "397k xp crafting",
+     "382k xp crafting",
      "303k xp hitpoints"
     ],
     "clogRecent": 1,
@@ -493,16 +493,16 @@
     "lastChangedAt": "2026-12-02T15:03:44.358Z",
     "stale": false,
     "recentXp": 0,
-    "longerXp": 4588287,
+    "longerXp": 4228505,
     "recentTop": [],
     "longerTop": [
      "191 Cerberus",
      "111 Vorkath",
      "44 Royal Titans",
      "43 Vardorvis",
-     "1.06m xp ranged",
-     "789k xp hitpoints",
-     "694k xp attack"
+     "1.01m xp ranged",
+     "715k xp hitpoints",
+     "640k xp attack"
     ],
     "clogRecent": 0,
     "clogLonger": 5
@@ -932,7 +932,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "365k xp slayer"
+       "text": "309k xp slayer"
       }
      ]
     }
@@ -1120,7 +1120,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "365k xp slayer"
+       "text": "309k xp slayer"
       }
      ]
     }
@@ -1420,12 +1420,6 @@
        "window": "longer",
        "strength": "partial",
        "text": "191 Cerberus"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "longer",
-       "strength": "partial",
-       "text": "41 Abyssal Sire"
       },
       {
        "player": "VitamineMe",
@@ -1933,12 +1927,6 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "partial",
-       "text": "41 Abyssal Sire"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "longer",
-       "strength": "partial",
        "text": "111 Vorkath"
       }
      ]
@@ -2261,7 +2249,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "365k xp slayer"
+       "text": "309k xp slayer"
       }
      ]
     }
