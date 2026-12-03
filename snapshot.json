@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T00:10:33.000Z",
+ "generatedAt": "2026-12-03T00:20:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T00:10:33.000Z",
-   "end": "2026-12-03T00:10:33.000Z"
+   "start": "2026-12-02T00:20:30.000Z",
+   "end": "2026-12-03T00:20:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T00:10:33.000Z",
-   "end": "2026-12-03T00:10:33.000Z"
+   "start": "2026-11-26T00:20:30.000Z",
+   "end": "2026-12-03T00:20:30.000Z"
   }
  },
  "players": {
@@ -66,7 +66,7 @@
     "lastChangedAt": "2026-12-02T22:13:01.233Z",
     "stale": false,
     "recentXp": 446907,
-    "longerXp": 2640458,
+    "longerXp": 2615136,
     "recentTop": [
      "7 GotR games",
      "377k xp crafting",
@@ -74,13 +74,13 @@
      "13k xp mining"
     ],
     "longerTop": [
-     "24 Grotesque Guardians",
      "22 Abyssal Sire",
+     "20 Grotesque Guardians",
      "7 GotR games",
      "1 Hespori",
-     "571k xp strength",
+     "557k xp strength",
      "382k xp crafting",
-     "303k xp hitpoints"
+     "299k xp hitpoints"
     ],
     "clogRecent": 1,
     "clogLonger": 10
@@ -881,7 +881,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "254k xp slayer"
+       "text": "248k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1069,7 +1069,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "254k xp slayer"
+       "text": "248k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1392,7 +1392,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "partial",
-       "text": "24 Grotesque Guardians"
+       "text": "20 Grotesque Guardians"
       },
       {
        "player": "surelythiskc",
@@ -2198,7 +2198,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "254k xp slayer"
+       "text": "248k xp slayer"
       },
       {
        "player": "surelythiskc",
