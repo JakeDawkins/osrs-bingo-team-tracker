@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T20:30:32.000Z",
+ "generatedAt": "2026-12-03T20:40:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T20:30:32.000Z",
-   "end": "2026-12-03T20:30:32.000Z"
+   "start": "2026-12-02T20:40:33.000Z",
+   "end": "2026-12-03T20:40:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T20:30:32.000Z",
-   "end": "2026-12-03T20:30:32.000Z"
+   "start": "2026-11-26T20:40:33.000Z",
+   "end": "2026-12-03T20:40:33.000Z"
   }
  },
  "players": {
@@ -159,7 +159,7 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-03T18:47:02.507Z",
+    "updatedAt": "2026-12-03T20:36:17.445Z",
     "lastChangedAt": "2026-12-03T18:47:02.507Z",
     "stale": false,
     "recentXp": 92438,
@@ -179,27 +179,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 2
-   },
-   {
-    "name": "Girt",
-    "updatedAt": "2026-12-03T17:24:29.360Z",
-    "lastChangedAt": "2026-12-03T05:55:04.747Z",
-    "stale": false,
-    "recentXp": 84640,
-    "longerXp": 480267,
-    "recentTop": [
-     "30k xp farming",
-     "21k xp crafting",
-     "20k xp agility"
-    ],
-    "longerTop": [
-     "1 Hespori",
-     "132k xp farming",
-     "122k xp ranged",
-     "42k xp slayer"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 4
    },
    {
     "name": "kendarthe0rc",
@@ -225,6 +204,27 @@
     ],
     "clogRecent": 0,
     "clogLonger": 11
+   },
+   {
+    "name": "Girt",
+    "updatedAt": "2026-12-03T17:24:29.360Z",
+    "lastChangedAt": "2026-12-03T05:55:04.747Z",
+    "stale": false,
+    "recentXp": 53070,
+    "longerXp": 480267,
+    "recentTop": [
+     "21k xp crafting",
+     "20k xp agility",
+     "6.2k xp herblore"
+    ],
+    "longerTop": [
+     "1 Hespori",
+     "132k xp farming",
+     "122k xp ranged",
+     "42k xp slayer"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 4
    },
    {
     "name": "IR0N RYAN",
@@ -403,7 +403,7 @@
     "lastChangedAt": "2026-12-03T08:01:47.064Z",
     "stale": false,
     "recentXp": 484813,
-    "longerXp": 1855264,
+    "longerXp": 1821943,
     "recentTop": [
      "371k xp mining",
      "102k xp prayer",
@@ -419,7 +419,7 @@
      "202k xp cooking"
     ],
     "clogRecent": 0,
-    "clogLonger": 28
+    "clogLonger": 27
    },
    {
     "name": "oDapperDano",
@@ -1756,7 +1756,7 @@
        "player": "hoilmion",
        "window": "longer",
        "strength": "guess",
-       "text": "83k xp woodcutting"
+       "text": "76k xp woodcutting"
       },
       {
        "player": "i like plant",
@@ -2037,18 +2037,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 8,
-     "score": 4.4,
+     "score": 3.4,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
-      {
-       "player": "Girt",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "30k xp farming"
-      },
       {
        "player": "matut0",
        "window": "24h",
@@ -2060,6 +2054,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "84k xp farming"
+      },
+      {
+       "player": "Girt",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "132k xp farming"
       },
       {
        "player": "kendarthe0rc",
@@ -2477,8 +2477,8 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 4,
-     "score": 0.42,
+     "peopleLonger": 3,
+     "score": 0.31,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
@@ -2487,12 +2487,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "35k xp sailing"
-      },
-      {
-       "player": "hoilmion",
-       "window": "longer",
-       "strength": "guess",
-       "text": "26k xp sailing"
       },
       {
        "player": "i like plant",
