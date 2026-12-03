@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T18:20:29.000Z",
+ "generatedAt": "2026-12-03T18:30:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T18:20:29.000Z",
-   "end": "2026-12-03T18:20:29.000Z"
+   "start": "2026-12-02T18:30:33.000Z",
+   "end": "2026-12-03T18:30:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T18:20:29.000Z",
-   "end": "2026-12-03T18:20:29.000Z"
+   "start": "2026-11-26T18:30:33.000Z",
+   "end": "2026-12-03T18:30:33.000Z"
   }
  },
  "players": {
@@ -227,27 +227,6 @@
     "clogLonger": 13
    },
    {
-    "name": "liymxd",
-    "updatedAt": "2026-12-03T07:23:13.148Z",
-    "lastChangedAt": "2026-12-03T07:23:13.148Z",
-    "stale": false,
-    "recentXp": 9001,
-    "longerXp": 825657,
-    "recentTop": [
-     "8.6k xp agility",
-     "240 xp strength",
-     "80 xp hitpoints"
-    ],
-    "longerTop": [
-     "17 Royal Titans",
-     "238k xp strength",
-     "192k xp ranged",
-     "159k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "IR0N RYAN",
     "updatedAt": "2026-12-03T18:11:29.941Z",
     "lastChangedAt": "2026-12-03T18:11:29.941Z",
@@ -374,9 +353,51 @@
     "longerTop": [],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "liymxd",
+    "updatedAt": "2026-12-03T07:23:13.148Z",
+    "lastChangedAt": "2026-12-03T07:23:13.148Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 825657,
+    "recentTop": [],
+    "longerTop": [
+     "17 Royal Titans",
+     "238k xp strength",
+     "192k xp ranged",
+     "159k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
    }
   ],
   "green": [
+   {
+    "name": "J usti",
+    "updatedAt": "2026-12-03T18:24:17.322Z",
+    "lastChangedAt": "2026-12-03T18:24:17.322Z",
+    "stale": false,
+    "recentXp": 558727,
+    "longerXp": 3349280,
+    "recentTop": [
+     "4 The Fractured Archive",
+     "158k xp ranged",
+     "147k xp strength",
+     "128k xp hitpoints"
+    ],
+    "longerTop": [
+     "67 Alchemical Hydra",
+     "15 Mad Angel",
+     "11 KQ",
+     "10 The Fractured Archive",
+     "940k xp ranged",
+     "655k xp strength",
+     "611k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
    {
     "name": "hoilmion",
     "updatedAt": "2026-12-03T08:01:47.064Z",
@@ -400,31 +421,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 28
-   },
-   {
-    "name": "J usti",
-    "updatedAt": "2026-12-03T06:21:25.652Z",
-    "lastChangedAt": "2026-12-03T06:21:25.652Z",
-    "stale": false,
-    "recentXp": 386976,
-    "longerXp": 3177529,
-    "recentTop": [
-     "4 The Fractured Archive",
-     "150k xp ranged",
-     "115k xp strength",
-     "94k xp hitpoints"
-    ],
-    "longerTop": [
-     "67 Alchemical Hydra",
-     "15 Mad Angel",
-     "11 KQ",
-     "10 The Fractured Archive",
-     "932k xp ranged",
-     "623k xp strength",
-     "578k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
    },
    {
     "name": "oDapperDano",
@@ -479,7 +475,7 @@
     "lastChangedAt": "2026-12-03T00:41:39.808Z",
     "stale": false,
     "recentXp": 196289,
-    "longerXp": 2590155,
+    "longerXp": 2536149,
     "recentTop": [
      "53k xp ranged",
      "44k xp defence",
@@ -761,7 +757,7 @@
        "player": "i like plant",
        "window": "longer",
        "strength": "tracked",
-       "text": "118k xp agility"
+       "text": "67k xp agility"
       },
       {
        "player": "J usti",
@@ -910,9 +906,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 6,
-     "score": 1.33,
+     "score": 1.68,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -927,6 +923,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "156k xp combat, no boss KC"
+      },
+      {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "guess",
+       "text": "31k xp slayer"
       },
       {
        "player": "langilly",
@@ -951,12 +953,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
-      },
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "guess",
-       "text": "123k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -1116,9 +1112,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 6,
-     "score": 1.33,
+     "score": 1.68,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1133,6 +1129,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "156k xp combat, no boss KC"
+      },
+      {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "guess",
+       "text": "31k xp slayer"
       },
       {
        "player": "langilly",
@@ -1157,12 +1159,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
-      },
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "guess",
-       "text": "123k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -2282,9 +2278,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 6,
-     "score": 1.33,
+     "score": 1.68,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2299,6 +2295,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "156k xp combat, no boss KC"
+      },
+      {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "guess",
+       "text": "31k xp slayer"
       },
       {
        "player": "langilly",
@@ -2323,12 +2325,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
-      },
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "guess",
-       "text": "123k xp slayer"
       },
       {
        "player": "oDapperDano",
