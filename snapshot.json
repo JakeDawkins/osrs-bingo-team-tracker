@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T10:00:33.000Z",
+ "generatedAt": "2026-12-03T10:10:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T10:00:33.000Z",
-   "end": "2026-12-03T10:00:33.000Z"
+   "start": "2026-12-02T10:10:32.000Z",
+   "end": "2026-12-03T10:10:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T10:00:33.000Z",
-   "end": "2026-12-03T10:00:33.000Z"
+   "start": "2026-11-26T10:10:32.000Z",
+   "end": "2026-12-03T10:10:32.000Z"
   }
  },
  "players": {
@@ -479,7 +479,7 @@
     "lastChangedAt": "2026-12-03T08:57:45.655Z",
     "stale": false,
     "recentXp": 219046,
-    "longerXp": 4447551,
+    "longerXp": 4412131,
     "recentTop": [
      "10 Moons chests",
      "7 Phantom Muspah",
@@ -491,11 +491,11 @@
     ],
     "longerTop": [
      "191 Cerberus",
-     "111 Vorkath",
+     "109 Vorkath",
      "44 Royal Titans",
      "43 Vardorvis",
-     "1.07m xp ranged",
-     "770k xp hitpoints",
+     "1.06m xp ranged",
+     "762k xp hitpoints",
      "709k xp attack"
     ],
     "clogRecent": 1,
@@ -962,7 +962,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "309k xp slayer"
+       "text": "307k xp slayer"
       }
      ]
     }
@@ -1162,7 +1162,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "309k xp slayer"
+       "text": "307k xp slayer"
       }
      ]
     }
@@ -1473,7 +1473,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "partial",
-       "text": "111 Vorkath"
+       "text": "109 Vorkath"
       }
      ]
     }
@@ -1982,7 +1982,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "partial",
-       "text": "111 Vorkath"
+       "text": "109 Vorkath"
       }
      ]
     }
@@ -2322,7 +2322,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "309k xp slayer"
+       "text": "307k xp slayer"
       }
      ]
     }
