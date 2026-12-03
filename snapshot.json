@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T16:40:32.000Z",
+ "generatedAt": "2026-12-03T16:50:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T16:40:32.000Z",
-   "end": "2026-12-03T16:40:32.000Z"
+   "start": "2026-12-02T16:50:32.000Z",
+   "end": "2026-12-03T16:50:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T16:40:32.000Z",
-   "end": "2026-12-03T16:40:32.000Z"
+   "start": "2026-11-26T16:50:32.000Z",
+   "end": "2026-12-03T16:50:32.000Z"
   }
  },
  "players": {
@@ -81,33 +81,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-03T16:14:37.562Z",
-    "lastChangedAt": "2026-12-03T16:14:37.562Z",
-    "stale": false,
-    "recentXp": 416734,
-    "longerXp": 6174673,
-    "recentTop": [
-     "6 Giant Mole",
-     "4 Amoxliatl",
-     "2 Royal Titans",
-     "183k xp prayer",
-     "93k xp agility",
-     "30k xp hitpoints"
-    ],
-    "longerTop": [
-     "14 Barrows chests",
-     "11 Grotesque Guardians",
-     "6 Giant Mole",
-     "5 Moons chests",
-     "990k xp cooking",
-     "835k xp hitpoints",
-     "690k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 13
    },
    {
     "name": "Mobbiinn",
@@ -250,6 +223,31 @@
     ],
     "clogRecent": 2,
     "clogLonger": 4
+   },
+   {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-03T16:14:37.562Z",
+    "lastChangedAt": "2026-12-03T16:14:37.562Z",
+    "stale": false,
+    "recentXp": 83871,
+    "longerXp": 6174673,
+    "recentTop": [
+     "2 Royal Titans",
+     "35k xp agility",
+     "14k xp magic",
+     "11k xp hitpoints"
+    ],
+    "longerTop": [
+     "14 Barrows chests",
+     "11 Grotesque Guardians",
+     "6 Giant Mole",
+     "5 Moons chests",
+     "990k xp cooking",
+     "835k xp hitpoints",
+     "690k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 13
    },
    {
     "name": "liymxd",
@@ -505,7 +503,7 @@
     "lastChangedAt": "2026-12-03T08:57:45.655Z",
     "stale": false,
     "recentXp": 89221,
-    "longerXp": 4188170,
+    "longerXp": 3998014,
     "recentTop": [
      "9 Moons chests",
      "58k xp attack",
@@ -514,12 +512,12 @@
     ],
     "longerTop": [
      "191 Cerberus",
-     "70 Vorkath",
+     "52 Vorkath",
      "44 Royal Titans",
      "43 Vardorvis",
      "971k xp ranged",
-     "712k xp hitpoints",
-     "693k xp attack"
+     "689k xp hitpoints",
+     "673k xp attack"
     ],
     "clogRecent": 0,
     "clogLonger": 6
@@ -708,7 +706,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "93k xp agility"
+       "text": "35k xp agility"
       },
       {
        "player": "Mobbiinn",
@@ -839,12 +837,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 9,
-     "score": 0.95,
-     "guessOnly": false,
-     "activity": "earlier",
+     "score": 1.29,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "47k xp combat, no boss KC"
+      },
       {
        "player": "DiscoSnail",
        "window": "longer",
@@ -880,12 +884,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "42k xp slayer"
-      },
-      {
-       "player": "kendarthe0rc",
-       "window": "longer",
-       "strength": "guess",
-       "text": "638k xp slayer"
       },
       {
        "player": "liymxd",
@@ -972,7 +970,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "278k xp slayer"
+       "text": "264k xp slayer"
       }
      ]
     }
@@ -1045,12 +1043,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 9,
-     "score": 0.95,
-     "guessOnly": false,
-     "activity": "earlier",
+     "score": 1.29,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "47k xp combat, no boss KC"
+      },
       {
        "player": "DiscoSnail",
        "window": "longer",
@@ -1086,12 +1090,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "42k xp slayer"
-      },
-      {
-       "player": "kendarthe0rc",
-       "window": "longer",
-       "strength": "guess",
-       "text": "638k xp slayer"
       },
       {
        "player": "liymxd",
@@ -1178,7 +1176,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "278k xp slayer"
+       "text": "264k xp slayer"
       }
      ]
     }
@@ -1501,7 +1499,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "partial",
-       "text": "70 Vorkath"
+       "text": "52 Vorkath"
       }
      ]
     }
@@ -1575,9 +1573,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 2,
-     "score": 2.6,
+     "score": 1.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -1589,7 +1587,7 @@
       },
       {
        "player": "kendarthe0rc",
-       "window": "24h",
+       "window": "longer",
        "strength": "tracked",
        "text": "4 Amoxliatl"
       }
@@ -1789,7 +1787,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "451k xp woodcutting"
+       "text": "398k xp woodcutting"
       }
      ]
     }
@@ -1908,9 +1906,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 2,
-     "score": 2.6,
+     "score": 1.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -1922,7 +1920,7 @@
       },
       {
        "player": "kendarthe0rc",
-       "window": "24h",
+       "window": "longer",
        "strength": "tracked",
        "text": "6 Giant Mole"
       }
@@ -2010,7 +2008,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "partial",
-       "text": "70 Vorkath"
+       "text": "52 Vorkath"
       }
      ]
     }
@@ -2211,12 +2209,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 9,
-     "score": 0.95,
-     "guessOnly": false,
-     "activity": "earlier",
+     "score": 1.29,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "47k xp combat, no boss KC"
+      },
       {
        "player": "DiscoSnail",
        "window": "longer",
@@ -2252,12 +2256,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "42k xp slayer"
-      },
-      {
-       "player": "kendarthe0rc",
-       "window": "longer",
-       "strength": "guess",
-       "text": "638k xp slayer"
       },
       {
        "player": "liymxd",
@@ -2344,7 +2342,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "278k xp slayer"
+       "text": "264k xp slayer"
       }
      ]
     }
@@ -2813,12 +2811,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 4,
-     "score": 0.77,
+     "score": 1.12,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "47k xp combat, no boss KC"
+      },
       {
        "player": "prae rafras",
        "window": "24h",
