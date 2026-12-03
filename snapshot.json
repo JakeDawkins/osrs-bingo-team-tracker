@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T19:10:32.000Z",
+ "generatedAt": "2026-12-03T19:20:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T19:10:32.000Z",
-   "end": "2026-12-03T19:10:32.000Z"
+   "start": "2026-12-02T19:20:34.000Z",
+   "end": "2026-12-03T19:20:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T19:10:32.000Z",
-   "end": "2026-12-03T19:10:32.000Z"
+   "start": "2026-11-26T19:20:34.000Z",
+   "end": "2026-12-03T19:20:34.000Z"
   }
  },
  "players": {
@@ -496,7 +496,7 @@
     "lastChangedAt": "2026-12-03T08:57:45.655Z",
     "stale": false,
     "recentXp": 89221,
-    "longerXp": 3998014,
+    "longerXp": 3905915,
     "recentTop": [
      "9 Moons chests",
      "58k xp attack",
@@ -1780,7 +1780,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "398k xp woodcutting"
+       "text": "342k xp woodcutting"
       }
      ]
     }
