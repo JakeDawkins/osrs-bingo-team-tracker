@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T06:40:34.000Z",
+ "generatedAt": "2026-12-03T06:50:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T06:40:34.000Z",
-   "end": "2026-12-03T06:40:34.000Z"
+   "start": "2026-12-02T06:50:32.000Z",
+   "end": "2026-12-03T06:50:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T06:40:34.000Z",
-   "end": "2026-12-03T06:40:34.000Z"
+   "start": "2026-11-26T06:50:32.000Z",
+   "end": "2026-12-03T06:50:32.000Z"
   }
  },
  "players": {
@@ -200,7 +200,7 @@
     "updatedAt": "2026-12-03T05:55:04.747Z",
     "lastChangedAt": "2026-12-03T05:55:04.747Z",
     "stale": false,
-    "recentXp": 85174,
+    "recentXp": 84640,
     "longerXp": 480267,
     "recentTop": [
      "30k xp farming",
@@ -372,7 +372,7 @@
     "lastChangedAt": "2026-12-03T06:21:25.652Z",
     "stale": false,
     "recentXp": 477168,
-    "longerXp": 3749599,
+    "longerXp": 3290060,
     "recentTop": [
      "4 The Fractured Archive",
      "180k xp ranged",
@@ -380,13 +380,13 @@
      "111k xp hitpoints"
     ],
     "longerTop": [
-     "117 Alchemical Hydra",
+     "71 Alchemical Hydra",
      "15 Mad Angel",
      "11 KQ",
      "10 The Fractured Archive",
-     "1.18m xp ranged",
-     "661k xp hitpoints",
-     "623k xp strength"
+     "954k xp ranged",
+     "623k xp strength",
+     "585k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -760,7 +760,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
-       "text": "290k xp agility"
+       "text": "250k xp agility"
       },
       {
        "player": "oDapperDano",
@@ -942,7 +942,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
-       "text": "189k xp slayer"
+       "text": "129k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1136,7 +1136,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
-       "text": "189k xp slayer"
+       "text": "129k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1423,7 +1423,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "partial",
-       "text": "117 Alchemical Hydra"
+       "text": "71 Alchemical Hydra"
       },
       {
        "player": "J usti",
@@ -1484,17 +1484,11 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 3,
-     "score": 0.9,
+     "peopleLonger": 2,
+     "score": 0.6,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "16k xp thieving"
-      },
       {
        "player": "oDapperDano",
        "window": "longer",
@@ -1729,7 +1723,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
-       "text": "34k xp woodcutting"
+       "text": "31k xp woodcutting"
       },
       {
        "player": "VitamineMe",
@@ -1824,17 +1818,11 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 3,
-     "score": 0.31,
+     "peopleLonger": 2,
+     "score": 0.21,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "guess",
-       "text": "16k xp thieving"
-      },
       {
        "player": "oDapperDano",
        "window": "longer",
@@ -1937,7 +1925,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "partial",
-       "text": "117 Alchemical Hydra"
+       "text": "71 Alchemical Hydra"
       },
       {
        "player": "J usti",
@@ -2070,7 +2058,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
-       "text": "143k xp farming"
+       "text": "142k xp farming"
       },
       {
        "player": "VitamineMe",
@@ -2277,7 +2265,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
-       "text": "189k xp slayer"
+       "text": "129k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -2735,7 +2723,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
-       "text": "45k xp crafting"
+       "text": "41k xp crafting"
       },
       {
        "player": "oDapperDano",
@@ -2803,8 +2791,8 @@
     },
     "green": {
      "peopleNow": 1,
-     "peopleLonger": 4,
-     "score": 0.77,
+     "peopleLonger": 3,
+     "score": 0.66,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2819,12 +2807,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
-      },
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "guess",
-       "text": "16k xp thieving"
       },
       {
        "player": "oDapperDano",
