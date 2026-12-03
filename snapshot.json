@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T23:40:32.000Z",
+ "generatedAt": "2026-12-03T23:50:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T23:40:32.000Z",
-   "end": "2026-12-03T23:40:32.000Z"
+   "start": "2026-12-02T23:50:32.000Z",
+   "end": "2026-12-03T23:50:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T23:40:32.000Z",
-   "end": "2026-12-03T23:40:32.000Z"
+   "start": "2026-11-26T23:50:32.000Z",
+   "end": "2026-12-03T23:50:32.000Z"
   }
  },
  "players": {
@@ -88,6 +88,26 @@
     "clogLonger": 8
    },
    {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-03T23:48:25.296Z",
+    "lastChangedAt": "2026-12-03T23:48:25.296Z",
+    "stale": false,
+    "recentXp": 197887,
+    "longerXp": 507534,
+    "recentTop": [
+     "126k xp thieving",
+     "34k xp hunter",
+     "11k xp mining"
+    ],
+    "longerTop": [
+     "408k xp thieving",
+     "34k xp hunter",
+     "18k xp runecrafting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "IR0N RYAN",
     "updatedAt": "2026-12-03T22:38:48.318Z",
     "lastChangedAt": "2026-12-03T22:38:48.318Z",
@@ -110,26 +130,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 5
-   },
-   {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-03T07:04:52.637Z",
-    "lastChangedAt": "2026-12-03T07:04:52.637Z",
-    "stale": false,
-    "recentXp": 156636,
-    "longerXp": 466283,
-    "recentTop": [
-     "126k xp thieving",
-     "11k xp mining",
-     "7.3k xp ranged"
-    ],
-    "longerTop": [
-     "408k xp thieving",
-     "16k xp strength",
-     "16k xp runecrafting"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "matut0",
@@ -500,7 +500,7 @@
     "lastChangedAt": "2026-12-03T08:01:47.064Z",
     "stale": false,
     "recentXp": 113077,
-    "longerXp": 1821943,
+    "longerXp": 1821926,
     "recentTop": [
      "113k xp mining",
      "43 xp smithing"
