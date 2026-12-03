@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T13:30:35.000Z",
+ "generatedAt": "2026-12-03T13:40:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T13:30:35.000Z",
-   "end": "2026-12-03T13:30:35.000Z"
+   "start": "2026-12-02T13:40:36.000Z",
+   "end": "2026-12-03T13:40:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T13:30:35.000Z",
-   "end": "2026-12-03T13:30:35.000Z"
+   "start": "2026-11-26T13:40:36.000Z",
+   "end": "2026-12-03T13:40:36.000Z"
   }
  },
  "players": {
@@ -64,18 +64,18 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-03T12:08:40.368Z",
-    "lastChangedAt": "2026-12-03T12:08:40.368Z",
+    "updatedAt": "2026-12-03T13:31:09.759Z",
+    "lastChangedAt": "2026-12-03T13:31:09.759Z",
     "stale": false,
-    "recentXp": 496874,
-    "longerXp": 6244362,
+    "recentXp": 529011,
+    "longerXp": 6276499,
     "recentTop": [
      "6 Giant Mole",
      "4 Amoxliatl",
      "2 Royal Titans",
      "183k xp prayer",
-     "65k xp magic",
-     "61k xp agility"
+     "93k xp agility",
+     "65k xp magic"
     ],
     "longerTop": [
      "17 Grotesque Guardians",
@@ -706,7 +706,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "61k xp agility"
+       "text": "93k xp agility"
       },
       {
        "player": "Mobbiinn",
