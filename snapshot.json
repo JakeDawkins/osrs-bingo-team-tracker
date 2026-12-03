@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T02:30:33.000Z",
+ "generatedAt": "2026-12-03T02:40:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T02:30:33.000Z",
-   "end": "2026-12-03T02:30:33.000Z"
+   "start": "2026-12-02T02:40:34.000Z",
+   "end": "2026-12-03T02:40:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T02:30:33.000Z",
-   "end": "2026-12-03T02:30:33.000Z"
+   "start": "2026-11-26T02:40:34.000Z",
+   "end": "2026-12-03T02:40:34.000Z"
   }
  },
  "players": {
@@ -425,17 +425,17 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-03T01:28:10.066Z",
-    "lastChangedAt": "2026-12-03T01:28:10.066Z",
+    "updatedAt": "2026-12-03T02:39:06.988Z",
+    "lastChangedAt": "2026-12-03T02:39:06.988Z",
     "stale": false,
-    "recentXp": 200007,
-    "longerXp": 1584630,
+    "recentXp": 237572,
+    "longerXp": 1622195,
     "recentTop": [
      "7 Scurrius",
      "1 Amoxliatl",
      "52k xp defence",
-     "40k xp ranged",
-     "37k xp hitpoints"
+     "47k xp ranged",
+     "46k xp hitpoints"
     ],
     "longerTop": [
      "69 Brutus",
@@ -443,11 +443,11 @@
      "7 Barrows chests",
      "7 Scurrius",
      "343k xp attack",
-     "249k xp hitpoints",
-     "175k xp ranged"
+     "257k xp hitpoints",
+     "182k xp ranged"
     ],
-    "clogRecent": 1,
-    "clogLonger": 6
+    "clogRecent": 2,
+    "clogLonger": 7
    },
    {
     "name": "hoilmion",
@@ -928,7 +928,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "guess",
-       "text": "28k xp slayer"
+       "text": "33k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1122,7 +1122,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "guess",
-       "text": "28k xp slayer"
+       "text": "33k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -2269,7 +2269,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "guess",
-       "text": "28k xp slayer"
+       "text": "33k xp slayer"
       },
       {
        "player": "air5wolf",
