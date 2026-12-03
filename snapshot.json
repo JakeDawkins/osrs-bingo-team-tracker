@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T04:10:30.000Z",
+ "generatedAt": "2026-12-03T04:20:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,42 +27,18 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T04:10:30.000Z",
-   "end": "2026-12-03T04:10:30.000Z"
+   "start": "2026-12-02T04:20:35.000Z",
+   "end": "2026-12-03T04:20:35.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T04:10:30.000Z",
-   "end": "2026-12-03T04:10:30.000Z"
+   "start": "2026-11-26T04:20:35.000Z",
+   "end": "2026-12-03T04:20:35.000Z"
   }
  },
  "players": {
   "red": [
-   {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-03T02:25:37.117Z",
-    "lastChangedAt": "2026-12-03T02:25:37.117Z",
-    "stale": false,
-    "recentXp": 848452,
-    "longerXp": 2551782,
-    "recentTop": [
-     "7 GotR games",
-     "767k xp crafting",
-     "55k xp runecrafting",
-     "24k xp mining"
-    ],
-    "longerTop": [
-     "22 Abyssal Sire",
-     "7 GotR games",
-     "1 Hespori",
-     "772k xp crafting",
-     "373k xp strength",
-     "229k xp agility"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 11
-   },
    {
     "name": "DiscoSnail",
     "updatedAt": "2026-12-02T21:17:09.196Z",
@@ -82,6 +58,29 @@
      "349k xp attack"
     ],
     "clogRecent": 8,
+    "clogLonger": 11
+   },
+   {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-03T02:25:37.117Z",
+    "lastChangedAt": "2026-12-03T02:25:37.117Z",
+    "stale": false,
+    "recentXp": 401545,
+    "longerXp": 2551782,
+    "recentTop": [
+     "390k xp crafting",
+     "10k xp mining",
+     "1.5k xp runecrafting"
+    ],
+    "longerTop": [
+     "22 Abyssal Sire",
+     "7 GotR games",
+     "1 Hespori",
+     "772k xp crafting",
+     "373k xp strength",
+     "229k xp agility"
+    ],
+    "clogRecent": 1,
     "clogLonger": 11
    },
    {
@@ -371,27 +370,27 @@
   "green": [
    {
     "name": "J usti",
-    "updatedAt": "2026-12-03T02:12:13.311Z",
-    "lastChangedAt": "2026-12-03T02:12:13.311Z",
+    "updatedAt": "2026-12-03T04:11:25.190Z",
+    "lastChangedAt": "2026-12-03T04:11:25.190Z",
     "stale": false,
-    "recentXp": 366921,
-    "longerXp": 3362623,
+    "recentXp": 401186,
+    "longerXp": 3396888,
     "recentTop": [
      "5 KQ",
      "1 Hespori",
      "1 Sol Heredit",
      "1 The Fractured Archive",
+     "123k xp ranged",
      "119k xp strength",
-     "101k xp ranged",
-     "81k xp hitpoints"
+     "88k xp hitpoints"
     ],
     "longerTop": [
      "117 Alchemical Hydra",
      "15 Mad Angel",
      "11 KQ",
      "6 The Fractured Archive",
-     "1.03m xp ranged",
-     "567k xp hitpoints",
+     "1.05m xp ranged",
+     "575k xp hitpoints",
      "508k xp strength"
     ],
     "clogRecent": 0,
@@ -938,7 +937,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
-       "text": "184k xp slayer"
+       "text": "189k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1132,7 +1131,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
-       "text": "184k xp slayer"
+       "text": "189k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1576,15 +1575,15 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 1,
-     "score": 1.3,
+     "score": 0.3,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "Reinagayde",
-       "window": "24h",
+       "window": "longer",
        "strength": "tracked",
        "text": "7 GotR games"
       }
@@ -2273,7 +2272,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
-       "text": "184k xp slayer"
+       "text": "189k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -2704,7 +2703,7 @@
        "player": "Reinagayde",
        "window": "24h",
        "strength": "tracked",
-       "text": "767k xp crafting"
+       "text": "390k xp crafting"
       }
      ]
     },
