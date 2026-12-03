@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T01:20:33.000Z",
+ "generatedAt": "2026-12-03T01:30:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T01:20:33.000Z",
-   "end": "2026-12-03T01:20:33.000Z"
+   "start": "2026-12-02T01:30:34.000Z",
+   "end": "2026-12-03T01:30:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T01:20:33.000Z",
-   "end": "2026-12-03T01:20:33.000Z"
+   "start": "2026-11-26T01:30:34.000Z",
+   "end": "2026-12-03T01:30:34.000Z"
   }
  },
  "players": {
@@ -425,26 +425,27 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-03T00:53:37.224Z",
-    "lastChangedAt": "2026-12-03T00:53:37.224Z",
+    "updatedAt": "2026-12-03T01:28:10.066Z",
+    "lastChangedAt": "2026-12-03T01:28:10.066Z",
     "stale": false,
-    "recentXp": 235290,
-    "longerXp": 1562204,
+    "recentXp": 257716,
+    "longerXp": 1584630,
     "recentTop": [
      "14 Brutus",
+     "7 Scurrius",
      "3 Barrows chests",
      "1 Amoxliatl",
-     "74k xp defence",
-     "43k xp hitpoints",
+     "75k xp defence",
+     "48k xp hitpoints",
      "43k xp ranged"
     ],
     "longerTop": [
      "69 Brutus",
      "11 Hueycoatl",
      "7 Barrows chests",
-     "2 Amoxliatl",
-     "327k xp attack",
-     "243k xp hitpoints",
+     "7 Scurrius",
+     "343k xp attack",
+     "249k xp hitpoints",
      "175k xp ranged"
     ],
     "clogRecent": 1,
@@ -2659,12 +2660,18 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 1,
-     "score": 0.3,
+     "peopleNow": 1,
+     "peopleLonger": 2,
+     "score": 1.6,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "oDapperDano",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "7 Scurrius"
+      },
       {
        "player": "hoilmion",
        "window": "longer",
