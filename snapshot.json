@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T01:40:33.000Z",
+ "generatedAt": "2026-12-03T01:50:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T01:40:33.000Z",
-   "end": "2026-12-03T01:40:33.000Z"
+   "start": "2026-12-02T01:50:30.000Z",
+   "end": "2026-12-03T01:50:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T01:40:33.000Z",
-   "end": "2026-12-03T01:40:33.000Z"
+   "start": "2026-11-26T01:50:30.000Z",
+   "end": "2026-12-03T01:50:30.000Z"
   }
  },
  "players": {
@@ -156,13 +156,13 @@
     "updatedAt": "2026-12-02T22:49:22.753Z",
     "lastChangedAt": "2026-12-02T22:49:22.753Z",
     "stale": false,
-    "recentXp": 172953,
+    "recentXp": 159568,
     "longerXp": 482945,
     "recentTop": [
      "1 Hespori",
      "91k xp farming",
      "19k xp crafting",
-     "11k xp thieving"
+     "8k xp agility"
     ],
     "longerTop": [
      "1 Hespori",
@@ -172,6 +172,27 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "matut0",
+    "updatedAt": "2026-12-03T01:45:55.732Z",
+    "lastChangedAt": "2026-12-03T01:45:55.732Z",
+    "stale": false,
+    "recentXp": 145392,
+    "longerXp": 305507,
+    "recentTop": [
+     "91k xp woodcutting",
+     "34k xp hunter",
+     "14k xp farming"
+    ],
+    "longerTop": [
+     "2 Hespori",
+     "163k xp woodcutting",
+     "65k xp farming",
+     "64k xp hunter"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "kendarthe0rc",
@@ -196,27 +217,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 13
-   },
-   {
-    "name": "matut0",
-    "updatedAt": "2026-12-02T22:20:10.686Z",
-    "lastChangedAt": "2026-12-02T22:20:10.686Z",
-    "stale": false,
-    "recentXp": 104118,
-    "longerXp": 264233,
-    "recentTop": [
-     "61k xp woodcutting",
-     "24k xp hunter",
-     "13k xp farming"
-    ],
-    "longerTop": [
-     "2 Hespori",
-     "133k xp woodcutting",
-     "65k xp farming",
-     "55k xp hunter"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "ImChill",
@@ -1708,7 +1708,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
-       "text": "61k xp woodcutting"
+       "text": "91k xp woodcutting"
       },
       {
        "player": "surelythiskc",
