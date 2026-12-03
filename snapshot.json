@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T21:10:32.000Z",
+ "generatedAt": "2026-12-03T21:20:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T21:10:32.000Z",
-   "end": "2026-12-03T21:10:32.000Z"
+   "start": "2026-12-02T21:20:29.000Z",
+   "end": "2026-12-03T21:20:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T21:10:32.000Z",
-   "end": "2026-12-03T21:10:32.000Z"
+   "start": "2026-11-26T21:20:29.000Z",
+   "end": "2026-12-03T21:20:29.000Z"
   }
  },
  "players": {
@@ -92,13 +92,13 @@
     "updatedAt": "2026-12-03T21:05:19.206Z",
     "lastChangedAt": "2026-12-03T21:05:19.206Z",
     "stale": false,
-    "recentXp": 193555,
+    "recentXp": 166508,
     "longerXp": 430741,
     "recentTop": [
      "1 Hespori",
      "72k xp agility",
-     "63k xp woodcutting",
-     "27k xp farming"
+     "44k xp woodcutting",
+     "25k xp farming"
     ],
     "longerTop": [
      "3 Hespori",
@@ -128,34 +128,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "DiscoSnail",
-    "updatedAt": "2026-12-03T13:23:18.036Z",
-    "lastChangedAt": "2026-12-03T13:23:18.036Z",
-    "stale": false,
-    "recentXp": 116921,
-    "longerXp": 2546953,
-    "recentTop": [
-     "2 Giant Mole",
-     "1 Barrows chests",
-     "1 Scurrius",
-     "1 Hueycoatl",
-     "38k xp agility",
-     "22k xp magic",
-     "22k xp firemaking"
-    ],
-    "longerTop": [
-     "152 Kraken",
-     "2 Giant Mole",
-     "1 Barrows chests",
-     "1 Scurrius",
-     "395k xp ranged",
-     "380k xp hitpoints",
-     "359k xp attack"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 11
    },
    {
     "name": "ImChill",
@@ -201,6 +173,34 @@
      "990k xp cooking",
      "774k xp hitpoints",
      "646k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 11
+   },
+   {
+    "name": "DiscoSnail",
+    "updatedAt": "2026-12-03T13:23:18.036Z",
+    "lastChangedAt": "2026-12-03T13:23:18.036Z",
+    "stale": false,
+    "recentXp": 81106,
+    "longerXp": 2546953,
+    "recentTop": [
+     "1 Barrows chests",
+     "1 Scurrius",
+     "1 Hueycoatl",
+     "1 Wintertodt",
+     "32k xp agility",
+     "22k xp firemaking",
+     "11k xp magic"
+    ],
+    "longerTop": [
+     "152 Kraken",
+     "2 Giant Mole",
+     "1 Barrows chests",
+     "1 Scurrius",
+     "395k xp ranged",
+     "380k xp hitpoints",
+     "359k xp attack"
     ],
     "clogRecent": 0,
     "clogLonger": 11
@@ -680,7 +680,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "tracked",
-       "text": "38k xp agility"
+       "text": "32k xp agility"
       },
       {
        "player": "Girt",
@@ -1740,7 +1740,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
-       "text": "63k xp woodcutting"
+       "text": "44k xp woodcutting"
       },
       {
        "player": "surelythiskc",
@@ -1892,15 +1892,15 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 1.6,
+     "score": 0.6,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "DiscoSnail",
-       "window": "24h",
+       "window": "longer",
        "strength": "tracked",
        "text": "2 Giant Mole"
       },
@@ -2052,7 +2052,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "27k xp farming"
+       "text": "25k xp farming"
       },
       {
        "player": "DiscoSnail",
