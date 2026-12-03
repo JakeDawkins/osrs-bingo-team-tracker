@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T03:30:34.000Z",
+ "generatedAt": "2026-12-03T03:40:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T03:30:34.000Z",
-   "end": "2026-12-03T03:30:34.000Z"
+   "start": "2026-12-02T03:40:31.000Z",
+   "end": "2026-12-03T03:40:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T03:30:34.000Z",
-   "end": "2026-12-03T03:30:34.000Z"
+   "start": "2026-11-26T03:40:31.000Z",
+   "end": "2026-12-03T03:40:31.000Z"
   }
  },
  "players": {
@@ -45,7 +45,7 @@
     "lastChangedAt": "2026-12-03T02:25:37.117Z",
     "stale": false,
     "recentXp": 848452,
-    "longerXp": 2762025,
+    "longerXp": 2551782,
     "recentTop": [
      "7 GotR games",
      "767k xp crafting",
@@ -57,8 +57,8 @@
      "7 GotR games",
      "1 Hespori",
      "772k xp crafting",
-     "407k xp strength",
-     "248k xp hitpoints"
+     "373k xp strength",
+     "229k xp agility"
     ],
     "clogRecent": 2,
     "clogLonger": 11
@@ -358,18 +358,17 @@
     "lastChangedAt": "2026-12-02T18:21:00.438Z",
     "stale": false,
     "recentXp": 0,
-    "longerXp": 970023,
+    "longerXp": 851445,
     "recentTop": [],
     "longerTop": [
-     "36 Royal Titans",
-     "6 Dagannoth Supreme",
+     "18 Royal Titans",
      "1 Moons chests",
-     "318k xp strength",
-     "198k xp ranged",
-     "196k xp hitpoints"
+     "257k xp strength",
+     "192k xp ranged",
+     "167k xp hitpoints"
     ],
     "clogRecent": 0,
-    "clogLonger": 3
+    "clogLonger": 1
    }
   ],
   "green": [
@@ -895,7 +894,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "198k xp slayer"
+       "text": "157k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1089,7 +1088,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "198k xp slayer"
+       "text": "157k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1162,8 +1161,8 @@
    "teams": {
     "red": {
      "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.45,
+     "peopleLonger": 1,
+     "score": 0.3,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
@@ -1172,12 +1171,6 @@
        "window": "longer",
        "strength": "strong",
        "text": "188 Vardorvis"
-      },
-      {
-       "player": "liymxd",
-       "window": "longer",
-       "strength": "partial",
-       "text": "6 Dagannoth Supreme"
       }
      ]
     },
@@ -1229,7 +1222,7 @@
        "player": "liymxd",
        "window": "longer",
        "strength": "tracked",
-       "text": "36 Royal Titans"
+       "text": "18 Royal Titans"
       }
      ]
     },
@@ -2236,7 +2229,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "198k xp slayer"
+       "text": "157k xp slayer"
       },
       {
        "player": "surelythiskc",
