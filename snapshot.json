@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T20:40:33.000Z",
+ "generatedAt": "2026-12-03T20:50:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T20:40:33.000Z",
-   "end": "2026-12-03T20:40:33.000Z"
+   "start": "2026-12-02T20:50:29.000Z",
+   "end": "2026-12-03T20:50:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T20:40:33.000Z",
-   "end": "2026-12-03T20:40:33.000Z"
+   "start": "2026-11-26T20:50:29.000Z",
+   "end": "2026-12-03T20:50:29.000Z"
   }
  },
  "players": {
@@ -492,16 +492,16 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-03T20:01:43.326Z",
-    "lastChangedAt": "2026-12-03T20:01:43.326Z",
+    "updatedAt": "2026-12-03T20:48:00.666Z",
+    "lastChangedAt": "2026-12-03T20:48:00.666Z",
     "stale": false,
-    "recentXp": 101406,
-    "longerXp": 3652095,
+    "recentXp": 123889,
+    "longerXp": 3674578,
     "recentTop": [
-     "10 Moons chests",
-     "65k xp attack",
-     "24k xp hitpoints",
-     "5k xp strength"
+     "12 Moons chests",
+     "80k xp attack",
+     "30k xp hitpoints",
+     "6k xp strength"
     ],
     "longerTop": [
      "191 Cerberus",
@@ -509,8 +509,8 @@
      "44 Royal Titans",
      "43 Vardorvis",
      "971k xp ranged",
-     "692k xp hitpoints",
-     "681k xp attack"
+     "697k xp hitpoints",
+     "696k xp attack"
     ],
     "clogRecent": 0,
     "clogLonger": 6
@@ -2163,7 +2163,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "strong",
-       "text": "10 Moons chests"
+       "text": "12 Moons chests"
       },
       {
        "player": "hoilmion",
