@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T11:30:40.000Z",
+ "generatedAt": "2026-12-03T11:40:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T11:30:40.000Z",
-   "end": "2026-12-03T11:30:40.000Z"
+   "start": "2026-12-02T11:40:32.000Z",
+   "end": "2026-12-03T11:40:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T11:30:40.000Z",
-   "end": "2026-12-03T11:30:40.000Z"
+   "start": "2026-11-26T11:40:32.000Z",
+   "end": "2026-12-03T11:40:32.000Z"
   }
  },
  "players": {
@@ -524,26 +524,6 @@
     "clogLonger": 2
    },
    {
-    "name": "wetcarr0t",
-    "updatedAt": "2026-12-02T14:09:30.170Z",
-    "lastChangedAt": "2026-12-02T14:09:30.170Z",
-    "stale": false,
-    "recentXp": 10284,
-    "longerXp": 78033,
-    "recentTop": [
-     "8.6k xp farming",
-     "1.4k xp herblore",
-     "368 xp magic"
-    ],
-    "longerTop": [
-     "24k xp farming",
-     "20k xp sailing",
-     "7.8k xp herblore"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 2
-   },
-   {
     "name": "Koala Juice",
     "updatedAt": "2026-11-26T01:07:48.860Z",
     "lastChangedAt": "2026-11-26T01:07:48.860Z",
@@ -566,6 +546,22 @@
     "longerTop": [],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "wetcarr0t",
+    "updatedAt": "2026-12-02T14:09:30.170Z",
+    "lastChangedAt": "2026-12-02T14:09:30.170Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 78033,
+    "recentTop": [],
+    "longerTop": [
+     "24k xp farming",
+     "20k xp sailing",
+     "7.8k xp herblore"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 2
    },
    {
     "name": "alpheta314",
