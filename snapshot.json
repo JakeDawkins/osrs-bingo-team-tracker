@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T02:10:33.000Z",
+ "generatedAt": "2026-12-03T02:20:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T02:10:33.000Z",
-   "end": "2026-12-03T02:10:33.000Z"
+   "start": "2026-12-02T02:20:31.000Z",
+   "end": "2026-12-03T02:20:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T02:10:33.000Z",
-   "end": "2026-12-03T02:10:33.000Z"
+   "start": "2026-11-26T02:20:31.000Z",
+   "end": "2026-12-03T02:20:31.000Z"
   }
  },
  "players": {
@@ -375,19 +375,19 @@
   "green": [
    {
     "name": "J usti",
-    "updatedAt": "2026-12-02T15:25:16.063Z",
-    "lastChangedAt": "2026-12-02T15:25:16.063Z",
+    "updatedAt": "2026-12-03T02:12:13.311Z",
+    "lastChangedAt": "2026-12-03T02:12:13.311Z",
     "stale": false,
-    "recentXp": 328632,
-    "longerXp": 3307310,
+    "recentXp": 383945,
+    "longerXp": 3362623,
     "recentTop": [
      "11 KQ",
      "1 Hespori",
      "1 Sol Heredit",
      "1 The Fractured Archive",
-     "112k xp strength",
-     "93k xp ranged",
-     "75k xp hitpoints"
+     "123k xp strength",
+     "101k xp ranged",
+     "85k xp hitpoints"
     ],
     "longerTop": [
      "117 Alchemical Hydra",
@@ -395,8 +395,8 @@
      "11 KQ",
      "6 The Fractured Archive",
      "1.03m xp ranged",
-     "557k xp hitpoints",
-     "496k xp strength"
+     "567k xp hitpoints",
+     "508k xp strength"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -2741,7 +2741,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
-       "text": "43k xp crafting"
+       "text": "45k xp crafting"
       },
       {
        "player": "oDapperDano",
