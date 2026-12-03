@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T15:10:33.000Z",
+ "generatedAt": "2026-12-03T15:20:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T15:10:33.000Z",
-   "end": "2026-12-03T15:10:33.000Z"
+   "start": "2026-12-02T15:20:33.000Z",
+   "end": "2026-12-03T15:20:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T15:10:33.000Z",
-   "end": "2026-12-03T15:10:33.000Z"
+   "start": "2026-11-26T15:20:33.000Z",
+   "end": "2026-12-03T15:20:33.000Z"
   }
  },
  "players": {
@@ -437,7 +437,7 @@
     "lastChangedAt": "2026-12-03T13:23:34.003Z",
     "stale": false,
     "recentXp": 293626,
-    "longerXp": 1758985,
+    "longerXp": 1619943,
     "recentTop": [
      "7 Scurrius",
      "137k xp ranged",
@@ -449,9 +449,9 @@
      "11 Hueycoatl",
      "7 Barrows chests",
      "7 Scurrius",
-     "324k xp attack",
-     "312k xp ranged",
-     "294k xp hitpoints"
+     "309k xp attack",
+     "271k xp hitpoints",
+     "258k xp ranged"
     ],
     "clogRecent": 1,
     "clogLonger": 7
@@ -772,7 +772,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "tracked",
-       "text": "19k xp agility"
+       "text": "17k xp agility"
       }
      ]
     }
@@ -961,7 +961,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "111k xp slayer"
+       "text": "100k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1167,7 +1167,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "111k xp slayer"
+       "text": "100k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -2339,7 +2339,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "111k xp slayer"
+       "text": "100k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -2397,7 +2397,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "tracked",
-       "text": "27k xp smithing"
+       "text": "19k xp smithing"
       }
      ]
     }
