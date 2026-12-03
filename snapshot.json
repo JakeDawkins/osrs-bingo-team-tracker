@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T14:10:34.000Z",
+ "generatedAt": "2026-12-03T14:20:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T14:10:34.000Z",
-   "end": "2026-12-03T14:10:34.000Z"
+   "start": "2026-12-02T14:20:33.000Z",
+   "end": "2026-12-03T14:20:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T14:10:34.000Z",
-   "end": "2026-12-03T14:10:34.000Z"
+   "start": "2026-11-26T14:20:33.000Z",
+   "end": "2026-12-03T14:20:33.000Z"
   }
  },
  "players": {
@@ -188,21 +188,21 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-03T01:45:55.732Z",
-    "lastChangedAt": "2026-12-03T01:45:55.732Z",
+    "updatedAt": "2026-12-03T14:16:26.080Z",
+    "lastChangedAt": "2026-12-03T14:16:26.080Z",
     "stale": false,
-    "recentXp": 145392,
-    "longerXp": 305507,
+    "recentXp": 165033,
+    "longerXp": 325148,
     "recentTop": [
-     "91k xp woodcutting",
-     "34k xp hunter",
-     "14k xp farming"
+     "93k xp woodcutting",
+     "38k xp hunter",
+     "26k xp farming"
     ],
     "longerTop": [
      "2 Hespori",
-     "163k xp woodcutting",
-     "65k xp farming",
-     "64k xp hunter"
+     "165k xp woodcutting",
+     "78k xp farming",
+     "69k xp hunter"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -1748,7 +1748,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
-       "text": "91k xp woodcutting"
+       "text": "93k xp woodcutting"
       },
       {
        "player": "surelythiskc",
@@ -2056,9 +2056,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 3.4,
+     "score": 4.4,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2067,6 +2067,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "30k xp farming"
+      },
+      {
+       "player": "matut0",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "26k xp farming"
       },
       {
        "player": "DiscoSnail",
@@ -2085,12 +2091,6 @@
        "window": "longer",
        "strength": "tracked",
        "text": "18k xp farming"
-      },
-      {
-       "player": "matut0",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "65k xp farming"
       },
       {
        "player": "Mobbiinn",
