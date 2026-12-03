@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T21:40:41.000Z",
+ "generatedAt": "2026-12-03T21:50:40.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T21:40:41.000Z",
-   "end": "2026-12-03T21:40:41.000Z"
+   "start": "2026-12-02T21:50:40.000Z",
+   "end": "2026-12-03T21:50:40.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T21:40:41.000Z",
-   "end": "2026-12-03T21:40:41.000Z"
+   "start": "2026-11-26T21:50:40.000Z",
+   "end": "2026-12-03T21:50:40.000Z"
   }
  },
  "players": {
@@ -210,12 +210,12 @@
     "updatedAt": "2026-12-03T17:24:29.360Z",
     "lastChangedAt": "2026-12-03T05:55:04.747Z",
     "stale": false,
-    "recentXp": 53070,
+    "recentXp": 29883,
     "longerXp": 480267,
     "recentTop": [
-     "21k xp crafting",
      "20k xp agility",
-     "6.2k xp herblore"
+     "6k xp herblore",
+     "1.9k xp crafting"
     ],
     "longerTop": [
      "1 Hespori",
@@ -225,27 +225,6 @@
     ],
     "clogRecent": 2,
     "clogLonger": 4
-   },
-   {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-03T18:11:29.941Z",
-    "lastChangedAt": "2026-12-03T18:11:29.941Z",
-    "stale": false,
-    "recentXp": 5915,
-    "longerXp": 1618268,
-    "recentTop": [
-     "5.9k xp magic"
-    ],
-    "longerTop": [
-     "1225 Brutus",
-     "46 Royal Titans",
-     "21 Grotesque Guardians",
-     "528k xp attack",
-     "373k xp hitpoints",
-     "251k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 5
    },
    {
     "name": "Menasos",
@@ -262,6 +241,25 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-03T18:11:29.941Z",
+    "lastChangedAt": "2026-12-03T18:11:29.941Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 1618268,
+    "recentTop": [],
+    "longerTop": [
+     "1225 Brutus",
+     "46 Royal Titans",
+     "21 Grotesque Guardians",
+     "528k xp attack",
+     "373k xp hitpoints",
+     "251k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 5
    },
    {
     "name": "bigswifty69",
@@ -2708,18 +2706,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 3,
-     "score": 2.9,
+     "score": 1.9,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
-      {
-       "player": "Girt",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "21k xp crafting"
-      },
       {
        "player": "Reinagayde",
        "window": "24h",
@@ -2731,6 +2723,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "25k xp crafting"
+      },
+      {
+       "player": "Girt",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "22k xp crafting"
       }
      ]
     },
