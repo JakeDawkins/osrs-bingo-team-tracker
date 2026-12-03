@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T13:10:36.000Z",
+ "generatedAt": "2026-12-03T13:19:15.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T13:10:36.000Z",
-   "end": "2026-12-03T13:10:36.000Z"
+   "start": "2026-12-02T13:19:15.000Z",
+   "end": "2026-12-03T13:19:15.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T13:10:36.000Z",
-   "end": "2026-12-03T13:10:36.000Z"
+   "start": "2026-11-26T13:19:15.000Z",
+   "end": "2026-12-03T13:19:15.000Z"
   }
  },
  "players": {
@@ -427,32 +427,6 @@
     "clogLonger": 1
    },
    {
-    "name": "oDapperDano",
-    "updatedAt": "2026-12-03T02:39:06.988Z",
-    "lastChangedAt": "2026-12-03T02:39:06.988Z",
-    "stale": false,
-    "recentXp": 237572,
-    "longerXp": 1586142,
-    "recentTop": [
-     "7 Scurrius",
-     "1 Amoxliatl",
-     "52k xp defence",
-     "47k xp ranged",
-     "46k xp hitpoints"
-    ],
-    "longerTop": [
-     "29 Brutus",
-     "11 Hueycoatl",
-     "7 Barrows chests",
-     "7 Scurrius",
-     "324k xp attack",
-     "251k xp hitpoints",
-     "182k xp ranged"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 7
-   },
-   {
     "name": "langilly",
     "updatedAt": "2026-12-03T08:39:38.662Z",
     "lastChangedAt": "2026-12-03T08:39:38.662Z",
@@ -523,6 +497,31 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "oDapperDano",
+    "updatedAt": "2026-12-03T02:39:06.988Z",
+    "lastChangedAt": "2026-12-03T02:39:06.988Z",
+    "stale": false,
+    "recentXp": 120783,
+    "longerXp": 1586142,
+    "recentTop": [
+     "7 Scurrius",
+     "39k xp defence",
+     "27k xp hitpoints",
+     "18k xp strength"
+    ],
+    "longerTop": [
+     "29 Brutus",
+     "11 Hueycoatl",
+     "7 Barrows chests",
+     "7 Scurrius",
+     "324k xp attack",
+     "251k xp hitpoints",
+     "182k xp ranged"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 7
    },
    {
     "name": "Koala Juice",
@@ -901,9 +900,9 @@
      ]
     },
     "green": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 6,
-     "score": 1.68,
+     "score": 1.33,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -932,12 +931,6 @@
        "text": "41k xp combat, no boss KC"
       },
       {
-       "player": "oDapperDano",
-       "window": "24h",
-       "strength": "guess",
-       "text": "33k xp slayer"
-      },
-      {
        "player": "air5wolf",
        "window": "longer",
        "strength": "guess",
@@ -954,6 +947,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "129k xp slayer"
+      },
+      {
+       "player": "oDapperDano",
+       "window": "longer",
+       "strength": "guess",
+       "text": "111k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1101,9 +1100,9 @@
      ]
     },
     "green": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 6,
-     "score": 1.68,
+     "score": 1.33,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1132,12 +1131,6 @@
        "text": "41k xp combat, no boss KC"
       },
       {
-       "player": "oDapperDano",
-       "window": "24h",
-       "strength": "guess",
-       "text": "33k xp slayer"
-      },
-      {
        "player": "air5wolf",
        "window": "longer",
        "strength": "guess",
@@ -1154,6 +1147,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "129k xp slayer"
+      },
+      {
+       "player": "oDapperDano",
+       "window": "longer",
+       "strength": "guess",
+       "text": "111k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1571,17 +1570,17 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 1.6,
+     "score": 0.6,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "oDapperDano",
-       "window": "24h",
+       "window": "longer",
        "strength": "tracked",
-       "text": "1 Amoxliatl"
+       "text": "2 Amoxliatl"
       },
       {
        "player": "VitamineMe",
@@ -2267,9 +2266,9 @@
      ]
     },
     "green": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 6,
-     "score": 1.68,
+     "score": 1.33,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2298,12 +2297,6 @@
        "text": "41k xp combat, no boss KC"
       },
       {
-       "player": "oDapperDano",
-       "window": "24h",
-       "strength": "guess",
-       "text": "33k xp slayer"
-      },
-      {
        "player": "air5wolf",
        "window": "longer",
        "strength": "guess",
@@ -2320,6 +2313,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "129k xp slayer"
+      },
+      {
+       "player": "oDapperDano",
+       "window": "longer",
+       "strength": "guess",
+       "text": "111k xp slayer"
       },
       {
        "player": "VitamineMe",
