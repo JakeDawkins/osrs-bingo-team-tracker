@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T19:30:36.000Z",
+ "generatedAt": "2026-12-03T19:40:41.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T19:30:36.000Z",
-   "end": "2026-12-03T19:30:36.000Z"
+   "start": "2026-12-02T19:40:41.000Z",
+   "end": "2026-12-03T19:40:41.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T19:30:36.000Z",
-   "end": "2026-12-03T19:30:36.000Z"
+   "start": "2026-11-26T19:40:41.000Z",
+   "end": "2026-12-03T19:40:41.000Z"
   }
  },
  "players": {
@@ -207,7 +207,7 @@
     "lastChangedAt": "2026-12-03T16:14:37.562Z",
     "stale": false,
     "recentXp": 83871,
-    "longerXp": 6174673,
+    "longerXp": 6118401,
     "recentTop": [
      "2 Royal Titans",
      "35k xp agility",
@@ -216,15 +216,15 @@
     ],
     "longerTop": [
      "14 Barrows chests",
-     "11 Grotesque Guardians",
      "6 Giant Mole",
      "5 Moons chests",
+     "4 Amoxliatl",
      "990k xp cooking",
-     "835k xp hitpoints",
-     "690k xp strength"
+     "825k xp hitpoints",
+     "682k xp strength"
     ],
     "clogRecent": 0,
-    "clogLonger": 13
+    "clogLonger": 12
    },
    {
     "name": "IR0N RYAN",
@@ -423,25 +423,25 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-03T13:23:34.003Z",
-    "lastChangedAt": "2026-12-03T13:23:34.003Z",
+    "updatedAt": "2026-12-03T19:30:40.983Z",
+    "lastChangedAt": "2026-12-03T19:30:40.983Z",
     "stale": false,
-    "recentXp": 293626,
-    "longerXp": 1619943,
+    "recentXp": 389520,
+    "longerXp": 1715837,
     "recentTop": [
      "7 Scurrius",
-     "137k xp ranged",
-     "70k xp hitpoints",
-     "39k xp defence"
+     "189k xp ranged",
+     "90k xp hitpoints",
+     "40k xp defence"
     ],
     "longerTop": [
      "29 Brutus",
      "11 Hueycoatl",
      "7 Barrows chests",
      "7 Scurrius",
+     "310k xp ranged",
      "309k xp attack",
-     "271k xp hitpoints",
-     "258k xp ranged"
+     "292k xp hitpoints"
     ],
     "clogRecent": 1,
     "clogLonger": 7
@@ -474,7 +474,7 @@
     "lastChangedAt": "2026-12-03T00:41:39.808Z",
     "stale": false,
     "recentXp": 196289,
-    "longerXp": 2536149,
+    "longerXp": 2308665,
     "recentTop": [
      "53k xp ranged",
      "44k xp defence",
@@ -488,7 +488,7 @@
      "310k xp ranged"
     ],
     "clogRecent": 0,
-    "clogLonger": 2
+    "clogLonger": 1
    },
    {
     "name": "VitamineMe",
@@ -741,8 +741,8 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 4,
-     "score": 1.2,
+     "peopleLonger": 3,
+     "score": 0.9,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
@@ -751,12 +751,6 @@
        "window": "longer",
        "strength": "tracked",
        "text": "246k xp agility"
-      },
-      {
-       "player": "i like plant",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "67k xp agility"
       },
       {
        "player": "J usti",
@@ -1429,7 +1423,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "partial",
-       "text": "11 Grotesque Guardians"
+       "text": "3 Grotesque Guardians"
       },
       {
        "player": "Mobbiinn",
@@ -1538,7 +1532,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "tracked",
-       "text": "49k xp thieving"
+       "text": "50k xp thieving"
       },
       {
        "player": "VitamineMe",
@@ -1872,7 +1866,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "49k xp thieving"
+       "text": "50k xp thieving"
       },
       {
        "player": "VitamineMe",
@@ -2101,17 +2095,11 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 4,
-     "score": 1.2,
+     "peopleLonger": 3,
+     "score": 0.9,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
-      {
-       "player": "i like plant",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "140k xp farming"
-      },
       {
        "player": "J usti",
        "window": "longer",
@@ -2770,7 +2758,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "tracked",
-       "text": "91k xp crafting"
+       "text": "92k xp crafting"
       }
      ]
     }
@@ -2859,7 +2847,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "49k xp thieving"
+       "text": "50k xp thieving"
       },
       {
        "player": "VitamineMe",
