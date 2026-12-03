@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T16:50:32.000Z",
+ "generatedAt": "2026-12-03T17:00:39.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T16:50:32.000Z",
-   "end": "2026-12-03T16:50:32.000Z"
+   "start": "2026-12-02T17:00:39.000Z",
+   "end": "2026-12-03T17:00:39.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T16:50:32.000Z",
-   "end": "2026-12-03T16:50:32.000Z"
+   "start": "2026-11-26T17:00:39.000Z",
+   "end": "2026-12-03T17:00:39.000Z"
   }
  },
  "players": {
@@ -134,30 +134,6 @@
     ],
     "clogRecent": 2,
     "clogLonger": 11
-   },
-   {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-02T21:49:33.426Z",
-    "lastChangedAt": "2026-12-02T21:49:33.426Z",
-    "stale": false,
-    "recentXp": 205100,
-    "longerXp": 1695218,
-    "recentTop": [
-     "46 Royal Titans",
-     "52k xp strength",
-     "50k xp ranged",
-     "49k xp hitpoints"
-    ],
-    "longerTop": [
-     "1225 Brutus",
-     "46 Royal Titans",
-     "28 Grotesque Guardians",
-     "537k xp attack",
-     "382k xp hitpoints",
-     "251k xp ranged"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 5
    },
    {
     "name": "matut0",
@@ -285,6 +261,25 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-02T21:49:33.426Z",
+    "lastChangedAt": "2026-12-02T21:49:33.426Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 1695218,
+    "recentTop": [],
+    "longerTop": [
+     "1225 Brutus",
+     "46 Royal Titans",
+     "28 Grotesque Guardians",
+     "537k xp attack",
+     "382k xp hitpoints",
+     "251k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 5
    },
    {
     "name": "bigswifty69",
@@ -1237,18 +1232,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 4,
-     "score": 4.2,
+     "score": 3.2,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
-      {
-       "player": "IR0N RYAN",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "46 Royal Titans"
-      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -1260,6 +1249,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "59 Royal Titans"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "46 Royal Titans"
       },
       {
        "player": "liymxd",
