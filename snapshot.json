@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T22:40:30.000Z",
+ "generatedAt": "2026-12-03T22:50:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T22:40:30.000Z",
-   "end": "2026-12-03T22:40:30.000Z"
+   "start": "2026-12-02T22:50:32.000Z",
+   "end": "2026-12-03T22:50:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T22:40:30.000Z",
-   "end": "2026-12-03T22:40:30.000Z"
+   "start": "2026-11-26T22:50:32.000Z",
+   "end": "2026-12-03T22:50:32.000Z"
   }
  },
  "players": {
@@ -131,32 +131,6 @@
     "clogLonger": 0
    },
    {
-    "name": "ImChill",
-    "updatedAt": "2026-12-03T22:32:27.374Z",
-    "lastChangedAt": "2026-12-03T22:32:27.374Z",
-    "stale": false,
-    "recentXp": 131694,
-    "longerXp": 232496,
-    "recentTop": [
-     "13 Amoxliatl",
-     "7 Royal Titans",
-     "3 Corrupted Gauntlet",
-     "33k xp attack",
-     "28k xp agility",
-     "25k xp hitpoints"
-    ],
-    "longerTop": [
-     "29 Amoxliatl",
-     "7 Royal Titans",
-     "6 Corrupted Gauntlet",
-     "71k xp attack",
-     "46k xp hitpoints",
-     "42k xp agility"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 2
-   },
-   {
     "name": "matut0",
     "updatedAt": "2026-12-03T21:05:19.206Z",
     "lastChangedAt": "2026-12-03T21:05:19.206Z",
@@ -177,6 +151,32 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "ImChill",
+    "updatedAt": "2026-12-03T22:32:27.374Z",
+    "lastChangedAt": "2026-12-03T22:32:27.374Z",
+    "stale": false,
+    "recentXp": 103444,
+    "longerXp": 232496,
+    "recentTop": [
+     "13 Amoxliatl",
+     "7 Royal Titans",
+     "3 Corrupted Gauntlet",
+     "33k xp attack",
+     "25k xp hitpoints",
+     "18k xp strength"
+    ],
+    "longerTop": [
+     "29 Amoxliatl",
+     "7 Royal Titans",
+     "6 Corrupted Gauntlet",
+     "71k xp attack",
+     "46k xp hitpoints",
+     "42k xp agility"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 2
    },
    {
     "name": "kendarthe0rc",
@@ -675,9 +675,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 7,
+     "peopleNow": 6,
      "peopleLonger": 11,
-     "score": 10.3,
+     "score": 9.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -692,12 +692,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "20k xp agility"
-      },
-      {
-       "player": "ImChill",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "28k xp agility"
       },
       {
        "player": "IR0N RYAN",
@@ -728,6 +722,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "37k xp agility"
+      },
+      {
+       "player": "ImChill",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "42k xp agility"
       },
       {
        "player": "liymxd",
