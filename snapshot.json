@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T08:00:40.000Z",
+ "generatedAt": "2026-12-03T08:10:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,18 +27,41 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T08:00:40.000Z",
-   "end": "2026-12-03T08:00:40.000Z"
+   "start": "2026-12-02T08:10:34.000Z",
+   "end": "2026-12-03T08:10:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T08:00:40.000Z",
-   "end": "2026-12-03T08:00:40.000Z"
+   "start": "2026-11-26T08:10:34.000Z",
+   "end": "2026-12-03T08:10:34.000Z"
   }
  },
  "players": {
   "red": [
+   {
+    "name": "DiscoSnail",
+    "updatedAt": "2026-12-03T08:08:20.945Z",
+    "lastChangedAt": "2026-12-03T08:08:20.945Z",
+    "stale": false,
+    "recentXp": 623949,
+    "longerXp": 2465847,
+    "recentTop": [
+     "2 Giant Mole",
+     "258k xp cooking",
+     "147k xp hunter",
+     "67k xp agility"
+    ],
+    "longerTop": [
+     "152 Kraken",
+     "2 Giant Mole",
+     "394k xp ranged",
+     "376k xp hitpoints",
+     "350k xp attack"
+    ],
+    "clogRecent": 8,
+    "clogLonger": 11
+   },
    {
     "name": "Reinagayde",
     "updatedAt": "2026-12-03T05:07:28.190Z",
@@ -60,27 +83,6 @@
      "229k xp agility"
     ],
     "clogRecent": 1,
-    "clogLonger": 11
-   },
-   {
-    "name": "DiscoSnail",
-    "updatedAt": "2026-12-02T21:17:09.196Z",
-    "lastChangedAt": "2026-12-02T21:17:09.196Z",
-    "stale": false,
-    "recentXp": 588134,
-    "longerXp": 2430032,
-    "recentTop": [
-     "258k xp cooking",
-     "147k xp hunter",
-     "64k xp farming"
-    ],
-    "longerTop": [
-     "152 Kraken",
-     "394k xp ranged",
-     "376k xp hitpoints",
-     "349k xp attack"
-    ],
-    "clogRecent": 8,
     "clogLonger": 11
    },
    {
@@ -373,6 +375,30 @@
   ],
   "green": [
    {
+    "name": "hoilmion",
+    "updatedAt": "2026-12-03T08:01:47.064Z",
+    "lastChangedAt": "2026-12-03T08:01:47.064Z",
+    "stale": false,
+    "recentXp": 484813,
+    "longerXp": 1855264,
+    "recentTop": [
+     "371k xp mining",
+     "102k xp prayer",
+     "11k xp cooking"
+    ],
+    "longerTop": [
+     "28 Hueycoatl",
+     "25 Dagannoth Rex",
+     "21 Moons chests",
+     "4 Crazy Archaeologist",
+     "720k xp mining",
+     "254k xp strength",
+     "202k xp cooking"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 28
+   },
+   {
     "name": "J usti",
     "updatedAt": "2026-12-03T06:21:25.652Z",
     "lastChangedAt": "2026-12-03T06:21:25.652Z",
@@ -396,30 +422,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
-   },
-   {
-    "name": "hoilmion",
-    "updatedAt": "2026-12-03T04:59:30.313Z",
-    "lastChangedAt": "2026-12-03T04:40:12.389Z",
-    "stale": false,
-    "recentXp": 371736,
-    "longerXp": 1742187,
-    "recentTop": [
-     "258k xp mining",
-     "102k xp prayer",
-     "11k xp cooking"
-    ],
-    "longerTop": [
-     "28 Hueycoatl",
-     "25 Dagannoth Rex",
-     "21 Moons chests",
-     "4 Crazy Archaeologist",
-     "607k xp mining",
-     "254k xp strength",
-     "202k xp cooking"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 28
    },
    {
     "name": "oDapperDano",
@@ -685,7 +687,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "tracked",
-       "text": "62k xp agility"
+       "text": "67k xp agility"
       },
       {
        "player": "Girt",
@@ -827,12 +829,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 9,
-     "score": 1.29,
+     "score": 1.65,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "DiscoSnail",
+       "window": "24h",
+       "strength": "guess",
+       "text": "44k xp combat, no boss KC"
+      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -844,12 +852,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "94k xp combat, no boss KC"
-      },
-      {
-       "player": "DiscoSnail",
-       "window": "longer",
-       "strength": "guess",
-       "text": "299k xp slayer"
       },
       {
        "player": "eileenie",
@@ -1021,12 +1023,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 9,
-     "score": 1.29,
+     "score": 1.65,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "DiscoSnail",
+       "window": "24h",
+       "strength": "guess",
+       "text": "44k xp combat, no boss KC"
+      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -1038,12 +1046,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "94k xp combat, no boss KC"
-      },
-      {
-       "player": "DiscoSnail",
-       "window": "longer",
-       "strength": "guess",
-       "text": "299k xp slayer"
       },
       {
        "player": "eileenie",
@@ -1860,12 +1862,19 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "active",
+     "evidence": [
+      {
+       "player": "DiscoSnail",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "2 Giant Mole"
+      }
+     ]
     },
     "green": {
      "peopleNow": 0,
@@ -2156,12 +2165,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 9,
-     "score": 1.29,
+     "score": 1.65,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "DiscoSnail",
+       "window": "24h",
+       "strength": "guess",
+       "text": "44k xp combat, no boss KC"
+      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -2173,12 +2188,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "94k xp combat, no boss KC"
-      },
-      {
-       "player": "DiscoSnail",
-       "window": "longer",
-       "strength": "guess",
-       "text": "299k xp slayer"
       },
       {
        "player": "eileenie",
@@ -2702,7 +2711,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "tracked",
-       "text": "24k xp crafting"
+       "text": "25k xp crafting"
       },
       {
        "player": "Girt",
@@ -2763,12 +2772,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 4,
-     "score": 1.12,
+     "score": 1.47,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "DiscoSnail",
+       "window": "24h",
+       "strength": "guess",
+       "text": "44k xp combat, no boss KC"
+      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
