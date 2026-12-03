@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T23:00:36.000Z",
+ "generatedAt": "2026-12-03T23:10:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T23:00:36.000Z",
-   "end": "2026-12-03T23:00:36.000Z"
+   "start": "2026-12-02T23:10:31.000Z",
+   "end": "2026-12-03T23:10:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T23:00:36.000Z",
-   "end": "2026-12-03T23:00:36.000Z"
+   "start": "2026-11-26T23:10:31.000Z",
+   "end": "2026-12-03T23:10:31.000Z"
   }
  },
  "players": {
@@ -446,28 +446,6 @@
     "clogLonger": 1
    },
    {
-    "name": "i like plant",
-    "updatedAt": "2026-12-03T21:54:07.752Z",
-    "lastChangedAt": "2026-12-03T21:54:07.752Z",
-    "stale": false,
-    "recentXp": 200538,
-    "longerXp": 2351495,
-    "recentTop": [
-     "65k xp ranged",
-     "52k xp sailing",
-     "28k xp hitpoints"
-    ],
-    "longerTop": [
-     "17 Corrupted Gauntlet",
-     "2 Tempoross",
-     "836k xp sailing",
-     "620k xp woodcutting",
-     "322k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "VitamineMe",
     "updatedAt": "2026-12-03T22:16:53.101Z",
     "lastChangedAt": "2026-12-03T22:16:53.101Z",
@@ -514,6 +492,28 @@
     ],
     "clogRecent": 0,
     "clogLonger": 27
+   },
+   {
+    "name": "i like plant",
+    "updatedAt": "2026-12-03T21:54:07.752Z",
+    "lastChangedAt": "2026-12-03T21:54:07.752Z",
+    "stale": false,
+    "recentXp": 63979,
+    "longerXp": 2351495,
+    "recentTop": [
+     "52k xp sailing",
+     "12k xp ranged",
+     "532 xp magic"
+    ],
+    "longerTop": [
+     "17 Corrupted Gauntlet",
+     "2 Tempoross",
+     "836k xp sailing",
+     "620k xp woodcutting",
+     "322k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
    },
    {
     "name": "Koala Juice",
@@ -893,24 +893,12 @@
      ]
     },
     "green": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 6,
-     "score": 1.68,
+     "score": 1.33,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "i like plant",
-       "window": "24h",
-       "strength": "guess",
-       "text": "21k xp slayer"
-      },
-      {
-       "player": "i like plant",
-       "window": "24h",
-       "strength": "guess",
-       "text": "127k xp combat, no boss KC"
-      },
       {
        "player": "J usti",
        "window": "24h",
@@ -940,6 +928,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
+      },
+      {
+       "player": "i like plant",
+       "window": "longer",
+       "strength": "guess",
+       "text": "64k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -1093,24 +1087,12 @@
      ]
     },
     "green": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 6,
-     "score": 1.68,
+     "score": 1.33,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "i like plant",
-       "window": "24h",
-       "strength": "guess",
-       "text": "21k xp slayer"
-      },
-      {
-       "player": "i like plant",
-       "window": "24h",
-       "strength": "guess",
-       "text": "127k xp combat, no boss KC"
-      },
       {
        "player": "J usti",
        "window": "24h",
@@ -1140,6 +1122,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
+      },
+      {
+       "player": "i like plant",
+       "window": "longer",
+       "strength": "guess",
+       "text": "64k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -2247,24 +2235,12 @@
      ]
     },
     "green": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 6,
-     "score": 1.68,
+     "score": 1.33,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "i like plant",
-       "window": "24h",
-       "strength": "guess",
-       "text": "21k xp slayer"
-      },
-      {
-       "player": "i like plant",
-       "window": "24h",
-       "strength": "guess",
-       "text": "127k xp combat, no boss KC"
-      },
       {
        "player": "J usti",
        "window": "24h",
@@ -2294,6 +2270,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "480k xp combat, no boss KC"
+      },
+      {
+       "player": "i like plant",
+       "window": "longer",
+       "strength": "guess",
+       "text": "64k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -2795,18 +2777,12 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 3,
-     "score": 1.01,
+     "score": 0.66,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "i like plant",
-       "window": "24h",
-       "strength": "guess",
-       "text": "127k xp combat, no boss KC"
-      },
       {
        "player": "langilly",
        "window": "24h",
