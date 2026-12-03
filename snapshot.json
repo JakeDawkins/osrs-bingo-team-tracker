@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T04:00:42.000Z",
+ "generatedAt": "2026-12-03T04:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T04:00:42.000Z",
-   "end": "2026-12-03T04:00:42.000Z"
+   "start": "2026-12-02T04:10:30.000Z",
+   "end": "2026-12-03T04:10:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T04:00:42.000Z",
-   "end": "2026-12-03T04:00:42.000Z"
+   "start": "2026-11-26T04:10:30.000Z",
+   "end": "2026-12-03T04:10:30.000Z"
   }
  },
  "players": {
@@ -374,16 +374,16 @@
     "updatedAt": "2026-12-03T02:12:13.311Z",
     "lastChangedAt": "2026-12-03T02:12:13.311Z",
     "stale": false,
-    "recentXp": 383945,
+    "recentXp": 366921,
     "longerXp": 3362623,
     "recentTop": [
-     "11 KQ",
+     "5 KQ",
      "1 Hespori",
      "1 Sol Heredit",
      "1 The Fractured Archive",
-     "123k xp strength",
+     "119k xp strength",
      "101k xp ranged",
-     "85k xp hitpoints"
+     "81k xp hitpoints"
     ],
     "longerTop": [
      "117 Alchemical Hydra",
@@ -1419,7 +1419,7 @@
        "player": "J usti",
        "window": "24h",
        "strength": "partial",
-       "text": "11 KQ"
+       "text": "5 KQ"
       },
       {
        "player": "VitamineMe",
@@ -1939,7 +1939,7 @@
        "player": "J usti",
        "window": "24h",
        "strength": "partial",
-       "text": "11 KQ"
+       "text": "5 KQ"
       },
       {
        "player": "VitamineMe",
