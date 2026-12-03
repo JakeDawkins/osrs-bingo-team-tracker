@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T07:00:39.000Z",
+ "generatedAt": "2026-12-03T07:10:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T07:00:39.000Z",
-   "end": "2026-12-03T07:00:39.000Z"
+   "start": "2026-12-02T07:10:35.000Z",
+   "end": "2026-12-03T07:10:35.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T07:00:39.000Z",
-   "end": "2026-12-03T07:00:39.000Z"
+   "start": "2026-11-26T07:10:35.000Z",
+   "end": "2026-12-03T07:10:35.000Z"
   }
  },
  "players": {
@@ -85,20 +85,20 @@
    },
    {
     "name": "prae rafras",
-    "updatedAt": "2026-12-03T00:38:08.530Z",
-    "lastChangedAt": "2026-12-03T00:38:08.530Z",
+    "updatedAt": "2026-12-03T07:04:52.637Z",
+    "lastChangedAt": "2026-12-03T07:04:52.637Z",
     "stale": false,
-    "recentXp": 309647,
-    "longerXp": 309647,
+    "recentXp": 466283,
+    "longerXp": 466283,
     "recentTop": [
-     "282k xp thieving",
-     "16k xp runecrafting",
-     "11k xp strength"
+     "408k xp thieving",
+     "16k xp strength",
+     "16k xp runecrafting"
     ],
     "longerTop": [
-     "282k xp thieving",
-     "16k xp runecrafting",
-     "11k xp strength"
+     "408k xp thieving",
+     "16k xp strength",
+     "16k xp runecrafting"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -371,13 +371,13 @@
     "updatedAt": "2026-12-03T06:21:25.652Z",
     "lastChangedAt": "2026-12-03T06:21:25.652Z",
     "stale": false,
-    "recentXp": 477168,
+    "recentXp": 442289,
     "longerXp": 3290060,
     "recentTop": [
      "4 The Fractured Archive",
-     "180k xp ranged",
+     "158k xp ranged",
      "127k xp strength",
-     "111k xp hitpoints"
+     "104k xp hitpoints"
     ],
     "longerTop": [
      "71 Alchemical Hydra",
@@ -1472,7 +1472,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "tracked",
-       "text": "282k xp thieving"
+       "text": "408k xp thieving"
       },
       {
        "player": "surelythiskc",
@@ -1806,7 +1806,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "guess",
-       "text": "282k xp thieving"
+       "text": "408k xp thieving"
       },
       {
        "player": "surelythiskc",
@@ -2767,7 +2767,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "guess",
-       "text": "282k xp thieving"
+       "text": "408k xp thieving"
       },
       {
        "player": "eileenie",
