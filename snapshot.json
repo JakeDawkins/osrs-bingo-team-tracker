@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T21:30:30.000Z",
+ "generatedAt": "2026-12-03T21:40:41.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T21:30:30.000Z",
-   "end": "2026-12-03T21:30:30.000Z"
+   "start": "2026-12-02T21:40:41.000Z",
+   "end": "2026-12-03T21:40:41.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T21:30:30.000Z",
-   "end": "2026-12-03T21:30:30.000Z"
+   "start": "2026-11-26T21:40:41.000Z",
+   "end": "2026-12-03T21:40:41.000Z"
   }
  },
  "players": {
@@ -311,16 +311,16 @@
     "lastChangedAt": "2026-12-02T04:59:12.970Z",
     "stale": false,
     "recentXp": 0,
-    "longerXp": 2718813,
+    "longerXp": 2591782,
     "recentTop": [],
     "longerTop": [
      "96 Cerberus",
      "42 KBD",
      "21 Hueycoatl",
      "10 Shellbane Gryphon",
-     "400k xp woodcutting",
      "356k xp herblore",
-     "339k xp strength"
+     "339k xp strength",
+     "313k xp woodcutting"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -740,7 +740,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "tracked",
-       "text": "127k xp agility"
+       "text": "90k xp agility"
       }
      ]
     },
@@ -1522,7 +1522,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "tracked",
-       "text": "171k xp thieving"
+       "text": "169k xp thieving"
       }
      ]
     },
@@ -1746,7 +1746,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "400k xp woodcutting"
+       "text": "313k xp woodcutting"
       }
      ]
     },
@@ -1856,7 +1856,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "171k xp thieving"
+       "text": "169k xp thieving"
       }
      ]
     },
@@ -2813,7 +2813,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "171k xp thieving"
+       "text": "169k xp thieving"
       }
      ]
     },
