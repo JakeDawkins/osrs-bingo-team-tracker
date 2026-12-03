@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T00:40:33.000Z",
+ "generatedAt": "2026-12-03T00:50:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T00:40:33.000Z",
-   "end": "2026-12-03T00:40:33.000Z"
+   "start": "2026-12-02T00:50:31.000Z",
+   "end": "2026-12-03T00:50:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T00:40:33.000Z",
-   "end": "2026-12-03T00:40:33.000Z"
+   "start": "2026-11-26T00:50:31.000Z",
+   "end": "2026-12-03T00:50:31.000Z"
   }
  },
  "players": {
@@ -403,12 +403,34 @@
     "clogLonger": 1
    },
    {
+    "name": "i like plant",
+    "updatedAt": "2026-12-03T00:41:39.808Z",
+    "lastChangedAt": "2026-12-03T00:41:39.808Z",
+    "stale": false,
+    "recentXp": 262114,
+    "longerXp": 2759298,
+    "recentTop": [
+     "75k xp woodcutting",
+     "53k xp ranged",
+     "44k xp defence"
+    ],
+    "longerTop": [
+     "17 Corrupted Gauntlet",
+     "2 Tempoross",
+     "806k xp sailing",
+     "620k xp woodcutting",
+     "310k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 2
+   },
+   {
     "name": "hoilmion",
     "updatedAt": "2026-12-02T20:57:42.389Z",
     "lastChangedAt": "2026-12-02T07:06:51.805Z",
     "stale": false,
     "recentXp": 184645,
-    "longerXp": 1468272,
+    "longerXp": 1411797,
     "recentTop": [
      "106k xp mining",
      "72k xp prayer",
@@ -452,28 +474,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 6
-   },
-   {
-    "name": "i like plant",
-    "updatedAt": "2026-12-02T23:02:42.602Z",
-    "lastChangedAt": "2026-12-02T23:02:42.602Z",
-    "stale": false,
-    "recentXp": 125555,
-    "longerXp": 2622739,
-    "recentTop": [
-     "75k xp woodcutting",
-     "29k xp defence",
-     "10k xp hitpoints"
-    ],
-    "longerTop": [
-     "17 Corrupted Gauntlet",
-     "2 Tempoross",
-     "806k xp sailing",
-     "620k xp woodcutting",
-     "277k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 2
    },
    {
     "name": "wetcarr0t",
@@ -910,7 +910,13 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "42k xp combat, no boss KC"
+       "text": "29k xp slayer"
+      },
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "guess",
+       "text": "156k xp combat, no boss KC"
       },
       {
        "player": "oDapperDano",
@@ -1098,7 +1104,13 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "42k xp combat, no boss KC"
+       "text": "29k xp slayer"
+      },
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "guess",
+       "text": "156k xp combat, no boss KC"
       },
       {
        "player": "oDapperDano",
@@ -1721,7 +1733,7 @@
        "player": "hoilmion",
        "window": "longer",
        "strength": "guess",
-       "text": "173k xp woodcutting"
+       "text": "123k xp woodcutting"
       },
       {
        "player": "J usti",
@@ -2239,7 +2251,13 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "42k xp combat, no boss KC"
+       "text": "29k xp slayer"
+      },
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "guess",
+       "text": "156k xp combat, no boss KC"
       },
       {
        "player": "oDapperDano",
@@ -2444,7 +2462,7 @@
        "player": "hoilmion",
        "window": "longer",
        "strength": "guess",
-       "text": "29k xp sailing"
+       "text": "26k xp sailing"
       },
       {
        "player": "i like plant",
@@ -2780,7 +2798,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "42k xp combat, no boss KC"
+       "text": "156k xp combat, no boss KC"
       },
       {
        "player": "air5wolf",
