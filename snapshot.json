@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T03:40:31.000Z",
+ "generatedAt": "2026-12-03T03:50:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T03:40:31.000Z",
-   "end": "2026-12-03T03:40:31.000Z"
+   "start": "2026-12-02T03:50:35.000Z",
+   "end": "2026-12-03T03:50:35.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T03:40:31.000Z",
-   "end": "2026-12-03T03:40:31.000Z"
+   "start": "2026-11-26T03:50:35.000Z",
+   "end": "2026-12-03T03:50:35.000Z"
   }
  },
  "players": {
@@ -243,29 +243,6 @@
     "clogLonger": 1
    },
    {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-02T22:40:19.852Z",
-    "lastChangedAt": "2026-12-02T04:59:12.970Z",
-    "stale": false,
-    "recentXp": 29020,
-    "longerXp": 3051720,
-    "recentTop": [
-     "17k xp agility",
-     "12k xp fletching"
-    ],
-    "longerTop": [
-     "96 Cerberus",
-     "42 KBD",
-     "21 Hueycoatl",
-     "10 Shellbane Gryphon",
-     "400k xp woodcutting",
-     "356k xp herblore",
-     "339k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 3
-   },
-   {
     "name": "Menasos",
     "updatedAt": "2026-12-01T20:57:21.792Z",
     "lastChangedAt": "2026-12-01T20:57:21.792Z",
@@ -323,6 +300,26 @@
     ],
     "clogRecent": 0,
     "clogLonger": 11
+   },
+   {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-02T22:40:19.852Z",
+    "lastChangedAt": "2026-12-02T04:59:12.970Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 3051720,
+    "recentTop": [],
+    "longerTop": [
+     "96 Cerberus",
+     "42 KBD",
+     "21 Hueycoatl",
+     "10 Shellbane Gryphon",
+     "400k xp woodcutting",
+     "356k xp herblore",
+     "339k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 3
    },
    {
     "name": "eileenie",
@@ -447,30 +444,6 @@
     ],
     "clogRecent": 2,
     "clogLonger": 7
-   },
-   {
-    "name": "hoilmion",
-    "updatedAt": "2026-12-02T20:57:42.389Z",
-    "lastChangedAt": "2026-12-02T07:06:51.805Z",
-    "stale": false,
-    "recentXp": 184645,
-    "longerXp": 1411797,
-    "recentTop": [
-     "106k xp mining",
-     "72k xp prayer",
-     "6.4k xp cooking"
-    ],
-    "longerTop": [
-     "28 Hueycoatl",
-     "25 Dagannoth Rex",
-     "21 Moons chests",
-     "4 Crazy Archaeologist",
-     "349k xp mining",
-     "254k xp strength",
-     "191k xp cooking"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 28
    },
    {
     "name": "VitamineMe",
@@ -651,6 +624,26 @@
     "clogLonger": 0
    },
    {
+    "name": "hoilmion",
+    "updatedAt": "2026-12-02T20:57:42.389Z",
+    "lastChangedAt": "2026-12-02T07:06:51.805Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 1411797,
+    "recentTop": [],
+    "longerTop": [
+     "28 Hueycoatl",
+     "25 Dagannoth Rex",
+     "21 Moons chests",
+     "4 Crazy Archaeologist",
+     "349k xp mining",
+     "254k xp strength",
+     "191k xp cooking"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 28
+   },
+   {
     "name": "FatNuts",
     "updatedAt": "2026-11-23T23:25:20.484Z",
     "lastChangedAt": "2026-11-23T23:25:20.484Z",
@@ -678,11 +671,11 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 9,
-     "score": 5.7,
+     "score": 4.7,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
       {
        "player": "DiscoSnail",
@@ -695,12 +688,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "103k xp agility"
-      },
-      {
-       "player": "surelythiskc",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "17k xp agility"
       },
       {
        "player": "dr loads",
@@ -737,6 +724,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "229k xp agility"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "211k xp agility"
       }
      ]
     },
