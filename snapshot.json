@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T16:20:34.000Z",
+ "generatedAt": "2026-12-03T16:30:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T16:20:34.000Z",
-   "end": "2026-12-03T16:20:34.000Z"
+   "start": "2026-12-02T16:30:33.000Z",
+   "end": "2026-12-03T16:30:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T16:20:34.000Z",
-   "end": "2026-12-03T16:20:34.000Z"
+   "start": "2026-11-26T16:30:33.000Z",
+   "end": "2026-12-03T16:30:33.000Z"
   }
  },
  "players": {
@@ -88,7 +88,7 @@
     "lastChangedAt": "2026-12-03T16:14:37.562Z",
     "stale": false,
     "recentXp": 416734,
-    "longerXp": 6256071,
+    "longerXp": 6174673,
     "recentTop": [
      "6 Giant Mole",
      "4 Amoxliatl",
@@ -208,6 +208,29 @@
     "clogLonger": 0
    },
    {
+    "name": "ImChill",
+    "updatedAt": "2026-12-03T16:22:12.878Z",
+    "lastChangedAt": "2026-12-03T16:22:12.878Z",
+    "stale": false,
+    "recentXp": 84659,
+    "longerXp": 129052,
+    "recentTop": [
+     "16 Amoxliatl",
+     "38k xp attack",
+     "34k xp agility",
+     "13k xp hitpoints"
+    ],
+    "longerTop": [
+     "16 Amoxliatl",
+     "3 Corrupted Gauntlet",
+     "42k xp agility",
+     "38k xp attack",
+     "21k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
     "name": "Girt",
     "updatedAt": "2026-12-03T05:55:04.747Z",
     "lastChangedAt": "2026-12-03T05:55:04.747Z",
@@ -227,29 +250,6 @@
     ],
     "clogRecent": 2,
     "clogLonger": 4
-   },
-   {
-    "name": "ImChill",
-    "updatedAt": "2026-12-02T22:44:08.234Z",
-    "lastChangedAt": "2026-12-02T22:44:08.234Z",
-    "stale": false,
-    "recentXp": 56409,
-    "longerXp": 100802,
-    "recentTop": [
-     "16 Amoxliatl",
-     "38k xp attack",
-     "13k xp hitpoints",
-     "5.6k xp agility"
-    ],
-    "longerTop": [
-     "16 Amoxliatl",
-     "3 Corrupted Gauntlet",
-     "38k xp attack",
-     "21k xp hitpoints",
-     "14k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
    },
    {
     "name": "liymxd",
@@ -680,9 +680,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
-     "peopleLonger": 9,
-     "score": 6.7,
+     "peopleNow": 5,
+     "peopleLonger": 10,
+     "score": 8.0,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -697,6 +697,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "20k xp agility"
+      },
+      {
+       "player": "ImChill",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "34k xp agility"
       },
       {
        "player": "kendarthe0rc",
@@ -1678,7 +1684,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "tracked",
-       "text": "163k xp construction"
+       "text": "83k xp construction"
       }
      ]
     },
