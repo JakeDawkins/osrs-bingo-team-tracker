@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T12:30:35.000Z",
+ "generatedAt": "2026-12-03T12:40:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T12:30:35.000Z",
-   "end": "2026-12-03T12:30:35.000Z"
+   "start": "2026-12-02T12:40:33.000Z",
+   "end": "2026-12-03T12:40:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T12:30:35.000Z",
-   "end": "2026-12-03T12:30:35.000Z"
+   "start": "2026-11-26T12:40:33.000Z",
+   "end": "2026-12-03T12:40:33.000Z"
   }
  },
  "players": {
@@ -136,15 +136,15 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-03T08:45:06.147Z",
-    "lastChangedAt": "2026-12-03T08:45:06.147Z",
+    "updatedAt": "2026-12-03T12:36:30.867Z",
+    "lastChangedAt": "2026-12-03T12:36:30.867Z",
     "stale": false,
-    "recentXp": 267019,
-    "longerXp": 2482471,
+    "recentXp": 292047,
+    "longerXp": 2507499,
     "recentTop": [
      "2 Giant Mole",
      "147k xp hunter",
-     "27k xp agility",
+     "52k xp agility",
      "25k xp crafting"
     ],
     "longerTop": [
@@ -690,7 +690,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "tracked",
-       "text": "27k xp agility"
+       "text": "52k xp agility"
       },
       {
        "player": "Girt",
