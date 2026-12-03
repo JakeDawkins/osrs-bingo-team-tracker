@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T17:10:33.000Z",
+ "generatedAt": "2026-12-03T17:20:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T17:10:33.000Z",
-   "end": "2026-12-03T17:10:33.000Z"
+   "start": "2026-12-02T17:20:31.000Z",
+   "end": "2026-12-03T17:20:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T17:10:33.000Z",
-   "end": "2026-12-03T17:10:33.000Z"
+   "start": "2026-11-26T17:20:31.000Z",
+   "end": "2026-12-03T17:20:31.000Z"
   }
  },
  "players": {
@@ -108,6 +108,28 @@
     "clogLonger": 7
    },
    {
+    "name": "matut0",
+    "updatedAt": "2026-12-03T17:17:48.602Z",
+    "lastChangedAt": "2026-12-03T17:17:48.602Z",
+    "stale": false,
+    "recentXp": 120351,
+    "longerXp": 357537,
+    "recentTop": [
+     "1 Hespori",
+     "63k xp woodcutting",
+     "27k xp farming",
+     "25k xp hunter"
+    ],
+    "longerTop": [
+     "3 Hespori",
+     "177k xp woodcutting",
+     "90k xp farming",
+     "74k xp hunter"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "DiscoSnail",
     "updatedAt": "2026-12-03T13:23:18.036Z",
     "lastChangedAt": "2026-12-03T13:23:18.036Z",
@@ -134,27 +156,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 11
-   },
-   {
-    "name": "matut0",
-    "updatedAt": "2026-12-03T15:03:14.380Z",
-    "lastChangedAt": "2026-12-03T15:03:14.380Z",
-    "stale": false,
-    "recentXp": 100572,
-    "longerXp": 337758,
-    "recentTop": [
-     "63k xp woodcutting",
-     "20k xp hunter",
-     "14k xp farming"
-    ],
-    "longerTop": [
-     "2 Hespori",
-     "177k xp woodcutting",
-     "78k xp farming",
-     "70k xp hunter"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "ImChill",
@@ -450,11 +451,11 @@
    },
    {
     "name": "langilly",
-    "updatedAt": "2026-12-03T08:39:38.662Z",
-    "lastChangedAt": "2026-12-03T08:39:38.662Z",
+    "updatedAt": "2026-12-03T17:14:14.344Z",
+    "lastChangedAt": "2026-12-03T17:14:14.344Z",
     "stale": false,
-    "recentXp": 225913,
-    "longerXp": 1003812,
+    "recentXp": 245716,
+    "longerXp": 1023615,
     "recentTop": [
      "94k xp mining",
      "90k xp slayer",
@@ -2051,9 +2052,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 3.4,
+     "score": 4.4,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2062,6 +2063,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "30k xp farming"
+      },
+      {
+       "player": "matut0",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "27k xp farming"
       },
       {
        "player": "DiscoSnail",
@@ -2080,12 +2087,6 @@
        "window": "longer",
        "strength": "tracked",
        "text": "18k xp farming"
-      },
-      {
-       "player": "matut0",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "78k xp farming"
       },
       {
        "player": "Mobbiinn",
