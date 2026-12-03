@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T20:50:29.000Z",
+ "generatedAt": "2026-12-03T21:00:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T20:50:29.000Z",
-   "end": "2026-12-03T20:50:29.000Z"
+   "start": "2026-12-02T21:00:35.000Z",
+   "end": "2026-12-03T21:00:35.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T20:50:29.000Z",
-   "end": "2026-12-03T20:50:29.000Z"
+   "start": "2026-11-26T21:00:35.000Z",
+   "end": "2026-12-03T21:00:35.000Z"
   }
  },
  "players": {
@@ -45,7 +45,7 @@
     "lastChangedAt": "2026-12-03T05:07:28.190Z",
     "stale": false,
     "recentXp": 601290,
-    "longerXp": 2751527,
+    "longerXp": 2547712,
     "recentTop": [
      "584k xp crafting",
      "16k xp mining",
@@ -56,7 +56,7 @@
      "7 GotR games",
      "1 Hespori",
      "966k xp crafting",
-     "373k xp strength",
+     "335k xp strength",
      "229k xp agility"
     ],
     "clogRecent": 1,
@@ -398,50 +398,26 @@
     "clogLonger": 1
    },
    {
-    "name": "hoilmion",
-    "updatedAt": "2026-12-03T19:51:26.613Z",
-    "lastChangedAt": "2026-12-03T08:01:47.064Z",
-    "stale": false,
-    "recentXp": 484813,
-    "longerXp": 1821943,
-    "recentTop": [
-     "371k xp mining",
-     "102k xp prayer",
-     "11k xp cooking"
-    ],
-    "longerTop": [
-     "28 Hueycoatl",
-     "25 Dagannoth Rex",
-     "21 Moons chests",
-     "4 Crazy Archaeologist",
-     "720k xp mining",
-     "254k xp strength",
-     "202k xp cooking"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 27
-   },
-   {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-03T19:30:40.983Z",
-    "lastChangedAt": "2026-12-03T19:30:40.983Z",
+    "updatedAt": "2026-12-03T20:54:26.338Z",
+    "lastChangedAt": "2026-12-03T20:54:26.338Z",
     "stale": false,
-    "recentXp": 389520,
-    "longerXp": 1715837,
+    "recentXp": 462001,
+    "longerXp": 1788318,
     "recentTop": [
-     "7 Scurrius",
+     "11 Scurrius",
      "189k xp ranged",
-     "90k xp hitpoints",
-     "40k xp defence"
+     "96k xp hitpoints",
+     "47k xp cooking"
     ],
     "longerTop": [
      "29 Brutus",
+     "11 Scurrius",
      "11 Hueycoatl",
      "7 Barrows chests",
-     "7 Scurrius",
+     "319k xp attack",
      "310k xp ranged",
-     "309k xp attack",
-     "292k xp hitpoints"
+     "297k xp hitpoints"
     ],
     "clogRecent": 1,
     "clogLonger": 7
@@ -514,6 +490,29 @@
     ],
     "clogRecent": 0,
     "clogLonger": 6
+   },
+   {
+    "name": "hoilmion",
+    "updatedAt": "2026-12-03T19:51:26.613Z",
+    "lastChangedAt": "2026-12-03T08:01:47.064Z",
+    "stale": false,
+    "recentXp": 113077,
+    "longerXp": 1821943,
+    "recentTop": [
+     "113k xp mining",
+     "43 xp smithing"
+    ],
+    "longerTop": [
+     "28 Hueycoatl",
+     "25 Dagannoth Rex",
+     "21 Moons chests",
+     "4 Crazy Archaeologist",
+     "720k xp mining",
+     "254k xp strength",
+     "202k xp cooking"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 27
    },
    {
     "name": "Koala Juice",
@@ -888,7 +887,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "157k xp slayer"
+       "text": "114k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1094,7 +1093,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "157k xp slayer"
+       "text": "114k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2248,7 +2247,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "157k xp slayer"
+       "text": "114k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2675,7 +2674,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "7 Scurrius"
+       "text": "11 Scurrius"
       },
       {
        "player": "hoilmion",
