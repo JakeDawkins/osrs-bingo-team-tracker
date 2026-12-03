@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T18:40:34.000Z",
+ "generatedAt": "2026-12-03T18:50:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T18:40:34.000Z",
-   "end": "2026-12-03T18:40:34.000Z"
+   "start": "2026-12-02T18:50:31.000Z",
+   "end": "2026-12-03T18:50:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T18:40:34.000Z",
-   "end": "2026-12-03T18:40:34.000Z"
+   "start": "2026-11-26T18:50:31.000Z",
+   "end": "2026-12-03T18:50:31.000Z"
   }
  },
  "players": {
@@ -108,6 +108,29 @@
     "clogLonger": 7
    },
    {
+    "name": "ImChill",
+    "updatedAt": "2026-12-03T18:47:02.507Z",
+    "lastChangedAt": "2026-12-03T18:47:02.507Z",
+    "stale": false,
+    "recentXp": 133073,
+    "longerXp": 177466,
+    "recentTop": [
+     "29 Amoxliatl",
+     "53k xp attack",
+     "34k xp agility",
+     "24k xp hitpoints"
+    ],
+    "longerTop": [
+     "29 Amoxliatl",
+     "3 Corrupted Gauntlet",
+     "53k xp attack",
+     "42k xp agility",
+     "32k xp hitpoints"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 2
+   },
+   {
     "name": "matut0",
     "updatedAt": "2026-12-03T17:48:08.366Z",
     "lastChangedAt": "2026-12-03T17:48:08.366Z",
@@ -156,29 +179,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 11
-   },
-   {
-    "name": "ImChill",
-    "updatedAt": "2026-12-03T16:22:12.878Z",
-    "lastChangedAt": "2026-12-03T16:22:12.878Z",
-    "stale": false,
-    "recentXp": 84659,
-    "longerXp": 129052,
-    "recentTop": [
-     "16 Amoxliatl",
-     "38k xp attack",
-     "34k xp agility",
-     "13k xp hitpoints"
-    ],
-    "longerTop": [
-     "16 Amoxliatl",
-     "3 Corrupted Gauntlet",
-     "42k xp agility",
-     "38k xp attack",
-     "21k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
    },
    {
     "name": "Girt",
@@ -1577,7 +1577,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "16 Amoxliatl"
+       "text": "29 Amoxliatl"
       },
       {
        "player": "kendarthe0rc",
