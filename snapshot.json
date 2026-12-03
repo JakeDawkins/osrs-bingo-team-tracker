@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T04:30:35.000Z",
+ "generatedAt": "2026-12-03T04:40:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T04:30:35.000Z",
-   "end": "2026-12-03T04:30:35.000Z"
+   "start": "2026-12-02T04:40:32.000Z",
+   "end": "2026-12-03T04:40:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T04:30:35.000Z",
-   "end": "2026-12-03T04:30:35.000Z"
+   "start": "2026-11-26T04:40:32.000Z",
+   "end": "2026-12-03T04:40:32.000Z"
   }
  },
  "players": {
@@ -396,6 +396,30 @@
     "clogLonger": 1
    },
    {
+    "name": "hoilmion",
+    "updatedAt": "2026-12-03T04:40:12.389Z",
+    "lastChangedAt": "2026-12-03T04:40:12.389Z",
+    "stale": false,
+    "recentXp": 371736,
+    "longerXp": 1783533,
+    "recentTop": [
+     "258k xp mining",
+     "102k xp prayer",
+     "11k xp cooking"
+    ],
+    "longerTop": [
+     "28 Hueycoatl",
+     "25 Dagannoth Rex",
+     "21 Moons chests",
+     "4 Crazy Archaeologist",
+     "607k xp mining",
+     "254k xp strength",
+     "202k xp cooking"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 28
+   },
+   {
     "name": "i like plant",
     "updatedAt": "2026-12-03T00:41:39.808Z",
     "lastChangedAt": "2026-12-03T00:41:39.808Z",
@@ -624,26 +648,6 @@
     "longerTop": [],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "hoilmion",
-    "updatedAt": "2026-12-02T20:57:42.389Z",
-    "lastChangedAt": "2026-12-02T07:06:51.805Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 1411797,
-    "recentTop": [],
-    "longerTop": [
-     "28 Hueycoatl",
-     "25 Dagannoth Rex",
-     "21 Moons chests",
-     "4 Crazy Archaeologist",
-     "349k xp mining",
-     "254k xp strength",
-     "191k xp cooking"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 28
    },
    {
     "name": "FatNuts",
