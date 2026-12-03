@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-03T08:10:34.000Z",
+ "generatedAt": "2026-12-03T08:20:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-02T08:10:34.000Z",
-   "end": "2026-12-03T08:10:34.000Z"
+   "start": "2026-12-02T08:20:32.000Z",
+   "end": "2026-12-03T08:20:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-26T08:10:34.000Z",
-   "end": "2026-12-03T08:10:34.000Z"
+   "start": "2026-11-26T08:20:32.000Z",
+   "end": "2026-12-03T08:20:32.000Z"
   }
  },
  "players": {
@@ -111,7 +111,7 @@
     "lastChangedAt": "2026-12-03T07:28:55.924Z",
     "stale": false,
     "recentXp": 399254,
-    "longerXp": 3078687,
+    "longerXp": 2649970,
     "recentTop": [
      "59 Royal Titans",
      "159k xp strength",
@@ -119,16 +119,16 @@
      "69k xp hitpoints"
     ],
     "longerTop": [
-     "548 Calvarion",
+     "447 Calvarion",
      "160 Thermy",
-     "64 Artio",
      "59 Royal Titans",
-     "1.2m xp defence",
-     "585k xp hitpoints",
+     "3 Zulrah",
+     "1.02m xp defence",
+     "478k xp hitpoints",
      "297k xp strength"
     ],
     "clogRecent": 2,
-    "clogLonger": 8
+    "clogLonger": 7
    },
    {
     "name": "IR0N RYAN",
@@ -455,7 +455,7 @@
     "lastChangedAt": "2026-12-03T00:41:39.808Z",
     "stale": false,
     "recentXp": 196289,
-    "longerXp": 2667106,
+    "longerXp": 2590155,
     "recentTop": [
      "53k xp ranged",
      "44k xp defence",
@@ -762,7 +762,7 @@
        "player": "i like plant",
        "window": "longer",
        "strength": "tracked",
-       "text": "190k xp agility"
+       "text": "118k xp agility"
       },
       {
        "player": "J usti",
@@ -2600,13 +2600,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "strong",
-       "text": "64 Artio"
-      },
-      {
-       "player": "Mobbiinn",
-       "window": "longer",
-       "strength": "strong",
-       "text": "548 Calvarion"
+       "text": "447 Calvarion"
       }
      ]
     },
