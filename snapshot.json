@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T04:00:33.000Z",
+ "generatedAt": "2026-12-04T04:10:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T04:00:33.000Z",
-   "end": "2026-12-04T04:00:33.000Z"
+   "start": "2026-12-03T04:10:29.000Z",
+   "end": "2026-12-04T04:10:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T04:00:33.000Z",
-   "end": "2026-12-04T04:00:33.000Z"
+   "start": "2026-11-27T04:10:29.000Z",
+   "end": "2026-12-04T04:10:29.000Z"
   }
  },
  "players": {
@@ -454,7 +454,7 @@
     "lastChangedAt": "2026-12-03T22:29:47.214Z",
     "stale": false,
     "recentXp": 179231,
-    "longerXp": 1768757,
+    "longerXp": 1699109,
     "recentTop": [
      "4 Scurrius",
      "52k xp ranged",
@@ -467,8 +467,8 @@
      "11 Hueycoatl",
      "7 Barrows chests",
      "319k xp attack",
-     "310k xp ranged",
-     "297k xp hitpoints"
+     "300k xp ranged",
+     "294k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 7
@@ -936,7 +936,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "100k xp slayer"
+       "text": "98k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1130,7 +1130,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "100k xp slayer"
+       "text": "98k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -2303,7 +2303,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "100k xp slayer"
+       "text": "98k xp slayer"
       },
       {
        "player": "VitamineMe",
