@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T20:30:35.000Z",
+ "generatedAt": "2026-12-04T20:40:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T20:30:35.000Z",
-   "end": "2026-12-04T20:30:35.000Z"
+   "start": "2026-12-03T20:40:32.000Z",
+   "end": "2026-12-04T20:40:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T20:30:35.000Z",
-   "end": "2026-12-04T20:30:35.000Z"
+   "start": "2026-11-27T20:40:32.000Z",
+   "end": "2026-12-04T20:40:32.000Z"
   }
  },
  "players": {
@@ -174,31 +174,6 @@
     "clogLonger": 0
    },
    {
-    "name": "ImChill",
-    "updatedAt": "2026-12-04T06:46:43.176Z",
-    "lastChangedAt": "2026-12-04T06:46:43.176Z",
-    "stale": false,
-    "recentXp": 79734,
-    "longerXp": 257200,
-    "recentTop": [
-     "7 Royal Titans",
-     "3 Corrupted Gauntlet",
-     "19k xp attack",
-     "19k xp farming",
-     "15k xp ranged"
-    ],
-    "longerTop": [
-     "29 Amoxliatl",
-     "7 Royal Titans",
-     "6 Corrupted Gauntlet",
-     "72k xp attack",
-     "47k xp hitpoints",
-     "42k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 2
-   },
-   {
     "name": "surelythiskc",
     "updatedAt": "2026-12-04T00:38:34.972Z",
     "lastChangedAt": "2026-12-04T00:38:34.972Z",
@@ -222,6 +197,29 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "ImChill",
+    "updatedAt": "2026-12-04T06:46:43.176Z",
+    "lastChangedAt": "2026-12-04T06:46:43.176Z",
+    "stale": false,
+    "recentXp": 24704,
+    "longerXp": 257200,
+    "recentTop": [
+     "19k xp farming",
+     "1.8k xp attack",
+     "1.6k xp ranged"
+    ],
+    "longerTop": [
+     "29 Amoxliatl",
+     "7 Royal Titans",
+     "6 Corrupted Gauntlet",
+     "72k xp attack",
+     "47k xp hitpoints",
+     "42k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 2
    },
    {
     "name": "Girt",
@@ -369,19 +367,19 @@
   "green": [
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-04T19:39:37.379Z",
-    "lastChangedAt": "2026-12-04T19:39:37.379Z",
+    "updatedAt": "2026-12-04T20:31:33.010Z",
+    "lastChangedAt": "2026-12-04T20:31:33.010Z",
     "stale": false,
-    "recentXp": 578621,
-    "longerXp": 3841763,
+    "recentXp": 712724,
+    "longerXp": 3975866,
     "recentTop": [
      "39 Cerberus",
      "30 Commander Zilyana",
      "5 Moons chests",
      "1 Maggot King",
      "218k xp ranged",
-     "135k xp hitpoints",
-     "83k xp magic"
+     "162k xp hitpoints",
+     "98k xp attack"
     ],
     "longerTop": [
      "230 Cerberus",
@@ -389,8 +387,8 @@
      "44 Royal Titans",
      "43 Vardorvis",
      "1.19m xp ranged",
-     "832k xp hitpoints",
-     "736k xp attack"
+     "860k xp hitpoints",
+     "794k xp attack"
     ],
     "clogRecent": 1,
     "clogLonger": 7
@@ -894,7 +892,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "27k xp slayer"
+       "text": "47k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1082,7 +1080,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "27k xp slayer"
+       "text": "47k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1173,23 +1171,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 6,
-     "score": 3.8,
+     "score": 2.8,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
-      {
-       "player": "ImChill",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "7 Royal Titans"
-      },
       {
        "player": "surelythiskc",
        "window": "24h",
        "strength": "tracked",
        "text": "8 Royal Titans"
+      },
+      {
+       "player": "ImChill",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "7 Royal Titans"
       },
       {
        "player": "IR0N RYAN",
@@ -2225,7 +2223,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "27k xp slayer"
+       "text": "47k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -2329,17 +2327,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 1,
-     "score": 1.3,
+     "score": 0.3,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "ImChill",
-       "window": "24h",
+       "window": "longer",
        "strength": "strong",
-       "text": "3 Corrupted Gauntlet"
+       "text": "6 Corrupted Gauntlet"
       }
      ]
     },
