@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T06:00:32.000Z",
+ "generatedAt": "2026-12-04T06:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T06:00:32.000Z",
-   "end": "2026-12-04T06:00:32.000Z"
+   "start": "2026-12-03T06:10:30.000Z",
+   "end": "2026-12-04T06:10:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T06:00:32.000Z",
-   "end": "2026-12-04T06:00:32.000Z"
+   "start": "2026-11-27T06:10:30.000Z",
+   "end": "2026-12-04T06:10:30.000Z"
   }
  },
  "players": {
@@ -484,18 +484,18 @@
     "lastChangedAt": "2026-12-04T04:24:27.183Z",
     "stale": false,
     "recentXp": 160892,
-    "longerXp": 1164704,
+    "longerXp": 1052645,
     "recentTop": [
      "119k xp fishing",
      "28k xp construction",
      "14k xp sailing"
     ],
     "longerTop": [
-     "328 Giant Mole",
+     "232 Giant Mole",
      "6 Scorpia",
-     "420k xp attack",
+     "337k xp attack",
      "288k xp mining",
-     "148k xp hitpoints"
+     "121k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -1908,7 +1908,7 @@
        "player": "langilly",
        "window": "longer",
        "strength": "tracked",
-       "text": "328 Giant Mole"
+       "text": "232 Giant Mole"
       }
      ]
     }
