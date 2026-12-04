@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T02:00:40.000Z",
+ "generatedAt": "2026-12-04T02:10:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,43 +27,18 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T02:00:40.000Z",
-   "end": "2026-12-04T02:00:40.000Z"
+   "start": "2026-12-03T02:10:31.000Z",
+   "end": "2026-12-04T02:10:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T02:00:40.000Z",
-   "end": "2026-12-04T02:00:40.000Z"
+   "start": "2026-11-27T02:10:31.000Z",
+   "end": "2026-12-04T02:10:31.000Z"
   }
  },
  "players": {
   "red": [
-   {
-    "name": "Mobbiinn",
-    "updatedAt": "2026-12-03T07:28:55.924Z",
-    "lastChangedAt": "2026-12-03T07:28:55.924Z",
-    "stale": false,
-    "recentXp": 307295,
-    "longerXp": 2649970,
-    "recentTop": [
-     "59 Royal Titans",
-     "159k xp strength",
-     "69k xp hitpoints",
-     "45k xp ranged"
-    ],
-    "longerTop": [
-     "447 Calvarion",
-     "160 Thermy",
-     "59 Royal Titans",
-     "3 Zulrah",
-     "1.02m xp defence",
-     "478k xp hitpoints",
-     "297k xp strength"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 7
-   },
    {
     "name": "Reinagayde",
     "updatedAt": "2026-12-03T23:27:57.844Z",
@@ -301,6 +276,26 @@
     ],
     "clogRecent": 2,
     "clogLonger": 4
+   },
+   {
+    "name": "Mobbiinn",
+    "updatedAt": "2026-12-03T07:28:55.924Z",
+    "lastChangedAt": "2026-12-03T07:28:55.924Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 2649970,
+    "recentTop": [],
+    "longerTop": [
+     "447 Calvarion",
+     "160 Thermy",
+     "59 Royal Titans",
+     "3 Zulrah",
+     "1.02m xp defence",
+     "478k xp hitpoints",
+     "297k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 7
    },
    {
     "name": "Menasos",
@@ -1212,9 +1207,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
+     "peopleNow": 4,
      "peopleLonger": 6,
-     "score": 6.8,
+     "score": 5.8,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1237,12 +1232,6 @@
        "text": "2 Royal Titans"
       },
       {
-       "player": "Mobbiinn",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "59 Royal Titans"
-      },
-      {
        "player": "surelythiskc",
        "window": "24h",
        "strength": "tracked",
@@ -1253,6 +1242,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "17 Royal Titans"
+      },
+      {
+       "player": "Mobbiinn",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "59 Royal Titans"
       }
      ]
     },
