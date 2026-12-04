@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T16:00:36.000Z",
+ "generatedAt": "2026-12-04T16:10:40.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T16:00:36.000Z",
-   "end": "2026-12-04T16:00:36.000Z"
+   "start": "2026-12-03T16:10:40.000Z",
+   "end": "2026-12-04T16:10:40.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T16:00:36.000Z",
-   "end": "2026-12-04T16:00:36.000Z"
+   "start": "2026-11-27T16:10:40.000Z",
+   "end": "2026-12-04T16:10:40.000Z"
   }
  },
  "players": {
@@ -69,17 +69,16 @@
     "lastChangedAt": "2026-12-04T04:12:26.315Z",
     "stale": false,
     "recentXp": 280782,
-    "longerXp": 2406811,
+    "longerXp": 2295111,
     "recentTop": [
      "277k xp hunter",
      "1.8k xp prayer",
      "1.5k xp runecrafting"
     ],
     "longerTop": [
-     "19 Abyssal Sire",
      "7 GotR games",
      "1 Hespori",
-     "966k xp crafting",
+     "961k xp crafting",
      "309k xp hunter",
      "229k xp agility"
     ],
@@ -207,7 +206,7 @@
     "lastChangedAt": "2026-12-04T00:38:34.972Z",
     "stale": false,
     "recentXp": 45518,
-    "longerXp": 2607031,
+    "longerXp": 2222325,
     "recentTop": [
      "8 Royal Titans",
      "19k xp strength",
@@ -216,12 +215,12 @@
     ],
     "longerTop": [
      "96 Cerberus",
-     "21 Hueycoatl",
+     "18 Hueycoatl",
      "8 Royal Titans",
-     "7 KBD",
-     "357k xp strength",
+     "2 CoX",
      "356k xp herblore",
-     "313k xp woodcutting"
+     "313k xp woodcutting",
+     "289k xp strength"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -877,13 +876,13 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "24k xp slayer"
+       "text": "152k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "131k xp slayer"
+       "text": "75k xp slayer"
       }
      ]
     },
@@ -965,7 +964,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "strong",
-       "text": "21 Hueycoatl"
+       "text": "18 Hueycoatl"
       }
      ]
     },
@@ -1065,13 +1064,13 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "24k xp slayer"
+       "text": "152k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "131k xp slayer"
+       "text": "75k xp slayer"
       }
      ]
     },
@@ -1367,8 +1366,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 7,
-     "score": 1.55,
+     "peopleLonger": 6,
+     "score": 1.4,
      "guessOnly": false,
      "activity": "possible",
      "evidence": [
@@ -1407,12 +1406,6 @@
        "window": "longer",
        "strength": "partial",
        "text": "3 Zulrah"
-      },
-      {
-       "player": "Reinagayde",
-       "window": "longer",
-       "strength": "partial",
-       "text": "19 Abyssal Sire"
       },
       {
        "player": "surelythiskc",
@@ -1919,8 +1912,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 3,
-     "score": 0.95,
+     "peopleLonger": 1,
+     "score": 0.65,
      "guessOnly": false,
      "activity": "possible",
      "evidence": [
@@ -1929,18 +1922,6 @@
        "window": "24h",
        "strength": "partial",
        "text": "42 Abyssal Sire"
-      },
-      {
-       "player": "Reinagayde",
-       "window": "longer",
-       "strength": "partial",
-       "text": "19 Abyssal Sire"
-      },
-      {
-       "player": "surelythiskc",
-       "window": "longer",
-       "strength": "partial",
-       "text": "7 KBD"
       }
      ]
     },
@@ -2232,13 +2213,13 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "24k xp slayer"
+       "text": "152k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "131k xp slayer"
+       "text": "75k xp slayer"
       }
      ]
     },
@@ -2685,7 +2666,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "tracked",
-       "text": "966k xp crafting"
+       "text": "961k xp crafting"
       }
      ]
     },
@@ -2729,8 +2710,8 @@
    "teams": {
     "red": {
      "peopleNow": 2,
-     "peopleLonger": 4,
-     "score": 1.12,
+     "peopleLonger": 5,
+     "score": 1.23,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2763,6 +2744,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "408k xp thieving"
+      },
+      {
+       "player": "Reinagayde",
+       "window": "longer",
+       "strength": "guess",
+       "text": "152k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
