@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T05:00:34.000Z",
+ "generatedAt": "2026-12-04T05:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T05:00:34.000Z",
-   "end": "2026-12-04T05:00:34.000Z"
+   "start": "2026-12-03T05:10:30.000Z",
+   "end": "2026-12-04T05:10:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T05:00:34.000Z",
-   "end": "2026-12-04T05:00:34.000Z"
+   "start": "2026-11-27T05:10:30.000Z",
+   "end": "2026-12-04T05:10:30.000Z"
   }
  },
  "players": {
@@ -44,12 +44,12 @@
     "updatedAt": "2026-12-04T04:12:26.315Z",
     "lastChangedAt": "2026-12-04T04:12:26.315Z",
     "stale": false,
-    "recentXp": 319156,
+    "recentXp": 280782,
     "longerXp": 2406811,
     "recentTop": [
-     "307k xp hunter",
-     "9.3k xp magic",
-     "1.8k xp prayer"
+     "277k xp hunter",
+     "1.8k xp prayer",
+     "1.5k xp runecrafting"
     ],
     "longerTop": [
      "19 Abyssal Sire",
@@ -506,18 +506,18 @@
     "lastChangedAt": "2026-12-03T23:14:53.398Z",
     "stale": false,
     "recentXp": 147864,
-    "longerXp": 2241293,
+    "longerXp": 2214612,
     "recentTop": [
      "132k xp sailing",
      "12k xp ranged",
      "3.8k xp magic"
     ],
     "longerTop": [
-     "11 Corrupted Gauntlet",
+     "10 Corrupted Gauntlet",
      "2 Tempoross",
      "789k xp sailing",
      "620k xp woodcutting",
-     "304k xp ranged"
+     "301k xp ranged"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -2394,7 +2394,7 @@
        "player": "i like plant",
        "window": "longer",
        "strength": "strong",
-       "text": "11 Corrupted Gauntlet"
+       "text": "10 Corrupted Gauntlet"
       },
       {
        "player": "J usti",
