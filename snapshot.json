@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T15:30:36.000Z",
+ "generatedAt": "2026-12-04T15:40:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,29 +27,29 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T15:30:36.000Z",
-   "end": "2026-12-04T15:30:36.000Z"
+   "start": "2026-12-03T15:40:31.000Z",
+   "end": "2026-12-04T15:40:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T15:30:36.000Z",
-   "end": "2026-12-04T15:30:36.000Z"
+   "start": "2026-11-27T15:40:31.000Z",
+   "end": "2026-12-04T15:40:31.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-04T14:25:29.624Z",
-    "lastChangedAt": "2026-12-04T14:25:29.624Z",
+    "updatedAt": "2026-12-04T15:36:30.590Z",
+    "lastChangedAt": "2026-12-04T15:36:30.590Z",
     "stale": false,
-    "recentXp": 326223,
-    "longerXp": 5641867,
+    "recentXp": 386228,
+    "longerXp": 5701872,
     "recentTop": [
      "306k xp thieving",
-     "8.6k xp agility",
-     "2.5k xp magic"
+     "45k xp strength",
+     "16k xp hitpoints"
     ],
     "longerTop": [
      "14 Barrows chests",
@@ -57,8 +57,8 @@
      "5 Moons chests",
      "4 Amoxliatl",
      "990k xp cooking",
-     "667k xp hitpoints",
-     "529k xp strength"
+     "682k xp hitpoints",
+     "574k xp strength"
     ],
     "clogRecent": 0,
     "clogLonger": 10
@@ -253,15 +253,15 @@
     "lastChangedAt": "2026-12-03T07:28:55.924Z",
     "stale": true,
     "recentXp": 0,
-    "longerXp": 2408878,
+    "longerXp": 2386684,
     "recentTop": [],
     "longerTop": [
-     "349 Calvarion",
+     "340 Calvarion",
      "160 Thermy",
      "59 Royal Titans",
      "3 Zulrah",
-     "835k xp defence",
-     "418k xp hitpoints",
+     "819k xp defence",
+     "413k xp hitpoints",
      "296k xp strength"
     ],
     "clogRecent": 0,
@@ -819,9 +819,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 8,
-     "score": 1.54,
+     "score": 1.89,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -844,6 +844,12 @@
        "text": "133k xp combat, no boss KC"
       },
       {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "68k xp combat, no boss KC"
+      },
+      {
        "player": "DiscoSnail",
        "window": "longer",
        "strength": "guess",
@@ -860,12 +866,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "180k xp combat, no boss KC"
-      },
-      {
-       "player": "kendarthe0rc",
-       "window": "longer",
-       "strength": "guess",
-       "text": "506k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -1007,9 +1007,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 8,
-     "score": 1.54,
+     "score": 1.89,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1032,6 +1032,12 @@
        "text": "133k xp combat, no boss KC"
       },
       {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "68k xp combat, no boss KC"
+      },
+      {
        "player": "DiscoSnail",
        "window": "longer",
        "strength": "guess",
@@ -1048,12 +1054,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "180k xp combat, no boss KC"
-      },
-      {
-       "player": "kendarthe0rc",
-       "window": "longer",
-       "strength": "guess",
-       "text": "506k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -2174,9 +2174,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 8,
-     "score": 1.54,
+     "score": 1.89,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2199,6 +2199,12 @@
        "text": "133k xp combat, no boss KC"
       },
       {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "68k xp combat, no boss KC"
+      },
+      {
        "player": "DiscoSnail",
        "window": "longer",
        "strength": "guess",
@@ -2215,12 +2221,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "180k xp combat, no boss KC"
-      },
-      {
-       "player": "kendarthe0rc",
-       "window": "longer",
-       "strength": "guess",
-       "text": "506k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -2561,7 +2561,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "strong",
-       "text": "349 Calvarion"
+       "text": "340 Calvarion"
       }
      ]
     },
@@ -2745,6 +2745,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "306k xp thieving"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "68k xp combat, no boss KC"
       },
       {
        "player": "Girt",
