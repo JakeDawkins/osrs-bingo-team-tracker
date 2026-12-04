@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T21:00:34.000Z",
+ "generatedAt": "2026-12-04T21:10:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T21:00:34.000Z",
-   "end": "2026-12-04T21:00:34.000Z"
+   "start": "2026-12-03T21:10:34.000Z",
+   "end": "2026-12-04T21:10:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T21:00:34.000Z",
-   "end": "2026-12-04T21:00:34.000Z"
+   "start": "2026-11-27T21:10:34.000Z",
+   "end": "2026-12-04T21:10:34.000Z"
   }
  },
  "players": {
@@ -157,12 +157,12 @@
     "updatedAt": "2026-12-04T18:47:46.950Z",
     "lastChangedAt": "2026-12-04T18:47:46.950Z",
     "stale": false,
-    "recentXp": 115466,
+    "recentXp": 87880,
     "longerXp": 546207,
     "recentTop": [
-     "103k xp agility",
-     "7.4k xp farming",
-     "3k xp strength"
+     "86k xp agility",
+     "810 xp slayer",
+     "752 xp farming"
     ],
     "longerTop": [
      "3 Hespori",
@@ -671,7 +671,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "103k xp agility"
+       "text": "86k xp agility"
       },
       {
        "player": "DiscoSnail",
