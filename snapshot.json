@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T06:20:28.000Z",
+ "generatedAt": "2026-12-04T06:30:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T06:20:28.000Z",
-   "end": "2026-12-04T06:20:28.000Z"
+   "start": "2026-12-03T06:30:31.000Z",
+   "end": "2026-12-04T06:30:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T06:20:28.000Z",
-   "end": "2026-12-04T06:20:28.000Z"
+   "start": "2026-11-27T06:30:31.000Z",
+   "end": "2026-12-04T06:30:31.000Z"
   }
  },
  "players": {
@@ -339,15 +339,23 @@
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-11-27T09:00:44.296Z",
-    "lastChangedAt": "2026-11-27T09:00:44.296Z",
-    "stale": true,
+    "updatedAt": "2026-12-04T06:26:41.200Z",
+    "lastChangedAt": "2026-12-04T06:24:45.398Z",
+    "stale": false,
     "recentXp": 0,
-    "longerXp": 0,
+    "longerXp": 2743722,
     "recentTop": [],
-    "longerTop": [],
+    "longerTop": [
+     "120 Royal Titans",
+     "85 Thermy",
+     "35 Araxxor",
+     "1 Hespori",
+     "494k xp attack",
+     "428k xp hitpoints",
+     "338k xp agility"
+    ],
     "clogRecent": 0,
-    "clogLonger": 0
+    "clogLonger": 11
    },
    {
     "name": "Bird Baff",
@@ -381,31 +389,6 @@
   ],
   "green": [
    {
-    "name": "J usti",
-    "updatedAt": "2026-12-04T06:10:47.398Z",
-    "lastChangedAt": "2026-12-04T06:10:47.398Z",
-    "stale": false,
-    "recentXp": 611920,
-    "longerXp": 3343649,
-    "recentTop": [
-     "3 The Fractured Archive",
-     "177k xp ranged",
-     "168k xp strength",
-     "141k xp hitpoints"
-    ],
-    "longerTop": [
-     "41 Alchemical Hydra",
-     "15 Mad Angel",
-     "13 The Fractured Archive",
-     "11 KQ",
-     "967k xp ranged",
-     "775k xp strength",
-     "666k xp hitpoints"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "hoilmion",
     "updatedAt": "2026-12-04T04:35:08.157Z",
     "lastChangedAt": "2026-12-04T04:35:08.157Z",
@@ -428,6 +411,31 @@
     ],
     "clogRecent": 0,
     "clogLonger": 26
+   },
+   {
+    "name": "J usti",
+    "updatedAt": "2026-12-04T06:10:47.398Z",
+    "lastChangedAt": "2026-12-04T06:10:47.398Z",
+    "stale": false,
+    "recentXp": 440169,
+    "longerXp": 3343649,
+    "recentTop": [
+     "3 The Fractured Archive",
+     "170k xp ranged",
+     "136k xp strength",
+     "107k xp hitpoints"
+    ],
+    "longerTop": [
+     "41 Alchemical Hydra",
+     "15 Mad Angel",
+     "13 The Fractured Archive",
+     "11 KQ",
+     "967k xp ranged",
+     "775k xp strength",
+     "666k xp hitpoints"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "VitamineMe",
@@ -460,7 +468,7 @@
     "lastChangedAt": "2026-12-03T22:29:47.214Z",
     "stale": false,
     "recentXp": 179231,
-    "longerXp": 1699109,
+    "longerXp": 1512528,
     "recentTop": [
      "4 Scurrius",
      "52k xp ranged",
@@ -470,14 +478,14 @@
     "longerTop": [
      "29 Brutus",
      "11 Scurrius",
-     "11 Hueycoatl",
+     "8 Hueycoatl",
      "7 Barrows chests",
-     "319k xp attack",
-     "300k xp ranged",
-     "294k xp hitpoints"
+     "290k xp ranged",
+     "267k xp hitpoints",
+     "247k xp attack"
     ],
     "clogRecent": 0,
-    "clogLonger": 7
+    "clogLonger": 6
    },
    {
     "name": "langilly",
@@ -641,9 +649,9 @@
    },
    {
     "name": "PuruFS",
-    "updatedAt": "2026-11-21T17:16:27.506Z",
-    "lastChangedAt": "2026-11-21T17:16:27.506Z",
-    "stale": true,
+    "updatedAt": "2026-12-04T06:24:15.918Z",
+    "lastChangedAt": "2026-12-04T06:24:15.918Z",
+    "stale": false,
     "recentXp": 0,
     "longerXp": 0,
     "recentTop": [],
@@ -680,8 +688,8 @@
    "teams": {
     "red": {
      "peopleNow": 4,
-     "peopleLonger": 10,
-     "score": 7.0,
+     "peopleLonger": 11,
+     "score": 7.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -708,6 +716,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "89k xp agility"
+      },
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "338k xp agility"
       },
       {
        "player": "Girt",
@@ -827,8 +841,8 @@
    "teams": {
     "red": {
      "peopleNow": 2,
-     "peopleLonger": 8,
-     "score": 1.54,
+     "peopleLonger": 9,
+     "score": 1.65,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -863,6 +877,12 @@
        "text": "39k xp slayer"
       },
       {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "guess",
+       "text": "165k xp slayer"
+      },
+      {
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
@@ -895,18 +915,12 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 6,
-     "score": 0.98,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.63,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "J usti",
-       "window": "24h",
-       "strength": "guess",
-       "text": "25k xp slayer"
-      },
       {
        "player": "air5wolf",
        "window": "longer",
@@ -926,6 +940,12 @@
        "text": "64k xp slayer"
       },
       {
+       "player": "J usti",
+       "window": "longer",
+       "strength": "guess",
+       "text": "114k xp slayer"
+      },
+      {
        "player": "langilly",
        "window": "longer",
        "strength": "guess",
@@ -935,7 +955,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "98k xp slayer"
+       "text": "95k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -999,7 +1019,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "strong",
-       "text": "11 Hueycoatl"
+       "text": "8 Hueycoatl"
       }
      ]
     }
@@ -1015,8 +1035,8 @@
    "teams": {
     "red": {
      "peopleNow": 2,
-     "peopleLonger": 8,
-     "score": 1.54,
+     "peopleLonger": 9,
+     "score": 1.65,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1051,6 +1071,12 @@
        "text": "39k xp slayer"
       },
       {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "guess",
+       "text": "165k xp slayer"
+      },
+      {
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
@@ -1083,18 +1109,12 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 6,
-     "score": 0.98,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.63,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "J usti",
-       "window": "24h",
-       "strength": "guess",
-       "text": "25k xp slayer"
-      },
       {
        "player": "air5wolf",
        "window": "longer",
@@ -1114,6 +1134,12 @@
        "text": "64k xp slayer"
       },
       {
+       "player": "J usti",
+       "window": "longer",
+       "strength": "guess",
+       "text": "114k xp slayer"
+      },
+      {
        "player": "langilly",
        "window": "longer",
        "strength": "guess",
@@ -1123,7 +1149,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "98k xp slayer"
+       "text": "95k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1185,8 +1211,8 @@
    "teams": {
     "red": {
      "peopleNow": 4,
-     "peopleLonger": 6,
-     "score": 5.8,
+     "peopleLonger": 7,
+     "score": 6.1,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1213,6 +1239,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "8 Royal Titans"
+      },
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "120 Royal Titans"
       },
       {
        "player": "liymxd",
@@ -1374,8 +1406,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 7,
-     "score": 1.55,
+     "peopleLonger": 8,
+     "score": 1.7,
      "guessOnly": false,
      "activity": "possible",
      "evidence": [
@@ -1390,6 +1422,18 @@
        "window": "longer",
        "strength": "partial",
        "text": "152 Kraken"
+      },
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "partial",
+       "text": "85 Thermy"
+      },
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "partial",
+       "text": "35 Araxxor"
       },
       {
        "player": "IR0N RYAN",
@@ -1920,8 +1964,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 3,
-     "score": 0.95,
+     "peopleLonger": 4,
+     "score": 1.1,
      "guessOnly": false,
      "activity": "possible",
      "evidence": [
@@ -1930,6 +1974,18 @@
        "window": "24h",
        "strength": "partial",
        "text": "21 Abyssal Sire"
+      },
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "partial",
+       "text": "1 KBD"
+      },
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "partial",
+       "text": "35 Araxxor"
       },
       {
        "player": "Reinagayde",
@@ -2023,8 +2079,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 8,
-     "score": 3.4,
+     "peopleLonger": 9,
+     "score": 3.7,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2039,6 +2095,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "84k xp farming"
+      },
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "125k xp farming"
       },
       {
        "player": "Girt",
@@ -2170,8 +2232,8 @@
    "teams": {
     "red": {
      "peopleNow": 2,
-     "peopleLonger": 8,
-     "score": 1.54,
+     "peopleLonger": 9,
+     "score": 1.65,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2206,6 +2268,12 @@
        "text": "39k xp slayer"
       },
       {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "guess",
+       "text": "165k xp slayer"
+      },
+      {
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
@@ -2238,18 +2306,12 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 6,
-     "score": 0.98,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.63,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "J usti",
-       "window": "24h",
-       "strength": "guess",
-       "text": "25k xp slayer"
-      },
       {
        "player": "air5wolf",
        "window": "longer",
@@ -2269,6 +2331,12 @@
        "text": "64k xp slayer"
       },
       {
+       "player": "J usti",
+       "window": "longer",
+       "strength": "guess",
+       "text": "114k xp slayer"
+      },
+      {
        "player": "langilly",
        "window": "longer",
        "strength": "guess",
@@ -2278,7 +2346,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "98k xp slayer"
+       "text": "95k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -2580,11 +2648,18 @@
    "teams": {
     "red": {
      "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleLonger": 1,
+     "score": 0.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "earlier",
+     "evidence": [
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "strong",
+       "text": "1 ToA expert"
+      }
+     ]
     },
     "green": {
      "peopleNow": 0,
@@ -2707,7 +2782,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "tracked",
-       "text": "92k xp crafting"
+       "text": "23k xp crafting"
       }
      ]
     }
