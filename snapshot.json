@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T18:30:34.000Z",
+ "generatedAt": "2026-12-04T18:40:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T18:30:34.000Z",
-   "end": "2026-12-04T18:30:34.000Z"
+   "start": "2026-12-03T18:40:28.000Z",
+   "end": "2026-12-04T18:40:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T18:30:34.000Z",
-   "end": "2026-12-04T18:30:34.000Z"
+   "start": "2026-11-27T18:40:28.000Z",
+   "end": "2026-12-04T18:40:28.000Z"
   }
  },
  "players": {
@@ -45,7 +45,7 @@
     "lastChangedAt": "2026-12-04T04:12:26.315Z",
     "stale": false,
     "recentXp": 280782,
-    "longerXp": 2295111,
+    "longerXp": 2246646,
     "recentTop": [
      "277k xp hunter",
      "1.8k xp prayer",
@@ -860,7 +860,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "152k xp combat, no boss KC"
+       "text": "143k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -1042,7 +1042,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "152k xp combat, no boss KC"
+       "text": "143k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -2032,7 +2032,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "tracked",
-       "text": "137k xp farming"
+       "text": "124k xp farming"
       },
       {
        "player": "surelythiskc",
@@ -2185,7 +2185,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "152k xp combat, no boss KC"
+       "text": "143k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -2715,7 +2715,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "152k xp combat, no boss KC"
+       "text": "143k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
