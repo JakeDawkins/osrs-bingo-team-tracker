@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T21:20:34.000Z",
+ "generatedAt": "2026-12-04T21:30:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T21:20:34.000Z",
-   "end": "2026-12-04T21:20:34.000Z"
+   "start": "2026-12-03T21:30:34.000Z",
+   "end": "2026-12-04T21:30:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T21:20:34.000Z",
-   "end": "2026-12-04T21:20:34.000Z"
+   "start": "2026-11-27T21:30:34.000Z",
+   "end": "2026-12-04T21:30:34.000Z"
   }
  },
  "players": {
@@ -111,7 +111,7 @@
     "lastChangedAt": "2026-12-04T12:26:13.110Z",
     "stale": false,
     "recentXp": 184733,
-    "longerXp": 1706422,
+    "longerXp": 1595375,
     "recentTop": [
      "42 Abyssal Sire",
      "81k xp strength",
@@ -119,12 +119,12 @@
      "34k xp ranged"
     ],
     "longerTop": [
-     "64 Vardorvis",
      "50 Abyssal Sire",
+     "45 Vardorvis",
      "14 Maggot King",
      "762k xp hunter",
-     "478k xp strength",
-     "226k xp hitpoints"
+     "397k xp strength",
+     "199k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 2
@@ -371,7 +371,7 @@
     "lastChangedAt": "2026-12-04T21:20:11.667Z",
     "stale": false,
     "recentXp": 793069,
-    "longerXp": 4115613,
+    "longerXp": 4091701,
     "recentTop": [
      "39 Cerberus",
      "30 Commander Zilyana",
@@ -390,29 +390,7 @@
      "794k xp attack"
     ],
     "clogRecent": 0,
-    "clogLonger": 7
-   },
-   {
-    "name": "i like plant",
-    "updatedAt": "2026-12-04T09:05:14.712Z",
-    "lastChangedAt": "2026-12-04T09:05:14.712Z",
-    "stale": false,
-    "recentXp": 474720,
-    "longerXp": 2108301,
-    "recentTop": [
-     "315k xp sailing",
-     "132k xp woodcutting",
-     "16k xp magic"
-    ],
-    "longerTop": [
-     "10 Corrupted Gauntlet",
-     "2 Tempoross",
-     "752k xp woodcutting",
-     "606k xp sailing",
-     "301k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
+    "clogLonger": 6
    },
    {
     "name": "J usti",
@@ -435,6 +413,28 @@
      "967k xp ranged",
      "775k xp strength",
      "666k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
+    "name": "i like plant",
+    "updatedAt": "2026-12-04T09:05:14.712Z",
+    "lastChangedAt": "2026-12-04T09:05:14.712Z",
+    "stale": false,
+    "recentXp": 410741,
+    "longerXp": 2108301,
+    "recentTop": [
+     "263k xp sailing",
+     "132k xp woodcutting",
+     "16k xp magic"
+    ],
+    "longerTop": [
+     "10 Corrupted Gauntlet",
+     "2 Tempoross",
+     "752k xp woodcutting",
+     "606k xp sailing",
+     "301k xp ranged"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -1136,7 +1136,7 @@
        "player": "dr loads",
        "window": "longer",
        "strength": "strong",
-       "text": "64 Vardorvis"
+       "text": "45 Vardorvis"
       }
      ]
     },
@@ -2405,7 +2405,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "315k xp sailing"
+       "text": "263k xp sailing"
       },
       {
        "player": "air5wolf",
