@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T22:00:36.000Z",
+ "generatedAt": "2026-12-04T22:10:38.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,18 +27,41 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T22:00:36.000Z",
-   "end": "2026-12-04T22:00:36.000Z"
+   "start": "2026-12-03T22:10:38.000Z",
+   "end": "2026-12-04T22:10:38.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T22:00:36.000Z",
-   "end": "2026-12-04T22:00:36.000Z"
+   "start": "2026-11-27T22:10:38.000Z",
+   "end": "2026-12-04T22:10:38.000Z"
   }
  },
  "players": {
   "red": [
+   {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-04T22:03:59.384Z",
+    "lastChangedAt": "2026-12-04T22:03:59.384Z",
+    "stale": false,
+    "recentXp": 542254,
+    "longerXp": 2039611,
+    "recentTop": [
+     "170k xp magic",
+     "129k xp attack",
+     "124k xp hitpoints"
+    ],
+    "longerTop": [
+     "932 Brutus",
+     "47 Royal Titans",
+     "9 Grotesque Guardians",
+     "660k xp attack",
+     "457k xp hitpoints",
+     "284k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 5
+   },
    {
     "name": "Reinagayde",
     "updatedAt": "2026-12-04T04:12:26.315Z",
@@ -128,29 +151,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
-   },
-   {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-04T19:55:26.567Z",
-    "lastChangedAt": "2026-12-04T19:55:26.567Z",
-    "stale": false,
-    "recentXp": 174732,
-    "longerXp": 1672089,
-    "recentTop": [
-     "89k xp attack",
-     "33k xp slayer",
-     "30k xp hitpoints"
-    ],
-    "longerTop": [
-     "932 Brutus",
-     "47 Royal Titans",
-     "9 Grotesque Guardians",
-     "621k xp attack",
-     "363k xp hitpoints",
-     "275k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 5
    },
    {
     "name": "matut0",
@@ -398,7 +398,7 @@
     "lastChangedAt": "2026-12-04T06:10:47.398Z",
     "stale": false,
     "recentXp": 428241,
-    "longerXp": 3343649,
+    "longerXp": 3279996,
     "recentTop": [
      "3 The Fractured Archive",
      "167k xp ranged",
@@ -410,9 +410,9 @@
      "15 Mad Angel",
      "13 The Fractured Archive",
      "11 KQ",
-     "967k xp ranged",
-     "775k xp strength",
-     "666k xp hitpoints"
+     "949k xp ranged",
+     "764k xp strength",
+     "650k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -824,13 +824,13 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "33k xp slayer"
+       "text": "88k xp slayer"
       },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "141k xp combat, no boss KC"
+       "text": "454k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -1012,13 +1012,13 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "33k xp slayer"
+       "text": "88k xp slayer"
       },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "141k xp combat, no boss KC"
+       "text": "454k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -1747,17 +1747,11 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleLonger": 1,
+     "score": 0.3,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "strong",
-       "text": "2 CoX"
-      },
       {
        "player": "VitamineMe",
        "window": "longer",
@@ -2052,7 +2046,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
-       "text": "122k xp farming"
+       "text": "121k xp farming"
       },
       {
        "player": "VitamineMe",
@@ -2148,13 +2142,13 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "33k xp slayer"
+       "text": "88k xp slayer"
       },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "141k xp combat, no boss KC"
+       "text": "454k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -2683,7 +2677,7 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "141k xp combat, no boss KC"
+       "text": "454k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
