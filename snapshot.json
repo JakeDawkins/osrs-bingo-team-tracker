@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T02:50:28.000Z",
+ "generatedAt": "2026-12-04T03:00:39.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T02:50:28.000Z",
-   "end": "2026-12-04T02:50:28.000Z"
+   "start": "2026-12-03T03:00:39.000Z",
+   "end": "2026-12-04T03:00:39.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T02:50:28.000Z",
-   "end": "2026-12-04T02:50:28.000Z"
+   "start": "2026-11-27T03:00:39.000Z",
+   "end": "2026-12-04T03:00:39.000Z"
   }
  },
  "players": {
@@ -458,7 +458,7 @@
     "lastChangedAt": "2026-12-03T22:29:47.214Z",
     "stale": false,
     "recentXp": 179231,
-    "longerXp": 1799174,
+    "longerXp": 1768757,
     "recentTop": [
      "4 Scurrius",
      "52k xp ranged",
@@ -748,8 +748,8 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 3,
-     "score": 0.9,
+     "peopleLonger": 2,
+     "score": 0.6,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
@@ -764,12 +764,6 @@
        "window": "longer",
        "strength": "tracked",
        "text": "210k xp agility"
-      },
-      {
-       "player": "oDapperDano",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "17k xp agility"
       }
      ]
     }
