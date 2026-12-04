@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T16:30:31.000Z",
+ "generatedAt": "2026-12-04T16:40:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T16:30:31.000Z",
-   "end": "2026-12-04T16:30:31.000Z"
+   "start": "2026-12-03T16:40:32.000Z",
+   "end": "2026-12-04T16:40:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T16:30:31.000Z",
-   "end": "2026-12-04T16:30:31.000Z"
+   "start": "2026-11-27T16:40:32.000Z",
+   "end": "2026-12-04T16:40:32.000Z"
   }
  },
  "players": {
@@ -136,7 +136,7 @@
     "lastChangedAt": "2026-12-04T15:36:30.590Z",
     "stale": false,
     "recentXp": 155356,
-    "longerXp": 5684813,
+    "longerXp": 5283133,
     "recentTop": [
      "86k xp thieving",
      "45k xp strength",
@@ -148,8 +148,8 @@
      "5 Moons chests",
      "4 Amoxliatl",
      "990k xp cooking",
-     "679k xp hitpoints",
-     "571k xp strength"
+     "597k xp hitpoints",
+     "520k xp magic"
     ],
     "clogRecent": 0,
     "clogLonger": 9
@@ -426,7 +426,7 @@
     "lastChangedAt": "2026-12-04T09:05:14.712Z",
     "stale": false,
     "recentXp": 474720,
-    "longerXp": 2353528,
+    "longerXp": 2332302,
     "recentTop": [
      "315k xp sailing",
      "132k xp woodcutting",
@@ -435,7 +435,7 @@
     "longerTop": [
      "10 Corrupted Gauntlet",
      "2 Tempoross",
-     "831k xp sailing",
+     "811k xp sailing",
      "752k xp woodcutting",
      "301k xp ranged"
     ],
@@ -710,7 +710,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "tracked",
-       "text": "262k xp agility"
+       "text": "261k xp agility"
       },
       {
        "player": "liymxd",
