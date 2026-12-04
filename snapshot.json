@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T09:00:33.000Z",
+ "generatedAt": "2026-12-04T09:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T09:00:33.000Z",
-   "end": "2026-12-04T09:00:33.000Z"
+   "start": "2026-12-03T09:10:30.000Z",
+   "end": "2026-12-04T09:10:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T09:00:33.000Z",
-   "end": "2026-12-04T09:00:33.000Z"
+   "start": "2026-11-27T09:10:30.000Z",
+   "end": "2026-12-04T09:10:30.000Z"
   }
  },
  "players": {
@@ -342,19 +342,11 @@
     "lastChangedAt": "2026-12-04T06:24:45.398Z",
     "stale": false,
     "recentXp": 0,
-    "longerXp": 2743722,
+    "longerXp": 0,
     "recentTop": [],
-    "longerTop": [
-     "120 Royal Titans",
-     "85 Thermy",
-     "35 Araxxor",
-     "1 Hespori",
-     "494k xp attack",
-     "428k xp hitpoints",
-     "338k xp agility"
-    ],
+    "longerTop": [],
     "clogRecent": 0,
-    "clogLonger": 11
+    "clogLonger": 0
    },
    {
     "name": "Bird Baff",
@@ -412,6 +404,28 @@
     "clogLonger": 26
    },
    {
+    "name": "i like plant",
+    "updatedAt": "2026-12-04T09:05:14.712Z",
+    "lastChangedAt": "2026-12-04T09:05:14.712Z",
+    "stale": false,
+    "recentXp": 474720,
+    "longerXp": 2541468,
+    "recentTop": [
+     "315k xp sailing",
+     "132k xp woodcutting",
+     "16k xp magic"
+    ],
+    "longerTop": [
+     "10 Corrupted Gauntlet",
+     "2 Tempoross",
+     "971k xp sailing",
+     "752k xp woodcutting",
+     "301k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
     "name": "J usti",
     "updatedAt": "2026-12-04T06:10:47.398Z",
     "lastChangedAt": "2026-12-04T06:10:47.398Z",
@@ -434,28 +448,6 @@
      "666k xp hitpoints"
     ],
     "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
-    "name": "i like plant",
-    "updatedAt": "2026-12-04T06:43:36.113Z",
-    "lastChangedAt": "2026-12-04T06:43:36.113Z",
-    "stale": false,
-    "recentXp": 339419,
-    "longerXp": 2406167,
-    "recentTop": [
-     "312k xp sailing",
-     "16k xp magic",
-     "12k xp ranged"
-    ],
-    "longerTop": [
-     "10 Corrupted Gauntlet",
-     "2 Tempoross",
-     "969k xp sailing",
-     "620k xp woodcutting",
-     "301k xp ranged"
-    ],
-    "clogRecent": 0,
     "clogLonger": 1
    },
    {
@@ -687,8 +679,8 @@
    "teams": {
     "red": {
      "peopleNow": 3,
-     "peopleLonger": 11,
-     "score": 6.3,
+     "peopleLonger": 10,
+     "score": 6.0,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -715,12 +707,6 @@
        "window": "longer",
        "strength": "tracked",
        "text": "113k xp agility"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "338k xp agility"
       },
       {
        "player": "Girt",
@@ -840,8 +826,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 9,
-     "score": 1.29,
+     "peopleLonger": 8,
+     "score": 1.19,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -868,12 +854,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "39k xp slayer"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "guess",
-       "text": "165k xp slayer"
       },
       {
        "player": "Girt",
@@ -1034,8 +1014,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 9,
-     "score": 1.29,
+     "peopleLonger": 8,
+     "score": 1.19,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1062,12 +1042,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "39k xp slayer"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "guess",
-       "text": "165k xp slayer"
       },
       {
        "player": "Girt",
@@ -1210,8 +1184,8 @@
    "teams": {
     "red": {
      "peopleNow": 3,
-     "peopleLonger": 7,
-     "score": 5.1,
+     "peopleLonger": 6,
+     "score": 4.8,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1232,12 +1206,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "8 Royal Titans"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "120 Royal Titans"
       },
       {
        "player": "kendarthe0rc",
@@ -1405,8 +1373,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 8,
-     "score": 1.7,
+     "peopleLonger": 7,
+     "score": 1.55,
      "guessOnly": false,
      "activity": "possible",
      "evidence": [
@@ -1421,18 +1389,6 @@
        "window": "longer",
        "strength": "partial",
        "text": "152 Kraken"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "partial",
-       "text": "85 Thermy"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "partial",
-       "text": "35 Araxxor"
       },
       {
        "player": "IR0N RYAN",
@@ -1774,23 +1730,23 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 3,
-     "score": 0.31,
-     "guessOnly": false,
-     "activity": "earlier",
+     "score": 0.66,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "guess",
+       "text": "132k xp woodcutting"
+      },
       {
        "player": "hoilmion",
        "window": "longer",
        "strength": "guess",
        "text": "76k xp woodcutting"
-      },
-      {
-       "player": "i like plant",
-       "window": "longer",
-       "strength": "guess",
-       "text": "620k xp woodcutting"
       },
       {
        "player": "J usti",
@@ -1963,8 +1919,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 4,
-     "score": 1.1,
+     "peopleLonger": 3,
+     "score": 0.95,
      "guessOnly": false,
      "activity": "possible",
      "evidence": [
@@ -1973,18 +1929,6 @@
        "window": "24h",
        "strength": "partial",
        "text": "21 Abyssal Sire"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "partial",
-       "text": "1 KBD"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "partial",
-       "text": "35 Araxxor"
       },
       {
        "player": "Reinagayde",
@@ -2078,8 +2022,8 @@
    "teams": {
     "red": {
      "peopleNow": 2,
-     "peopleLonger": 10,
-     "score": 5.0,
+     "peopleLonger": 9,
+     "score": 4.7,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2100,12 +2044,6 @@
        "window": "longer",
        "strength": "tracked",
        "text": "84k xp farming"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "125k xp farming"
       },
       {
        "player": "Girt",
@@ -2237,8 +2175,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 9,
-     "score": 1.29,
+     "peopleLonger": 8,
+     "score": 1.19,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2265,12 +2203,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "39k xp slayer"
-      },
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "guess",
-       "text": "165k xp slayer"
       },
       {
        "player": "Girt",
@@ -2514,7 +2446,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "312k xp sailing"
+       "text": "315k xp sailing"
       },
       {
        "player": "air5wolf",
@@ -2653,18 +2585,11 @@
    "teams": {
     "red": {
      "peopleNow": 0,
-     "peopleLonger": 1,
-     "score": 0.3,
+     "peopleLonger": 0,
+     "score": 0.0,
      "guessOnly": false,
-     "activity": "earlier",
-     "evidence": [
-      {
-       "player": "eileenie",
-       "window": "longer",
-       "strength": "strong",
-       "text": "1 ToA expert"
-      }
-     ]
+     "activity": "quiet",
+     "evidence": []
     },
     "green": {
      "peopleNow": 0,
