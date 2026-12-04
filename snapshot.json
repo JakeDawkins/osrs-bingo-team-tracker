@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T09:20:29.000Z",
+ "generatedAt": "2026-12-04T09:30:27.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T09:20:29.000Z",
-   "end": "2026-12-04T09:20:29.000Z"
+   "start": "2026-12-03T09:30:27.000Z",
+   "end": "2026-12-04T09:30:27.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T09:20:29.000Z",
-   "end": "2026-12-04T09:20:29.000Z"
+   "start": "2026-11-27T09:30:27.000Z",
+   "end": "2026-12-04T09:30:27.000Z"
   }
  },
  "players": {
@@ -452,24 +452,25 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-03T23:14:23.289Z",
-    "lastChangedAt": "2026-12-03T23:14:23.289Z",
+    "updatedAt": "2026-12-04T09:30:10.640Z",
+    "lastChangedAt": "2026-12-04T09:30:10.640Z",
     "stale": false,
-    "recentXp": 198214,
-    "longerXp": 3508556,
+    "recentXp": 286862,
+    "longerXp": 3597204,
     "recentTop": [
      "8 Moons chests",
-     "62k xp attack",
-     "62k xp ranged",
-     "49k xp hitpoints"
+     "1 Maggot King",
+     "100k xp ranged",
+     "71k xp hitpoints",
+     "62k xp attack"
     ],
     "longerTop": [
      "191 Cerberus",
      "52 Vorkath",
      "44 Royal Titans",
      "43 Vardorvis",
-     "1.03m xp ranged",
-     "738k xp hitpoints",
+     "1.07m xp ranged",
+     "760k xp hitpoints",
      "736k xp attack"
     ],
     "clogRecent": 1,
