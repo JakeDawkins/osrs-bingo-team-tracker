@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T08:00:33.000Z",
+ "generatedAt": "2026-12-04T08:10:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T08:00:33.000Z",
-   "end": "2026-12-04T08:00:33.000Z"
+   "start": "2026-12-03T08:10:28.000Z",
+   "end": "2026-12-04T08:10:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T08:00:33.000Z",
-   "end": "2026-12-04T08:00:33.000Z"
+   "start": "2026-11-27T08:10:28.000Z",
+   "end": "2026-12-04T08:10:28.000Z"
   }
  },
  "players": {
@@ -208,16 +208,16 @@
     "updatedAt": "2026-12-03T13:23:18.036Z",
     "lastChangedAt": "2026-12-03T13:23:18.036Z",
     "stale": false,
-    "recentXp": 81106,
+    "recentXp": 64482,
     "longerXp": 2546953,
     "recentTop": [
      "1 Barrows chests",
      "1 Scurrius",
      "1 Hueycoatl",
      "1 Wintertodt",
-     "32k xp agility",
+     "25k xp agility",
      "22k xp firemaking",
-     "11k xp magic"
+     "8.8k xp attack"
     ],
     "longerTop": [
      "152 Kraken",
@@ -697,7 +697,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "tracked",
-       "text": "32k xp agility"
+       "text": "25k xp agility"
       },
       {
        "player": "IR0N RYAN",
