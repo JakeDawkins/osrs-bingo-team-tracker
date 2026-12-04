@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T11:30:34.000Z",
+ "generatedAt": "2026-12-04T11:40:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T11:30:34.000Z",
-   "end": "2026-12-04T11:30:34.000Z"
+   "start": "2026-12-03T11:40:33.000Z",
+   "end": "2026-12-04T11:40:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T11:30:34.000Z",
-   "end": "2026-12-04T11:30:34.000Z"
+   "start": "2026-11-27T11:40:33.000Z",
+   "end": "2026-12-04T11:40:33.000Z"
   }
  },
  "players": {
@@ -45,7 +45,7 @@
     "lastChangedAt": "2026-12-04T11:04:09.322Z",
     "stale": false,
     "recentXp": 281642,
-    "longerXp": 5943019,
+    "longerXp": 5896833,
     "recentTop": [
      "220k xp thieving",
      "40k xp agility",
@@ -57,7 +57,7 @@
      "5 Moons chests",
      "4 Amoxliatl",
      "990k xp cooking",
-     "745k xp hitpoints",
+     "736k xp hitpoints",
      "646k xp strength"
     ],
     "clogRecent": 0,
@@ -872,7 +872,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "565k xp slayer"
+       "text": "558k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -1060,7 +1060,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "565k xp slayer"
+       "text": "558k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -2233,7 +2233,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "565k xp slayer"
+       "text": "558k xp slayer"
       },
       {
        "player": "Mobbiinn",
