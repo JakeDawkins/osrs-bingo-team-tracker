@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T08:10:28.000Z",
+ "generatedAt": "2026-12-04T08:20:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T08:10:28.000Z",
-   "end": "2026-12-04T08:10:28.000Z"
+   "start": "2026-12-03T08:20:31.000Z",
+   "end": "2026-12-04T08:20:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T08:10:28.000Z",
-   "end": "2026-12-04T08:10:28.000Z"
+   "start": "2026-11-27T08:20:31.000Z",
+   "end": "2026-12-04T08:20:31.000Z"
   }
  },
  "players": {
@@ -164,7 +164,7 @@
     "lastChangedAt": "2026-12-03T16:14:37.562Z",
     "stale": false,
     "recentXp": 83871,
-    "longerXp": 5865004,
+    "longerXp": 5818036,
     "recentTop": [
      "2 Royal Titans",
      "35k xp agility",
@@ -177,7 +177,7 @@
      "5 Moons chests",
      "4 Amoxliatl",
      "990k xp cooking",
-     "774k xp hitpoints",
+     "767k xp hitpoints",
      "646k xp strength"
     ],
     "clogRecent": 0,
