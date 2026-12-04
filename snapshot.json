@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T12:10:32.000Z",
+ "generatedAt": "2026-12-04T12:20:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T12:10:32.000Z",
-   "end": "2026-12-04T12:10:32.000Z"
+   "start": "2026-12-03T12:20:28.000Z",
+   "end": "2026-12-04T12:20:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T12:10:32.000Z",
-   "end": "2026-12-04T12:10:32.000Z"
+   "start": "2026-11-27T12:20:28.000Z",
+   "end": "2026-12-04T12:20:28.000Z"
   }
  },
  "players": {
@@ -68,7 +68,7 @@
     "lastChangedAt": "2026-12-04T11:04:09.322Z",
     "stale": false,
     "recentXp": 249505,
-    "longerXp": 5896833,
+    "longerXp": 5779122,
     "recentTop": [
      "220k xp thieving",
      "7.8k xp agility",
@@ -80,8 +80,8 @@
      "5 Moons chests",
      "4 Amoxliatl",
      "990k xp cooking",
-     "736k xp hitpoints",
-     "646k xp strength"
+     "714k xp hitpoints",
+     "582k xp strength"
     ],
     "clogRecent": 0,
     "clogLonger": 11
@@ -873,7 +873,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "558k xp slayer"
+       "text": "542k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -1061,7 +1061,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "558k xp slayer"
+       "text": "542k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -2069,7 +2069,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "tracked",
-       "text": "136k xp farming"
+       "text": "121k xp farming"
       },
       {
        "player": "liymxd",
@@ -2234,7 +2234,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "558k xp slayer"
+       "text": "542k xp slayer"
       },
       {
        "player": "Mobbiinn",
