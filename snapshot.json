@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T22:10:38.000Z",
+ "generatedAt": "2026-12-04T22:20:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T22:10:38.000Z",
-   "end": "2026-12-04T22:10:38.000Z"
+   "start": "2026-12-03T22:20:28.000Z",
+   "end": "2026-12-04T22:20:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T22:10:38.000Z",
-   "end": "2026-12-04T22:10:38.000Z"
+   "start": "2026-11-27T22:20:28.000Z",
+   "end": "2026-12-04T22:20:28.000Z"
   }
  },
  "players": {
@@ -370,14 +370,14 @@
     "updatedAt": "2026-12-04T21:20:11.667Z",
     "lastChangedAt": "2026-12-04T21:20:11.667Z",
     "stale": false,
-    "recentXp": 793069,
+    "recentXp": 688925,
     "longerXp": 4091701,
     "recentTop": [
      "39 Cerberus",
      "30 Commander Zilyana",
      "1 Maggot King",
-     "221k xp ranged",
-     "185k xp hitpoints",
+     "159k xp ranged",
+     "159k xp hitpoints",
      "152k xp magic"
     ],
     "longerTop": [
@@ -579,16 +579,16 @@
     "lastChangedAt": "2026-12-03T22:29:47.214Z",
     "stale": false,
     "recentXp": 0,
-    "longerXp": 1512528,
+    "longerXp": 1443176,
     "recentTop": [],
     "longerTop": [
      "29 Brutus",
      "11 Scurrius",
      "8 Hueycoatl",
      "7 Barrows chests",
-     "290k xp ranged",
-     "267k xp hitpoints",
-     "247k xp attack"
+     "260k xp ranged",
+     "252k xp hitpoints",
+     "233k xp attack"
     ],
     "clogRecent": 0,
     "clogLonger": 6
@@ -923,7 +923,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "95k xp slayer"
+       "text": "84k xp slayer"
       }
      ]
     }
@@ -1111,7 +1111,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "95k xp slayer"
+       "text": "84k xp slayer"
       }
      ]
     }
@@ -2241,7 +2241,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "95k xp slayer"
+       "text": "84k xp slayer"
       }
      ]
     }
