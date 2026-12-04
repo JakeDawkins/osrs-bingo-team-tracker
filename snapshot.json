@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T01:10:33.000Z",
+ "generatedAt": "2026-12-04T01:20:38.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T01:10:33.000Z",
-   "end": "2026-12-04T01:10:33.000Z"
+   "start": "2026-12-03T01:20:38.000Z",
+   "end": "2026-12-04T01:20:38.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T01:10:33.000Z",
-   "end": "2026-12-04T01:10:33.000Z"
+   "start": "2026-11-27T01:20:38.000Z",
+   "end": "2026-12-04T01:20:38.000Z"
   }
  },
  "players": {
@@ -44,7 +44,7 @@
     "updatedAt": "2026-12-03T07:28:55.924Z",
     "lastChangedAt": "2026-12-03T07:28:55.924Z",
     "stale": false,
-    "recentXp": 336424,
+    "recentXp": 307295,
     "longerXp": 2649970,
     "recentTop": [
      "59 Royal Titans",
@@ -683,9 +683,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 6,
+     "peopleNow": 5,
      "peopleLonger": 10,
-     "score": 9.0,
+     "score": 8.0,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -720,12 +720,6 @@
        "text": "72k xp agility"
       },
       {
-       "player": "Mobbiinn",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "25k xp agility"
-      },
-      {
        "player": "ImChill",
        "window": "longer",
        "strength": "tracked",
@@ -736,6 +730,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "31k xp agility"
+      },
+      {
+       "player": "Mobbiinn",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "212k xp agility"
       },
       {
        "player": "Reinagayde",
