@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T01:01:00.000Z",
+ "generatedAt": "2026-12-04T01:10:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T01:01:00.000Z",
-   "end": "2026-12-04T01:01:00.000Z"
+   "start": "2026-12-03T01:10:33.000Z",
+   "end": "2026-12-04T01:10:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T01:01:00.000Z",
-   "end": "2026-12-04T01:01:00.000Z"
+   "start": "2026-11-27T01:10:33.000Z",
+   "end": "2026-12-04T01:10:33.000Z"
   }
  },
  "players": {
@@ -437,15 +437,15 @@
    },
    {
     "name": "langilly",
-    "updatedAt": "2026-12-03T17:14:14.344Z",
-    "lastChangedAt": "2026-12-03T17:14:14.344Z",
+    "updatedAt": "2026-12-04T01:07:04.167Z",
+    "lastChangedAt": "2026-12-04T01:07:04.167Z",
     "stale": false,
-    "recentXp": 245716,
-    "longerXp": 1023615,
+    "recentXp": 337141,
+    "longerXp": 1115040,
     "recentTop": [
      "94k xp mining",
      "90k xp slayer",
-     "31k xp attack"
+     "69k xp fishing"
     ],
     "longerTop": [
      "328 Giant Mole",
@@ -1692,12 +1692,19 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "active",
+     "evidence": [
+      {
+       "player": "langilly",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "28k xp construction"
+      }
+     ]
     }
    },
    "target": 2000000,
