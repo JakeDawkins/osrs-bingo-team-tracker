@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T23:20:36.000Z",
+ "generatedAt": "2026-12-04T23:30:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T23:20:36.000Z",
-   "end": "2026-12-04T23:20:36.000Z"
+   "start": "2026-12-03T23:30:31.000Z",
+   "end": "2026-12-04T23:30:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T23:20:36.000Z",
-   "end": "2026-12-04T23:20:36.000Z"
+   "start": "2026-11-27T23:30:31.000Z",
+   "end": "2026-12-04T23:30:31.000Z"
   }
  },
  "players": {
@@ -61,28 +61,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 5
-   },
-   {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-04T04:12:26.315Z",
-    "lastChangedAt": "2026-12-04T04:12:26.315Z",
-    "stale": false,
-    "recentXp": 280782,
-    "longerXp": 2246646,
-    "recentTop": [
-     "277k xp hunter",
-     "1.8k xp prayer",
-     "1.5k xp runecrafting"
-    ],
-    "longerTop": [
-     "7 GotR games",
-     "1 Hespori",
-     "961k xp crafting",
-     "309k xp hunter",
-     "229k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 8
    },
    {
     "name": "prae rafras",
@@ -133,13 +111,13 @@
     "updatedAt": "2026-12-04T12:26:13.110Z",
     "lastChangedAt": "2026-12-04T12:26:13.110Z",
     "stale": false,
-    "recentXp": 184733,
+    "recentXp": 92234,
     "longerXp": 1260640,
     "recentTop": [
-     "42 Abyssal Sire",
-     "81k xp strength",
-     "38k xp hitpoints",
-     "34k xp ranged"
+     "21 Abyssal Sire",
+     "40k xp strength",
+     "19k xp hitpoints",
+     "17k xp ranged"
     ],
     "longerTop": [
      "50 Abyssal Sire",
@@ -239,6 +217,24 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-04T04:12:26.315Z",
+    "lastChangedAt": "2026-12-04T04:12:26.315Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 2246646,
+    "recentTop": [],
+    "longerTop": [
+     "7 GotR games",
+     "1 Hespori",
+     "961k xp crafting",
+     "309k xp hunter",
+     "229k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 8
    },
    {
     "name": "Menasos",
@@ -804,18 +800,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 1.89,
+     "score": 1.54,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "dr loads",
-       "window": "24h",
-       "strength": "guess",
-       "text": "28k xp slayer"
-      },
       {
        "player": "IR0N RYAN",
        "window": "24h",
@@ -839,6 +829,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
+      },
+      {
+       "player": "dr loads",
+       "window": "longer",
+       "strength": "guess",
+       "text": "53k xp slayer"
       },
       {
        "player": "Girt",
@@ -992,18 +988,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 1.89,
+     "score": 1.54,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "dr loads",
-       "window": "24h",
-       "strength": "guess",
-       "text": "28k xp slayer"
-      },
       {
        "player": "IR0N RYAN",
        "window": "24h",
@@ -1027,6 +1017,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
+      },
+      {
+       "player": "dr loads",
+       "window": "longer",
+       "strength": "guess",
+       "text": "53k xp slayer"
       },
       {
        "player": "Girt",
@@ -1361,7 +1357,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "42 Abyssal Sire"
+       "text": "21 Abyssal Sire"
       },
       {
        "player": "Mobbiinn",
@@ -1888,7 +1884,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "42 Abyssal Sire"
+       "text": "21 Abyssal Sire"
       }
      ]
     },
@@ -2122,18 +2118,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 1.89,
+     "score": 1.54,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "dr loads",
-       "window": "24h",
-       "strength": "guess",
-       "text": "28k xp slayer"
-      },
       {
        "player": "IR0N RYAN",
        "window": "24h",
@@ -2157,6 +2147,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
+      },
+      {
+       "player": "dr loads",
+       "window": "longer",
+       "strength": "guess",
+       "text": "53k xp slayer"
       },
       {
        "player": "Girt",
