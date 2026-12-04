@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T15:40:31.000Z",
+ "generatedAt": "2026-12-04T15:50:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T15:40:31.000Z",
-   "end": "2026-12-04T15:40:31.000Z"
+   "start": "2026-12-03T15:50:35.000Z",
+   "end": "2026-12-04T15:50:35.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T15:40:31.000Z",
-   "end": "2026-12-04T15:40:31.000Z"
+   "start": "2026-11-27T15:50:35.000Z",
+   "end": "2026-12-04T15:50:35.000Z"
   }
  },
  "players": {
@@ -376,7 +376,7 @@
     "lastChangedAt": "2026-12-04T13:26:54.760Z",
     "stale": false,
     "recentXp": 548630,
-    "longerXp": 3794619,
+    "longerXp": 3777104,
     "recentTop": [
      "30 Commander Zilyana",
      "24 Cerberus",
