@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T04:20:31.000Z",
+ "generatedAt": "2026-12-04T04:30:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T04:20:31.000Z",
-   "end": "2026-12-04T04:20:31.000Z"
+   "start": "2026-12-03T04:30:29.000Z",
+   "end": "2026-12-04T04:30:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T04:20:31.000Z",
-   "end": "2026-12-04T04:20:31.000Z"
+   "start": "2026-11-27T04:30:29.000Z",
+   "end": "2026-12-04T04:30:29.000Z"
   }
  },
  "players": {
@@ -377,28 +377,6 @@
   ],
   "green": [
    {
-    "name": "langilly",
-    "updatedAt": "2026-12-04T03:04:58.247Z",
-    "lastChangedAt": "2026-12-04T03:04:58.247Z",
-    "stale": false,
-    "recentXp": 371745,
-    "longerXp": 1149644,
-    "recentTop": [
-     "104k xp fishing",
-     "94k xp mining",
-     "90k xp slayer"
-    ],
-    "longerTop": [
-     "328 Giant Mole",
-     "6 Scorpia",
-     "420k xp attack",
-     "288k xp mining",
-     "148k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "VitamineMe",
     "updatedAt": "2026-12-03T23:14:23.289Z",
     "lastChangedAt": "2026-12-03T23:14:23.289Z",
@@ -471,6 +449,28 @@
     ],
     "clogRecent": 0,
     "clogLonger": 7
+   },
+   {
+    "name": "langilly",
+    "updatedAt": "2026-12-04T04:24:27.183Z",
+    "lastChangedAt": "2026-12-04T04:24:27.183Z",
+    "stale": false,
+    "recentXp": 160892,
+    "longerXp": 1164704,
+    "recentTop": [
+     "119k xp fishing",
+     "28k xp construction",
+     "14k xp sailing"
+    ],
+    "longerTop": [
+     "328 Giant Mole",
+     "6 Scorpia",
+     "420k xp attack",
+     "288k xp mining",
+     "148k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
    },
    {
     "name": "i like plant",
@@ -889,9 +889,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 6,
-     "score": 1.33,
+     "score": 0.98,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -906,18 +906,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "143k xp combat, no boss KC"
-      },
-      {
-       "player": "langilly",
-       "window": "24h",
-       "strength": "guess",
-       "text": "90k xp slayer"
-      },
-      {
-       "player": "langilly",
-       "window": "24h",
-       "strength": "guess",
-       "text": "41k xp combat, no boss KC"
       },
       {
        "player": "air5wolf",
@@ -936,6 +924,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "64k xp slayer"
+      },
+      {
+       "player": "langilly",
+       "window": "longer",
+       "strength": "guess",
+       "text": "93k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -1089,9 +1083,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 6,
-     "score": 1.33,
+     "score": 0.98,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1106,18 +1100,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "143k xp combat, no boss KC"
-      },
-      {
-       "player": "langilly",
-       "window": "24h",
-       "strength": "guess",
-       "text": "90k xp slayer"
-      },
-      {
-       "player": "langilly",
-       "window": "24h",
-       "strength": "guess",
-       "text": "41k xp combat, no boss KC"
       },
       {
        "player": "air5wolf",
@@ -1136,6 +1118,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "64k xp slayer"
+      },
+      {
+       "player": "langilly",
+       "window": "longer",
+       "strength": "guess",
+       "text": "93k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -2268,9 +2256,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 6,
-     "score": 1.33,
+     "score": 0.98,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2285,18 +2273,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "143k xp combat, no boss KC"
-      },
-      {
-       "player": "langilly",
-       "window": "24h",
-       "strength": "guess",
-       "text": "90k xp slayer"
-      },
-      {
-       "player": "langilly",
-       "window": "24h",
-       "strength": "guess",
-       "text": "41k xp combat, no boss KC"
       },
       {
        "player": "air5wolf",
@@ -2315,6 +2291,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "64k xp slayer"
+      },
+      {
+       "player": "langilly",
+       "window": "longer",
+       "strength": "guess",
+       "text": "93k xp slayer"
       },
       {
        "player": "oDapperDano",
@@ -2810,9 +2792,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 4,
-     "score": 1.12,
+     "score": 0.77,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2821,12 +2803,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "143k xp combat, no boss KC"
-      },
-      {
-       "player": "langilly",
-       "window": "24h",
-       "strength": "guess",
-       "text": "41k xp combat, no boss KC"
       },
       {
        "player": "air5wolf",
