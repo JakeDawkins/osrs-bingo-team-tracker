@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T00:50:33.000Z",
+ "generatedAt": "2026-12-04T01:01:00.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T00:50:33.000Z",
-   "end": "2026-12-04T00:50:33.000Z"
+   "start": "2026-12-03T01:01:00.000Z",
+   "end": "2026-12-04T01:01:00.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T00:50:33.000Z",
-   "end": "2026-12-04T00:50:33.000Z"
+   "start": "2026-11-27T01:01:00.000Z",
+   "end": "2026-12-04T01:01:00.000Z"
   }
  },
  "players": {
@@ -262,7 +262,7 @@
     "lastChangedAt": "2026-12-04T00:38:34.972Z",
     "stale": false,
     "recentXp": 45518,
-    "longerXp": 2691112,
+    "longerXp": 2607031,
     "recentTop": [
      "8 Royal Titans",
      "19k xp strength",
@@ -271,9 +271,9 @@
     ],
     "longerTop": [
      "96 Cerberus",
-     "42 KBD",
      "21 Hueycoatl",
-     "10 Shellbane Gryphon",
+     "8 Royal Titans",
+     "7 KBD",
      "357k xp strength",
      "356k xp herblore",
      "313k xp woodcutting"
@@ -415,12 +415,12 @@
     "updatedAt": "2026-12-03T22:29:47.214Z",
     "lastChangedAt": "2026-12-03T22:29:47.214Z",
     "stale": false,
-    "recentXp": 412065,
+    "recentXp": 389639,
     "longerXp": 1799174,
     "recentTop": [
-     "11 Scurrius",
+     "4 Scurrius",
      "189k xp ranged",
-     "83k xp hitpoints",
+     "78k xp hitpoints",
      "48k xp cooking"
     ],
     "longerTop": [
@@ -431,31 +431,6 @@
      "319k xp attack",
      "310k xp ranged",
      "297k xp hitpoints"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 7
-   },
-   {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-03T23:14:23.289Z",
-    "lastChangedAt": "2026-12-03T23:14:23.289Z",
-    "stale": false,
-    "recentXp": 287435,
-    "longerXp": 3508556,
-    "recentTop": [
-     "17 Moons chests",
-     "120k xp attack",
-     "70k xp hitpoints",
-     "62k xp ranged"
-    ],
-    "longerTop": [
-     "191 Cerberus",
-     "52 Vorkath",
-     "44 Royal Titans",
-     "43 Vardorvis",
-     "1.03m xp ranged",
-     "738k xp hitpoints",
-     "736k xp attack"
     ],
     "clogRecent": 1,
     "clogLonger": 7
@@ -481,6 +456,31 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
+   },
+   {
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-03T23:14:23.289Z",
+    "lastChangedAt": "2026-12-03T23:14:23.289Z",
+    "stale": false,
+    "recentXp": 228037,
+    "longerXp": 3508556,
+    "recentTop": [
+     "11 Moons chests",
+     "82k xp attack",
+     "62k xp ranged",
+     "56k xp hitpoints"
+    ],
+    "longerTop": [
+     "191 Cerberus",
+     "52 Vorkath",
+     "44 Royal Titans",
+     "43 Vardorvis",
+     "1.03m xp ranged",
+     "738k xp hitpoints",
+     "736k xp attack"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 7
    },
    {
     "name": "i like plant",
@@ -543,7 +543,7 @@
     "name": "bbycakes",
     "updatedAt": "2026-12-03T00:54:23.745Z",
     "lastChangedAt": "2026-12-03T00:54:23.745Z",
-    "stale": false,
+    "stale": true,
     "recentXp": 0,
     "longerXp": 0,
     "recentTop": [],
@@ -906,7 +906,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "144k xp slayer"
+       "text": "131k xp slayer"
       }
      ]
     },
@@ -1106,7 +1106,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "144k xp slayer"
+       "text": "131k xp slayer"
       }
      ]
     },
@@ -1974,7 +1974,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "partial",
-       "text": "42 KBD"
+       "text": "7 KBD"
       }
      ]
     },
@@ -2181,7 +2181,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "strong",
-       "text": "17 Moons chests"
+       "text": "11 Moons chests"
       },
       {
        "player": "hoilmion",
@@ -2272,7 +2272,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "144k xp slayer"
+       "text": "131k xp slayer"
       }
      ]
     },
@@ -2681,7 +2681,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "11 Scurrius"
+       "text": "4 Scurrius"
       },
       {
        "player": "hoilmion",
