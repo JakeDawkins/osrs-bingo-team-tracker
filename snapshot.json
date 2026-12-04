@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T00:20:35.000Z",
+ "generatedAt": "2026-12-04T00:30:43.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T00:20:35.000Z",
-   "end": "2026-12-04T00:20:35.000Z"
+   "start": "2026-12-03T00:30:43.000Z",
+   "end": "2026-12-04T00:30:43.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T00:20:35.000Z",
-   "end": "2026-12-04T00:20:35.000Z"
+   "start": "2026-11-27T00:30:43.000Z",
+   "end": "2026-12-04T00:30:43.000Z"
   }
  },
  "players": {
@@ -44,7 +44,7 @@
     "updatedAt": "2026-12-03T07:28:55.924Z",
     "lastChangedAt": "2026-12-03T07:28:55.924Z",
     "stale": false,
-    "recentXp": 352074,
+    "recentXp": 336424,
     "longerXp": 2649970,
     "recentTop": [
      "59 Royal Titans",
@@ -63,6 +63,26 @@
     ],
     "clogRecent": 2,
     "clogLonger": 7
+   },
+   {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-04T00:26:49.655Z",
+    "lastChangedAt": "2026-12-04T00:26:49.655Z",
+    "stale": false,
+    "recentXp": 281590,
+    "longerXp": 591237,
+    "recentTop": [
+     "126k xp thieving",
+     "116k xp hunter",
+     "11k xp mining"
+    ],
+    "longerTop": [
+     "408k xp thieving",
+     "116k xp hunter",
+     "18k xp runecrafting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "Reinagayde",
@@ -86,26 +106,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 8
-   },
-   {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-03T23:48:25.296Z",
-    "lastChangedAt": "2026-12-03T23:48:25.296Z",
-    "stale": false,
-    "recentXp": 197887,
-    "longerXp": 507534,
-    "recentTop": [
-     "126k xp thieving",
-     "34k xp hunter",
-     "11k xp mining"
-    ],
-    "longerTop": [
-     "408k xp thieving",
-     "34k xp hunter",
-     "18k xp runecrafting"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "IR0N RYAN",
@@ -436,7 +436,7 @@
     "lastChangedAt": "2026-12-03T23:14:23.289Z",
     "stale": false,
     "recentXp": 287435,
-    "longerXp": 3693058,
+    "longerXp": 3508556,
     "recentTop": [
      "17 Moons chests",
      "120k xp attack",
@@ -718,7 +718,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "tracked",
-       "text": "32k xp agility"
+       "text": "25k xp agility"
       },
       {
        "player": "ImChill",
@@ -1754,8 +1754,8 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 4,
-     "score": 0.42,
+     "peopleLonger": 3,
+     "score": 0.31,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
@@ -1776,12 +1776,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "31k xp woodcutting"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "longer",
-       "strength": "guess",
-       "text": "109k xp woodcutting"
       }
      ]
     }
