@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T13:40:32.000Z",
+ "generatedAt": "2026-12-04T13:50:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T13:40:32.000Z",
-   "end": "2026-12-04T13:40:32.000Z"
+   "start": "2026-12-03T13:50:31.000Z",
+   "end": "2026-12-04T13:50:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T13:40:32.000Z",
-   "end": "2026-12-04T13:40:32.000Z"
+   "start": "2026-11-27T13:50:31.000Z",
+   "end": "2026-12-04T13:50:31.000Z"
   }
  },
  "players": {
@@ -377,7 +377,7 @@
     "lastChangedAt": "2026-12-04T13:26:54.760Z",
     "stale": false,
     "recentXp": 548630,
-    "longerXp": 3847492,
+    "longerXp": 3833684,
     "recentTop": [
      "30 Commander Zilyana",
      "24 Cerberus",
@@ -429,7 +429,7 @@
     "lastChangedAt": "2026-12-04T09:05:14.712Z",
     "stale": false,
     "recentXp": 474720,
-    "longerXp": 2541468,
+    "longerXp": 2353528,
     "recentTop": [
      "315k xp sailing",
      "132k xp woodcutting",
@@ -438,7 +438,7 @@
     "longerTop": [
      "10 Corrupted Gauntlet",
      "2 Tempoross",
-     "971k xp sailing",
+     "831k xp sailing",
      "752k xp woodcutting",
      "301k xp ranged"
     ],
@@ -2692,17 +2692,11 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 3,
-     "score": 0.9,
+     "peopleLonger": 2,
+     "score": 0.6,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
-      {
-       "player": "i like plant",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "36k xp crafting"
-      },
       {
        "player": "J usti",
        "window": "longer",
