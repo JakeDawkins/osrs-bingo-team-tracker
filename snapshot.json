@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T17:00:37.000Z",
+ "generatedAt": "2026-12-04T17:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T17:00:37.000Z",
-   "end": "2026-12-04T17:00:37.000Z"
+   "start": "2026-12-03T17:10:30.000Z",
+   "end": "2026-12-04T17:10:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T17:00:37.000Z",
-   "end": "2026-12-04T17:00:37.000Z"
+   "start": "2026-11-27T17:10:30.000Z",
+   "end": "2026-12-04T17:10:30.000Z"
   }
  },
  "players": {
@@ -91,7 +91,7 @@
     "lastChangedAt": "2026-12-03T22:38:48.318Z",
     "stale": false,
     "recentXp": 168214,
-    "longerXp": 1786482,
+    "longerXp": 1497357,
     "recentTop": [
      "1 Royal Titans",
      "79k xp attack",
@@ -99,11 +99,11 @@
      "26k xp magic"
     ],
     "longerTop": [
-     "1225 Brutus",
+     "932 Brutus",
      "47 Royal Titans",
-     "21 Grotesque Guardians",
-     "607k xp attack",
-     "401k xp hitpoints",
+     "9 Grotesque Guardians",
+     "532k xp attack",
+     "334k xp hitpoints",
      "252k xp ranged"
     ],
     "clogRecent": 0,
@@ -1386,7 +1386,7 @@
        "player": "IR0N RYAN",
        "window": "longer",
        "strength": "partial",
-       "text": "21 Grotesque Guardians"
+       "text": "9 Grotesque Guardians"
       },
       {
        "player": "kendarthe0rc",
