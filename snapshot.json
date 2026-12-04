@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T06:50:28.000Z",
+ "generatedAt": "2026-12-04T07:00:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T06:50:28.000Z",
-   "end": "2026-12-04T06:50:28.000Z"
+   "start": "2026-12-03T07:00:33.000Z",
+   "end": "2026-12-04T07:00:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T06:50:28.000Z",
-   "end": "2026-12-04T06:50:28.000Z"
+   "start": "2026-11-27T07:00:33.000Z",
+   "end": "2026-12-04T07:00:33.000Z"
   }
  },
  "players": {
@@ -485,6 +485,28 @@
     "clogLonger": 7
    },
    {
+    "name": "langilly",
+    "updatedAt": "2026-12-04T06:55:26.515Z",
+    "lastChangedAt": "2026-12-04T06:55:26.515Z",
+    "stale": false,
+    "recentXp": 198284,
+    "longerXp": 1090037,
+    "recentTop": [
+     "132k xp fishing",
+     "28k xp construction",
+     "15k xp sailing"
+    ],
+    "longerTop": [
+     "232 Giant Mole",
+     "6 Scorpia",
+     "337k xp attack",
+     "288k xp mining",
+     "132k xp fishing"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
     "name": "oDapperDano",
     "updatedAt": "2026-12-03T22:29:47.214Z",
     "lastChangedAt": "2026-12-03T22:29:47.214Z",
@@ -508,28 +530,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 6
-   },
-   {
-    "name": "langilly",
-    "updatedAt": "2026-12-04T04:24:27.183Z",
-    "lastChangedAt": "2026-12-04T04:24:27.183Z",
-    "stale": false,
-    "recentXp": 160892,
-    "longerXp": 1052645,
-    "recentTop": [
-     "119k xp fishing",
-     "28k xp construction",
-     "14k xp sailing"
-    ],
-    "longerTop": [
-     "232 Giant Mole",
-     "6 Scorpia",
-     "337k xp attack",
-     "288k xp mining",
-     "121k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
    },
    {
     "name": "Koala Juice",
@@ -2398,7 +2398,7 @@
        "player": "langilly",
        "window": "longer",
        "strength": "tracked",
-       "text": "16k xp smithing"
+       "text": "17k xp smithing"
       },
       {
        "player": "oDapperDano",
