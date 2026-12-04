@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T06:40:28.000Z",
+ "generatedAt": "2026-12-04T06:50:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T06:40:28.000Z",
-   "end": "2026-12-04T06:40:28.000Z"
+   "start": "2026-12-03T06:50:28.000Z",
+   "end": "2026-12-04T06:50:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T06:40:28.000Z",
-   "end": "2026-12-04T06:40:28.000Z"
+   "start": "2026-11-27T06:50:28.000Z",
+   "end": "2026-12-04T06:50:28.000Z"
   }
  },
  "players": {
@@ -109,6 +109,32 @@
     "clogLonger": 0
    },
    {
+    "name": "ImChill",
+    "updatedAt": "2026-12-04T06:46:43.176Z",
+    "lastChangedAt": "2026-12-04T06:46:43.176Z",
+    "stale": false,
+    "recentXp": 128148,
+    "longerXp": 257200,
+    "recentTop": [
+     "13 Amoxliatl",
+     "7 Royal Titans",
+     "3 Corrupted Gauntlet",
+     "34k xp attack",
+     "26k xp hitpoints",
+     "21k xp farming"
+    ],
+    "longerTop": [
+     "29 Amoxliatl",
+     "7 Royal Titans",
+     "6 Corrupted Gauntlet",
+     "72k xp attack",
+     "47k xp hitpoints",
+     "42k xp agility"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 2
+   },
+   {
     "name": "prae rafras",
     "updatedAt": "2026-12-04T00:26:49.655Z",
     "lastChangedAt": "2026-12-04T00:26:49.655Z",
@@ -127,32 +153,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "ImChill",
-    "updatedAt": "2026-12-03T22:32:27.374Z",
-    "lastChangedAt": "2026-12-03T22:32:27.374Z",
-    "stale": false,
-    "recentXp": 103444,
-    "longerXp": 232496,
-    "recentTop": [
-     "13 Amoxliatl",
-     "7 Royal Titans",
-     "3 Corrupted Gauntlet",
-     "33k xp attack",
-     "25k xp hitpoints",
-     "18k xp strength"
-    ],
-    "longerTop": [
-     "29 Amoxliatl",
-     "7 Royal Titans",
-     "6 Corrupted Gauntlet",
-     "71k xp attack",
-     "46k xp hitpoints",
-     "42k xp agility"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 2
    },
    {
     "name": "dr loads",
@@ -438,6 +438,28 @@
     "clogLonger": 1
    },
    {
+    "name": "i like plant",
+    "updatedAt": "2026-12-04T06:43:36.113Z",
+    "lastChangedAt": "2026-12-04T06:43:36.113Z",
+    "stale": false,
+    "recentXp": 339419,
+    "longerXp": 2406167,
+    "recentTop": [
+     "312k xp sailing",
+     "16k xp magic",
+     "12k xp ranged"
+    ],
+    "longerTop": [
+     "10 Corrupted Gauntlet",
+     "2 Tempoross",
+     "969k xp sailing",
+     "620k xp woodcutting",
+     "301k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
     "name": "VitamineMe",
     "updatedAt": "2026-12-03T23:14:23.289Z",
     "lastChangedAt": "2026-12-03T23:14:23.289Z",
@@ -505,28 +527,6 @@
      "337k xp attack",
      "288k xp mining",
      "121k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
-    "name": "i like plant",
-    "updatedAt": "2026-12-03T23:14:53.398Z",
-    "lastChangedAt": "2026-12-03T23:14:53.398Z",
-    "stale": false,
-    "recentXp": 147864,
-    "longerXp": 2214612,
-    "recentTop": [
-     "132k xp sailing",
-     "12k xp ranged",
-     "3.8k xp magic"
-    ],
-    "longerTop": [
-     "10 Corrupted Gauntlet",
-     "2 Tempoross",
-     "789k xp sailing",
-     "620k xp woodcutting",
-     "301k xp ranged"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -2078,12 +2078,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 9,
-     "score": 3.7,
+     "peopleNow": 2,
+     "peopleLonger": 10,
+     "score": 5.0,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
+      {
+       "player": "ImChill",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "21k xp farming"
+      },
       {
        "player": "matut0",
        "window": "24h",
@@ -2509,7 +2515,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "132k xp sailing"
+       "text": "312k xp sailing"
       },
       {
        "player": "air5wolf",
