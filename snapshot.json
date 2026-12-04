@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T00:30:43.000Z",
+ "generatedAt": "2026-12-04T00:40:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T00:30:43.000Z",
-   "end": "2026-12-04T00:30:43.000Z"
+   "start": "2026-12-03T00:40:36.000Z",
+   "end": "2026-12-04T00:40:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T00:30:43.000Z",
-   "end": "2026-12-04T00:30:43.000Z"
+   "start": "2026-11-27T00:40:36.000Z",
+   "end": "2026-12-04T00:40:36.000Z"
   }
  },
  "players": {
@@ -63,26 +63,6 @@
     ],
     "clogRecent": 2,
     "clogLonger": 7
-   },
-   {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-04T00:26:49.655Z",
-    "lastChangedAt": "2026-12-04T00:26:49.655Z",
-    "stale": false,
-    "recentXp": 281590,
-    "longerXp": 591237,
-    "recentTop": [
-     "126k xp thieving",
-     "116k xp hunter",
-     "11k xp mining"
-    ],
-    "longerTop": [
-     "408k xp thieving",
-     "116k xp hunter",
-     "18k xp runecrafting"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "Reinagayde",
@@ -149,6 +129,26 @@
      "177k xp woodcutting",
      "90k xp farming",
      "74k xp hunter"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-04T00:26:49.655Z",
+    "lastChangedAt": "2026-12-04T00:26:49.655Z",
+    "stale": false,
+    "recentXp": 124954,
+    "longerXp": 591237,
+    "recentTop": [
+     "116k xp hunter",
+     "2.5k xp runecrafting",
+     "2.5k xp magic"
+    ],
+    "longerTop": [
+     "408k xp thieving",
+     "116k xp hunter",
+     "18k xp runecrafting"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -257,6 +257,31 @@
     "clogLonger": 11
    },
    {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-04T00:38:34.972Z",
+    "lastChangedAt": "2026-12-04T00:38:34.972Z",
+    "stale": false,
+    "recentXp": 45518,
+    "longerXp": 2691112,
+    "recentTop": [
+     "8 Royal Titans",
+     "19k xp strength",
+     "9.9k xp hitpoints",
+     "8.9k xp ranged"
+    ],
+    "longerTop": [
+     "96 Cerberus",
+     "42 KBD",
+     "21 Hueycoatl",
+     "10 Shellbane Gryphon",
+     "357k xp strength",
+     "356k xp herblore",
+     "313k xp woodcutting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "Girt",
     "updatedAt": "2026-12-03T17:24:29.360Z",
     "lastChangedAt": "2026-12-03T05:55:04.747Z",
@@ -314,26 +339,6 @@
     "longerXp": 0,
     "recentTop": [],
     "longerTop": [],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-03T21:55:15.172Z",
-    "lastChangedAt": "2026-12-03T21:55:15.172Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 2645594,
-    "recentTop": [],
-    "longerTop": [
-     "96 Cerberus",
-     "42 KBD",
-     "21 Hueycoatl",
-     "10 Shellbane Gryphon",
-     "356k xp herblore",
-     "339k xp strength",
-     "313k xp woodcutting"
-    ],
     "clogRecent": 0,
     "clogLonger": 0
    },
@@ -742,7 +747,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "tracked",
-       "text": "144k xp agility"
+       "text": "145k xp agility"
       }
      ]
     },
@@ -1219,9 +1224,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
-     "peopleLonger": 5,
-     "score": 5.5,
+     "peopleNow": 5,
+     "peopleLonger": 6,
+     "score": 6.8,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1248,6 +1253,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "59 Royal Titans"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "8 Royal Titans"
       },
       {
        "player": "liymxd",
@@ -1508,17 +1519,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 1.6,
+     "score": 0.6,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "prae rafras",
-       "window": "24h",
+       "window": "longer",
        "strength": "tracked",
-       "text": "126k xp thieving"
+       "text": "408k xp thieving"
       },
       {
        "player": "surelythiskc",
@@ -1836,17 +1847,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 0.56,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.21,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
       {
        "player": "prae rafras",
-       "window": "24h",
+       "window": "longer",
        "strength": "guess",
-       "text": "126k xp thieving"
+       "text": "408k xp thieving"
       },
       {
        "player": "surelythiskc",
@@ -2096,7 +2107,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "tracked",
-       "text": "185k xp farming"
+       "text": "188k xp farming"
       }
      ]
     },
@@ -2769,9 +2780,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 3,
-     "score": 1.36,
+     "score": 1.01,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2788,16 +2799,16 @@
        "text": "47k xp combat, no boss KC"
       },
       {
-       "player": "prae rafras",
-       "window": "24h",
-       "strength": "guess",
-       "text": "126k xp thieving"
-      },
-      {
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
        "text": "180k xp combat, no boss KC"
+      },
+      {
+       "player": "prae rafras",
+       "window": "longer",
+       "strength": "guess",
+       "text": "408k xp thieving"
       },
       {
        "player": "surelythiskc",
