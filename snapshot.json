@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T02:30:34.000Z",
+ "generatedAt": "2026-12-04T02:40:27.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T02:30:34.000Z",
-   "end": "2026-12-04T02:30:34.000Z"
+   "start": "2026-12-03T02:40:27.000Z",
+   "end": "2026-12-04T02:40:27.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T02:30:34.000Z",
-   "end": "2026-12-04T02:30:34.000Z"
+   "start": "2026-11-27T02:40:27.000Z",
+   "end": "2026-12-04T02:40:27.000Z"
   }
  },
  "players": {
@@ -406,31 +406,6 @@
     "clogLonger": 2
    },
    {
-    "name": "oDapperDano",
-    "updatedAt": "2026-12-03T22:29:47.214Z",
-    "lastChangedAt": "2026-12-03T22:29:47.214Z",
-    "stale": false,
-    "recentXp": 352074,
-    "longerXp": 1799174,
-    "recentTop": [
-     "4 Scurrius",
-     "182k xp ranged",
-     "69k xp hitpoints",
-     "48k xp cooking"
-    ],
-    "longerTop": [
-     "29 Brutus",
-     "11 Scurrius",
-     "11 Hueycoatl",
-     "7 Barrows chests",
-     "319k xp attack",
-     "310k xp ranged",
-     "297k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 7
-   },
-   {
     "name": "langilly",
     "updatedAt": "2026-12-04T01:07:04.167Z",
     "lastChangedAt": "2026-12-04T01:07:04.167Z",
@@ -478,6 +453,31 @@
     "clogLonger": 7
    },
    {
+    "name": "oDapperDano",
+    "updatedAt": "2026-12-03T22:29:47.214Z",
+    "lastChangedAt": "2026-12-03T22:29:47.214Z",
+    "stale": false,
+    "recentXp": 179231,
+    "longerXp": 1799174,
+    "recentTop": [
+     "4 Scurrius",
+     "52k xp ranged",
+     "48k xp cooking",
+     "27k xp strength"
+    ],
+    "longerTop": [
+     "29 Brutus",
+     "11 Scurrius",
+     "11 Hueycoatl",
+     "7 Barrows chests",
+     "319k xp attack",
+     "310k xp ranged",
+     "297k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 7
+   },
+   {
     "name": "i like plant",
     "updatedAt": "2026-12-03T23:14:53.398Z",
     "lastChangedAt": "2026-12-03T23:14:53.398Z",
@@ -505,22 +505,22 @@
     "lastChangedAt": "2026-12-03T08:01:47.064Z",
     "stale": false,
     "recentXp": 113077,
-    "longerXp": 1821926,
+    "longerXp": 1698323,
     "recentTop": [
      "113k xp mining",
      "43 xp smithing"
     ],
     "longerTop": [
      "28 Hueycoatl",
-     "25 Dagannoth Rex",
      "21 Moons chests",
      "4 Crazy Archaeologist",
-     "720k xp mining",
-     "254k xp strength",
+     "1 Scurrius",
+     "655k xp mining",
+     "249k xp strength",
      "202k xp cooking"
     ],
     "clogRecent": 0,
-    "clogLonger": 27
+    "clogLonger": 26
    },
    {
     "name": "Koala Juice",
@@ -1177,8 +1177,8 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.45,
+     "peopleLonger": 1,
+     "score": 0.3,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
@@ -1187,12 +1187,6 @@
        "window": "longer",
        "strength": "strong",
        "text": "43 Vardorvis"
-      },
-      {
-       "player": "hoilmion",
-       "window": "longer",
-       "strength": "partial",
-       "text": "25 Dagannoth Rex"
       }
      ]
     }
