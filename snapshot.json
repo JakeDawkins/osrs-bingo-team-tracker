@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T23:40:30.000Z",
+ "generatedAt": "2026-12-04T23:50:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T23:40:30.000Z",
-   "end": "2026-12-04T23:40:30.000Z"
+   "start": "2026-12-03T23:50:31.000Z",
+   "end": "2026-12-04T23:50:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T23:40:30.000Z",
-   "end": "2026-12-04T23:40:30.000Z"
+   "start": "2026-11-27T23:50:31.000Z",
+   "end": "2026-12-04T23:50:31.000Z"
   }
  },
  "players": {
@@ -86,26 +86,6 @@
     "clogLonger": 2
    },
    {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-04T20:21:28.971Z",
-    "lastChangedAt": "2026-12-04T20:21:28.971Z",
-    "stale": false,
-    "recentXp": 204018,
-    "longerXp": 711552,
-    "recentTop": [
-     "201k xp hunter",
-     "1.8k xp prayer",
-     "1.2k xp fletching"
-    ],
-    "longerTop": [
-     "408k xp thieving",
-     "235k xp hunter",
-     "18k xp runecrafting"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "kendarthe0rc",
     "updatedAt": "2026-12-04T18:57:17.727Z",
     "lastChangedAt": "2026-12-04T18:57:17.727Z",
@@ -128,6 +108,26 @@
     ],
     "clogRecent": 0,
     "clogLonger": 9
+   },
+   {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-04T20:21:28.971Z",
+    "lastChangedAt": "2026-12-04T20:21:28.971Z",
+    "stale": false,
+    "recentXp": 120315,
+    "longerXp": 711552,
+    "recentTop": [
+     "119k xp hunter",
+     "917 xp prayer",
+     "568 xp fletching"
+    ],
+    "longerTop": [
+     "408k xp thieving",
+     "235k xp hunter",
+     "18k xp runecrafting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "matut0",
