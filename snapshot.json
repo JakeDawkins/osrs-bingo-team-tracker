@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T04:50:33.000Z",
+ "generatedAt": "2026-12-04T05:00:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T04:50:33.000Z",
-   "end": "2026-12-04T04:50:33.000Z"
+   "start": "2026-12-03T05:00:34.000Z",
+   "end": "2026-12-04T05:00:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T04:50:33.000Z",
-   "end": "2026-12-04T04:50:33.000Z"
+   "start": "2026-11-27T05:00:34.000Z",
+   "end": "2026-12-04T05:00:34.000Z"
   }
  },
  "players": {
@@ -45,14 +45,14 @@
     "lastChangedAt": "2026-12-04T04:12:26.315Z",
     "stale": false,
     "recentXp": 319156,
-    "longerXp": 2469288,
+    "longerXp": 2406811,
     "recentTop": [
      "307k xp hunter",
      "9.3k xp magic",
      "1.8k xp prayer"
     ],
     "longerTop": [
-     "22 Abyssal Sire",
+     "19 Abyssal Sire",
      "7 GotR games",
      "1 Hespori",
      "966k xp crafting",
@@ -257,6 +257,27 @@
     "clogLonger": 0
    },
    {
+    "name": "Girt",
+    "updatedAt": "2026-12-04T04:56:56.323Z",
+    "lastChangedAt": "2026-12-04T04:56:56.323Z",
+    "stale": false,
+    "recentXp": 8470,
+    "longerXp": 475831,
+    "recentTop": [
+     "3.9k xp crafting",
+     "3.8k xp agility",
+     "710 xp herblore"
+    ],
+    "longerTop": [
+     "1 Hespori",
+     "132k xp farming",
+     "122k xp ranged",
+     "42k xp slayer"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 4
+   },
+   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-03T07:28:55.924Z",
     "lastChangedAt": "2026-12-03T07:28:55.924Z",
@@ -291,23 +312,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
-   },
-   {
-    "name": "Girt",
-    "updatedAt": "2026-12-03T17:24:29.360Z",
-    "lastChangedAt": "2026-12-03T05:55:04.747Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 467361,
-    "recentTop": [],
-    "longerTop": [
-     "1 Hespori",
-     "132k xp farming",
-     "122k xp ranged",
-     "42k xp slayer"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 4
    },
    {
     "name": "bigswifty69",
@@ -381,10 +385,10 @@
     "updatedAt": "2026-12-04T04:35:08.157Z",
     "lastChangedAt": "2026-12-04T04:35:08.157Z",
     "stale": false,
-    "recentXp": 607706,
+    "recentXp": 494629,
     "longerXp": 2192952,
     "recentTop": [
-     "411k xp mining",
+     "298k xp mining",
      "182k xp prayer",
      "12k xp cooking"
     ],
@@ -431,7 +435,7 @@
     "lastChangedAt": "2026-12-04T02:15:31.285Z",
     "stale": false,
     "recentXp": 183679,
-    "longerXp": 3348257,
+    "longerXp": 3312529,
     "recentTop": [
      "35k xp hitpoints",
      "33k xp strength",
@@ -708,7 +712,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "tracked",
-       "text": "28k xp agility"
+       "text": "32k xp agility"
       },
       {
        "player": "ImChill",
@@ -759,7 +763,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
-       "text": "210k xp agility"
+       "text": "177k xp agility"
       }
      ]
     }
@@ -879,7 +883,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "31k xp slayer"
+       "text": "24k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1073,7 +1077,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "31k xp slayer"
+       "text": "24k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1426,7 +1430,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "partial",
-       "text": "22 Abyssal Sire"
+       "text": "19 Abyssal Sire"
       },
       {
        "player": "surelythiskc",
@@ -1508,17 +1512,11 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 3,
-     "score": 0.9,
+     "peopleLonger": 2,
+     "score": 0.6,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "17k xp thieving"
-      },
       {
        "player": "oDapperDano",
        "window": "longer",
@@ -1849,17 +1847,11 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 3,
-     "score": 0.31,
+     "peopleLonger": 2,
+     "score": 0.21,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "guess",
-       "text": "17k xp thieving"
-      },
       {
        "player": "oDapperDano",
        "window": "longer",
@@ -1954,7 +1946,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "partial",
-       "text": "22 Abyssal Sire"
+       "text": "19 Abyssal Sire"
       },
       {
        "player": "surelythiskc",
@@ -2246,7 +2238,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "31k xp slayer"
+       "text": "24k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2699,7 +2691,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "tracked",
-       "text": "22k xp crafting"
+       "text": "25k xp crafting"
       },
       {
        "player": "Reinagayde",
@@ -2794,8 +2786,8 @@
     },
     "green": {
      "peopleNow": 1,
-     "peopleLonger": 4,
-     "score": 0.77,
+     "peopleLonger": 3,
+     "score": 0.66,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
