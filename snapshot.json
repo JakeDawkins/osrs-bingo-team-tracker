@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T21:50:30.000Z",
+ "generatedAt": "2026-12-04T22:00:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T21:50:30.000Z",
-   "end": "2026-12-04T21:50:30.000Z"
+   "start": "2026-12-03T22:00:36.000Z",
+   "end": "2026-12-04T22:00:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T21:50:30.000Z",
-   "end": "2026-12-04T21:50:30.000Z"
+   "start": "2026-11-27T22:00:36.000Z",
+   "end": "2026-12-04T22:00:36.000Z"
   }
  },
  "players": {
@@ -199,31 +199,6 @@
     "clogLonger": 4
    },
    {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-04T00:38:34.972Z",
-    "lastChangedAt": "2026-12-04T00:38:34.972Z",
-    "stale": false,
-    "recentXp": 45518,
-    "longerXp": 1751081,
-    "recentTop": [
-     "8 Royal Titans",
-     "19k xp strength",
-     "9.9k xp hitpoints",
-     "8.9k xp ranged"
-    ],
-    "longerTop": [
-     "38 Cerberus",
-     "18 Hueycoatl",
-     "8 Royal Titans",
-     "1 Hespori",
-     "269k xp woodcutting",
-     "237k xp herblore",
-     "232k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "ImChill",
     "updatedAt": "2026-12-04T06:46:43.176Z",
     "lastChangedAt": "2026-12-04T06:46:43.176Z",
@@ -328,6 +303,26 @@
     "clogLonger": 11
    },
    {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-04T00:38:34.972Z",
+    "lastChangedAt": "2026-12-04T00:38:34.972Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 1751081,
+    "recentTop": [],
+    "longerTop": [
+     "38 Cerberus",
+     "18 Hueycoatl",
+     "8 Royal Titans",
+     "1 Hespori",
+     "269k xp woodcutting",
+     "237k xp herblore",
+     "232k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "eileenie",
     "updatedAt": "2026-12-04T06:26:41.200Z",
     "lastChangedAt": "2026-12-04T06:24:45.398Z",
@@ -427,12 +422,12 @@
     "updatedAt": "2026-12-04T09:05:14.712Z",
     "lastChangedAt": "2026-12-04T09:05:14.712Z",
     "stale": false,
-    "recentXp": 410741,
+    "recentXp": 326856,
     "longerXp": 2108301,
     "recentTop": [
-     "263k xp sailing",
+     "182k xp sailing",
      "132k xp woodcutting",
-     "16k xp magic"
+     "13k xp magic"
     ],
     "longerTop": [
      "10 Corrupted Gauntlet",
@@ -1171,18 +1166,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 6,
-     "score": 2.8,
+     "score": 1.8,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "surelythiskc",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "8 Royal Titans"
-      },
       {
        "player": "ImChill",
        "window": "longer",
@@ -1212,6 +1201,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "59 Royal Titans"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "8 Royal Titans"
       }
      ]
     },
@@ -2403,7 +2398,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "guess",
-       "text": "263k xp sailing"
+       "text": "182k xp sailing"
       },
       {
        "player": "air5wolf",
