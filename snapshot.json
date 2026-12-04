@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T15:00:36.000Z",
+ "generatedAt": "2026-12-04T15:10:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T15:00:36.000Z",
-   "end": "2026-12-04T15:00:36.000Z"
+   "start": "2026-12-03T15:10:29.000Z",
+   "end": "2026-12-04T15:10:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T15:00:36.000Z",
-   "end": "2026-12-04T15:00:36.000Z"
+   "start": "2026-11-27T15:10:29.000Z",
+   "end": "2026-12-04T15:10:29.000Z"
   }
  },
  "players": {
@@ -165,13 +165,12 @@
     "updatedAt": "2026-12-04T01:37:37.045Z",
     "lastChangedAt": "2026-12-04T01:37:37.045Z",
     "stale": false,
-    "recentXp": 120569,
+    "recentXp": 100790,
     "longerXp": 458327,
     "recentTop": [
-     "1 Hespori",
      "89k xp agility",
-     "20k xp farming",
-     "4.8k xp hunter"
+     "6.6k xp farming",
+     "3k xp strength"
     ],
     "longerTop": [
      "3 Hespori",
@@ -2022,9 +2021,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 9,
-     "score": 4.7,
+     "score": 3.7,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2033,12 +2032,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "21k xp farming"
-      },
-      {
-       "player": "matut0",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "20k xp farming"
       },
       {
        "player": "DiscoSnail",
@@ -2063,6 +2056,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "18k xp farming"
+      },
+      {
+       "player": "matut0",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "97k xp farming"
       },
       {
        "player": "Mobbiinn",
