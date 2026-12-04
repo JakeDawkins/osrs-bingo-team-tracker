@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T14:00:35.000Z",
+ "generatedAt": "2026-12-04T14:10:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T14:00:35.000Z",
-   "end": "2026-12-04T14:00:35.000Z"
+   "start": "2026-12-03T14:10:34.000Z",
+   "end": "2026-12-04T14:10:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T14:00:35.000Z",
-   "end": "2026-12-04T14:00:35.000Z"
+   "start": "2026-11-27T14:10:34.000Z",
+   "end": "2026-12-04T14:10:34.000Z"
   }
  },
  "players": {
@@ -358,13 +358,13 @@
     "lastChangedAt": "2026-12-03T07:23:13.148Z",
     "stale": true,
     "recentXp": 0,
-    "longerXp": 550519,
+    "longerXp": 324680,
     "recentTop": [],
     "longerTop": [
-     "17 Royal Titans",
-     "176k xp ranged",
-     "101k xp hitpoints",
-     "79k xp fletching"
+     "9 Royal Titans",
+     "79k xp fletching",
+     "62k xp ranged",
+     "47k xp strength"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -1212,7 +1212,7 @@
        "player": "liymxd",
        "window": "longer",
        "strength": "tracked",
-       "text": "17 Royal Titans"
+       "text": "9 Royal Titans"
       },
       {
        "player": "Mobbiinn",
