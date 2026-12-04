@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T22:50:29.000Z",
+ "generatedAt": "2026-12-04T23:00:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T22:50:29.000Z",
-   "end": "2026-12-04T22:50:29.000Z"
+   "start": "2026-12-03T23:00:33.000Z",
+   "end": "2026-12-04T23:00:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T22:50:29.000Z",
-   "end": "2026-12-04T22:50:29.000Z"
+   "start": "2026-11-27T23:00:33.000Z",
+   "end": "2026-12-04T23:00:33.000Z"
   }
  },
  "players": {
@@ -219,6 +219,29 @@
     "clogLonger": 3
    },
    {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-04T22:56:43.553Z",
+    "lastChangedAt": "2026-12-04T22:56:43.553Z",
+    "stale": false,
+    "recentXp": 10262,
+    "longerXp": 1761343,
+    "recentTop": [
+     "8.5k xp farming",
+     "1.8k xp magic"
+    ],
+    "longerTop": [
+     "38 Cerberus",
+     "18 Hueycoatl",
+     "8 Royal Titans",
+     "1 Hespori",
+     "269k xp woodcutting",
+     "237k xp herblore",
+     "232k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "Menasos",
     "updatedAt": "2026-12-01T20:57:21.792Z",
     "lastChangedAt": "2026-12-01T20:57:21.792Z",
@@ -277,26 +300,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 11
-   },
-   {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-04T00:38:34.972Z",
-    "lastChangedAt": "2026-12-04T00:38:34.972Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 1751081,
-    "recentTop": [],
-    "longerTop": [
-     "38 Cerberus",
-     "18 Hueycoatl",
-     "8 Royal Titans",
-     "1 Hespori",
-     "269k xp woodcutting",
-     "237k xp herblore",
-     "232k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "eileenie",
@@ -366,7 +369,7 @@
     "lastChangedAt": "2026-12-04T21:20:11.667Z",
     "stale": false,
     "recentXp": 688925,
-    "longerXp": 4075203,
+    "longerXp": 4073563,
     "recentTop": [
      "39 Cerberus",
      "30 Commander Zilyana",
@@ -2026,7 +2029,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "tracked",
-       "text": "180k xp farming"
+       "text": "188k xp farming"
       }
      ]
     },
