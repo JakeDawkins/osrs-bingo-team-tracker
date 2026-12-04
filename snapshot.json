@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T14:20:35.000Z",
+ "generatedAt": "2026-12-04T14:30:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,18 +27,42 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T14:20:35.000Z",
-   "end": "2026-12-04T14:20:35.000Z"
+   "start": "2026-12-03T14:30:30.000Z",
+   "end": "2026-12-04T14:30:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T14:20:35.000Z",
-   "end": "2026-12-04T14:20:35.000Z"
+   "start": "2026-11-27T14:30:30.000Z",
+   "end": "2026-12-04T14:30:30.000Z"
   }
  },
  "players": {
   "red": [
+   {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-04T14:25:29.624Z",
+    "lastChangedAt": "2026-12-04T14:25:29.624Z",
+    "stale": false,
+    "recentXp": 326223,
+    "longerXp": 5641867,
+    "recentTop": [
+     "306k xp thieving",
+     "8.6k xp agility",
+     "2.5k xp magic"
+    ],
+    "longerTop": [
+     "14 Barrows chests",
+     "6 Giant Mole",
+     "5 Moons chests",
+     "4 Amoxliatl",
+     "990k xp cooking",
+     "667k xp hitpoints",
+     "529k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 10
+   },
    {
     "name": "Reinagayde",
     "updatedAt": "2026-12-04T04:12:26.315Z",
@@ -61,30 +85,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 8
-   },
-   {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-04T13:08:04.399Z",
-    "lastChangedAt": "2026-12-04T13:08:04.399Z",
-    "stale": false,
-    "recentXp": 240309,
-    "longerXp": 5555953,
-    "recentTop": [
-     "221k xp thieving",
-     "8.6k xp agility",
-     "2.1k xp defence"
-    ],
-    "longerTop": [
-     "14 Barrows chests",
-     "6 Giant Mole",
-     "5 Moons chests",
-     "4 Amoxliatl",
-     "990k xp cooking",
-     "667k xp hitpoints",
-     "529k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 10
    },
    {
     "name": "dr loads",
@@ -1477,7 +1477,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "221k xp thieving"
+       "text": "306k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -1818,7 +1818,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "221k xp thieving"
+       "text": "306k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -2745,7 +2745,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "221k xp thieving"
+       "text": "306k xp thieving"
       },
       {
        "player": "Girt",
