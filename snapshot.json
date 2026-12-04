@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T04:30:29.000Z",
+ "generatedAt": "2026-12-04T04:40:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T04:30:29.000Z",
-   "end": "2026-12-04T04:30:29.000Z"
+   "start": "2026-12-03T04:40:35.000Z",
+   "end": "2026-12-04T04:40:35.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T04:30:29.000Z",
-   "end": "2026-12-04T04:30:29.000Z"
+   "start": "2026-11-27T04:40:35.000Z",
+   "end": "2026-12-04T04:40:35.000Z"
   }
  },
  "players": {
@@ -377,6 +377,30 @@
   ],
   "green": [
    {
+    "name": "hoilmion",
+    "updatedAt": "2026-12-04T04:35:08.157Z",
+    "lastChangedAt": "2026-12-04T04:35:08.157Z",
+    "stale": false,
+    "recentXp": 607706,
+    "longerXp": 2192952,
+    "recentTop": [
+     "411k xp mining",
+     "182k xp prayer",
+     "12k xp cooking"
+    ],
+    "longerTop": [
+     "28 Hueycoatl",
+     "21 Moons chests",
+     "4 Crazy Archaeologist",
+     "1 Scurrius",
+     "953k xp mining",
+     "364k xp prayer",
+     "249k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 26
+   },
+   {
     "name": "VitamineMe",
     "updatedAt": "2026-12-03T23:14:23.289Z",
     "lastChangedAt": "2026-12-03T23:14:23.289Z",
@@ -493,29 +517,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
-   },
-   {
-    "name": "hoilmion",
-    "updatedAt": "2026-12-03T19:51:26.613Z",
-    "lastChangedAt": "2026-12-03T08:01:47.064Z",
-    "stale": false,
-    "recentXp": 113077,
-    "longerXp": 1698323,
-    "recentTop": [
-     "113k xp mining",
-     "43 xp smithing"
-    ],
-    "longerTop": [
-     "28 Hueycoatl",
-     "21 Moons chests",
-     "4 Crazy Archaeologist",
-     "1 Scurrius",
-     "655k xp mining",
-     "249k xp strength",
-     "202k xp cooking"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 26
    },
    {
     "name": "Koala Juice",
