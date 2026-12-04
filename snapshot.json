@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T03:10:30.000Z",
+ "generatedAt": "2026-12-04T03:20:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T03:10:30.000Z",
-   "end": "2026-12-04T03:10:30.000Z"
+   "start": "2026-12-03T03:20:28.000Z",
+   "end": "2026-12-04T03:20:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T03:10:30.000Z",
-   "end": "2026-12-04T03:10:30.000Z"
+   "start": "2026-11-27T03:20:28.000Z",
+   "end": "2026-12-04T03:20:28.000Z"
   }
  },
  "players": {
@@ -239,7 +239,7 @@
     "lastChangedAt": "2026-12-03T23:27:57.844Z",
     "stale": false,
     "recentXp": 38374,
-    "longerXp": 2311108,
+    "longerXp": 2188506,
     "recentTop": [
      "30k xp hunter",
      "8.9k xp magic",
@@ -251,7 +251,7 @@
      "1 Hespori",
      "966k xp crafting",
      "229k xp agility",
-     "201k xp strength"
+     "165k xp prayer"
     ],
     "clogRecent": 0,
     "clogLonger": 8
@@ -298,7 +298,7 @@
     "lastChangedAt": "2026-12-03T05:55:04.747Z",
     "stale": false,
     "recentXp": 0,
-    "longerXp": 480267,
+    "longerXp": 467361,
     "recentTop": [],
     "longerTop": [
      "1 Hespori",
@@ -879,7 +879,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "56k xp slayer"
+       "text": "31k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1073,7 +1073,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "56k xp slayer"
+       "text": "31k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2246,7 +2246,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "56k xp slayer"
+       "text": "31k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2436,17 +2436,11 @@
    "teams": {
     "red": {
      "peopleNow": 0,
-     "peopleLonger": 3,
-     "score": 0.31,
+     "peopleLonger": 2,
+     "score": 0.21,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
-      {
-       "player": "Girt",
-       "window": "longer",
-       "strength": "guess",
-       "text": "23k xp sailing"
-      },
       {
        "player": "Mobbiinn",
        "window": "longer",
