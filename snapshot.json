@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T13:10:30.000Z",
+ "generatedAt": "2026-12-04T13:20:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T13:10:30.000Z",
-   "end": "2026-12-04T13:10:30.000Z"
+   "start": "2026-12-03T13:20:32.000Z",
+   "end": "2026-12-04T13:20:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T13:10:30.000Z",
-   "end": "2026-12-04T13:10:30.000Z"
+   "start": "2026-11-27T13:20:32.000Z",
+   "end": "2026-12-04T13:20:32.000Z"
   }
  },
  "players": {
@@ -68,7 +68,7 @@
     "lastChangedAt": "2026-12-04T13:08:04.399Z",
     "stale": false,
     "recentXp": 258942,
-    "longerXp": 5788559,
+    "longerXp": 5555953,
     "recentTop": [
      "221k xp thieving",
      "8.6k xp agility",
@@ -80,11 +80,11 @@
      "5 Moons chests",
      "4 Amoxliatl",
      "990k xp cooking",
-     "716k xp hitpoints",
-     "582k xp strength"
+     "667k xp hitpoints",
+     "529k xp strength"
     ],
     "clogRecent": 0,
-    "clogLonger": 11
+    "clogLonger": 10
    },
    {
     "name": "dr loads",
@@ -423,7 +423,7 @@
     "lastChangedAt": "2026-12-04T12:25:12.825Z",
     "stale": false,
     "recentXp": 444779,
-    "longerXp": 3755121,
+    "longerXp": 3743641,
     "recentTop": [
      "30 Commander Zilyana",
      "8 Moons chests",
@@ -712,7 +712,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "tracked",
-       "text": "263k xp agility"
+       "text": "262k xp agility"
       },
       {
        "player": "liymxd",
@@ -865,7 +865,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "542k xp slayer"
+       "text": "506k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -1053,7 +1053,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "542k xp slayer"
+       "text": "506k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -2226,7 +2226,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "542k xp slayer"
+       "text": "506k xp slayer"
       },
       {
        "player": "Mobbiinn",
