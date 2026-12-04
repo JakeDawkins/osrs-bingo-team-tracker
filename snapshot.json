@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T21:10:34.000Z",
+ "generatedAt": "2026-12-04T21:20:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T21:10:34.000Z",
-   "end": "2026-12-04T21:10:34.000Z"
+   "start": "2026-12-03T21:20:34.000Z",
+   "end": "2026-12-04T21:20:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T21:10:34.000Z",
-   "end": "2026-12-04T21:10:34.000Z"
+   "start": "2026-11-27T21:20:34.000Z",
+   "end": "2026-12-04T21:20:34.000Z"
   }
  },
  "players": {
@@ -367,18 +367,18 @@
   "green": [
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-04T20:31:33.010Z",
-    "lastChangedAt": "2026-12-04T20:31:33.010Z",
+    "updatedAt": "2026-12-04T21:20:11.667Z",
+    "lastChangedAt": "2026-12-04T21:20:11.667Z",
     "stale": false,
-    "recentXp": 653322,
-    "longerXp": 3975866,
+    "recentXp": 793069,
+    "longerXp": 4115613,
     "recentTop": [
      "39 Cerberus",
      "30 Commander Zilyana",
      "1 Maggot King",
-     "218k xp ranged",
-     "147k xp hitpoints",
-     "83k xp magic"
+     "221k xp ranged",
+     "185k xp hitpoints",
+     "152k xp magic"
     ],
     "longerTop": [
      "230 Cerberus",
@@ -386,7 +386,7 @@
      "44 Royal Titans",
      "43 Vardorvis",
      "1.19m xp ranged",
-     "860k xp hitpoints",
+     "897k xp hitpoints",
      "794k xp attack"
     ],
     "clogRecent": 0,
@@ -398,7 +398,7 @@
     "lastChangedAt": "2026-12-04T09:05:14.712Z",
     "stale": false,
     "recentXp": 474720,
-    "longerXp": 2123677,
+    "longerXp": 2108301,
     "recentTop": [
      "315k xp sailing",
      "132k xp woodcutting",
@@ -408,7 +408,7 @@
      "10 Corrupted Gauntlet",
      "2 Tempoross",
      "752k xp woodcutting",
-     "620k xp sailing",
+     "606k xp sailing",
      "301k xp ranged"
     ],
     "clogRecent": 0,
@@ -887,7 +887,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "47k xp slayer"
+       "text": "78k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1075,7 +1075,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "47k xp slayer"
+       "text": "78k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -2218,7 +2218,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "47k xp slayer"
+       "text": "78k xp slayer"
       },
       {
        "player": "air5wolf",
