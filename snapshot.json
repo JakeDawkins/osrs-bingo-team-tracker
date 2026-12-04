@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T16:20:34.000Z",
+ "generatedAt": "2026-12-04T16:30:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T16:20:34.000Z",
-   "end": "2026-12-04T16:20:34.000Z"
+   "start": "2026-12-03T16:30:31.000Z",
+   "end": "2026-12-04T16:30:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T16:20:34.000Z",
-   "end": "2026-12-04T16:20:34.000Z"
+   "start": "2026-11-27T16:30:31.000Z",
+   "end": "2026-12-04T16:30:31.000Z"
   }
  },
  "players": {
@@ -136,7 +136,7 @@
     "lastChangedAt": "2026-12-04T15:36:30.590Z",
     "stale": false,
     "recentXp": 155356,
-    "longerXp": 5701872,
+    "longerXp": 5684813,
     "recentTop": [
      "86k xp thieving",
      "45k xp strength",
@@ -148,37 +148,11 @@
      "5 Moons chests",
      "4 Amoxliatl",
      "990k xp cooking",
-     "682k xp hitpoints",
-     "574k xp strength"
+     "679k xp hitpoints",
+     "571k xp strength"
     ],
     "clogRecent": 0,
-    "clogLonger": 10
-   },
-   {
-    "name": "ImChill",
-    "updatedAt": "2026-12-04T06:46:43.176Z",
-    "lastChangedAt": "2026-12-04T06:46:43.176Z",
-    "stale": false,
-    "recentXp": 128148,
-    "longerXp": 257200,
-    "recentTop": [
-     "13 Amoxliatl",
-     "7 Royal Titans",
-     "3 Corrupted Gauntlet",
-     "34k xp attack",
-     "26k xp hitpoints",
-     "21k xp farming"
-    ],
-    "longerTop": [
-     "29 Amoxliatl",
-     "7 Royal Titans",
-     "6 Corrupted Gauntlet",
-     "72k xp attack",
-     "47k xp hitpoints",
-     "42k xp agility"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 2
+    "clogLonger": 9
    },
    {
     "name": "prae rafras",
@@ -199,6 +173,31 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "ImChill",
+    "updatedAt": "2026-12-04T06:46:43.176Z",
+    "lastChangedAt": "2026-12-04T06:46:43.176Z",
+    "stale": false,
+    "recentXp": 79734,
+    "longerXp": 257200,
+    "recentTop": [
+     "7 Royal Titans",
+     "3 Corrupted Gauntlet",
+     "19k xp attack",
+     "19k xp farming",
+     "15k xp ranged"
+    ],
+    "longerTop": [
+     "29 Amoxliatl",
+     "7 Royal Titans",
+     "6 Corrupted Gauntlet",
+     "72k xp attack",
+     "47k xp hitpoints",
+     "42k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 2
    },
    {
     "name": "surelythiskc",
@@ -308,11 +307,11 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-03T13:23:18.036Z",
-    "lastChangedAt": "2026-12-03T13:23:18.036Z",
-    "stale": true,
+    "updatedAt": "2026-12-04T16:25:42.738Z",
+    "lastChangedAt": "2026-12-04T16:25:42.738Z",
+    "stale": false,
     "recentXp": 0,
-    "longerXp": 2546953,
+    "longerXp": 2559028,
     "recentTop": [],
     "longerTop": [
      "152 Kraken",
@@ -1524,17 +1523,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 1.6,
+     "score": 0.6,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "ImChill",
-       "window": "24h",
+       "window": "longer",
        "strength": "tracked",
-       "text": "13 Amoxliatl"
+       "text": "29 Amoxliatl"
       },
       {
        "player": "kendarthe0rc",
@@ -2012,13 +2011,13 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "21k xp farming"
+       "text": "19k xp farming"
       },
       {
        "player": "DiscoSnail",
        "window": "longer",
        "strength": "tracked",
-       "text": "84k xp farming"
+       "text": "95k xp farming"
       },
       {
        "player": "Girt",
