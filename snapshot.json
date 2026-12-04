@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T01:20:38.000Z",
+ "generatedAt": "2026-12-04T01:30:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T01:20:38.000Z",
-   "end": "2026-12-04T01:20:38.000Z"
+   "start": "2026-12-03T01:30:33.000Z",
+   "end": "2026-12-04T01:30:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T01:20:38.000Z",
-   "end": "2026-12-04T01:20:38.000Z"
+   "start": "2026-11-27T01:30:33.000Z",
+   "end": "2026-12-04T01:30:33.000Z"
   }
  },
  "players": {
@@ -415,12 +415,12 @@
     "updatedAt": "2026-12-03T22:29:47.214Z",
     "lastChangedAt": "2026-12-03T22:29:47.214Z",
     "stale": false,
-    "recentXp": 389639,
+    "recentXp": 352074,
     "longerXp": 1799174,
     "recentTop": [
      "4 Scurrius",
-     "189k xp ranged",
-     "78k xp hitpoints",
+     "182k xp ranged",
+     "69k xp hitpoints",
      "48k xp cooking"
     ],
     "longerTop": [
@@ -432,7 +432,7 @@
      "310k xp ranged",
      "297k xp hitpoints"
     ],
-    "clogRecent": 1,
+    "clogRecent": 0,
     "clogLonger": 7
    },
    {
@@ -488,7 +488,7 @@
     "lastChangedAt": "2026-12-03T23:14:53.398Z",
     "stale": false,
     "recentXp": 147864,
-    "longerXp": 2435380,
+    "longerXp": 2332223,
     "recentTop": [
      "132k xp sailing",
      "12k xp ranged",
@@ -497,7 +497,7 @@
     "longerTop": [
      "17 Corrupted Gauntlet",
      "2 Tempoross",
-     "917k xp sailing",
+     "822k xp sailing",
      "620k xp woodcutting",
      "322k xp ranged"
     ],
