@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T23:10:29.000Z",
+ "generatedAt": "2026-12-04T23:20:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T23:10:29.000Z",
-   "end": "2026-12-04T23:10:29.000Z"
+   "start": "2026-12-03T23:20:36.000Z",
+   "end": "2026-12-04T23:20:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T23:10:29.000Z",
-   "end": "2026-12-04T23:10:29.000Z"
+   "start": "2026-11-27T23:20:36.000Z",
+   "end": "2026-12-04T23:20:36.000Z"
   }
  },
  "players": {
@@ -45,7 +45,7 @@
     "lastChangedAt": "2026-12-04T22:03:59.384Z",
     "stale": false,
     "recentXp": 542254,
-    "longerXp": 2039611,
+    "longerXp": 1772072,
     "recentTop": [
      "170k xp magic",
      "129k xp attack",
@@ -56,8 +56,8 @@
      "47 Royal Titans",
      "9 Grotesque Guardians",
      "660k xp attack",
-     "457k xp hitpoints",
-     "284k xp ranged"
+     "390k xp hitpoints",
+     "212k xp magic"
     ],
     "clogRecent": 0,
     "clogLonger": 5
@@ -367,15 +367,14 @@
     "updatedAt": "2026-12-04T21:20:11.667Z",
     "lastChangedAt": "2026-12-04T21:20:11.667Z",
     "stale": false,
-    "recentXp": 688925,
+    "recentXp": 600277,
     "longerXp": 4030762,
     "recentTop": [
      "39 Cerberus",
      "30 Commander Zilyana",
-     "1 Maggot King",
-     "159k xp ranged",
-     "159k xp hitpoints",
-     "152k xp magic"
+     "152k xp magic",
+     "137k xp hitpoints",
+     "121k xp ranged"
     ],
     "longerTop": [
      "230 Cerberus",
@@ -419,12 +418,12 @@
     "updatedAt": "2026-12-04T09:05:14.712Z",
     "lastChangedAt": "2026-12-04T09:05:14.712Z",
     "stale": false,
-    "recentXp": 326856,
+    "recentXp": 135301,
     "longerXp": 2108301,
     "recentTop": [
-     "182k xp sailing",
      "132k xp woodcutting",
-     "13k xp magic"
+     "2.5k xp sailing",
+     "715 xp magic"
     ],
     "longerTop": [
      "10 Corrupted Gauntlet",
@@ -2379,23 +2378,23 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 3,
-     "score": 0.66,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.31,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "i like plant",
-       "window": "24h",
-       "strength": "guess",
-       "text": "182k xp sailing"
-      },
       {
        "player": "air5wolf",
        "window": "longer",
        "strength": "guess",
        "text": "35k xp sailing"
+      },
+      {
+       "player": "i like plant",
+       "window": "longer",
+       "strength": "guess",
+       "text": "606k xp sailing"
       },
       {
        "player": "wetcarr0t",
