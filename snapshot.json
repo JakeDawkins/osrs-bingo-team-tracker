@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T23:00:33.000Z",
+ "generatedAt": "2026-12-04T23:10:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T23:00:33.000Z",
-   "end": "2026-12-04T23:00:33.000Z"
+   "start": "2026-12-03T23:10:29.000Z",
+   "end": "2026-12-04T23:10:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T23:00:33.000Z",
-   "end": "2026-12-04T23:00:33.000Z"
+   "start": "2026-11-27T23:10:29.000Z",
+   "end": "2026-12-04T23:10:29.000Z"
   }
  },
  "players": {
@@ -178,7 +178,7 @@
     "lastChangedAt": "2026-12-04T21:43:29.604Z",
     "stale": false,
     "recentXp": 67263,
-    "longerXp": 2167325,
+    "longerXp": 2033039,
     "recentTop": [
      "30 Thermy",
      "29k xp defence",
@@ -189,13 +189,12 @@
      "337 Calvarion",
      "190 Thermy",
      "59 Royal Titans",
-     "1 Shellbane Gryphon",
-     "796k xp defence",
-     "379k xp hitpoints",
-     "249k xp strength"
+     "773k xp defence",
+     "351k xp hitpoints",
+     "238k xp fletching"
     ],
     "clogRecent": 0,
-    "clogLonger": 4
+    "clogLonger": 2
    },
    {
     "name": "Girt",
@@ -369,7 +368,7 @@
     "lastChangedAt": "2026-12-04T21:20:11.667Z",
     "stale": false,
     "recentXp": 688925,
-    "longerXp": 4073563,
+    "longerXp": 4030762,
     "recentTop": [
      "39 Cerberus",
      "30 Commander Zilyana",
@@ -380,11 +379,11 @@
     ],
     "longerTop": [
      "230 Cerberus",
-     "52 Vorkath",
      "44 Royal Titans",
+     "44 Vorkath",
      "43 Vardorvis",
-     "1.19m xp ranged",
-     "897k xp hitpoints",
+     "1.17m xp ranged",
+     "887k xp hitpoints",
      "794k xp attack"
     ],
     "clogRecent": 0,
@@ -858,7 +857,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "guess",
-       "text": "76k xp slayer"
+       "text": "55k xp slayer"
       },
       {
        "player": "Reinagayde",
@@ -1046,7 +1045,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "guess",
-       "text": "76k xp slayer"
+       "text": "55k xp slayer"
       },
       {
        "player": "Reinagayde",
@@ -1923,7 +1922,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "partial",
-       "text": "52 Vorkath"
+       "text": "44 Vorkath"
       }
      ]
     }
@@ -2176,7 +2175,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "guess",
-       "text": "76k xp slayer"
+       "text": "55k xp slayer"
       },
       {
        "player": "Reinagayde",
