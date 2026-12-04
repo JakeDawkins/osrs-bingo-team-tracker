@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T01:30:33.000Z",
+ "generatedAt": "2026-12-04T01:40:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T01:30:33.000Z",
-   "end": "2026-12-04T01:30:33.000Z"
+   "start": "2026-12-03T01:40:31.000Z",
+   "end": "2026-12-04T01:40:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T01:30:33.000Z",
-   "end": "2026-12-04T01:30:33.000Z"
+   "start": "2026-11-27T01:40:31.000Z",
+   "end": "2026-12-04T01:40:31.000Z"
   }
  },
  "players": {
@@ -113,22 +113,22 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-03T21:05:19.206Z",
-    "lastChangedAt": "2026-12-03T21:05:19.206Z",
+    "updatedAt": "2026-12-04T01:37:37.045Z",
+    "lastChangedAt": "2026-12-04T01:37:37.045Z",
     "stale": false,
-    "recentXp": 125234,
-    "longerXp": 430741,
+    "recentXp": 152820,
+    "longerXp": 458327,
     "recentTop": [
      "1 Hespori",
-     "72k xp agility",
-     "25k xp farming",
+     "89k xp agility",
+     "32k xp farming",
      "14k xp woodcutting"
     ],
     "longerTop": [
      "3 Hespori",
      "177k xp woodcutting",
-     "90k xp farming",
-     "74k xp hunter"
+     "97k xp farming",
+     "89k xp agility"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -717,7 +717,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "72k xp agility"
+       "text": "89k xp agility"
       },
       {
        "player": "ImChill",
@@ -2072,7 +2072,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "25k xp farming"
+       "text": "32k xp farming"
       },
       {
        "player": "DiscoSnail",
