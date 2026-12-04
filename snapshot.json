@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T14:10:34.000Z",
+ "generatedAt": "2026-12-04T14:20:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T14:10:34.000Z",
-   "end": "2026-12-04T14:10:34.000Z"
+   "start": "2026-12-03T14:20:35.000Z",
+   "end": "2026-12-04T14:20:35.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T14:10:34.000Z",
-   "end": "2026-12-04T14:10:34.000Z"
+   "start": "2026-11-27T14:20:35.000Z",
+   "end": "2026-12-04T14:20:35.000Z"
   }
  },
  "players": {
@@ -135,28 +135,6 @@
     "clogLonger": 5
    },
    {
-    "name": "matut0",
-    "updatedAt": "2026-12-04T01:37:37.045Z",
-    "lastChangedAt": "2026-12-04T01:37:37.045Z",
-    "stale": false,
-    "recentXp": 133179,
-    "longerXp": 458327,
-    "recentTop": [
-     "1 Hespori",
-     "89k xp agility",
-     "20k xp farming",
-     "12k xp woodcutting"
-    ],
-    "longerTop": [
-     "3 Hespori",
-     "177k xp woodcutting",
-     "97k xp farming",
-     "89k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "ImChill",
     "updatedAt": "2026-12-04T06:46:43.176Z",
     "lastChangedAt": "2026-12-04T06:46:43.176Z",
@@ -181,6 +159,28 @@
     ],
     "clogRecent": 1,
     "clogLonger": 2
+   },
+   {
+    "name": "matut0",
+    "updatedAt": "2026-12-04T01:37:37.045Z",
+    "lastChangedAt": "2026-12-04T01:37:37.045Z",
+    "stale": false,
+    "recentXp": 120569,
+    "longerXp": 458327,
+    "recentTop": [
+     "1 Hespori",
+     "89k xp agility",
+     "20k xp farming",
+     "4.8k xp hunter"
+    ],
+    "longerTop": [
+     "3 Hespori",
+     "177k xp woodcutting",
+     "97k xp farming",
+     "89k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "prae rafras",
@@ -377,7 +377,7 @@
     "lastChangedAt": "2026-12-04T13:26:54.760Z",
     "stale": false,
     "recentXp": 548630,
-    "longerXp": 3833684,
+    "longerXp": 3823286,
     "recentTop": [
      "30 Commander Zilyana",
      "24 Cerberus",
