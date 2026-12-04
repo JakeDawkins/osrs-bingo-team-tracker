@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T12:20:28.000Z",
+ "generatedAt": "2026-12-04T12:30:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T12:20:28.000Z",
-   "end": "2026-12-04T12:20:28.000Z"
+   "start": "2026-12-03T12:30:31.000Z",
+   "end": "2026-12-04T12:30:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T12:20:28.000Z",
-   "end": "2026-12-04T12:20:28.000Z"
+   "start": "2026-11-27T12:30:31.000Z",
+   "end": "2026-12-04T12:30:31.000Z"
   }
  },
  "players": {
@@ -85,6 +85,30 @@
     ],
     "clogRecent": 0,
     "clogLonger": 11
+   },
+   {
+    "name": "dr loads",
+    "updatedAt": "2026-12-04T12:26:13.110Z",
+    "lastChangedAt": "2026-12-04T12:26:13.110Z",
+    "stale": false,
+    "recentXp": 184733,
+    "longerXp": 1706422,
+    "recentTop": [
+     "42 Abyssal Sire",
+     "81k xp strength",
+     "38k xp hitpoints",
+     "34k xp ranged"
+    ],
+    "longerTop": [
+     "64 Vardorvis",
+     "50 Abyssal Sire",
+     "14 Maggot King",
+     "762k xp hunter",
+     "478k xp strength",
+     "226k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 2
    },
    {
     "name": "IR0N RYAN",
@@ -156,30 +180,6 @@
      "42k xp agility"
     ],
     "clogRecent": 1,
-    "clogLonger": 2
-   },
-   {
-    "name": "dr loads",
-    "updatedAt": "2026-12-04T00:09:42.877Z",
-    "lastChangedAt": "2026-12-04T00:09:42.877Z",
-    "stale": false,
-    "recentXp": 92499,
-    "longerXp": 1614188,
-    "recentTop": [
-     "21 Abyssal Sire",
-     "40k xp strength",
-     "19k xp hitpoints",
-     "17k xp ranged"
-    ],
-    "longerTop": [
-     "64 Vardorvis",
-     "29 Abyssal Sire",
-     "14 Maggot King",
-     "762k xp hunter",
-     "438k xp strength",
-     "207k xp hitpoints"
-    ],
-    "clogRecent": 0,
     "clogLonger": 2
    },
    {
@@ -426,6 +426,33 @@
     "clogLonger": 1
    },
    {
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-04T12:25:12.825Z",
+    "lastChangedAt": "2026-12-04T12:25:12.825Z",
+    "stale": false,
+    "recentXp": 444779,
+    "longerXp": 3755121,
+    "recentTop": [
+     "30 Commander Zilyana",
+     "8 Moons chests",
+     "1 Maggot King",
+     "114k xp ranged",
+     "108k xp hitpoints",
+     "80k xp magic"
+    ],
+    "longerTop": [
+     "191 Cerberus",
+     "52 Vorkath",
+     "44 Royal Titans",
+     "43 Vardorvis",
+     "1.09m xp ranged",
+     "797k xp hitpoints",
+     "736k xp attack"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 7
+   },
+   {
     "name": "J usti",
     "updatedAt": "2026-12-04T06:10:47.398Z",
     "lastChangedAt": "2026-12-04T06:10:47.398Z",
@@ -449,33 +476,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
-   },
-   {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-04T11:59:54.024Z",
-    "lastChangedAt": "2026-12-04T11:59:54.024Z",
-    "stale": false,
-    "recentXp": 426610,
-    "longerXp": 3736952,
-    "recentTop": [
-     "30 Commander Zilyana",
-     "8 Moons chests",
-     "1 Maggot King",
-     "104k xp hitpoints",
-     "100k xp ranged",
-     "80k xp magic"
-    ],
-    "longerTop": [
-     "191 Cerberus",
-     "52 Vorkath",
-     "44 Royal Titans",
-     "43 Vardorvis",
-     "1.07m xp ranged",
-     "793k xp hitpoints",
-     "736k xp attack"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 7
    },
    {
     "name": "langilly",
@@ -827,12 +827,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 1.19,
+     "score": 1.54,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "dr loads",
+       "window": "24h",
+       "strength": "guess",
+       "text": "28k xp slayer"
+      },
       {
        "player": "IR0N RYAN",
        "window": "24h",
@@ -850,12 +856,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
-      },
-      {
-       "player": "dr loads",
-       "window": "longer",
-       "strength": "guess",
-       "text": "39k xp slayer"
       },
       {
        "player": "Girt",
@@ -1015,12 +1015,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 1.19,
+     "score": 1.54,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "dr loads",
+       "window": "24h",
+       "strength": "guess",
+       "text": "28k xp slayer"
+      },
       {
        "player": "IR0N RYAN",
        "window": "24h",
@@ -1038,12 +1044,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
-      },
-      {
-       "player": "dr loads",
-       "window": "longer",
-       "strength": "guess",
-       "text": "39k xp slayer"
       },
       {
        "player": "Girt",
@@ -1384,7 +1384,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "21 Abyssal Sire"
+       "text": "42 Abyssal Sire"
       },
       {
        "player": "DiscoSnail",
@@ -1942,7 +1942,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "21 Abyssal Sire"
+       "text": "42 Abyssal Sire"
       },
       {
        "player": "Reinagayde",
@@ -2188,12 +2188,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 1.19,
+     "score": 1.54,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "dr loads",
+       "window": "24h",
+       "strength": "guess",
+       "text": "28k xp slayer"
+      },
       {
        "player": "IR0N RYAN",
        "window": "24h",
@@ -2211,12 +2217,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
-      },
-      {
-       "player": "dr loads",
-       "window": "longer",
-       "strength": "guess",
-       "text": "39k xp slayer"
       },
       {
        "player": "Girt",
