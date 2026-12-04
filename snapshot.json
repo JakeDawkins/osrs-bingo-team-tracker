@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T22:30:32.000Z",
+ "generatedAt": "2026-12-04T22:40:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T22:30:32.000Z",
-   "end": "2026-12-04T22:30:32.000Z"
+   "start": "2026-12-03T22:40:29.000Z",
+   "end": "2026-12-04T22:40:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T22:30:32.000Z",
-   "end": "2026-12-04T22:30:32.000Z"
+   "start": "2026-11-27T22:40:29.000Z",
+   "end": "2026-12-04T22:40:29.000Z"
   }
  },
  "players": {
@@ -199,29 +199,6 @@
     "clogLonger": 4
    },
    {
-    "name": "ImChill",
-    "updatedAt": "2026-12-04T06:46:43.176Z",
-    "lastChangedAt": "2026-12-04T06:46:43.176Z",
-    "stale": false,
-    "recentXp": 24704,
-    "longerXp": 257200,
-    "recentTop": [
-     "19k xp farming",
-     "1.8k xp attack",
-     "1.6k xp ranged"
-    ],
-    "longerTop": [
-     "29 Amoxliatl",
-     "7 Royal Titans",
-     "6 Corrupted Gauntlet",
-     "72k xp attack",
-     "47k xp hitpoints",
-     "42k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 2
-   },
-   {
     "name": "Girt",
     "updatedAt": "2026-12-04T19:54:38.950Z",
     "lastChangedAt": "2026-12-04T19:54:38.950Z",
@@ -362,6 +339,25 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "ImChill",
+    "updatedAt": "2026-12-04T06:46:43.176Z",
+    "lastChangedAt": "2026-12-04T06:46:43.176Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 257200,
+    "recentTop": [],
+    "longerTop": [
+     "29 Amoxliatl",
+     "7 Royal Titans",
+     "6 Corrupted Gauntlet",
+     "72k xp attack",
+     "47k xp hitpoints",
+     "42k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 2
    }
   ],
   "green": [
@@ -1973,18 +1969,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 9,
-     "score": 3.7,
+     "score": 2.7,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "ImChill",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "19k xp farming"
-      },
       {
        "player": "DiscoSnail",
        "window": "longer",
@@ -1996,6 +1986,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "105k xp farming"
+      },
+      {
+       "player": "ImChill",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "21k xp farming"
       },
       {
        "player": "kendarthe0rc",
