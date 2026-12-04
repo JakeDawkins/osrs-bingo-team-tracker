@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T05:40:31.000Z",
+ "generatedAt": "2026-12-04T05:50:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T05:40:31.000Z",
-   "end": "2026-12-04T05:40:31.000Z"
+   "start": "2026-12-03T05:50:30.000Z",
+   "end": "2026-12-04T05:50:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T05:40:31.000Z",
-   "end": "2026-12-04T05:40:31.000Z"
+   "start": "2026-11-27T05:50:30.000Z",
+   "end": "2026-12-04T05:50:30.000Z"
   }
  },
  "players": {
@@ -435,23 +435,23 @@
     "lastChangedAt": "2026-12-04T02:15:31.285Z",
     "stale": false,
     "recentXp": 183679,
-    "longerXp": 3312529,
+    "longerXp": 2915408,
     "recentTop": [
      "35k xp hitpoints",
      "33k xp strength",
      "31k xp attack"
     ],
     "longerTop": [
-     "67 Alchemical Hydra",
+     "41 Alchemical Hydra",
      "15 Mad Angel",
      "11 KQ",
      "10 The Fractured Archive",
-     "943k xp ranged",
-     "656k xp strength",
-     "613k xp hitpoints"
+     "801k xp ranged",
+     "640k xp strength",
+     "560k xp hitpoints"
     ],
     "clogRecent": 1,
-    "clogLonger": 2
+    "clogLonger": 1
    },
    {
     "name": "oDapperDano",
@@ -763,7 +763,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
-       "text": "177k xp agility"
+       "text": "69k xp agility"
       }
      ]
     }
@@ -1451,7 +1451,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "partial",
-       "text": "67 Alchemical Hydra"
+       "text": "41 Alchemical Hydra"
       },
       {
        "player": "J usti",
@@ -1973,7 +1973,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "partial",
-       "text": "67 Alchemical Hydra"
+       "text": "41 Alchemical Hydra"
       },
       {
        "player": "J usti",
@@ -2100,7 +2100,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
-       "text": "142k xp farming"
+       "text": "122k xp farming"
       },
       {
        "player": "VitamineMe",
