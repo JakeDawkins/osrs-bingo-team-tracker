@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T22:20:28.000Z",
+ "generatedAt": "2026-12-04T22:30:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T22:20:28.000Z",
-   "end": "2026-12-04T22:20:28.000Z"
+   "start": "2026-12-03T22:30:32.000Z",
+   "end": "2026-12-04T22:30:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T22:20:28.000Z",
-   "end": "2026-12-04T22:20:28.000Z"
+   "start": "2026-11-27T22:30:32.000Z",
+   "end": "2026-12-04T22:30:32.000Z"
   }
  },
  "players": {
@@ -371,7 +371,7 @@
     "lastChangedAt": "2026-12-04T21:20:11.667Z",
     "stale": false,
     "recentXp": 688925,
-    "longerXp": 4091701,
+    "longerXp": 4075203,
     "recentTop": [
      "39 Cerberus",
      "30 Commander Zilyana",
@@ -577,7 +577,7 @@
     "name": "oDapperDano",
     "updatedAt": "2026-12-03T22:29:47.214Z",
     "lastChangedAt": "2026-12-03T22:29:47.214Z",
-    "stale": false,
+    "stale": true,
     "recentXp": 0,
     "longerXp": 1443176,
     "recentTop": [],
