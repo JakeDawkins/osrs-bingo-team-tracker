@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T20:00:42.000Z",
+ "generatedAt": "2026-12-04T20:10:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T20:00:42.000Z",
-   "end": "2026-12-04T20:00:42.000Z"
+   "start": "2026-12-03T20:10:29.000Z",
+   "end": "2026-12-04T20:10:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T20:00:42.000Z",
-   "end": "2026-12-04T20:00:42.000Z"
+   "start": "2026-11-27T20:10:29.000Z",
+   "end": "2026-12-04T20:10:29.000Z"
   }
  },
  "players": {
@@ -372,15 +372,15 @@
     "updatedAt": "2026-12-04T19:39:37.379Z",
     "lastChangedAt": "2026-12-04T19:39:37.379Z",
     "stale": false,
-    "recentXp": 601104,
+    "recentXp": 578621,
     "longerXp": 3841763,
     "recentTop": [
      "39 Cerberus",
      "30 Commander Zilyana",
-     "7 Moons chests",
+     "5 Moons chests",
      "1 Maggot King",
      "218k xp ranged",
-     "140k xp hitpoints",
+     "135k xp hitpoints",
      "83k xp magic"
     ],
     "longerTop": [
@@ -2121,7 +2121,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "strong",
-       "text": "7 Moons chests"
+       "text": "5 Moons chests"
       },
       {
        "player": "hoilmion",
