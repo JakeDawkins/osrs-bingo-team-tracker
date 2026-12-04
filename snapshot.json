@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T11:00:37.000Z",
+ "generatedAt": "2026-12-04T11:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,18 +27,42 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T11:00:37.000Z",
-   "end": "2026-12-04T11:00:37.000Z"
+   "start": "2026-12-03T11:10:30.000Z",
+   "end": "2026-12-04T11:10:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T11:00:37.000Z",
-   "end": "2026-12-04T11:00:37.000Z"
+   "start": "2026-11-27T11:10:30.000Z",
+   "end": "2026-12-04T11:10:30.000Z"
   }
  },
  "players": {
   "red": [
+   {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-04T11:04:09.322Z",
+    "lastChangedAt": "2026-12-04T11:04:09.322Z",
+    "stale": false,
+    "recentXp": 281642,
+    "longerXp": 5943019,
+    "recentTop": [
+     "220k xp thieving",
+     "40k xp agility",
+     "5.9k xp magic"
+    ],
+    "longerTop": [
+     "14 Barrows chests",
+     "6 Giant Mole",
+     "5 Moons chests",
+     "4 Amoxliatl",
+     "990k xp cooking",
+     "745k xp hitpoints",
+     "646k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 11
+   },
    {
     "name": "Reinagayde",
     "updatedAt": "2026-12-04T04:12:26.315Z",
@@ -177,30 +201,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-03T16:14:37.562Z",
-    "lastChangedAt": "2026-12-03T16:14:37.562Z",
-    "stale": false,
-    "recentXp": 50770,
-    "longerXp": 5737077,
-    "recentTop": [
-     "32k xp agility",
-     "4.3k xp magic",
-     "4.2k xp hitpoints"
-    ],
-    "longerTop": [
-     "14 Barrows chests",
-     "6 Giant Mole",
-     "5 Moons chests",
-     "4 Amoxliatl",
-     "990k xp cooking",
-     "751k xp hitpoints",
-     "646k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 11
    },
    {
     "name": "surelythiskc",
@@ -695,7 +695,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "32k xp agility"
+       "text": "40k xp agility"
       },
       {
        "player": "matut0",
@@ -872,7 +872,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "569k xp slayer"
+       "text": "565k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -1060,7 +1060,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "569k xp slayer"
+       "text": "565k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -1479,12 +1479,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleNow": 1,
+     "peopleLonger": 3,
+     "score": 1.9,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "220k xp thieving"
+      },
       {
        "player": "prae rafras",
        "window": "longer",
@@ -1814,12 +1820,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.21,
-     "guessOnly": false,
-     "activity": "earlier",
+     "peopleNow": 1,
+     "peopleLonger": 3,
+     "score": 0.66,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "220k xp thieving"
+      },
       {
        "player": "prae rafras",
        "window": "longer",
@@ -2056,7 +2068,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "tracked",
-       "text": "135k xp farming"
+       "text": "136k xp farming"
       },
       {
        "player": "liymxd",
@@ -2221,7 +2233,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "569k xp slayer"
+       "text": "565k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -2735,9 +2747,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 3,
-     "score": 0.66,
+     "peopleNow": 2,
+     "peopleLonger": 4,
+     "score": 1.12,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2746,6 +2758,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "133k xp combat, no boss KC"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "220k xp thieving"
       },
       {
        "player": "Girt",
