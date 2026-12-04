@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T19:30:33.000Z",
+ "generatedAt": "2026-12-04T19:40:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T19:30:33.000Z",
-   "end": "2026-12-04T19:30:33.000Z"
+   "start": "2026-12-03T19:40:35.000Z",
+   "end": "2026-12-04T19:40:35.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T19:30:33.000Z",
-   "end": "2026-12-04T19:30:33.000Z"
+   "start": "2026-11-27T19:40:35.000Z",
+   "end": "2026-12-04T19:40:35.000Z"
   }
  },
  "players": {
@@ -206,19 +206,19 @@
     "lastChangedAt": "2026-12-04T18:27:49.985Z",
     "stale": false,
     "recentXp": 0,
-    "longerXp": 2410849,
+    "longerXp": 2100062,
     "recentTop": [],
     "longerTop": [
      "337 Calvarion",
      "160 Thermy",
      "59 Royal Titans",
      "1 Shellbane Gryphon",
-     "821k xp defence",
-     "417k xp hitpoints",
-     "299k xp strength"
+     "767k xp defence",
+     "369k xp hitpoints",
+     "249k xp strength"
     ],
     "clogRecent": 0,
-    "clogLonger": 6
+    "clogLonger": 4
    },
    {
     "name": "Menasos",
@@ -261,13 +261,13 @@
     "lastChangedAt": "2026-12-04T04:56:56.323Z",
     "stale": false,
     "recentXp": 0,
-    "longerXp": 475831,
+    "longerXp": 453888,
     "recentTop": [],
     "longerTop": [
      "1 Hespori",
      "132k xp farming",
      "122k xp ranged",
-     "42k xp slayer"
+     "41k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 4
@@ -361,27 +361,27 @@
   "green": [
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-04T18:16:39.290Z",
-    "lastChangedAt": "2026-12-04T13:26:54.760Z",
+    "updatedAt": "2026-12-04T19:39:37.379Z",
+    "lastChangedAt": "2026-12-04T19:39:37.379Z",
     "stale": false,
-    "recentXp": 548630,
-    "longerXp": 3777104,
+    "recentXp": 613289,
+    "longerXp": 3841763,
     "recentTop": [
+     "39 Cerberus",
      "30 Commander Zilyana",
-     "24 Cerberus",
      "8 Moons chests",
      "1 Maggot King",
-     "178k xp ranged",
-     "130k xp hitpoints",
-     "82k xp magic"
+     "218k xp ranged",
+     "143k xp hitpoints",
+     "83k xp magic"
     ],
     "longerTop": [
-     "215 Cerberus",
+     "230 Cerberus",
      "52 Vorkath",
      "44 Royal Titans",
      "43 Vardorvis",
-     "1.15m xp ranged",
-     "819k xp hitpoints",
+     "1.19m xp ranged",
+     "832k xp hitpoints",
      "736k xp attack"
     ],
     "clogRecent": 1,
@@ -485,13 +485,12 @@
     "updatedAt": "2026-12-03T22:29:47.214Z",
     "lastChangedAt": "2026-12-03T22:29:47.214Z",
     "stale": false,
-    "recentXp": 83337,
+    "recentXp": 10856,
     "longerXp": 1512528,
     "recentTop": [
-     "4 Scurrius",
-     "48k xp cooking",
-     "12k xp fishing",
-     "9.5k xp attack"
+     "10k xp fishing",
+     "334 xp cooking",
+     "48 xp sailing"
     ],
     "longerTop": [
      "29 Brutus",
@@ -836,13 +835,13 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "42k xp slayer"
+       "text": "34k xp slayer"
       },
       {
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "180k xp combat, no boss KC"
+       "text": "178k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -854,7 +853,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "guess",
-       "text": "109k xp slayer"
+       "text": "69k xp slayer"
       },
       {
        "player": "Reinagayde",
@@ -881,7 +880,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "17k xp slayer"
+       "text": "27k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1018,13 +1017,13 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "42k xp slayer"
+       "text": "34k xp slayer"
       },
       {
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "180k xp combat, no boss KC"
+       "text": "178k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -1036,7 +1035,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "guess",
-       "text": "109k xp slayer"
+       "text": "69k xp slayer"
       },
       {
        "player": "Reinagayde",
@@ -1063,7 +1062,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "17k xp slayer"
+       "text": "27k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1398,7 +1397,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "partial",
-       "text": "24 Cerberus"
+       "text": "39 Cerberus"
       },
       {
        "player": "J usti",
@@ -2155,13 +2154,13 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "42k xp slayer"
+       "text": "34k xp slayer"
       },
       {
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "180k xp combat, no boss KC"
+       "text": "178k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -2173,7 +2172,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "guess",
-       "text": "109k xp slayer"
+       "text": "69k xp slayer"
       },
       {
        "player": "Reinagayde",
@@ -2200,7 +2199,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "17k xp slayer"
+       "text": "27k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -2363,17 +2362,11 @@
    "teams": {
     "red": {
      "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.21,
+     "peopleLonger": 1,
+     "score": 0.1,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
-      {
-       "player": "Mobbiinn",
-       "window": "longer",
-       "strength": "guess",
-       "text": "34k xp sailing"
-      },
       {
        "player": "Reinagayde",
        "window": "longer",
@@ -2565,23 +2558,23 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 1.6,
+     "score": 0.6,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "oDapperDano",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "4 Scurrius"
-      },
       {
        "player": "hoilmion",
        "window": "longer",
        "strength": "tracked",
        "text": "1 Scurrius"
+      },
+      {
+       "player": "oDapperDano",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "11 Scurrius"
       }
      ]
     }
@@ -2690,7 +2683,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "180k xp combat, no boss KC"
+       "text": "178k xp combat, no boss KC"
       },
       {
        "player": "prae rafras",
