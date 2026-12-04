@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T20:40:32.000Z",
+ "generatedAt": "2026-12-04T20:50:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T20:40:32.000Z",
-   "end": "2026-12-04T20:40:32.000Z"
+   "start": "2026-12-03T20:50:28.000Z",
+   "end": "2026-12-04T20:50:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T20:40:32.000Z",
-   "end": "2026-12-04T20:40:32.000Z"
+   "start": "2026-11-27T20:50:28.000Z",
+   "end": "2026-12-04T20:50:28.000Z"
   }
  },
  "players": {
@@ -227,7 +227,7 @@
     "lastChangedAt": "2026-12-04T19:54:38.950Z",
     "stale": false,
     "recentXp": 17307,
-    "longerXp": 471195,
+    "longerXp": 413342,
     "recentTop": [
      "9.4k xp sailing",
      "7.9k xp farming",
@@ -235,9 +235,9 @@
     ],
     "longerTop": [
      "1 Hespori",
-     "139k xp farming",
-     "122k xp ranged",
-     "41k xp hitpoints"
+     "111k xp ranged",
+     "105k xp farming",
+     "40k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 4
@@ -370,16 +370,15 @@
     "updatedAt": "2026-12-04T20:31:33.010Z",
     "lastChangedAt": "2026-12-04T20:31:33.010Z",
     "stale": false,
-    "recentXp": 712724,
+    "recentXp": 653322,
     "longerXp": 3975866,
     "recentTop": [
      "39 Cerberus",
      "30 Commander Zilyana",
-     "5 Moons chests",
      "1 Maggot King",
      "218k xp ranged",
-     "162k xp hitpoints",
-     "98k xp attack"
+     "147k xp hitpoints",
+     "83k xp magic"
     ],
     "longerTop": [
      "230 Cerberus",
@@ -390,7 +389,7 @@
      "860k xp hitpoints",
      "794k xp attack"
     ],
-    "clogRecent": 1,
+    "clogRecent": 0,
     "clogLonger": 7
    },
    {
@@ -859,7 +858,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "178k xp combat, no boss KC"
+       "text": "167k xp combat, no boss KC"
       },
       {
        "player": "Mobbiinn",
@@ -1047,7 +1046,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "178k xp combat, no boss KC"
+       "text": "167k xp combat, no boss KC"
       },
       {
        "player": "Mobbiinn",
@@ -2013,7 +2012,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "tracked",
-       "text": "139k xp farming"
+       "text": "105k xp farming"
       },
       {
        "player": "kendarthe0rc",
@@ -2113,23 +2112,23 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 1.6,
+     "score": 0.6,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "VitamineMe",
-       "window": "24h",
-       "strength": "strong",
-       "text": "5 Moons chests"
-      },
       {
        "player": "hoilmion",
        "window": "longer",
        "strength": "strong",
        "text": "21 Moons chests"
+      },
+      {
+       "player": "VitamineMe",
+       "window": "longer",
+       "strength": "strong",
+       "text": "18 Moons chests"
       }
      ]
     }
@@ -2190,7 +2189,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "178k xp combat, no boss KC"
+       "text": "167k xp combat, no boss KC"
       },
       {
        "player": "Mobbiinn",
@@ -2713,7 +2712,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "guess",
-       "text": "178k xp combat, no boss KC"
+       "text": "167k xp combat, no boss KC"
       },
       {
        "player": "prae rafras",
