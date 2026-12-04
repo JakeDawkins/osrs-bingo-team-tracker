@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T21:30:34.000Z",
+ "generatedAt": "2026-12-04T21:40:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T21:30:34.000Z",
-   "end": "2026-12-04T21:30:34.000Z"
+   "start": "2026-12-03T21:40:36.000Z",
+   "end": "2026-12-04T21:40:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T21:30:34.000Z",
-   "end": "2026-12-04T21:30:34.000Z"
+   "start": "2026-11-27T21:40:36.000Z",
+   "end": "2026-12-04T21:40:36.000Z"
   }
  },
  "players": {
@@ -179,7 +179,7 @@
     "lastChangedAt": "2026-12-04T00:38:34.972Z",
     "stale": false,
     "recentXp": 45518,
-    "longerXp": 2222325,
+    "longerXp": 1751081,
     "recentTop": [
      "8 Royal Titans",
      "19k xp strength",
@@ -187,13 +187,13 @@
      "8.9k xp ranged"
     ],
     "longerTop": [
-     "96 Cerberus",
+     "38 Cerberus",
      "18 Hueycoatl",
      "8 Royal Titans",
-     "2 CoX",
-     "356k xp herblore",
-     "313k xp woodcutting",
-     "289k xp strength"
+     "1 Hespori",
+     "269k xp woodcutting",
+     "237k xp herblore",
+     "232k xp strength"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -872,7 +872,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "75k xp slayer"
+       "text": "35k xp slayer"
       }
      ]
     },
@@ -1060,7 +1060,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "75k xp slayer"
+       "text": "35k xp slayer"
       }
      ]
     },
@@ -1395,7 +1395,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "partial",
-       "text": "96 Cerberus"
+       "text": "38 Cerberus"
       }
      ]
     },
@@ -1696,7 +1696,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "313k xp woodcutting"
+       "text": "269k xp woodcutting"
       }
      ]
     },
@@ -1739,18 +1739,11 @@
    "teams": {
     "red": {
      "peopleNow": 0,
-     "peopleLonger": 1,
-     "score": 0.3,
+     "peopleLonger": 0,
+     "score": 0.0,
      "guessOnly": false,
-     "activity": "earlier",
-     "evidence": [
-      {
-       "player": "surelythiskc",
-       "window": "longer",
-       "strength": "strong",
-       "text": "2 CoX"
-      }
-     ]
+     "activity": "quiet",
+     "evidence": []
     },
     "green": {
      "peopleNow": 0,
@@ -2044,7 +2037,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "tracked",
-       "text": "188k xp farming"
+       "text": "180k xp farming"
       }
      ]
     },
@@ -2203,7 +2196,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "75k xp slayer"
+       "text": "35k xp slayer"
       }
      ]
     },
