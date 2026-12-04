@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T02:20:34.000Z",
+ "generatedAt": "2026-12-04T02:30:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,41 +27,18 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T02:20:34.000Z",
-   "end": "2026-12-04T02:20:34.000Z"
+   "start": "2026-12-03T02:30:34.000Z",
+   "end": "2026-12-04T02:30:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T02:20:34.000Z",
-   "end": "2026-12-04T02:20:34.000Z"
+   "start": "2026-11-27T02:30:34.000Z",
+   "end": "2026-12-04T02:30:34.000Z"
   }
  },
  "players": {
   "red": [
-   {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-03T23:27:57.844Z",
-    "lastChangedAt": "2026-12-03T23:27:57.844Z",
-    "stale": false,
-    "recentXp": 238119,
-    "longerXp": 2311108,
-    "recentTop": [
-     "195k xp crafting",
-     "30k xp hunter",
-     "8.9k xp magic"
-    ],
-    "longerTop": [
-     "22 Abyssal Sire",
-     "7 GotR games",
-     "1 Hespori",
-     "966k xp crafting",
-     "229k xp agility",
-     "201k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 8
-   },
    {
     "name": "IR0N RYAN",
     "updatedAt": "2026-12-03T22:38:48.318Z",
@@ -255,6 +232,29 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-03T23:27:57.844Z",
+    "lastChangedAt": "2026-12-03T23:27:57.844Z",
+    "stale": false,
+    "recentXp": 38374,
+    "longerXp": 2311108,
+    "recentTop": [
+     "30k xp hunter",
+     "8.9k xp magic",
+     "10 xp agility"
+    ],
+    "longerTop": [
+     "22 Abyssal Sire",
+     "7 GotR games",
+     "1 Hespori",
+     "966k xp crafting",
+     "229k xp agility",
+     "201k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 8
    },
    {
     "name": "Girt",
@@ -2705,18 +2705,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 3,
-     "score": 1.9,
+     "score": 0.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "Reinagayde",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "195k xp crafting"
-      },
       {
        "player": "DiscoSnail",
        "window": "longer",
@@ -2728,6 +2722,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "22k xp crafting"
+      },
+      {
+       "player": "Reinagayde",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "966k xp crafting"
       }
      ]
     },
