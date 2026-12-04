@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T13:30:31.000Z",
+ "generatedAt": "2026-12-04T13:40:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T13:30:31.000Z",
-   "end": "2026-12-04T13:30:31.000Z"
+   "start": "2026-12-03T13:40:32.000Z",
+   "end": "2026-12-04T13:40:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T13:30:31.000Z",
-   "end": "2026-12-04T13:30:31.000Z"
+   "start": "2026-11-27T13:40:32.000Z",
+   "end": "2026-12-04T13:40:32.000Z"
   }
  },
  "players": {
@@ -67,12 +67,12 @@
     "updatedAt": "2026-12-04T13:08:04.399Z",
     "lastChangedAt": "2026-12-04T13:08:04.399Z",
     "stale": false,
-    "recentXp": 258942,
+    "recentXp": 240309,
     "longerXp": 5555953,
     "recentTop": [
      "221k xp thieving",
      "8.6k xp agility",
-     "6.3k xp magic"
+     "2.1k xp defence"
     ],
     "longerTop": [
      "14 Barrows chests",
