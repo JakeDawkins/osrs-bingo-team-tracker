@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T08:40:33.000Z",
+ "generatedAt": "2026-12-04T08:50:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T08:40:33.000Z",
-   "end": "2026-12-04T08:40:33.000Z"
+   "start": "2026-12-03T08:50:30.000Z",
+   "end": "2026-12-04T08:50:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T08:40:33.000Z",
-   "end": "2026-12-04T08:40:33.000Z"
+   "start": "2026-11-27T08:50:30.000Z",
+   "end": "2026-12-04T08:50:30.000Z"
   }
  },
  "players": {
@@ -204,34 +204,6 @@
     "clogLonger": 0
    },
    {
-    "name": "DiscoSnail",
-    "updatedAt": "2026-12-03T13:23:18.036Z",
-    "lastChangedAt": "2026-12-03T13:23:18.036Z",
-    "stale": false,
-    "recentXp": 64482,
-    "longerXp": 2546953,
-    "recentTop": [
-     "1 Barrows chests",
-     "1 Scurrius",
-     "1 Hueycoatl",
-     "1 Wintertodt",
-     "25k xp agility",
-     "22k xp firemaking",
-     "8.8k xp attack"
-    ],
-    "longerTop": [
-     "152 Kraken",
-     "2 Giant Mole",
-     "1 Barrows chests",
-     "1 Scurrius",
-     "395k xp ranged",
-     "380k xp hitpoints",
-     "359k xp attack"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 11
-   },
-   {
     "name": "surelythiskc",
     "updatedAt": "2026-12-04T00:38:34.972Z",
     "lastChangedAt": "2026-12-04T00:38:34.972Z",
@@ -255,6 +227,34 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "DiscoSnail",
+    "updatedAt": "2026-12-03T13:23:18.036Z",
+    "lastChangedAt": "2026-12-03T13:23:18.036Z",
+    "stale": false,
+    "recentXp": 39454,
+    "longerXp": 2546953,
+    "recentTop": [
+     "1 Barrows chests",
+     "1 Scurrius",
+     "1 Hueycoatl",
+     "1 Wintertodt",
+     "22k xp firemaking",
+     "8.8k xp attack",
+     "4k xp hitpoints"
+    ],
+    "longerTop": [
+     "152 Kraken",
+     "2 Giant Mole",
+     "1 Barrows chests",
+     "1 Scurrius",
+     "395k xp ranged",
+     "380k xp hitpoints",
+     "359k xp attack"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 11
    },
    {
     "name": "Girt",
@@ -687,18 +687,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
+     "peopleNow": 3,
      "peopleLonger": 11,
-     "score": 7.3,
+     "score": 6.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
-      {
-       "player": "DiscoSnail",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "25k xp agility"
-      },
       {
        "player": "IR0N RYAN",
        "window": "24h",
@@ -716,6 +710,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "89k xp agility"
+      },
+      {
+       "player": "DiscoSnail",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "113k xp agility"
       },
       {
        "player": "eileenie",
