@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T17:20:31.000Z",
+ "generatedAt": "2026-12-04T17:30:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T17:20:31.000Z",
-   "end": "2026-12-04T17:20:31.000Z"
+   "start": "2026-12-03T17:30:36.000Z",
+   "end": "2026-12-04T17:30:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T17:20:31.000Z",
-   "end": "2026-12-04T17:20:31.000Z"
+   "start": "2026-11-27T17:30:36.000Z",
+   "end": "2026-12-04T17:30:36.000Z"
   }
  },
  "players": {
@@ -225,27 +225,6 @@
     "clogLonger": 0
    },
    {
-    "name": "Girt",
-    "updatedAt": "2026-12-04T04:56:56.323Z",
-    "lastChangedAt": "2026-12-04T04:56:56.323Z",
-    "stale": false,
-    "recentXp": 8470,
-    "longerXp": 475831,
-    "recentTop": [
-     "3.9k xp crafting",
-     "3.8k xp agility",
-     "710 xp herblore"
-    ],
-    "longerTop": [
-     "1 Hespori",
-     "132k xp farming",
-     "122k xp ranged",
-     "42k xp slayer"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 4
-   },
-   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-03T07:28:55.924Z",
     "lastChangedAt": "2026-12-03T07:28:55.924Z",
@@ -280,6 +259,23 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "Girt",
+    "updatedAt": "2026-12-04T04:56:56.323Z",
+    "lastChangedAt": "2026-12-04T04:56:56.323Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 475831,
+    "recentTop": [],
+    "longerTop": [
+     "1 Hespori",
+     "132k xp farming",
+     "122k xp ranged",
+     "42k xp slayer"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 4
    },
    {
     "name": "bigswifty69",
