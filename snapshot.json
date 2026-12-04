@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T13:20:32.000Z",
+ "generatedAt": "2026-12-04T13:30:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T13:20:32.000Z",
-   "end": "2026-12-04T13:20:32.000Z"
+   "start": "2026-12-03T13:30:31.000Z",
+   "end": "2026-12-04T13:30:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T13:20:32.000Z",
-   "end": "2026-12-04T13:20:32.000Z"
+   "start": "2026-11-27T13:30:31.000Z",
+   "end": "2026-12-04T13:30:31.000Z"
   }
  },
  "players": {
@@ -312,7 +312,7 @@
     "name": "DiscoSnail",
     "updatedAt": "2026-12-03T13:23:18.036Z",
     "lastChangedAt": "2026-12-03T13:23:18.036Z",
-    "stale": false,
+    "stale": true,
     "recentXp": 0,
     "longerXp": 2546953,
     "recentTop": [],
@@ -372,6 +372,34 @@
   ],
   "green": [
    {
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-04T13:26:54.760Z",
+    "lastChangedAt": "2026-12-04T13:26:54.760Z",
+    "stale": false,
+    "recentXp": 548630,
+    "longerXp": 3847492,
+    "recentTop": [
+     "30 Commander Zilyana",
+     "24 Cerberus",
+     "8 Moons chests",
+     "1 Maggot King",
+     "178k xp ranged",
+     "130k xp hitpoints",
+     "82k xp magic"
+    ],
+    "longerTop": [
+     "215 Cerberus",
+     "52 Vorkath",
+     "44 Royal Titans",
+     "43 Vardorvis",
+     "1.15m xp ranged",
+     "819k xp hitpoints",
+     "736k xp attack"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 7
+   },
+   {
     "name": "hoilmion",
     "updatedAt": "2026-12-04T04:35:08.157Z",
     "lastChangedAt": "2026-12-04T04:35:08.157Z",
@@ -416,33 +444,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
-   },
-   {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-04T12:25:12.825Z",
-    "lastChangedAt": "2026-12-04T12:25:12.825Z",
-    "stale": false,
-    "recentXp": 444779,
-    "longerXp": 3743641,
-    "recentTop": [
-     "30 Commander Zilyana",
-     "8 Moons chests",
-     "1 Maggot King",
-     "114k xp ranged",
-     "108k xp hitpoints",
-     "80k xp magic"
-    ],
-    "longerTop": [
-     "191 Cerberus",
-     "52 Vorkath",
-     "44 Royal Titans",
-     "43 Vardorvis",
-     "1.09m xp ranged",
-     "797k xp hitpoints",
-     "736k xp attack"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 7
    },
    {
     "name": "J usti",
@@ -496,13 +497,13 @@
     "updatedAt": "2026-12-03T22:29:47.214Z",
     "lastChangedAt": "2026-12-03T22:29:47.214Z",
     "stale": false,
-    "recentXp": 179231,
+    "recentXp": 83337,
     "longerXp": 1512528,
     "recentTop": [
      "4 Scurrius",
-     "52k xp ranged",
      "48k xp cooking",
-     "27k xp strength"
+     "12k xp fishing",
+     "9.5k xp attack"
     ],
     "longerTop": [
      "29 Brutus",
@@ -888,12 +889,18 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 6,
-     "score": 0.63,
-     "guessOnly": false,
-     "activity": "earlier",
+     "score": 0.98,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "guess",
+       "text": "17k xp slayer"
+      },
       {
        "player": "air5wolf",
        "window": "longer",
@@ -929,12 +936,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "95k xp slayer"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "longer",
-       "strength": "guess",
-       "text": "264k xp slayer"
       }
      ]
     }
@@ -1076,12 +1077,18 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 6,
-     "score": 0.63,
-     "guessOnly": false,
-     "activity": "earlier",
+     "score": 0.98,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "guess",
+       "text": "17k xp slayer"
+      },
       {
        "player": "air5wolf",
        "window": "longer",
@@ -1117,12 +1124,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "95k xp slayer"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "longer",
-       "strength": "guess",
-       "text": "264k xp slayer"
       }
      ]
     }
@@ -1423,12 +1424,18 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 2,
-     "score": 0.3,
+     "score": 0.8,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "partial",
+       "text": "24 Cerberus"
+      },
       {
        "player": "J usti",
        "window": "longer",
@@ -1446,18 +1453,6 @@
        "window": "longer",
        "strength": "partial",
        "text": "3 Araxxor"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "longer",
-       "strength": "partial",
-       "text": "191 Cerberus"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "longer",
-       "strength": "partial",
-       "text": "52 Vorkath"
       }
      ]
     }
@@ -2249,12 +2244,18 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 6,
-     "score": 0.63,
-     "guessOnly": false,
-     "activity": "earlier",
+     "score": 0.98,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "guess",
+       "text": "17k xp slayer"
+      },
       {
        "player": "air5wolf",
        "window": "longer",
@@ -2290,12 +2291,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "95k xp slayer"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "longer",
-       "strength": "guess",
-       "text": "264k xp slayer"
       }
      ]
     }
