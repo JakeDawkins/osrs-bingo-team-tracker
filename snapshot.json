@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T20:20:35.000Z",
+ "generatedAt": "2026-12-04T20:30:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T20:20:35.000Z",
-   "end": "2026-12-04T20:20:35.000Z"
+   "start": "2026-12-03T20:30:35.000Z",
+   "end": "2026-12-04T20:30:35.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T20:20:35.000Z",
-   "end": "2026-12-04T20:20:35.000Z"
+   "start": "2026-11-27T20:30:35.000Z",
+   "end": "2026-12-04T20:30:35.000Z"
   }
  },
  "players": {
@@ -60,6 +60,26 @@
     ],
     "clogRecent": 0,
     "clogLonger": 8
+   },
+   {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-04T20:21:28.971Z",
+    "lastChangedAt": "2026-12-04T20:21:28.971Z",
+    "stale": false,
+    "recentXp": 204018,
+    "longerXp": 711552,
+    "recentTop": [
+     "201k xp hunter",
+     "1.8k xp prayer",
+     "1.2k xp fletching"
+    ],
+    "longerTop": [
+     "408k xp thieving",
+     "235k xp hunter",
+     "18k xp runecrafting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "kendarthe0rc",
@@ -149,26 +169,6 @@
      "177k xp woodcutting",
      "176k xp agility",
      "98k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-04T00:26:49.655Z",
-    "lastChangedAt": "2026-12-04T00:26:49.655Z",
-    "stale": false,
-    "recentXp": 83703,
-    "longerXp": 591237,
-    "recentTop": [
-     "82k xp hunter",
-     "903 xp prayer",
-     "642 xp fletching"
-    ],
-    "longerTop": [
-     "408k xp thieving",
-     "116k xp hunter",
-     "18k xp runecrafting"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -465,6 +465,30 @@
     "clogLonger": 1
    },
    {
+    "name": "hoilmion",
+    "updatedAt": "2026-12-04T20:28:16.380Z",
+    "lastChangedAt": "2026-12-04T20:28:16.380Z",
+    "stale": false,
+    "recentXp": 17308,
+    "longerXp": 1915998,
+    "recentTop": [
+     "17k xp prayer",
+     "607 xp woodcutting",
+     "76 xp magic"
+    ],
+    "longerTop": [
+     "28 Hueycoatl",
+     "21 Moons chests",
+     "4 Crazy Archaeologist",
+     "1 Scurrius",
+     "953k xp mining",
+     "380k xp prayer",
+     "249k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 26
+   },
+   {
     "name": "oDapperDano",
     "updatedAt": "2026-12-03T22:29:47.214Z",
     "lastChangedAt": "2026-12-03T22:29:47.214Z",
@@ -615,26 +639,6 @@
     "longerTop": [],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "hoilmion",
-    "updatedAt": "2026-12-04T19:55:14.500Z",
-    "lastChangedAt": "2026-12-04T04:35:08.157Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 2192952,
-    "recentTop": [],
-    "longerTop": [
-     "28 Hueycoatl",
-     "21 Moons chests",
-     "4 Crazy Archaeologist",
-     "1 Scurrius",
-     "953k xp mining",
-     "364k xp prayer",
-     "249k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 26
    },
    {
     "name": "FatNuts",
@@ -1720,7 +1724,7 @@
        "player": "hoilmion",
        "window": "longer",
        "strength": "guess",
-       "text": "76k xp woodcutting"
+       "text": "77k xp woodcutting"
       },
       {
        "player": "J usti",
