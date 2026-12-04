@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-04T03:00:39.000Z",
+ "generatedAt": "2026-12-04T03:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-03T03:00:39.000Z",
-   "end": "2026-12-04T03:00:39.000Z"
+   "start": "2026-12-03T03:10:30.000Z",
+   "end": "2026-12-04T03:10:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-27T03:00:39.000Z",
-   "end": "2026-12-04T03:00:39.000Z"
+   "start": "2026-11-27T03:10:30.000Z",
+   "end": "2026-12-04T03:10:30.000Z"
   }
  },
  "players": {
@@ -257,27 +257,6 @@
     "clogLonger": 8
    },
    {
-    "name": "Girt",
-    "updatedAt": "2026-12-03T17:24:29.360Z",
-    "lastChangedAt": "2026-12-03T05:55:04.747Z",
-    "stale": false,
-    "recentXp": 29883,
-    "longerXp": 480267,
-    "recentTop": [
-     "20k xp agility",
-     "6k xp herblore",
-     "1.9k xp crafting"
-    ],
-    "longerTop": [
-     "1 Hespori",
-     "132k xp farming",
-     "122k xp ranged",
-     "42k xp slayer"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 4
-   },
-   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-03T07:28:55.924Z",
     "lastChangedAt": "2026-12-03T07:28:55.924Z",
@@ -312,6 +291,23 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "Girt",
+    "updatedAt": "2026-12-03T17:24:29.360Z",
+    "lastChangedAt": "2026-12-03T05:55:04.747Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 480267,
+    "recentTop": [],
+    "longerTop": [
+     "1 Hespori",
+     "132k xp farming",
+     "122k xp ranged",
+     "42k xp slayer"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 4
    },
    {
     "name": "bigswifty69",
@@ -407,15 +403,15 @@
    },
    {
     "name": "langilly",
-    "updatedAt": "2026-12-04T01:07:04.167Z",
-    "lastChangedAt": "2026-12-04T01:07:04.167Z",
+    "updatedAt": "2026-12-04T03:04:58.247Z",
+    "lastChangedAt": "2026-12-04T03:04:58.247Z",
     "stale": false,
-    "recentXp": 337141,
-    "longerXp": 1115040,
+    "recentXp": 371745,
+    "longerXp": 1149644,
     "recentTop": [
+     "104k xp fishing",
      "94k xp mining",
-     "90k xp slayer",
-     "69k xp fishing"
+     "90k xp slayer"
     ],
     "longerTop": [
      "328 Giant Mole",
@@ -483,18 +479,18 @@
     "lastChangedAt": "2026-12-03T23:14:53.398Z",
     "stale": false,
     "recentXp": 147864,
-    "longerXp": 2332223,
+    "longerXp": 2241293,
     "recentTop": [
      "132k xp sailing",
      "12k xp ranged",
      "3.8k xp magic"
     ],
     "longerTop": [
-     "17 Corrupted Gauntlet",
+     "11 Corrupted Gauntlet",
      "2 Tempoross",
-     "822k xp sailing",
+     "789k xp sailing",
      "620k xp woodcutting",
-     "322k xp ranged"
+     "304k xp ranged"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -564,9 +560,9 @@
    },
    {
     "name": "alpheta314",
-    "updatedAt": "2026-11-21T17:12:30.974Z",
-    "lastChangedAt": "2026-11-21T17:12:30.974Z",
-    "stale": true,
+    "updatedAt": "2026-12-04T03:08:21.149Z",
+    "lastChangedAt": "2026-12-04T03:08:21.149Z",
+    "stale": false,
     "recentXp": 0,
     "longerXp": 0,
     "recentTop": [],
@@ -678,9 +674,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
+     "peopleNow": 4,
      "peopleLonger": 10,
-     "score": 8.0,
+     "score": 7.0,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -689,12 +685,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "32k xp agility"
-      },
-      {
-       "player": "Girt",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "20k xp agility"
       },
       {
        "player": "IR0N RYAN",
@@ -713,6 +703,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "89k xp agility"
+      },
+      {
+       "player": "Girt",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "28k xp agility"
       },
       {
        "player": "ImChill",
@@ -2406,7 +2402,7 @@
        "player": "i like plant",
        "window": "longer",
        "strength": "strong",
-       "text": "17 Corrupted Gauntlet"
+       "text": "11 Corrupted Gauntlet"
       },
       {
        "player": "J usti",
@@ -2730,7 +2726,7 @@
        "player": "i like plant",
        "window": "longer",
        "strength": "tracked",
-       "text": "37k xp crafting"
+       "text": "36k xp crafting"
       },
       {
        "player": "J usti",
