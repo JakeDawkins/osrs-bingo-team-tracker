@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T20:30:31.000Z",
+ "generatedAt": "2026-12-05T20:40:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T20:30:31.000Z",
-   "end": "2026-12-05T20:30:31.000Z"
+   "start": "2026-12-04T20:40:29.000Z",
+   "end": "2026-12-05T20:40:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T20:30:31.000Z",
-   "end": "2026-12-05T20:30:31.000Z"
+   "start": "2026-11-28T20:40:29.000Z",
+   "end": "2026-12-05T20:40:29.000Z"
   }
  },
  "players": {
@@ -401,17 +401,17 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-05T20:18:14.154Z",
-    "lastChangedAt": "2026-12-05T20:18:14.154Z",
+    "updatedAt": "2026-12-05T20:33:23.957Z",
+    "lastChangedAt": "2026-12-05T20:33:23.957Z",
     "stale": false,
-    "recentXp": 688477,
-    "longerXp": 4370784,
+    "recentXp": 555553,
+    "longerXp": 4377607,
     "recentTop": [
      "55 Zulrah",
      "12 Araxxor",
-     "148k xp hitpoints",
      "141k xp attack",
-     "125k xp slayer"
+     "111k xp hitpoints",
+     "94k xp slayer"
     ],
     "longerTop": [
      "230 Cerberus",
@@ -939,7 +939,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "125k xp slayer"
+       "text": "94k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1127,7 +1127,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "125k xp slayer"
+       "text": "94k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -2395,7 +2395,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "125k xp slayer"
+       "text": "94k xp slayer"
       },
       {
        "player": "air5wolf",
