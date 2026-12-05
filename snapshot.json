@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T16:30:28.000Z",
+ "generatedAt": "2026-12-05T16:40:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T16:30:28.000Z",
-   "end": "2026-12-05T16:30:28.000Z"
+   "start": "2026-12-04T16:40:33.000Z",
+   "end": "2026-12-05T16:40:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T16:30:28.000Z",
-   "end": "2026-12-05T16:30:28.000Z"
+   "start": "2026-11-28T16:40:33.000Z",
+   "end": "2026-12-05T16:40:33.000Z"
   }
  },
  "players": {
@@ -138,6 +138,25 @@
     "clogLonger": 3
    },
    {
+    "name": "matut0",
+    "updatedAt": "2026-12-05T16:31:12.421Z",
+    "lastChangedAt": "2026-12-05T16:31:12.421Z",
+    "stale": false,
+    "recentXp": 86755,
+    "longerXp": 632962,
+    "recentTop": [
+     "87k xp farming"
+    ],
+    "longerTop": [
+     "3 Hespori",
+     "185k xp farming",
+     "177k xp woodcutting",
+     "176k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-05T10:44:35.969Z",
     "lastChangedAt": "2026-12-05T10:44:35.969Z",
@@ -200,25 +219,6 @@
      "408k xp thieving",
      "235k xp hunter",
      "33k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
-    "name": "matut0",
-    "updatedAt": "2026-12-05T10:44:19.789Z",
-    "lastChangedAt": "2026-12-05T10:44:19.789Z",
-    "stale": false,
-    "recentXp": 27941,
-    "longerXp": 574148,
-    "recentTop": [
-     "28k xp farming"
-    ],
-    "longerTop": [
-     "3 Hespori",
-     "177k xp woodcutting",
-     "176k xp agility",
-     "126k xp farming"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -2116,7 +2116,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "28k xp farming"
+       "text": "87k xp farming"
       },
       {
        "player": "prae rafras",
