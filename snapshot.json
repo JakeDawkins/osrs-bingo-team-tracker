@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T21:20:30.000Z",
+ "generatedAt": "2026-12-05T21:30:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T21:20:30.000Z",
-   "end": "2026-12-05T21:20:30.000Z"
+   "start": "2026-12-04T21:30:32.000Z",
+   "end": "2026-12-05T21:30:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T21:20:30.000Z",
-   "end": "2026-12-05T21:20:30.000Z"
+   "start": "2026-11-28T21:30:32.000Z",
+   "end": "2026-12-05T21:30:32.000Z"
   }
  },
  "players": {
@@ -454,17 +454,17 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-05T20:33:23.957Z",
-    "lastChangedAt": "2026-12-05T20:33:23.957Z",
+    "updatedAt": "2026-12-05T21:28:14.060Z",
+    "lastChangedAt": "2026-12-05T21:28:14.060Z",
     "stale": false,
-    "recentXp": 243151,
-    "longerXp": 4377607,
+    "recentXp": 267423,
+    "longerXp": 4401879,
     "recentTop": [
      "24 Zulrah",
      "12 Araxxor",
      "75k xp strength",
-     "46k xp hitpoints",
-     "42k xp slayer"
+     "57k xp mining",
+     "46k xp hitpoints"
     ],
     "longerTop": [
      "230 Cerberus",
