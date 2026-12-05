@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T16:00:34.000Z",
+ "generatedAt": "2026-12-05T16:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,41 +27,41 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T16:00:34.000Z",
-   "end": "2026-12-05T16:00:34.000Z"
+   "start": "2026-12-04T16:10:30.000Z",
+   "end": "2026-12-05T16:10:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T16:00:34.000Z",
-   "end": "2026-12-05T16:00:34.000Z"
+   "start": "2026-11-28T16:10:30.000Z",
+   "end": "2026-12-05T16:10:30.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "dr loads",
-    "updatedAt": "2026-12-05T15:07:52.581Z",
-    "lastChangedAt": "2026-12-05T15:07:52.581Z",
+    "updatedAt": "2026-12-05T16:06:58.744Z",
+    "lastChangedAt": "2026-12-05T16:06:58.744Z",
     "stale": false,
-    "recentXp": 1720009,
-    "longerXp": 2603012,
+    "recentXp": 2028503,
+    "longerXp": 2911506,
     "recentTop": [
      "77 Abyssal Sire",
-     "41 Maggot King",
+     "59 Maggot King",
      "39 Vardorvis",
      "29 Amoxliatl",
-     "745k xp strength",
-     "429k xp hitpoints",
-     "261k xp magic"
+     "871k xp strength",
+     "521k xp hitpoints",
+     "335k xp magic"
     ],
     "longerTop": [
      "195 Abyssal Sire",
-     "41 Maggot King",
+     "59 Maggot King",
      "39 Vardorvis",
      "29 Amoxliatl",
-     "984k xp strength",
-     "554k xp hitpoints",
+     "1.11m xp strength",
+     "647k xp hitpoints",
      "359k xp hunter"
     ],
     "clogRecent": 0,
@@ -713,7 +713,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "tracked",
-       "text": "19k xp agility"
+       "text": "21k xp agility"
       },
       {
        "player": "liymxd",
