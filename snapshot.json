@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T01:30:33.000Z",
+ "generatedAt": "2026-12-05T01:40:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T01:30:33.000Z",
-   "end": "2026-12-05T01:30:33.000Z"
+   "start": "2026-12-04T01:40:36.000Z",
+   "end": "2026-12-05T01:40:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T01:30:33.000Z",
-   "end": "2026-12-05T01:30:33.000Z"
+   "start": "2026-11-28T01:40:36.000Z",
+   "end": "2026-12-05T01:40:36.000Z"
   }
  },
  "players": {
@@ -110,27 +110,6 @@
     "clogLonger": 9
    },
    {
-    "name": "matut0",
-    "updatedAt": "2026-12-04T18:47:46.950Z",
-    "lastChangedAt": "2026-12-04T18:47:46.950Z",
-    "stale": false,
-    "recentXp": 87880,
-    "longerXp": 546207,
-    "recentTop": [
-     "86k xp agility",
-     "810 xp slayer",
-     "752 xp farming"
-    ],
-    "longerTop": [
-     "3 Hespori",
-     "177k xp woodcutting",
-     "176k xp agility",
-     "98k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-04T21:43:29.604Z",
     "lastChangedAt": "2026-12-04T21:43:29.604Z",
@@ -153,6 +132,27 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "matut0",
+    "updatedAt": "2026-12-04T18:47:46.950Z",
+    "lastChangedAt": "2026-12-04T18:47:46.950Z",
+    "stale": false,
+    "recentXp": 25541,
+    "longerXp": 546207,
+    "recentTop": [
+     "24k xp agility",
+     "810 xp slayer",
+     "752 xp farming"
+    ],
+    "longerTop": [
+     "3 Hespori",
+     "177k xp woodcutting",
+     "176k xp agility",
+     "98k xp farming"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "Girt",
@@ -360,7 +360,7 @@
     "lastChangedAt": "2026-12-04T23:51:22.034Z",
     "stale": false,
     "recentXp": 912679,
-    "longerXp": 4275304,
+    "longerXp": 4265065,
     "recentTop": [
      "39 Cerberus",
      "31 Zulrah",
@@ -372,10 +372,10 @@
     "longerTop": [
      "230 Cerberus",
      "44 Royal Titans",
-     "44 Vorkath",
      "43 Vardorvis",
+     "42 Vorkath",
      "1.17m xp ranged",
-     "935k xp hitpoints",
+     "933k xp hitpoints",
      "917k xp attack"
     ],
     "clogRecent": 0,
@@ -660,7 +660,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "86k xp agility"
+       "text": "24k xp agility"
       },
       {
        "player": "Mobbiinn",
@@ -1913,7 +1913,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "partial",
-       "text": "44 Vorkath"
+       "text": "42 Vorkath"
       }
      ]
     }
