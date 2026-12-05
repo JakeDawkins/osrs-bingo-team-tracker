@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T16:50:32.000Z",
+ "generatedAt": "2026-12-05T17:00:37.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T16:50:32.000Z",
-   "end": "2026-12-05T16:50:32.000Z"
+   "start": "2026-12-04T17:00:37.000Z",
+   "end": "2026-12-05T17:00:37.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T16:50:32.000Z",
-   "end": "2026-12-05T16:50:32.000Z"
+   "start": "2026-11-28T17:00:37.000Z",
+   "end": "2026-12-05T17:00:37.000Z"
   }
  },
  "players": {
@@ -45,7 +45,7 @@
     "lastChangedAt": "2026-12-05T16:06:58.744Z",
     "stale": false,
     "recentXp": 2028503,
-    "longerXp": 2911506,
+    "longerXp": 2819307,
     "recentTop": [
      "77 Abyssal Sire",
      "59 Maggot King",
@@ -62,7 +62,7 @@
      "29 Amoxliatl",
      "1.11m xp strength",
      "647k xp hitpoints",
-     "359k xp hunter"
+     "348k xp magic"
     ],
     "clogRecent": 0,
     "clogLonger": 1
