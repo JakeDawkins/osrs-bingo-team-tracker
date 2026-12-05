@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T07:00:31.000Z",
+ "generatedAt": "2026-12-05T07:10:27.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T07:00:31.000Z",
-   "end": "2026-12-05T07:00:31.000Z"
+   "start": "2026-12-04T07:10:27.000Z",
+   "end": "2026-12-05T07:10:27.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T07:00:31.000Z",
-   "end": "2026-12-05T07:00:31.000Z"
+   "start": "2026-11-28T07:10:27.000Z",
+   "end": "2026-12-05T07:10:27.000Z"
   }
  },
  "players": {
@@ -344,13 +344,17 @@
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-12-04T06:26:41.200Z",
-    "lastChangedAt": "2026-12-04T06:24:45.398Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T07:10:09.357Z",
+    "lastChangedAt": "2026-12-05T07:10:09.357Z",
+    "stale": false,
     "recentXp": 0,
-    "longerXp": 0,
+    "longerXp": 26732,
     "recentTop": [],
-    "longerTop": [],
+    "longerTop": [
+     "20k xp farming",
+     "3.7k xp attack",
+     "1.2k xp hitpoints"
+    ],
     "clogRecent": 0,
     "clogLonger": 0
    },
@@ -1972,8 +1976,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 10,
-     "score": 4.0,
+     "peopleLonger": 11,
+     "score": 4.3,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -1988,6 +1992,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "95k xp farming"
+      },
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "20k xp farming"
       },
       {
        "player": "Girt",
