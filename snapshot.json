@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T05:40:29.000Z",
+ "generatedAt": "2026-12-05T05:50:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T05:40:29.000Z",
-   "end": "2026-12-05T05:40:29.000Z"
+   "start": "2026-12-04T05:50:29.000Z",
+   "end": "2026-12-05T05:50:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T05:40:29.000Z",
-   "end": "2026-12-05T05:40:29.000Z"
+   "start": "2026-11-28T05:50:29.000Z",
+   "end": "2026-12-05T05:50:29.000Z"
   }
  },
  "players": {
@@ -110,6 +110,27 @@
     ],
     "clogRecent": 0,
     "clogLonger": 9
+   },
+   {
+    "name": "liymxd",
+    "updatedAt": "2026-12-05T05:48:44.811Z",
+    "lastChangedAt": "2026-12-05T05:48:44.811Z",
+    "stale": false,
+    "recentXp": 111008,
+    "longerXp": 468791,
+    "recentTop": [
+     "60k xp mining",
+     "50k xp cooking",
+     "745 xp smithing"
+    ],
+    "longerTop": [
+     "9 Royal Titans",
+     "79k xp fletching",
+     "64k xp ranged",
+     "60k xp mining"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "Mobbiinn",
@@ -338,23 +359,6 @@
     "longerXp": 0,
     "recentTop": [],
     "longerTop": [],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
-    "name": "liymxd",
-    "updatedAt": "2026-12-05T02:09:07.076Z",
-    "lastChangedAt": "2026-12-05T02:09:07.076Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 357783,
-    "recentTop": [],
-    "longerTop": [
-     "9 Royal Titans",
-     "79k xp fletching",
-     "64k xp ranged",
-     "51k xp agility"
-    ],
     "clogRecent": 0,
     "clogLonger": 0
    }
