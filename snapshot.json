@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T03:30:27.000Z",
+ "generatedAt": "2026-12-05T03:40:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T03:30:27.000Z",
-   "end": "2026-12-05T03:30:27.000Z"
+   "start": "2026-12-04T03:40:28.000Z",
+   "end": "2026-12-05T03:40:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T03:30:27.000Z",
-   "end": "2026-12-05T03:30:27.000Z"
+   "start": "2026-11-28T03:40:28.000Z",
+   "end": "2026-12-05T03:40:28.000Z"
   }
  },
  "players": {
@@ -181,7 +181,7 @@
     "lastChangedAt": "2026-12-05T01:00:32.888Z",
     "stale": false,
     "recentXp": 4088,
-    "longerXp": 1765431,
+    "longerXp": 1749371,
     "recentTop": [
      "3.2k xp farming",
      "845 xp magic"
@@ -192,8 +192,8 @@
      "8 Royal Titans",
      "1 Hespori",
      "269k xp woodcutting",
-     "237k xp herblore",
-     "232k xp strength"
+     "232k xp strength",
+     "220k xp herblore"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -431,7 +431,7 @@
     "lastChangedAt": "2026-12-04T20:28:16.380Z",
     "stale": false,
     "recentXp": 17308,
-    "longerXp": 1910373,
+    "longerXp": 1904298,
     "recentTop": [
      "17k xp prayer",
      "607 xp woodcutting",
@@ -441,10 +441,9 @@
      "28 Hueycoatl",
      "21 Moons chests",
      "4 Crazy Archaeologist",
-     "1 Scurrius",
      "953k xp mining",
      "380k xp prayer",
-     "249k xp strength"
+     "245k xp strength"
     ],
     "clogRecent": 0,
     "clogLonger": 26
@@ -2555,17 +2554,11 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleLonger": 1,
+     "score": 0.3,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
-      {
-       "player": "hoilmion",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "1 Scurrius"
-      },
       {
        "player": "oDapperDano",
        "window": "longer",
