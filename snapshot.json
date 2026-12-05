@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T19:30:30.000Z",
+ "generatedAt": "2026-12-05T19:40:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T19:30:30.000Z",
-   "end": "2026-12-05T19:30:30.000Z"
+   "start": "2026-12-04T19:40:31.000Z",
+   "end": "2026-12-05T19:40:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T19:30:30.000Z",
-   "end": "2026-12-05T19:30:30.000Z"
+   "start": "2026-11-28T19:40:31.000Z",
+   "end": "2026-12-05T19:40:31.000Z"
   }
  },
  "players": {
@@ -410,14 +410,14 @@
     "updatedAt": "2026-12-05T19:19:40.377Z",
     "lastChangedAt": "2026-12-05T19:19:40.377Z",
     "stale": false,
-    "recentXp": 796570,
+    "recentXp": 662467,
     "longerXp": 4344774,
     "recentTop": [
      "55 Zulrah",
      "12 Araxxor",
-     "199k xp attack",
-     "176k xp hitpoints",
-     "145k xp slayer"
+     "148k xp hitpoints",
+     "141k xp attack",
+     "125k xp slayer"
     ],
     "longerTop": [
      "230 Cerberus",
@@ -454,6 +454,34 @@
      "189k xp ranged"
     ],
     "clogRecent": 3,
+    "clogLonger": 3
+   },
+   {
+    "name": "Siehre",
+    "updatedAt": "2026-12-05T19:30:44.755Z",
+    "lastChangedAt": "2026-12-05T19:30:44.755Z",
+    "stale": false,
+    "recentXp": 383071,
+    "longerXp": 2157130,
+    "recentTop": [
+     "1 Commander Zilyana",
+     "1 Dagannoth Prime",
+     "1 Dagannoth Rex",
+     "1 Dagannoth Supreme",
+     "96k xp magic",
+     "76k xp hitpoints",
+     "68k xp ranged"
+    ],
+    "longerTop": [
+     "107 Kraken",
+     "100 Shellbane Gryphon",
+     "1 Commander Zilyana",
+     "1 Dagannoth Prime",
+     "988k xp smithing",
+     "220k xp woodcutting",
+     "181k xp hitpoints"
+    ],
+    "clogRecent": 1,
     "clogLonger": 3
    },
    {
@@ -565,24 +593,6 @@
      "27k xp farming",
      "20k xp sailing",
      "8.3k xp herblore"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 2
-   },
-   {
-    "name": "Siehre",
-    "updatedAt": "2026-12-05T10:41:37.797Z",
-    "lastChangedAt": "2026-12-05T10:41:37.797Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 1774059,
-    "recentTop": [],
-    "longerTop": [
-     "107 Kraken",
-     "100 Shellbane Gryphon",
-     "987k xp smithing",
-     "220k xp woodcutting",
-     "149k xp strength"
     ],
     "clogRecent": 0,
     "clogLonger": 2
@@ -929,17 +939,23 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 7,
-     "score": 1.08,
+     "score": 1.44,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
       {
+       "player": "Siehre",
+       "window": "24h",
+       "strength": "guess",
+       "text": "64k xp slayer"
+      },
+      {
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "145k xp slayer"
+       "text": "125k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -976,12 +992,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "80k xp slayer"
-      },
-      {
-       "player": "Siehre",
-       "window": "longer",
-       "strength": "guess",
-       "text": "89k xp slayer"
       }
      ]
     }
@@ -1123,17 +1133,23 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 7,
-     "score": 1.08,
+     "score": 1.44,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
       {
+       "player": "Siehre",
+       "window": "24h",
+       "strength": "guess",
+       "text": "64k xp slayer"
+      },
+      {
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "145k xp slayer"
+       "text": "125k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1170,12 +1186,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "80k xp slayer"
-      },
-      {
-       "player": "Siehre",
-       "window": "longer",
-       "strength": "guess",
-       "text": "89k xp slayer"
       }
      ]
     }
@@ -1205,12 +1215,30 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleNow": 1,
+     "peopleLonger": 3,
+     "score": 1.25,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "Siehre",
+       "window": "24h",
+       "strength": "partial",
+       "text": "1 Dagannoth Prime"
+      },
+      {
+       "player": "Siehre",
+       "window": "24h",
+       "strength": "partial",
+       "text": "1 Dagannoth Rex"
+      },
+      {
+       "player": "Siehre",
+       "window": "24h",
+       "strength": "partial",
+       "text": "1 Dagannoth Supreme"
+      },
       {
        "player": "bbycakes",
        "window": "longer",
@@ -2078,12 +2106,36 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 1,
-     "score": 0.3,
+     "peopleNow": 1,
+     "peopleLonger": 2,
+     "score": 1.6,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "Siehre",
+       "window": "24h",
+       "strength": "strong",
+       "text": "1 General Graardor"
+      },
+      {
+       "player": "Siehre",
+       "window": "24h",
+       "strength": "strong",
+       "text": "1 Kree'arra"
+      },
+      {
+       "player": "Siehre",
+       "window": "24h",
+       "strength": "strong",
+       "text": "1 Commander Zilyana"
+      },
+      {
+       "player": "Siehre",
+       "window": "24h",
+       "strength": "strong",
+       "text": "1 K'ril"
+      },
       {
        "player": "VitamineMe",
        "window": "longer",
@@ -2206,7 +2258,7 @@
        "player": "Siehre",
        "window": "longer",
        "strength": "tracked",
-       "text": "19k xp farming"
+       "text": "20k xp farming"
       },
       {
        "player": "VitamineMe",
@@ -2355,17 +2407,23 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 7,
-     "score": 1.08,
+     "score": 1.44,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
       {
+       "player": "Siehre",
+       "window": "24h",
+       "strength": "guess",
+       "text": "64k xp slayer"
+      },
+      {
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "145k xp slayer"
+       "text": "125k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -2402,12 +2460,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "80k xp slayer"
-      },
-      {
-       "player": "Siehre",
-       "window": "longer",
-       "strength": "guess",
-       "text": "89k xp slayer"
       }
      ]
     }
@@ -2459,7 +2511,7 @@
        "player": "Siehre",
        "window": "longer",
        "strength": "tracked",
-       "text": "987k xp smithing"
+       "text": "988k xp smithing"
       }
      ]
     }
@@ -2496,9 +2548,9 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
-     "peopleLonger": 3,
-     "score": 1.9,
+     "peopleNow": 2,
+     "peopleLonger": 4,
+     "score": 3.2,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2507,6 +2559,12 @@
        "window": "24h",
        "strength": "strong",
        "text": "5 Corrupted Gauntlet"
+      },
+      {
+       "player": "Siehre",
+       "window": "24h",
+       "strength": "strong",
+       "text": "1 Gauntlet"
       },
       {
        "player": "J usti",
