@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T12:20:30.000Z",
+ "generatedAt": "2026-12-05T12:30:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T12:20:30.000Z",
-   "end": "2026-12-05T12:20:30.000Z"
+   "start": "2026-12-04T12:30:30.000Z",
+   "end": "2026-12-05T12:30:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T12:20:30.000Z",
-   "end": "2026-12-05T12:20:30.000Z"
+   "start": "2026-11-28T12:30:30.000Z",
+   "end": "2026-12-05T12:30:30.000Z"
   }
  },
  "players": {
@@ -44,16 +44,16 @@
     "updatedAt": "2026-12-05T12:12:26.969Z",
     "lastChangedAt": "2026-12-05T12:12:26.969Z",
     "stale": false,
-    "recentXp": 1901180,
+    "recentXp": 1602126,
     "longerXp": 2485129,
     "recentTop": [
-     "145 Abyssal Sire",
+     "77 Abyssal Sire",
      "41 Maggot King",
      "29 Amoxliatl",
      "21 Royal Titans",
-     "792k xp strength",
-     "462k xp hitpoints",
-     "259k xp magic"
+     "663k xp strength",
+     "399k xp hitpoints",
+     "254k xp magic"
     ],
     "longerTop": [
      "195 Abyssal Sire",
@@ -412,22 +412,22 @@
     "updatedAt": "2026-12-05T10:41:26.660Z",
     "lastChangedAt": "2026-12-04T23:51:22.034Z",
     "stale": false,
-    "recentXp": 754762,
-    "longerXp": 4265065,
+    "recentXp": 650911,
+    "longerXp": 4195954,
     "recentTop": [
-     "39 Cerberus",
      "31 Zulrah",
+     "15 Cerberus",
      "185k xp attack",
-     "164k xp hitpoints",
-     "142k xp ranged"
+     "143k xp hitpoints",
+     "113k xp slayer"
     ],
     "longerTop": [
      "230 Cerberus",
      "44 Royal Titans",
      "43 Vardorvis",
-     "42 Vorkath",
-     "1.17m xp ranged",
-     "933k xp hitpoints",
+     "40 K'ril",
+     "1.13m xp ranged",
+     "918k xp hitpoints",
      "917k xp attack"
     ],
     "clogRecent": 0,
@@ -872,7 +872,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "98k xp slayer"
+       "text": "52k xp slayer"
       },
       {
        "player": "IR0N RYAN",
@@ -941,7 +941,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "130k xp slayer"
+       "text": "113k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1066,7 +1066,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "98k xp slayer"
+       "text": "52k xp slayer"
       },
       {
        "player": "IR0N RYAN",
@@ -1135,7 +1135,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "130k xp slayer"
+       "text": "113k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1437,7 +1437,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "145 Abyssal Sire"
+       "text": "77 Abyssal Sire"
       },
       {
        "player": "Mobbiinn",
@@ -1482,7 +1482,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "partial",
-       "text": "39 Cerberus"
+       "text": "15 Cerberus"
       },
       {
        "player": "VitamineMe",
@@ -2018,7 +2018,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "145 Abyssal Sire"
+       "text": "77 Abyssal Sire"
       }
      ]
     },
@@ -2051,7 +2051,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "partial",
-       "text": "42 Vorkath"
+       "text": "29 Vorkath"
       }
      ]
     }
@@ -2292,7 +2292,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "98k xp slayer"
+       "text": "52k xp slayer"
       },
       {
        "player": "IR0N RYAN",
@@ -2361,7 +2361,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "130k xp slayer"
+       "text": "113k xp slayer"
       },
       {
        "player": "air5wolf",
