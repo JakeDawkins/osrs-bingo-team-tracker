@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T23:40:25.000Z",
+ "generatedAt": "2026-12-05T23:50:38.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T23:40:25.000Z",
-   "end": "2026-12-05T23:40:25.000Z"
+   "start": "2026-12-04T23:50:38.000Z",
+   "end": "2026-12-05T23:50:38.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T23:40:25.000Z",
-   "end": "2026-12-05T23:40:25.000Z"
+   "start": "2026-11-28T23:50:38.000Z",
+   "end": "2026-12-05T23:50:38.000Z"
   }
  },
  "players": {
@@ -205,6 +205,24 @@
     "clogLonger": 11
    },
    {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-05T23:41:35.532Z",
+    "lastChangedAt": "2026-12-05T23:41:35.532Z",
+    "stale": false,
+    "recentXp": 21150,
+    "longerXp": 765602,
+    "recentTop": [
+     "21k xp farming"
+    ],
+    "longerTop": [
+     "408k xp thieving",
+     "235k xp hunter",
+     "54k xp farming"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-05T10:44:35.969Z",
     "lastChangedAt": "2026-12-05T10:44:35.969Z",
@@ -342,22 +360,6 @@
     "clogLonger": 0
    },
    {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-05T10:44:14.160Z",
-    "lastChangedAt": "2026-12-05T04:52:51.338Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 744452,
-    "recentTop": [],
-    "longerTop": [
-     "408k xp thieving",
-     "235k xp hunter",
-     "33k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Bird Baff",
     "updatedAt": "2026-12-05T10:44:11.942Z",
     "lastChangedAt": "2026-12-05T10:44:11.942Z",
@@ -373,36 +375,36 @@
   "green": [
    {
     "name": "alpheta314",
-    "updatedAt": "2026-12-05T21:11:44.524Z",
-    "lastChangedAt": "2026-12-05T10:41:35.591Z",
+    "updatedAt": "2026-12-05T23:43:01.164Z",
+    "lastChangedAt": "2026-12-05T23:43:01.164Z",
     "stale": false,
-    "recentXp": 1248490,
-    "longerXp": 3530726,
+    "recentXp": 1586762,
+    "longerXp": 3868998,
     "recentTop": [
      "48 Maggot King",
-     "3 The Fractured Archive",
-     "431k xp strength",
-     "334k xp hitpoints",
-     "198k xp magic"
+     "4 The Fractured Archive",
+     "547k xp strength",
+     "419k xp hitpoints",
+     "303k xp ranged"
     ],
     "longerTop": [
      "88 Maggot King",
-     "16 The Fractured Archive",
+     "17 The Fractured Archive",
      "1 Sol Heredit",
-     "1.17m xp strength",
-     "923k xp hitpoints",
-     "840k xp ranged"
+     "1.29m xp strength",
+     "1.01m xp hitpoints",
+     "960k xp ranged"
     ],
     "clogRecent": 0,
     "clogLonger": 1
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-05T18:19:26.109Z",
-    "lastChangedAt": "2026-12-05T09:49:09.935Z",
+    "updatedAt": "2026-12-05T23:43:48.448Z",
+    "lastChangedAt": "2026-12-05T23:43:48.448Z",
     "stale": false,
-    "recentXp": 418920,
-    "longerXp": 2157948,
+    "recentXp": 445260,
+    "longerXp": 2184288,
     "recentTop": [
      "68 Amoxliatl",
      "5 Corrupted Gauntlet",
@@ -789,7 +791,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "tracked",
-       "text": "31k xp agility"
+       "text": "57k xp agility"
       },
       {
        "player": "air5wolf",
@@ -2149,9 +2151,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
+     "peopleNow": 5,
      "peopleLonger": 11,
-     "score": 7.3,
+     "score": 8.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -2172,6 +2174,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "59k xp farming"
+      },
+      {
+       "player": "prae rafras",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "21k xp farming"
       },
       {
        "player": "Reinagayde",
@@ -2208,12 +2216,6 @@
        "window": "longer",
        "strength": "tracked",
        "text": "63k xp farming"
-      },
-      {
-       "player": "prae rafras",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "33k xp farming"
       },
       {
        "player": "surelythiskc",
