@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T19:10:30.000Z",
+ "generatedAt": "2026-12-05T19:20:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T19:10:30.000Z",
-   "end": "2026-12-05T19:10:30.000Z"
+   "start": "2026-12-04T19:20:33.000Z",
+   "end": "2026-12-05T19:20:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T19:10:30.000Z",
-   "end": "2026-12-05T19:10:30.000Z"
+   "start": "2026-11-28T19:20:33.000Z",
+   "end": "2026-12-05T19:20:33.000Z"
   }
  },
  "players": {
@@ -407,17 +407,17 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-05T18:20:59.756Z",
-    "lastChangedAt": "2026-12-05T18:20:59.756Z",
+    "updatedAt": "2026-12-05T19:19:40.377Z",
+    "lastChangedAt": "2026-12-05T19:19:40.377Z",
     "stale": false,
-    "recentXp": 724885,
-    "longerXp": 4293937,
+    "recentXp": 796570,
+    "longerXp": 4365622,
     "recentTop": [
      "55 Zulrah",
-     "5 Araxxor",
-     "198k xp attack",
-     "161k xp hitpoints",
-     "133k xp slayer"
+     "12 Araxxor",
+     "199k xp attack",
+     "176k xp hitpoints",
+     "145k xp slayer"
     ],
     "longerTop": [
      "230 Cerberus",
@@ -425,8 +425,8 @@
      "44 Royal Titans",
      "43 Vardorvis",
      "1.12m xp ranged",
-     "940k xp hitpoints",
-     "929k xp attack"
+     "955k xp hitpoints",
+     "930k xp attack"
     ],
     "clogRecent": 0,
     "clogLonger": 6
@@ -483,7 +483,7 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-05T10:41:55.031Z",
+    "updatedAt": "2026-12-05T19:18:38.769Z",
     "lastChangedAt": "2026-12-04T20:28:16.380Z",
     "stale": false,
     "recentXp": 17308,
@@ -939,7 +939,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "133k xp slayer"
+       "text": "145k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1133,7 +1133,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "133k xp slayer"
+       "text": "145k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1486,7 +1486,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "partial",
-       "text": "5 Araxxor"
+       "text": "12 Araxxor"
       },
       {
        "player": "J usti",
@@ -2037,7 +2037,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "partial",
-       "text": "5 Araxxor"
+       "text": "12 Araxxor"
       },
       {
        "player": "J usti",
@@ -2365,7 +2365,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "133k xp slayer"
+       "text": "145k xp slayer"
       },
       {
        "player": "air5wolf",
