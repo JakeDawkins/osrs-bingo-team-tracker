@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T10:40:31.000Z",
+ "generatedAt": "2026-12-05T10:50:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,21 +27,21 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T10:40:31.000Z",
-   "end": "2026-12-05T10:40:31.000Z"
+   "start": "2026-12-04T10:50:28.000Z",
+   "end": "2026-12-05T10:50:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T10:40:31.000Z",
-   "end": "2026-12-05T10:40:31.000Z"
+   "start": "2026-11-28T10:50:28.000Z",
+   "end": "2026-12-05T10:50:28.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "dr loads",
-    "updatedAt": "2026-12-05T07:38:52.511Z",
+    "updatedAt": "2026-12-05T10:44:26.159Z",
     "lastChangedAt": "2026-12-05T07:38:52.511Z",
     "stale": false,
     "recentXp": 909617,
@@ -69,7 +69,7 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-05T10:25:37.054Z",
+    "updatedAt": "2026-12-05T10:44:06.510Z",
     "lastChangedAt": "2026-12-05T10:25:37.054Z",
     "stale": false,
     "recentXp": 622774,
@@ -93,11 +93,11 @@
    },
    {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-04T22:03:59.384Z",
-    "lastChangedAt": "2026-12-04T22:03:59.384Z",
+    "updatedAt": "2026-12-05T10:44:32.718Z",
+    "lastChangedAt": "2026-12-05T10:44:32.718Z",
     "stale": false,
-    "recentXp": 542254,
-    "longerXp": 1772072,
+    "recentXp": 547048,
+    "longerXp": 1776866,
     "recentTop": [
      "170k xp magic",
      "129k xp attack",
@@ -116,37 +116,39 @@
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-05T05:48:44.811Z",
-    "lastChangedAt": "2026-12-05T05:48:44.811Z",
+    "updatedAt": "2026-12-05T10:44:08.484Z",
+    "lastChangedAt": "2026-12-05T10:44:08.484Z",
     "stale": false,
-    "recentXp": 111008,
-    "longerXp": 468791,
+    "recentXp": 270045,
+    "longerXp": 627828,
     "recentTop": [
-     "60k xp mining",
-     "50k xp cooking",
-     "745 xp smithing"
+     "1 Giant Mole",
+     "70k xp mining",
+     "60k xp woodcutting",
+     "50k xp cooking"
     ],
     "longerTop": [
      "9 Royal Titans",
+     "1 Giant Mole",
      "79k xp fletching",
-     "64k xp ranged",
-     "60k xp mining"
+     "76k xp agility",
+     "70k xp mining"
     ],
-    "clogRecent": 0,
-    "clogLonger": 0
+    "clogRecent": 3,
+    "clogLonger": 3
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-05T04:23:12.904Z",
-    "lastChangedAt": "2026-12-05T04:23:12.904Z",
+    "updatedAt": "2026-12-05T10:44:35.969Z",
+    "lastChangedAt": "2026-12-05T10:44:35.969Z",
     "stale": false,
-    "recentXp": 79397,
-    "longerXp": 1832540,
+    "recentXp": 83873,
+    "longerXp": 1837016,
     "recentTop": [
      "30 Thermy",
      "29k xp defence",
      "23k xp agility",
-     "9.8k xp farming"
+     "14k xp farming"
     ],
     "longerTop": [
      "251 Calvarion",
@@ -161,7 +163,7 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-05T05:08:50.703Z",
+    "updatedAt": "2026-12-05T10:44:04.338Z",
     "lastChangedAt": "2026-12-05T05:08:50.703Z",
     "stale": false,
     "recentXp": 54756,
@@ -185,8 +187,29 @@
     "clogLonger": 3
    },
    {
+    "name": "matut0",
+    "updatedAt": "2026-12-05T10:44:19.789Z",
+    "lastChangedAt": "2026-12-05T10:44:19.789Z",
+    "stale": false,
+    "recentXp": 53482,
+    "longerXp": 574148,
+    "recentTop": [
+     "29k xp farming",
+     "24k xp agility",
+     "810 xp slayer"
+    ],
+    "longerTop": [
+     "3 Hespori",
+     "177k xp woodcutting",
+     "176k xp agility",
+     "126k xp farming"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "prae rafras",
-    "updatedAt": "2026-12-05T04:52:51.338Z",
+    "updatedAt": "2026-12-05T10:44:14.160Z",
     "lastChangedAt": "2026-12-05T04:52:51.338Z",
     "stale": false,
     "recentXp": 32900,
@@ -203,29 +226,8 @@
     "clogLonger": 0
    },
    {
-    "name": "matut0",
-    "updatedAt": "2026-12-04T18:47:46.950Z",
-    "lastChangedAt": "2026-12-04T18:47:46.950Z",
-    "stale": false,
-    "recentXp": 25541,
-    "longerXp": 546207,
-    "recentTop": [
-     "24k xp agility",
-     "810 xp slayer",
-     "752 xp farming"
-    ],
-    "longerTop": [
-     "3 Hespori",
-     "177k xp woodcutting",
-     "176k xp agility",
-     "98k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Reinagayde",
-    "updatedAt": "2026-12-05T06:10:52.901Z",
+    "updatedAt": "2026-12-05T10:44:38.287Z",
     "lastChangedAt": "2026-12-05T06:10:52.901Z",
     "stale": false,
     "recentXp": 23568,
@@ -247,7 +249,7 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-05T09:44:53.664Z",
+    "updatedAt": "2026-12-05T10:44:21.095Z",
     "lastChangedAt": "2026-12-05T09:44:53.664Z",
     "stale": false,
     "recentXp": 10500,
@@ -270,14 +272,14 @@
    },
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-05T01:00:32.888Z",
-    "lastChangedAt": "2026-12-05T01:00:32.888Z",
+    "updatedAt": "2026-12-05T10:44:17.727Z",
+    "lastChangedAt": "2026-12-05T10:44:17.727Z",
     "stale": false,
-    "recentXp": 4088,
-    "longerXp": 1681987,
+    "recentXp": 8511,
+    "longerXp": 1686410,
     "recentTop": [
-     "3.2k xp farming",
-     "845 xp magic"
+     "6.9k xp farming",
+     "1.6k xp magic"
     ],
     "longerTop": [
      "38 Cerberus",
@@ -292,10 +294,29 @@
     "clogLonger": 0
    },
    {
+    "name": "Girt",
+    "updatedAt": "2026-12-05T10:44:31.144Z",
+    "lastChangedAt": "2026-12-05T10:44:31.144Z",
+    "stale": false,
+    "recentXp": 7797,
+    "longerXp": 394383,
+    "recentTop": [
+     "7.8k xp farming"
+    ],
+    "longerTop": [
+     "1 Hespori",
+     "112k xp farming",
+     "94k xp ranged",
+     "35k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 3
+   },
+   {
     "name": "Menasos",
-    "updatedAt": "2026-12-01T20:57:21.792Z",
+    "updatedAt": "2026-12-05T10:44:33.962Z",
     "lastChangedAt": "2026-12-01T20:57:21.792Z",
-    "stale": true,
+    "stale": false,
     "recentXp": 0,
     "longerXp": 14806,
     "recentTop": [],
@@ -308,27 +329,10 @@
     "clogLonger": 2
    },
    {
-    "name": "Girt",
-    "updatedAt": "2026-12-04T19:54:38.950Z",
-    "lastChangedAt": "2026-12-04T19:54:38.950Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 386586,
-    "recentTop": [],
-    "longerTop": [
-     "1 Hespori",
-     "105k xp farming",
-     "94k xp ranged",
-     "35k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 3
-   },
-   {
     "name": "bigswifty69",
-    "updatedAt": "2026-11-21T17:07:00.265Z",
-    "lastChangedAt": "2026-11-21T17:07:00.265Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T10:44:29.595Z",
+    "lastChangedAt": "2026-12-05T10:44:29.595Z",
+    "stale": false,
     "recentXp": 0,
     "longerXp": 0,
     "recentTop": [],
@@ -338,9 +342,9 @@
    },
    {
     "name": "Bubbasbeans",
-    "updatedAt": "2026-11-22T02:59:41.235Z",
-    "lastChangedAt": "2026-11-22T02:59:41.235Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T10:44:28.101Z",
+    "lastChangedAt": "2026-12-05T10:44:28.101Z",
+    "stale": false,
     "recentXp": 0,
     "longerXp": 0,
     "recentTop": [],
@@ -350,7 +354,7 @@
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-12-05T07:10:09.357Z",
+    "updatedAt": "2026-12-05T10:44:16.377Z",
     "lastChangedAt": "2026-12-05T07:10:09.357Z",
     "stale": false,
     "recentXp": 0,
@@ -366,9 +370,9 @@
    },
    {
     "name": "Bird Baff",
-    "updatedAt": "2026-11-28T06:10:50.009Z",
-    "lastChangedAt": "2026-11-28T06:10:50.009Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T10:44:11.942Z",
+    "lastChangedAt": "2026-12-05T10:44:11.942Z",
+    "stale": false,
     "recentXp": 0,
     "longerXp": 0,
     "recentTop": [],
@@ -379,8 +383,33 @@
   ],
   "green": [
    {
+    "name": "alpheta314",
+    "updatedAt": "2026-12-05T10:41:35.591Z",
+    "lastChangedAt": "2026-12-05T10:41:35.591Z",
+    "stale": false,
+    "recentXp": 1248490,
+    "longerXp": 3530726,
+    "recentTop": [
+     "48 Maggot King",
+     "3 The Fractured Archive",
+     "431k xp strength",
+     "334k xp hitpoints",
+     "198k xp magic"
+    ],
+    "longerTop": [
+     "88 Maggot King",
+     "16 The Fractured Archive",
+     "1 Sol Heredit",
+     "1.17m xp strength",
+     "923k xp hitpoints",
+     "840k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-04T23:51:22.034Z",
+    "updatedAt": "2026-12-05T10:41:26.660Z",
     "lastChangedAt": "2026-12-04T23:51:22.034Z",
     "stale": false,
     "recentXp": 772931,
@@ -406,7 +435,7 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-05T09:49:09.935Z",
+    "updatedAt": "2026-12-05T10:41:44.235Z",
     "lastChangedAt": "2026-12-05T09:49:09.935Z",
     "stale": false,
     "recentXp": 418920,
@@ -431,7 +460,7 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-05T05:53:41.016Z",
+    "updatedAt": "2026-12-05T10:41:47.648Z",
     "lastChangedAt": "2026-12-05T05:53:41.016Z",
     "stale": false,
     "recentXp": 37108,
@@ -456,7 +485,7 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-04T20:28:16.380Z",
+    "updatedAt": "2026-12-05T10:41:55.031Z",
     "lastChangedAt": "2026-12-04T20:28:16.380Z",
     "stale": false,
     "recentXp": 17308,
@@ -479,27 +508,27 @@
    },
    {
     "name": "langilly",
-    "updatedAt": "2026-12-04T07:26:57.820Z",
-    "lastChangedAt": "2026-12-04T07:26:57.820Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T10:41:28.976Z",
+    "lastChangedAt": "2026-12-05T10:41:28.976Z",
+    "stale": false,
     "recentXp": 0,
-    "longerXp": 957740,
+    "longerXp": 1003055,
     "recentTop": [],
     "longerTop": [
      "106 Giant Mole",
      "6 Scorpia",
      "288k xp mining",
      "228k xp attack",
-     "146k xp fishing"
+     "191k xp fishing"
     ],
     "clogRecent": 0,
     "clogLonger": 1
    },
    {
     "name": "Koala Juice",
-    "updatedAt": "2026-11-26T01:07:48.860Z",
-    "lastChangedAt": "2026-11-26T01:07:48.860Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T10:41:30.843Z",
+    "lastChangedAt": "2026-12-05T10:41:30.843Z",
+    "stale": false,
     "recentXp": 0,
     "longerXp": 0,
     "recentTop": [],
@@ -509,66 +538,60 @@
    },
    {
     "name": "bbycakes",
-    "updatedAt": "2026-12-03T00:54:23.745Z",
-    "lastChangedAt": "2026-12-03T00:54:23.745Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T10:41:32.525Z",
+    "lastChangedAt": "2026-12-05T10:41:32.525Z",
+    "stale": false,
     "recentXp": 0,
-    "longerXp": 0,
+    "longerXp": 436659,
     "recentTop": [],
-    "longerTop": [],
+    "longerTop": [
+     "10 The Leviathan",
+     "3 ToA expert",
+     "2 CoX",
+     "222k xp ranged",
+     "109k xp hitpoints",
+     "48k xp attack"
+    ],
     "clogRecent": 0,
     "clogLonger": 0
    },
    {
     "name": "wetcarr0t",
-    "updatedAt": "2026-12-02T14:09:30.170Z",
-    "lastChangedAt": "2026-12-02T14:09:30.170Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T10:41:34.297Z",
+    "lastChangedAt": "2026-12-05T10:41:34.297Z",
+    "stale": false,
     "recentXp": 0,
-    "longerXp": 78033,
+    "longerXp": 82016,
     "recentTop": [],
     "longerTop": [
-     "24k xp farming",
+     "27k xp farming",
      "20k xp sailing",
-     "7.8k xp herblore"
+     "8.3k xp herblore"
     ],
     "clogRecent": 0,
     "clogLonger": 2
    },
    {
-    "name": "alpheta314",
-    "updatedAt": "2026-12-05T07:19:03.868Z",
-    "lastChangedAt": "2026-12-05T07:19:03.868Z",
+    "name": "Siehre",
+    "updatedAt": "2026-12-05T10:41:37.797Z",
+    "lastChangedAt": "2026-12-05T10:41:37.797Z",
     "stale": false,
     "recentXp": 0,
-    "longerXp": 2282236,
+    "longerXp": 1774059,
     "recentTop": [],
     "longerTop": [
-     "40 Maggot King",
-     "13 The Fractured Archive",
-     "1 Sol Heredit",
-     "741k xp strength",
-     "657k xp ranged",
-     "590k xp hitpoints"
+     "107 Kraken",
+     "100 Shellbane Gryphon",
+     "987k xp smithing",
+     "220k xp woodcutting",
+     "149k xp strength"
     ],
     "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
-    "name": "Siehre",
-    "updatedAt": "2026-11-29T11:54:02.071Z",
-    "lastChangedAt": "2026-11-29T11:54:02.071Z",
-    "stale": true,
-    "recentXp": 0,
-    "longerXp": 0,
-    "recentTop": [],
-    "longerTop": [],
-    "clogRecent": 0,
-    "clogLonger": 0
+    "clogLonger": 2
    },
    {
     "name": "J usti",
-    "updatedAt": "2026-12-05T07:14:49.549Z",
+    "updatedAt": "2026-12-05T10:41:39.160Z",
     "lastChangedAt": "2026-12-05T07:14:49.549Z",
     "stale": false,
     "recentXp": 0,
@@ -588,9 +611,9 @@
    },
    {
     "name": "Darrow Sins",
-    "updatedAt": "2025-09-14T02:53:55.052Z",
-    "lastChangedAt": "2025-09-14T02:53:55.052Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T10:41:42.779Z",
+    "lastChangedAt": "2026-12-05T10:41:42.779Z",
+    "stale": false,
     "recentXp": 0,
     "longerXp": 0,
     "recentTop": [],
@@ -600,9 +623,9 @@
    },
    {
     "name": "bestie grae",
-    "updatedAt": "2026-11-21T16:59:38.127Z",
-    "lastChangedAt": "2026-11-21T16:59:38.127Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T10:41:45.536Z",
+    "lastChangedAt": "2026-12-05T10:41:45.536Z",
+    "stale": false,
     "recentXp": 0,
     "longerXp": 0,
     "recentTop": [],
@@ -612,9 +635,9 @@
    },
    {
     "name": "Im Triicky",
-    "updatedAt": "2026-11-25T01:36:06.289Z",
-    "lastChangedAt": "2026-11-23T05:58:16.097Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T10:41:49.035Z",
+    "lastChangedAt": "2026-12-05T10:41:49.035Z",
+    "stale": false,
     "recentXp": 0,
     "longerXp": 0,
     "recentTop": [],
@@ -624,14 +647,14 @@
    },
    {
     "name": "air5wolf",
-    "updatedAt": "2026-12-01T23:31:32.859Z",
-    "lastChangedAt": "2026-12-01T23:31:32.859Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T10:41:51.829Z",
+    "lastChangedAt": "2026-12-05T10:41:51.829Z",
+    "stale": false,
     "recentXp": 0,
-    "longerXp": 920335,
+    "longerXp": 1013536,
     "recentTop": [],
     "longerTop": [
-     "246k xp agility",
+     "339k xp agility",
      "129k xp magic",
      "123k xp hitpoints"
     ],
@@ -640,21 +663,23 @@
    },
    {
     "name": "PuruFS",
-    "updatedAt": "2026-12-04T06:24:15.918Z",
-    "lastChangedAt": "2026-12-04T06:24:15.918Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T10:41:53.604Z",
+    "lastChangedAt": "2026-12-05T10:41:53.604Z",
+    "stale": false,
     "recentXp": 0,
-    "longerXp": 0,
+    "longerXp": 58280,
     "recentTop": [],
-    "longerTop": [],
+    "longerTop": [
+     "58k xp farming"
+    ],
     "clogRecent": 0,
     "clogLonger": 0
    },
    {
     "name": "FatNuts",
-    "updatedAt": "2026-11-23T23:25:20.484Z",
-    "lastChangedAt": "2026-11-23T23:25:20.484Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T10:41:57.712Z",
+    "lastChangedAt": "2026-12-05T10:41:57.712Z",
+    "stale": false,
     "recentXp": 0,
     "longerXp": 0,
     "recentTop": [],
@@ -678,9 +703,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 4,
      "peopleLonger": 11,
-     "score": 6.3,
+     "score": 7.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -689,6 +714,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "16k xp agility"
+      },
+      {
+       "player": "liymxd",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "25k xp agility"
       },
       {
        "player": "matut0",
@@ -733,12 +764,6 @@
        "text": "261k xp agility"
       },
       {
-       "player": "liymxd",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "51k xp agility"
-      },
-      {
        "player": "Reinagayde",
        "window": "longer",
        "strength": "tracked",
@@ -769,7 +794,7 @@
        "player": "air5wolf",
        "window": "longer",
        "strength": "tracked",
-       "text": "246k xp agility"
+       "text": "339k xp agility"
       },
       {
        "player": "J usti",
@@ -907,8 +932,8 @@
     },
     "green": {
      "peopleNow": 1,
-     "peopleLonger": 6,
-     "score": 0.98,
+     "peopleLonger": 7,
+     "score": 1.08,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -953,6 +978,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "80k xp slayer"
+      },
+      {
+       "player": "Siehre",
+       "window": "longer",
+       "strength": "guess",
+       "text": "89k xp slayer"
       }
      ]
     }
@@ -1095,8 +1126,8 @@
     },
     "green": {
      "peopleNow": 1,
-     "peopleLonger": 6,
-     "score": 0.98,
+     "peopleLonger": 7,
+     "score": 1.08,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1141,6 +1172,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "80k xp slayer"
+      },
+      {
+       "player": "Siehre",
+       "window": "longer",
+       "strength": "guess",
+       "text": "89k xp slayer"
       }
      ]
     }
@@ -1171,11 +1208,17 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 1,
-     "score": 0.3,
+     "peopleLonger": 2,
+     "score": 0.6,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
+      {
+       "player": "bbycakes",
+       "window": "longer",
+       "strength": "strong",
+       "text": "10 The Leviathan"
+      },
       {
        "player": "VitamineMe",
        "window": "longer",
@@ -1430,8 +1473,8 @@
     },
     "green": {
      "peopleNow": 1,
-     "peopleLonger": 2,
-     "score": 0.8,
+     "peopleLonger": 3,
+     "score": 0.95,
      "guessOnly": false,
      "activity": "possible",
      "evidence": [
@@ -1464,6 +1507,12 @@
        "window": "longer",
        "strength": "partial",
        "text": "3 Araxxor"
+      },
+      {
+       "player": "Siehre",
+       "window": "longer",
+       "strength": "partial",
+       "text": "107 Kraken"
       }
      ]
     }
@@ -1478,9 +1527,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 3,
-     "score": 1.9,
+     "peopleNow": 2,
+     "peopleLonger": 4,
+     "score": 3.2,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -1489,6 +1538,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "512k xp thieving"
+      },
+      {
+       "player": "liymxd",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "25k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -1727,12 +1782,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.21,
-     "guessOnly": false,
-     "activity": "earlier",
+     "peopleNow": 1,
+     "peopleLonger": 3,
+     "score": 0.66,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "liymxd",
+       "window": "24h",
+       "strength": "guess",
+       "text": "60k xp woodcutting"
+      },
       {
        "player": "matut0",
        "window": "longer",
@@ -1749,8 +1810,8 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 3,
-     "score": 0.31,
+     "peopleLonger": 4,
+     "score": 0.42,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
@@ -1771,6 +1832,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "31k xp woodcutting"
+      },
+      {
+       "player": "Siehre",
+       "window": "longer",
+       "strength": "guess",
+       "text": "220k xp woodcutting"
       }
      ]
     }
@@ -1794,11 +1861,18 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleLonger": 1,
+     "score": 0.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "earlier",
+     "evidence": [
+      {
+       "player": "bbycakes",
+       "window": "longer",
+       "strength": "strong",
+       "text": "2 CoX"
+      }
+     ]
     }
    }
   },
@@ -1811,9 +1885,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 3,
-     "score": 0.66,
+     "peopleNow": 2,
+     "peopleLonger": 4,
+     "score": 1.12,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1822,6 +1896,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "512k xp thieving"
+      },
+      {
+       "player": "liymxd",
+       "window": "24h",
+       "strength": "guess",
+       "text": "25k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -1869,12 +1949,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleNow": 1,
+     "peopleLonger": 3,
+     "score": 1.9,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "liymxd",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "1 Giant Mole"
+      },
       {
        "player": "DiscoSnail",
        "window": "longer",
@@ -2019,12 +2105,24 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 3,
      "peopleLonger": 11,
-     "score": 4.3,
+     "score": 6.3,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
+      {
+       "player": "liymxd",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "16k xp farming"
+      },
+      {
+       "player": "matut0",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "29k xp farming"
+      },
       {
        "player": "prae rafras",
        "window": "24h",
@@ -2047,7 +2145,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "tracked",
-       "text": "105k xp farming"
+       "text": "112k xp farming"
       },
       {
        "player": "ImChill",
@@ -2062,22 +2160,10 @@
        "text": "121k xp farming"
       },
       {
-       "player": "liymxd",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "18k xp farming"
-      },
-      {
-       "player": "matut0",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "98k xp farming"
-      },
-      {
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "tracked",
-       "text": "59k xp farming"
+       "text": "63k xp farming"
       },
       {
        "player": "Reinagayde",
@@ -2089,14 +2175,14 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "tracked",
-       "text": "192k xp farming"
+       "text": "195k xp farming"
       }
      ]
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 3,
-     "score": 0.9,
+     "peopleLonger": 5,
+     "score": 1.5,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
@@ -2105,6 +2191,18 @@
        "window": "longer",
        "strength": "tracked",
        "text": "121k xp farming"
+      },
+      {
+       "player": "PuruFS",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "58k xp farming"
+      },
+      {
+       "player": "Siehre",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "19k xp farming"
       },
       {
        "player": "VitamineMe",
@@ -2116,7 +2214,7 @@
        "player": "wetcarr0t",
        "window": "longer",
        "strength": "tracked",
-       "text": "24k xp farming"
+       "text": "27k xp farming"
       }
      ]
     }
@@ -2254,8 +2352,8 @@
     },
     "green": {
      "peopleNow": 1,
-     "peopleLonger": 6,
-     "score": 0.98,
+     "peopleLonger": 7,
+     "score": 1.08,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2300,6 +2398,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "80k xp slayer"
+      },
+      {
+       "player": "Siehre",
+       "window": "longer",
+       "strength": "guess",
+       "text": "89k xp slayer"
       }
      ]
     }
@@ -2330,8 +2434,8 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleLonger": 3,
+     "score": 0.9,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
@@ -2346,6 +2450,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "23k xp smithing"
+      },
+      {
+       "player": "Siehre",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "987k xp smithing"
       }
      ]
     }
@@ -2597,11 +2707,18 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleLonger": 1,
+     "score": 0.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "earlier",
+     "evidence": [
+      {
+       "player": "bbycakes",
+       "window": "longer",
+       "strength": "strong",
+       "text": "3 ToA expert"
+      }
+     ]
     }
    }
   },
@@ -2732,9 +2849,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
-     "peopleLonger": 5,
-     "score": 1.23,
+     "peopleNow": 3,
+     "peopleLonger": 6,
+     "score": 1.68,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2755,6 +2872,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "108k xp combat, no boss KC"
+      },
+      {
+       "player": "liymxd",
+       "window": "24h",
+       "strength": "guess",
+       "text": "25k xp thieving"
       },
       {
        "player": "Girt",
