@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T06:40:31.000Z",
+ "generatedAt": "2026-12-05T06:50:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T06:40:31.000Z",
-   "end": "2026-12-05T06:40:31.000Z"
+   "start": "2026-12-04T06:50:30.000Z",
+   "end": "2026-12-05T06:50:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T06:40:31.000Z",
-   "end": "2026-12-05T06:40:31.000Z"
+   "start": "2026-11-28T06:50:30.000Z",
+   "end": "2026-12-05T06:50:30.000Z"
   }
  },
  "players": {
@@ -396,29 +396,6 @@
     "clogLonger": 6
    },
    {
-    "name": "i like plant",
-    "updatedAt": "2026-12-05T05:17:53.560Z",
-    "lastChangedAt": "2026-12-05T04:00:44.684Z",
-    "stale": false,
-    "recentXp": 169495,
-    "longerXp": 1773222,
-    "recentTop": [
-     "4 Corrupted Gauntlet",
-     "132k xp woodcutting",
-     "11k xp ranged",
-     "9.4k xp hitpoints"
-    ],
-    "longerTop": [
-     "14 Corrupted Gauntlet",
-     "2 Tempoross",
-     "752k xp woodcutting",
-     "469k xp sailing",
-     "186k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "oDapperDano",
     "updatedAt": "2026-12-05T05:53:41.016Z",
     "lastChangedAt": "2026-12-05T05:53:41.016Z",
@@ -442,6 +419,29 @@
     ],
     "clogRecent": 1,
     "clogLonger": 8
+   },
+   {
+    "name": "i like plant",
+    "updatedAt": "2026-12-05T05:17:53.560Z",
+    "lastChangedAt": "2026-12-05T04:00:44.684Z",
+    "stale": false,
+    "recentXp": 34194,
+    "longerXp": 1773222,
+    "recentTop": [
+     "4 Corrupted Gauntlet",
+     "11k xp ranged",
+     "9.4k xp hitpoints",
+     "7.6k xp magic"
+    ],
+    "longerTop": [
+     "14 Corrupted Gauntlet",
+     "2 Tempoross",
+     "752k xp woodcutting",
+     "469k xp sailing",
+     "186k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "hoilmion",
@@ -1708,23 +1708,23 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 3,
-     "score": 0.66,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.31,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "i like plant",
-       "window": "24h",
-       "strength": "guess",
-       "text": "132k xp woodcutting"
-      },
       {
        "player": "hoilmion",
        "window": "longer",
        "strength": "guess",
        "text": "77k xp woodcutting"
+      },
+      {
+       "player": "i like plant",
+       "window": "longer",
+       "strength": "guess",
+       "text": "752k xp woodcutting"
       },
       {
        "player": "J usti",
