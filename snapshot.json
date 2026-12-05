@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T18:40:27.000Z",
+ "generatedAt": "2026-12-05T18:50:26.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T18:40:27.000Z",
-   "end": "2026-12-05T18:40:27.000Z"
+   "start": "2026-12-04T18:50:26.000Z",
+   "end": "2026-12-05T18:50:26.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T18:40:27.000Z",
-   "end": "2026-12-05T18:40:27.000Z"
+   "start": "2026-11-28T18:50:26.000Z",
+   "end": "2026-12-05T18:50:26.000Z"
   }
  },
  "players": {
@@ -115,6 +115,29 @@
     "clogLonger": 5
    },
    {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-05T18:44:37.982Z",
+    "lastChangedAt": "2026-12-05T18:44:37.982Z",
+    "stale": false,
+    "recentXp": 331202,
+    "longerXp": 2597062,
+    "recentTop": [
+     "1 Hespori",
+     "288k xp farming",
+     "22k xp woodcutting",
+     "19k xp runecrafting"
+    ],
+    "longerTop": [
+     "7 GotR games",
+     "2 Hespori",
+     "961k xp crafting",
+     "432k xp farming",
+     "309k xp hunter"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 8
+   },
+   {
     "name": "liymxd",
     "updatedAt": "2026-12-05T10:44:08.484Z",
     "lastChangedAt": "2026-12-05T10:44:08.484Z",
@@ -138,36 +161,14 @@
     "clogLonger": 3
    },
    {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-05T17:55:11.465Z",
-    "lastChangedAt": "2026-12-05T17:55:11.465Z",
-    "stale": false,
-    "recentXp": 142021,
-    "longerXp": 2407881,
-    "recentTop": [
-     "112k xp farming",
-     "19k xp runecrafting",
-     "11k xp woodcutting"
-    ],
-    "longerTop": [
-     "7 GotR games",
-     "1 Hespori",
-     "961k xp crafting",
-     "309k xp hunter",
-     "256k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 8
-   },
-   {
     "name": "matut0",
     "updatedAt": "2026-12-05T16:31:12.421Z",
     "lastChangedAt": "2026-12-05T16:31:12.421Z",
     "stale": false,
-    "recentXp": 86755,
+    "recentXp": 58814,
     "longerXp": 632962,
     "recentTop": [
-     "87k xp farming"
+     "59k xp farming"
     ],
     "longerTop": [
      "3 Hespori",
@@ -917,7 +918,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "144k xp combat, no boss KC"
+       "text": "146k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -1111,7 +1112,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "144k xp combat, no boss KC"
+       "text": "146k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -1779,9 +1780,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 4,
-     "score": 0.77,
+     "score": 1.12,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1792,16 +1793,16 @@
        "text": "60k xp woodcutting"
       },
       {
+       "player": "Reinagayde",
+       "window": "24h",
+       "strength": "guess",
+       "text": "22k xp woodcutting"
+      },
+      {
        "player": "matut0",
        "window": "longer",
        "strength": "guess",
        "text": "177k xp woodcutting"
-      },
-      {
-       "player": "Reinagayde",
-       "window": "longer",
-       "strength": "guess",
-       "text": "17k xp woodcutting"
       },
       {
        "player": "surelythiskc",
@@ -2124,7 +2125,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "87k xp farming"
+       "text": "59k xp farming"
       },
       {
        "player": "prae rafras",
@@ -2136,7 +2137,7 @@
        "player": "Reinagayde",
        "window": "24h",
        "strength": "tracked",
-       "text": "112k xp farming"
+       "text": "288k xp farming"
       },
       {
        "player": "DiscoSnail",
@@ -2343,7 +2344,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "144k xp combat, no boss KC"
+       "text": "146k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -2898,7 +2899,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "144k xp combat, no boss KC"
+       "text": "146k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
