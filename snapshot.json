@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T05:00:38.000Z",
+ "generatedAt": "2026-12-05T05:10:37.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T05:00:38.000Z",
-   "end": "2026-12-05T05:00:38.000Z"
+   "start": "2026-12-04T05:10:37.000Z",
+   "end": "2026-12-05T05:10:37.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T05:00:38.000Z",
-   "end": "2026-12-05T05:00:38.000Z"
+   "start": "2026-11-28T05:10:37.000Z",
+   "end": "2026-12-05T05:10:37.000Z"
   }
  },
  "players": {
@@ -134,6 +134,31 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "ImChill",
+    "updatedAt": "2026-12-05T05:08:50.703Z",
+    "lastChangedAt": "2026-12-05T05:08:50.703Z",
+    "stale": false,
+    "recentXp": 54756,
+    "longerXp": 311956,
+    "recentTop": [
+     "13 Amoxliatl",
+     "1 Corrupted Gauntlet",
+     "34k xp attack",
+     "14k xp hitpoints",
+     "3.6k xp ranged"
+    ],
+    "longerTop": [
+     "42 Amoxliatl",
+     "7 Corrupted Gauntlet",
+     "7 Royal Titans",
+     "107k xp attack",
+     "61k xp hitpoints",
+     "42k xp agility"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 3
    },
    {
     "name": "prae rafras",
@@ -332,25 +357,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "ImChill",
-    "updatedAt": "2026-12-05T03:53:42.863Z",
-    "lastChangedAt": "2026-12-04T06:46:43.176Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 257200,
-    "recentTop": [],
-    "longerTop": [
-     "29 Amoxliatl",
-     "7 Royal Titans",
-     "6 Corrupted Gauntlet",
-     "72k xp attack",
-     "47k xp hitpoints",
-     "42k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 2
    }
   ],
   "green": [
@@ -1496,17 +1502,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 2,
-     "score": 0.6,
+     "score": 1.6,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
       {
        "player": "ImChill",
-       "window": "longer",
+       "window": "24h",
        "strength": "tracked",
-       "text": "29 Amoxliatl"
+       "text": "13 Amoxliatl"
       },
       {
        "player": "kendarthe0rc",
@@ -2296,17 +2302,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 1,
-     "score": 0.3,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
       {
        "player": "ImChill",
-       "window": "longer",
+       "window": "24h",
        "strength": "strong",
-       "text": "6 Corrupted Gauntlet"
+       "text": "1 Corrupted Gauntlet"
       }
      ]
     },
