@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T23:00:34.000Z",
+ "generatedAt": "2026-12-05T23:10:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T23:00:34.000Z",
-   "end": "2026-12-05T23:00:34.000Z"
+   "start": "2026-12-04T23:10:28.000Z",
+   "end": "2026-12-05T23:10:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T23:00:34.000Z",
-   "end": "2026-12-05T23:00:34.000Z"
+   "start": "2026-11-28T23:10:28.000Z",
+   "end": "2026-12-05T23:10:28.000Z"
   }
  },
  "players": {
@@ -183,14 +183,14 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-05T17:27:24.216Z",
-    "lastChangedAt": "2026-12-05T17:27:24.216Z",
+    "updatedAt": "2026-12-05T23:07:06.904Z",
+    "lastChangedAt": "2026-12-05T23:04:42.081Z",
     "stale": false,
-    "recentXp": 16735,
-    "longerXp": 2586263,
+    "recentXp": 40207,
+    "longerXp": 2609735,
     "recentTop": [
-     "15k xp farming",
-     "2k xp magic"
+     "35k xp farming",
+     "4.8k xp magic"
     ],
     "longerTop": [
      "152 Kraken",
@@ -2137,12 +2137,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 4,
      "peopleLonger": 11,
-     "score": 6.3,
+     "score": 7.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
+      {
+       "player": "DiscoSnail",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "35k xp farming"
+      },
       {
        "player": "liymxd",
        "window": "24h",
@@ -2160,12 +2166,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "308k xp farming"
-      },
-      {
-       "player": "DiscoSnail",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "119k xp farming"
       },
       {
        "player": "eileenie",
