@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T22:40:29.000Z",
+ "generatedAt": "2026-12-05T22:50:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T22:40:29.000Z",
-   "end": "2026-12-05T22:40:29.000Z"
+   "start": "2026-12-04T22:50:30.000Z",
+   "end": "2026-12-05T22:50:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T22:40:29.000Z",
-   "end": "2026-12-05T22:40:29.000Z"
+   "start": "2026-11-28T22:50:30.000Z",
+   "end": "2026-12-05T22:50:30.000Z"
   }
  },
  "players": {
@@ -451,16 +451,16 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-05T21:51:44.070Z",
-    "lastChangedAt": "2026-12-05T21:51:44.070Z",
+    "updatedAt": "2026-12-05T22:46:14.500Z",
+    "lastChangedAt": "2026-12-05T22:46:14.500Z",
     "stale": false,
-    "recentXp": 278870,
-    "longerXp": 4010366,
+    "recentXp": 302650,
+    "longerXp": 4034146,
     "recentTop": [
      "24 Zulrah",
      "12 Araxxor",
+     "92k xp mining",
      "75k xp strength",
-     "69k xp mining",
      "46k xp hitpoints"
     ],
     "longerTop": [
