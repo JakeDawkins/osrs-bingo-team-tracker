@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T23:20:29.000Z",
+ "generatedAt": "2026-12-05T23:35:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T23:20:29.000Z",
-   "end": "2026-12-05T23:20:29.000Z"
+   "start": "2026-12-04T23:35:31.000Z",
+   "end": "2026-12-05T23:35:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T23:20:29.000Z",
-   "end": "2026-12-05T23:20:29.000Z"
+   "start": "2026-11-28T23:35:31.000Z",
+   "end": "2026-12-05T23:35:31.000Z"
   }
  },
  "players": {
@@ -451,15 +451,15 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-05T22:46:14.500Z",
-    "lastChangedAt": "2026-12-05T22:46:14.500Z",
+    "updatedAt": "2026-12-05T23:22:04.877Z",
+    "lastChangedAt": "2026-12-05T23:22:04.877Z",
     "stale": false,
-    "recentXp": 302650,
-    "longerXp": 4034146,
+    "recentXp": 317935,
+    "longerXp": 4049431,
     "recentTop": [
      "24 Zulrah",
      "12 Araxxor",
-     "92k xp mining",
+     "108k xp mining",
      "75k xp strength",
      "46k xp hitpoints"
     ],
@@ -474,6 +474,31 @@
     ],
     "clogRecent": 0,
     "clogLonger": 6
+   },
+   {
+    "name": "J usti",
+    "updatedAt": "2026-12-05T23:28:26.550Z",
+    "lastChangedAt": "2026-12-05T23:28:26.550Z",
+    "stale": false,
+    "recentXp": 254198,
+    "longerXp": 3892867,
+    "recentTop": [
+     "1 The Fractured Archive",
+     "92k xp ranged",
+     "80k xp strength",
+     "63k xp hitpoints"
+    ],
+    "longerTop": [
+     "41 Alchemical Hydra",
+     "17 The Fractured Archive",
+     "15 Mad Angel",
+     "11 KQ",
+     "1.17m xp ranged",
+     "967k xp strength",
+     "801k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
    },
    {
     "name": "oDapperDano",
@@ -565,26 +590,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
-   },
-   {
-    "name": "J usti",
-    "updatedAt": "2026-12-05T18:18:16.479Z",
-    "lastChangedAt": "2026-12-05T07:14:49.549Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 3638669,
-    "recentTop": [],
-    "longerTop": [
-     "41 Alchemical Hydra",
-     "16 The Fractured Archive",
-     "15 Mad Angel",
-     "11 KQ",
-     "1.07m xp ranged",
-     "887k xp strength",
-     "738k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
    },
    {
     "name": "Darrow Sins",
@@ -921,12 +926,18 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 7,
-     "score": 1.44,
+     "score": 1.78,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "guess",
+       "text": "254k xp combat, no boss KC"
+      },
       {
        "player": "Siehre",
        "window": "24h",
@@ -956,12 +967,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "49k xp slayer"
-      },
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "guess",
-       "text": "114k xp slayer"
       },
       {
        "player": "langilly",
@@ -1109,12 +1114,18 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 7,
-     "score": 1.44,
+     "score": 1.78,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "guess",
+       "text": "254k xp combat, no boss KC"
+      },
       {
        "player": "Siehre",
        "window": "24h",
@@ -1144,12 +1155,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "49k xp slayer"
-      },
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "guess",
-       "text": "114k xp slayer"
       },
       {
        "player": "langilly",
@@ -2384,12 +2389,18 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 7,
-     "score": 1.44,
+     "score": 1.78,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "guess",
+       "text": "254k xp combat, no boss KC"
+      },
       {
        "player": "Siehre",
        "window": "24h",
@@ -2419,12 +2430,6 @@
        "window": "longer",
        "strength": "guess",
        "text": "49k xp slayer"
-      },
-      {
-       "player": "J usti",
-       "window": "longer",
-       "strength": "guess",
-       "text": "114k xp slayer"
       },
       {
        "player": "langilly",
@@ -2933,12 +2938,18 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 3,
-     "score": 0.31,
-     "guessOnly": false,
-     "activity": "earlier",
+     "score": 0.66,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "guess",
+       "text": "254k xp combat, no boss KC"
+      },
       {
        "player": "air5wolf",
        "window": "longer",
