@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T12:10:27.000Z",
+ "generatedAt": "2026-12-05T12:20:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,42 +27,42 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T12:10:27.000Z",
-   "end": "2026-12-05T12:10:27.000Z"
+   "start": "2026-12-04T12:20:30.000Z",
+   "end": "2026-12-05T12:20:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T12:10:27.000Z",
-   "end": "2026-12-05T12:10:27.000Z"
+   "start": "2026-11-28T12:20:30.000Z",
+   "end": "2026-12-05T12:20:30.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "dr loads",
-    "updatedAt": "2026-12-05T10:44:26.159Z",
-    "lastChangedAt": "2026-12-05T07:38:52.511Z",
+    "updatedAt": "2026-12-05T12:12:26.969Z",
+    "lastChangedAt": "2026-12-05T12:12:26.969Z",
     "stale": false,
-    "recentXp": 909617,
-    "longerXp": 1493566,
+    "recentXp": 1901180,
+    "longerXp": 2485129,
     "recentTop": [
      "145 Abyssal Sire",
+     "41 Maggot King",
      "29 Amoxliatl",
-     "14 Vardorvis",
-     "1 Scurrius",
-     "319k xp strength",
-     "178k xp hitpoints",
-     "111k xp ranged"
+     "21 Royal Titans",
+     "792k xp strength",
+     "462k xp hitpoints",
+     "259k xp magic"
     ],
     "longerTop": [
      "195 Abyssal Sire",
+     "41 Maggot King",
      "29 Amoxliatl",
-     "14 Vardorvis",
-     "1 Scurrius",
-     "428k xp strength",
-     "359k xp hunter",
-     "242k xp hitpoints"
+     "21 Royal Titans",
+     "902k xp strength",
+     "525k xp hitpoints",
+     "359k xp hunter"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -73,23 +73,23 @@
     "lastChangedAt": "2026-12-05T11:37:00.758Z",
     "stale": false,
     "recentXp": 622671,
-    "longerXp": 5637768,
+    "longerXp": 4844321,
     "recentTop": [
      "511k xp thieving",
      "50k xp strength",
      "27k xp hitpoints"
     ],
     "longerTop": [
-     "14 Barrows chests",
      "6 Giant Mole",
      "5 Moons chests",
      "4 Amoxliatl",
+     "3 Grotesque Guardians",
      "990k xp cooking",
      "732k xp thieving",
-     "592k xp hitpoints"
+     "478k xp magic"
     ],
     "clogRecent": 0,
-    "clogLonger": 9
+    "clogLonger": 6
    },
    {
     "name": "IR0N RYAN",
@@ -713,7 +713,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "tracked",
-       "text": "16k xp agility"
+       "text": "19k xp agility"
       },
       {
        "player": "liymxd",
@@ -761,7 +761,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "tracked",
-       "text": "261k xp agility"
+       "text": "234k xp agility"
       },
       {
        "player": "Reinagayde",
@@ -1202,7 +1202,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "strong",
-       "text": "14 Vardorvis"
+       "text": "19 Vardorvis"
       }
      ]
     },
@@ -1238,12 +1238,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 6,
-     "score": 1.8,
+     "peopleNow": 1,
+     "peopleLonger": 7,
+     "score": 3.1,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "dr loads",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "21 Royal Titans"
+      },
       {
        "player": "ImChill",
        "window": "longer",
@@ -1316,8 +1322,8 @@
    "teams": {
     "red": {
      "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleLonger": 1,
+     "score": 0.3,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
@@ -1326,12 +1332,6 @@
        "window": "longer",
        "strength": "strong",
        "text": "1 Barrows chests"
-      },
-      {
-       "player": "kendarthe0rc",
-       "window": "longer",
-       "strength": "strong",
-       "text": "14 Barrows chests"
       }
      ]
     },
@@ -2157,7 +2157,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "tracked",
-       "text": "121k xp farming"
+       "text": "59k xp farming"
       },
       {
        "player": "Mobbiinn",
@@ -2741,7 +2741,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "tracked",
-       "text": "1 Scurrius"
+       "text": "17 Scurrius"
       },
       {
        "player": "DiscoSnail",
