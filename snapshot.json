@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T05:30:31.000Z",
+ "generatedAt": "2026-12-05T05:40:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T05:30:31.000Z",
-   "end": "2026-12-05T05:30:31.000Z"
+   "start": "2026-12-04T05:40:29.000Z",
+   "end": "2026-12-05T05:40:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T05:30:31.000Z",
-   "end": "2026-12-05T05:30:31.000Z"
+   "start": "2026-11-28T05:40:29.000Z",
+   "end": "2026-12-05T05:40:29.000Z"
   }
  },
  "players": {
@@ -117,7 +117,7 @@
     "lastChangedAt": "2026-12-05T04:23:12.904Z",
     "stale": false,
     "recentXp": 79397,
-    "longerXp": 1985413,
+    "longerXp": 1832540,
     "recentTop": [
      "30 Thermy",
      "29k xp defence",
@@ -125,11 +125,11 @@
      "9.8k xp farming"
     ],
     "longerTop": [
-     "313 Calvarion",
+     "251 Calvarion",
      "190 Thermy",
      "59 Royal Titans",
-     "728k xp defence",
-     "336k xp hitpoints",
+     "614k xp defence",
+     "298k xp hitpoints",
      "238k xp fletching"
     ],
     "clogRecent": 0,
@@ -2500,7 +2500,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "strong",
-       "text": "313 Calvarion"
+       "text": "251 Calvarion"
       }
      ]
     },
