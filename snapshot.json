@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T17:20:30.000Z",
+ "generatedAt": "2026-12-05T17:30:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T17:20:30.000Z",
-   "end": "2026-12-05T17:20:30.000Z"
+   "start": "2026-12-04T17:30:29.000Z",
+   "end": "2026-12-05T17:30:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T17:20:30.000Z",
-   "end": "2026-12-05T17:20:30.000Z"
+   "start": "2026-11-28T17:30:29.000Z",
+   "end": "2026-12-05T17:30:29.000Z"
   }
  },
  "players": {
@@ -246,6 +246,29 @@
     "clogLonger": 8
    },
    {
+    "name": "DiscoSnail",
+    "updatedAt": "2026-12-05T17:27:24.216Z",
+    "lastChangedAt": "2026-12-05T17:27:24.216Z",
+    "stale": false,
+    "recentXp": 16735,
+    "longerXp": 2586263,
+    "recentTop": [
+     "15k xp farming",
+     "2k xp magic"
+    ],
+    "longerTop": [
+     "152 Kraken",
+     "2 Giant Mole",
+     "1 Barrows chests",
+     "1 Scurrius",
+     "395k xp ranged",
+     "380k xp hitpoints",
+     "359k xp attack"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 11
+   },
+   {
     "name": "surelythiskc",
     "updatedAt": "2026-12-05T10:44:17.727Z",
     "lastChangedAt": "2026-12-05T10:44:17.727Z",
@@ -328,26 +351,6 @@
     "clogLonger": 0
    },
    {
-    "name": "DiscoSnail",
-    "updatedAt": "2026-12-05T10:44:21.095Z",
-    "lastChangedAt": "2026-12-05T09:44:53.664Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 2569528,
-    "recentTop": [],
-    "longerTop": [
-     "152 Kraken",
-     "2 Giant Mole",
-     "1 Barrows chests",
-     "1 Scurrius",
-     "395k xp ranged",
-     "380k xp hitpoints",
-     "359k xp attack"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 11
-   },
-   {
     "name": "eileenie",
     "updatedAt": "2026-12-05T10:44:16.377Z",
     "lastChangedAt": "2026-12-05T07:10:09.357Z",
@@ -404,26 +407,26 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-05T10:41:26.660Z",
-    "lastChangedAt": "2026-12-04T23:51:22.034Z",
+    "updatedAt": "2026-12-05T17:29:30.567Z",
+    "lastChangedAt": "2026-12-05T17:29:30.567Z",
     "stale": false,
-    "recentXp": 650911,
-    "longerXp": 4155304,
+    "recentXp": 735958,
+    "longerXp": 4240351,
     "recentTop": [
-     "31 Zulrah",
+     "55 Zulrah",
      "15 Cerberus",
-     "185k xp attack",
-     "143k xp hitpoints",
-     "113k xp slayer"
+     "196k xp attack",
+     "163k xp hitpoints",
+     "134k xp slayer"
     ],
     "longerTop": [
      "230 Cerberus",
+     "55 Zulrah",
      "44 Royal Titans",
      "43 Vardorvis",
-     "40 K'ril",
-     "1.1m xp ranged",
-     "917k xp attack",
-     "909k xp hitpoints"
+     "1.12m xp ranged",
+     "929k xp hitpoints",
+     "928k xp attack"
     ],
     "clogRecent": 0,
     "clogLonger": 6
@@ -936,7 +939,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "113k xp slayer"
+       "text": "134k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1130,7 +1133,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "113k xp slayer"
+       "text": "134k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1483,7 +1486,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "partial",
-       "text": "31 Zulrah"
+       "text": "55 Zulrah"
       },
       {
        "player": "J usti",
@@ -2128,7 +2131,7 @@
        "player": "DiscoSnail",
        "window": "longer",
        "strength": "tracked",
-       "text": "104k xp farming"
+       "text": "119k xp farming"
       },
       {
        "player": "eileenie",
@@ -2356,7 +2359,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "113k xp slayer"
+       "text": "134k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -2600,7 +2603,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "strong",
-       "text": "31 Zulrah"
+       "text": "55 Zulrah"
       }
      ]
     }
