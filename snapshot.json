@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T11:00:32.000Z",
+ "generatedAt": "2026-12-05T11:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T11:00:32.000Z",
-   "end": "2026-12-05T11:00:32.000Z"
+   "start": "2026-12-04T11:10:30.000Z",
+   "end": "2026-12-05T11:10:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T11:00:32.000Z",
-   "end": "2026-12-05T11:00:32.000Z"
+   "start": "2026-11-28T11:10:30.000Z",
+   "end": "2026-12-05T11:10:30.000Z"
   }
  },
  "players": {
@@ -72,12 +72,12 @@
     "updatedAt": "2026-12-05T10:44:06.510Z",
     "lastChangedAt": "2026-12-05T10:25:37.054Z",
     "stale": false,
-    "recentXp": 622774,
+    "recentXp": 613337,
     "longerXp": 5628434,
     "recentTop": [
-     "512k xp thieving",
+     "511k xp thieving",
      "45k xp strength",
-     "26k xp hitpoints"
+     "24k xp hitpoints"
     ],
     "longerTop": [
      "14 Barrows chests",
@@ -890,7 +890,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "108k xp combat, no boss KC"
+       "text": "102k xp combat, no boss KC"
       },
       {
        "player": "DiscoSnail",
@@ -1084,7 +1084,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "108k xp combat, no boss KC"
+       "text": "102k xp combat, no boss KC"
       },
       {
        "player": "DiscoSnail",
@@ -1537,7 +1537,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "512k xp thieving"
+       "text": "511k xp thieving"
       },
       {
        "player": "liymxd",
@@ -1895,7 +1895,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "512k xp thieving"
+       "text": "511k xp thieving"
       },
       {
        "player": "liymxd",
@@ -2310,7 +2310,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "108k xp combat, no boss KC"
+       "text": "102k xp combat, no boss KC"
       },
       {
        "player": "DiscoSnail",
@@ -2865,13 +2865,13 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "512k xp thieving"
+       "text": "511k xp thieving"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "108k xp combat, no boss KC"
+       "text": "102k xp combat, no boss KC"
       },
       {
        "player": "liymxd",
