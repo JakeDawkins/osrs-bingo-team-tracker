@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T14:20:32.000Z",
+ "generatedAt": "2026-12-05T14:30:26.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T14:20:32.000Z",
-   "end": "2026-12-05T14:20:32.000Z"
+   "start": "2026-12-04T14:30:26.000Z",
+   "end": "2026-12-05T14:30:26.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T14:20:32.000Z",
-   "end": "2026-12-05T14:20:32.000Z"
+   "start": "2026-11-28T14:30:26.000Z",
+   "end": "2026-12-05T14:30:26.000Z"
   }
  },
  "players": {
@@ -68,30 +68,6 @@
     "clogLonger": 1
    },
    {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-05T13:31:59.661Z",
-    "lastChangedAt": "2026-12-05T13:31:59.661Z",
-    "stale": false,
-    "recentXp": 565582,
-    "longerXp": 4873146,
-    "recentTop": [
-     "426k xp thieving",
-     "71k xp strength",
-     "34k xp hitpoints"
-    ],
-    "longerTop": [
-     "6 Giant Mole",
-     "5 Moons chests",
-     "4 Amoxliatl",
-     "3 Grotesque Guardians",
-     "990k xp cooking",
-     "732k xp thieving",
-     "478k xp magic"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 6
-   },
-   {
     "name": "IR0N RYAN",
     "updatedAt": "2026-12-05T10:56:08.334Z",
     "lastChangedAt": "2026-12-05T10:44:32.718Z",
@@ -113,6 +89,30 @@
     ],
     "clogRecent": 0,
     "clogLonger": 5
+   },
+   {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-05T13:31:59.661Z",
+    "lastChangedAt": "2026-12-05T13:31:59.661Z",
+    "stale": false,
+    "recentXp": 505577,
+    "longerXp": 4873146,
+    "recentTop": [
+     "426k xp thieving",
+     "26k xp strength",
+     "19k xp hitpoints"
+    ],
+    "longerTop": [
+     "6 Giant Mole",
+     "5 Moons chests",
+     "4 Amoxliatl",
+     "3 Grotesque Guardians",
+     "990k xp cooking",
+     "732k xp thieving",
+     "478k xp magic"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 6
    },
    {
     "name": "liymxd",
@@ -890,7 +890,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "139k xp combat, no boss KC"
+       "text": "79k xp combat, no boss KC"
       },
       {
        "player": "DiscoSnail",
@@ -1084,7 +1084,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "139k xp combat, no boss KC"
+       "text": "79k xp combat, no boss KC"
       },
       {
        "player": "DiscoSnail",
@@ -2310,7 +2310,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "139k xp combat, no boss KC"
+       "text": "79k xp combat, no boss KC"
       },
       {
        "player": "DiscoSnail",
@@ -2871,7 +2871,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "139k xp combat, no boss KC"
+       "text": "79k xp combat, no boss KC"
       },
       {
        "player": "liymxd",
