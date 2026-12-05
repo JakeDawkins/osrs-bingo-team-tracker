@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T16:10:30.000Z",
+ "generatedAt": "2026-12-05T16:20:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T16:10:30.000Z",
-   "end": "2026-12-05T16:10:30.000Z"
+   "start": "2026-12-04T16:20:28.000Z",
+   "end": "2026-12-05T16:20:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T16:10:30.000Z",
-   "end": "2026-12-05T16:10:30.000Z"
+   "start": "2026-11-28T16:20:28.000Z",
+   "end": "2026-12-05T16:20:28.000Z"
   }
  },
  "players": {
@@ -187,27 +187,6 @@
     "clogLonger": 3
    },
    {
-    "name": "matut0",
-    "updatedAt": "2026-12-05T10:44:19.789Z",
-    "lastChangedAt": "2026-12-05T10:44:19.789Z",
-    "stale": false,
-    "recentXp": 53482,
-    "longerXp": 574148,
-    "recentTop": [
-     "29k xp farming",
-     "24k xp agility",
-     "810 xp slayer"
-    ],
-    "longerTop": [
-     "3 Hespori",
-     "177k xp woodcutting",
-     "176k xp agility",
-     "126k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "prae rafras",
     "updatedAt": "2026-12-05T10:44:14.160Z",
     "lastChangedAt": "2026-12-05T04:52:51.338Z",
@@ -221,6 +200,25 @@
      "408k xp thieving",
      "235k xp hunter",
      "33k xp farming"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
+    "name": "matut0",
+    "updatedAt": "2026-12-05T10:44:19.789Z",
+    "lastChangedAt": "2026-12-05T10:44:19.789Z",
+    "stale": false,
+    "recentXp": 27941,
+    "longerXp": 574148,
+    "recentTop": [
+     "28k xp farming"
+    ],
+    "longerTop": [
+     "3 Hespori",
+     "177k xp woodcutting",
+     "176k xp agility",
+     "126k xp farming"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -703,9 +701,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
+     "peopleNow": 3,
      "peopleLonger": 11,
-     "score": 7.3,
+     "score": 6.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -720,12 +718,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "25k xp agility"
-      },
-      {
-       "player": "matut0",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "24k xp agility"
       },
       {
        "player": "Mobbiinn",
@@ -762,6 +754,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "234k xp agility"
+      },
+      {
+       "player": "matut0",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "176k xp agility"
       },
       {
        "player": "Reinagayde",
@@ -2121,7 +2119,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "29k xp farming"
+       "text": "28k xp farming"
       },
       {
        "player": "prae rafras",
