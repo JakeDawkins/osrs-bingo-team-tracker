@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T06:10:29.000Z",
+ "generatedAt": "2026-12-05T06:20:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T06:10:29.000Z",
-   "end": "2026-12-05T06:10:29.000Z"
+   "start": "2026-12-04T06:20:32.000Z",
+   "end": "2026-12-05T06:20:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T06:10:29.000Z",
-   "end": "2026-12-05T06:10:29.000Z"
+   "start": "2026-11-28T06:20:32.000Z",
+   "end": "2026-12-05T06:20:32.000Z"
   }
  },
  "players": {
@@ -221,6 +221,28 @@
     "clogLonger": 0
    },
    {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-05T06:10:52.901Z",
+    "lastChangedAt": "2026-12-05T06:10:52.901Z",
+    "stale": false,
+    "recentXp": 23568,
+    "longerXp": 2289428,
+    "recentTop": [
+     "19k xp runecrafting",
+     "4.9k xp farming",
+     "125 xp magic"
+    ],
+    "longerTop": [
+     "7 GotR games",
+     "1 Hespori",
+     "961k xp crafting",
+     "309k xp hunter",
+     "229k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 8
+   },
+   {
     "name": "surelythiskc",
     "updatedAt": "2026-12-05T01:00:32.888Z",
     "lastChangedAt": "2026-12-05T01:00:32.888Z",
@@ -242,24 +264,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-05T05:51:42.591Z",
-    "lastChangedAt": "2026-12-05T05:51:42.591Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 2265860,
-    "recentTop": [],
-    "longerTop": [
-     "7 GotR games",
-     "1 Hespori",
-     "961k xp crafting",
-     "309k xp hunter",
-     "229k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 8
    },
    {
     "name": "Menasos",
@@ -550,7 +554,7 @@
     "name": "J usti",
     "updatedAt": "2026-12-04T06:10:47.398Z",
     "lastChangedAt": "2026-12-04T06:10:47.398Z",
-    "stale": false,
+    "stale": true,
     "recentXp": 0,
     "longerXp": 3279996,
     "recentTop": [],
@@ -2027,7 +2031,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "tracked",
-       "text": "143k xp farming"
+       "text": "148k xp farming"
       },
       {
        "player": "surelythiskc",
