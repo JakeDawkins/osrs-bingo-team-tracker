@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T03:50:29.000Z",
+ "generatedAt": "2026-12-05T04:00:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T03:50:29.000Z",
-   "end": "2026-12-05T03:50:29.000Z"
+   "start": "2026-12-04T04:00:28.000Z",
+   "end": "2026-12-05T04:00:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T03:50:29.000Z",
-   "end": "2026-12-05T03:50:29.000Z"
+   "start": "2026-11-28T04:00:28.000Z",
+   "end": "2026-12-05T04:00:28.000Z"
   }
  },
  "players": {
@@ -183,7 +183,7 @@
     "lastChangedAt": "2026-12-05T01:00:32.888Z",
     "stale": false,
     "recentXp": 4088,
-    "longerXp": 1749371,
+    "longerXp": 1681987,
     "recentTop": [
      "3.2k xp farming",
      "845 xp magic"
@@ -193,9 +193,9 @@
      "18 Hueycoatl",
      "8 Royal Titans",
      "1 Hespori",
-     "269k xp woodcutting",
      "232k xp strength",
-     "220k xp herblore"
+     "220k xp herblore",
+     "202k xp woodcutting"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -337,7 +337,7 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-04T06:46:43.176Z",
+    "updatedAt": "2026-12-05T03:53:42.863Z",
     "lastChangedAt": "2026-12-04T06:46:43.176Z",
     "stale": false,
     "recentXp": 0,
@@ -1687,7 +1687,7 @@
        "player": "surelythiskc",
        "window": "longer",
        "strength": "guess",
-       "text": "269k xp woodcutting"
+       "text": "202k xp woodcutting"
       }
      ]
     },
