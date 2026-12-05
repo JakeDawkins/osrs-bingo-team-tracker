@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T07:30:31.000Z",
+ "generatedAt": "2026-12-05T07:40:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,39 +27,42 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T07:30:31.000Z",
-   "end": "2026-12-05T07:30:31.000Z"
+   "start": "2026-12-04T07:40:31.000Z",
+   "end": "2026-12-05T07:40:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T07:30:31.000Z",
-   "end": "2026-12-05T07:30:31.000Z"
+   "start": "2026-11-28T07:40:31.000Z",
+   "end": "2026-12-05T07:40:31.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "dr loads",
-    "updatedAt": "2026-12-05T03:46:50.003Z",
-    "lastChangedAt": "2026-12-05T03:46:50.003Z",
+    "updatedAt": "2026-12-05T07:38:52.511Z",
+    "lastChangedAt": "2026-12-05T07:38:52.511Z",
     "stale": false,
-    "recentXp": 604550,
-    "longerXp": 1216799,
+    "recentXp": 909617,
+    "longerXp": 1521866,
     "recentTop": [
-     "142 Abyssal Sire",
+     "145 Abyssal Sire",
+     "29 Amoxliatl",
+     "14 Vardorvis",
      "1 Scurrius",
-     "193k xp strength",
-     "134k xp hitpoints",
-     "108k xp ranged"
+     "319k xp strength",
+     "178k xp hitpoints",
+     "111k xp ranged"
     ],
     "longerTop": [
-     "192 Abyssal Sire",
-     "4 Vardorvis",
+     "195 Abyssal Sire",
+     "29 Amoxliatl",
+     "18 Vardorvis",
      "1 Scurrius",
-     "322k xp strength",
-     "255k xp hunter",
-     "204k xp hitpoints"
+     "447k xp strength",
+     "359k xp hunter",
+     "249k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -476,13 +479,13 @@
     "lastChangedAt": "2026-12-04T07:26:57.820Z",
     "stale": true,
     "recentXp": 0,
-    "longerXp": 1004074,
+    "longerXp": 991364,
     "recentTop": [],
     "longerTop": [
-     "146 Giant Mole",
+     "135 Giant Mole",
      "6 Scorpia",
      "288k xp mining",
-     "262k xp attack",
+     "253k xp attack",
      "146k xp fishing"
     ],
     "clogRecent": 0,
@@ -671,12 +674,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
-     "peopleLonger": 10,
-     "score": 5.0,
+     "peopleNow": 3,
+     "peopleLonger": 11,
+     "score": 6.3,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
+      {
+       "player": "dr loads",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "16k xp agility"
+      },
       {
        "player": "matut0",
        "window": "24h",
@@ -828,7 +837,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "96k xp slayer"
+       "text": "98k xp slayer"
       },
       {
        "player": "IR0N RYAN",
@@ -1016,7 +1025,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "96k xp slayer"
+       "text": "98k xp slayer"
       },
       {
        "player": "IR0N RYAN",
@@ -1136,17 +1145,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 1,
-     "score": 0.3,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
       {
        "player": "dr loads",
-       "window": "longer",
+       "window": "24h",
        "strength": "strong",
-       "text": "4 Vardorvis"
+       "text": "14 Vardorvis"
       }
      ]
     },
@@ -1375,7 +1384,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "142 Abyssal Sire"
+       "text": "145 Abyssal Sire"
       },
       {
        "player": "Mobbiinn",
@@ -1524,12 +1533,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 2,
-     "score": 1.6,
+     "peopleNow": 2,
+     "peopleLonger": 3,
+     "score": 2.9,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
+      {
+       "player": "dr loads",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "29 Amoxliatl"
+      },
       {
        "player": "ImChill",
        "window": "24h",
@@ -1869,7 +1884,7 @@
        "player": "langilly",
        "window": "longer",
        "strength": "tracked",
-       "text": "146 Giant Mole"
+       "text": "135 Giant Mole"
       }
      ]
     }
@@ -1901,7 +1916,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "142 Abyssal Sire"
+       "text": "145 Abyssal Sire"
       }
      ]
     },
@@ -2157,7 +2172,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "96k xp slayer"
+       "text": "98k xp slayer"
       },
       {
        "player": "IR0N RYAN",
