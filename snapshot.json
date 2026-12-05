@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T00:10:33.000Z",
+ "generatedAt": "2026-12-05T00:20:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T00:10:33.000Z",
-   "end": "2026-12-05T00:10:33.000Z"
+   "start": "2026-12-04T00:20:30.000Z",
+   "end": "2026-12-05T00:20:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T00:10:33.000Z",
-   "end": "2026-12-05T00:10:33.000Z"
+   "start": "2026-11-28T00:20:30.000Z",
+   "end": "2026-12-05T00:20:30.000Z"
   }
  },
  "players": {
@@ -568,11 +568,11 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-03T22:29:47.214Z",
-    "lastChangedAt": "2026-12-03T22:29:47.214Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T00:18:00.582Z",
+    "lastChangedAt": "2026-12-05T00:18:00.582Z",
+    "stale": false,
     "recentXp": 0,
-    "longerXp": 1443176,
+    "longerXp": 1492850,
     "recentTop": [],
     "longerTop": [
      "29 Brutus",
@@ -584,7 +584,7 @@
      "233k xp attack"
     ],
     "clogRecent": 0,
-    "clogLonger": 6
+    "clogLonger": 7
    },
    {
     "name": "Im Triicky",
