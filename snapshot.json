@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T01:20:32.000Z",
+ "generatedAt": "2026-12-05T01:30:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T01:20:32.000Z",
-   "end": "2026-12-05T01:20:32.000Z"
+   "start": "2026-12-04T01:30:33.000Z",
+   "end": "2026-12-05T01:30:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T01:20:32.000Z",
-   "end": "2026-12-05T01:20:32.000Z"
+   "start": "2026-11-28T01:30:33.000Z",
+   "end": "2026-12-05T01:30:33.000Z"
   }
  },
  "players": {
@@ -64,23 +64,23 @@
    },
    {
     "name": "dr loads",
-    "updatedAt": "2026-12-04T23:38:33.622Z",
-    "lastChangedAt": "2026-12-04T23:38:33.622Z",
+    "updatedAt": "2026-12-05T01:29:33.367Z",
+    "lastChangedAt": "2026-12-05T01:29:33.367Z",
     "stale": false,
-    "recentXp": 299054,
-    "longerXp": 1519458,
+    "recentXp": 453936,
+    "longerXp": 1674340,
     "recentTop": [
-     "68 Abyssal Sire",
+     "109 Abyssal Sire",
      "130k xp strength",
-     "62k xp hitpoints",
-     "57k xp ranged"
+     "103k xp hitpoints",
+     "80k xp ranged"
     ],
     "longerTop": [
-     "118 Abyssal Sire",
+     "159 Abyssal Sire",
      "27 Vardorvis",
      "723k xp hunter",
      "356k xp strength",
-     "167k xp hitpoints"
+     "207k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 2
@@ -807,7 +807,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "46k xp slayer"
+       "text": "74k xp slayer"
       },
       {
        "player": "IR0N RYAN",
@@ -995,7 +995,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "46k xp slayer"
+       "text": "74k xp slayer"
       },
       {
        "player": "IR0N RYAN",
@@ -1354,7 +1354,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "68 Abyssal Sire"
+       "text": "109 Abyssal Sire"
       },
       {
        "player": "Mobbiinn",
@@ -1880,7 +1880,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "68 Abyssal Sire"
+       "text": "109 Abyssal Sire"
       }
      ]
     },
@@ -2124,7 +2124,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "46k xp slayer"
+       "text": "74k xp slayer"
       },
       {
        "player": "IR0N RYAN",
