@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T08:30:28.000Z",
+ "generatedAt": "2026-12-05T08:40:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T08:30:28.000Z",
-   "end": "2026-12-05T08:30:28.000Z"
+   "start": "2026-12-04T08:40:30.000Z",
+   "end": "2026-12-05T08:40:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T08:30:28.000Z",
-   "end": "2026-12-05T08:30:28.000Z"
+   "start": "2026-11-28T08:40:30.000Z",
+   "end": "2026-12-05T08:40:30.000Z"
   }
  },
  "players": {
@@ -45,7 +45,7 @@
     "lastChangedAt": "2026-12-05T07:38:52.511Z",
     "stale": false,
     "recentXp": 909617,
-    "longerXp": 1521866,
+    "longerXp": 1493566,
     "recentTop": [
      "145 Abyssal Sire",
      "29 Amoxliatl",
@@ -58,11 +58,11 @@
     "longerTop": [
      "195 Abyssal Sire",
      "29 Amoxliatl",
-     "18 Vardorvis",
+     "14 Vardorvis",
      "1 Scurrius",
-     "447k xp strength",
+     "428k xp strength",
      "359k xp hunter",
-     "249k xp hitpoints"
+     "242k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 1
