@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T18:20:29.000Z",
+ "generatedAt": "2026-12-05T18:30:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T18:20:29.000Z",
-   "end": "2026-12-05T18:20:29.000Z"
+   "start": "2026-12-04T18:30:29.000Z",
+   "end": "2026-12-05T18:30:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T18:20:29.000Z",
-   "end": "2026-12-05T18:20:29.000Z"
+   "start": "2026-11-28T18:30:29.000Z",
+   "end": "2026-12-05T18:30:29.000Z"
   }
  },
  "players": {
@@ -179,30 +179,6 @@
     "clogLonger": 0
    },
    {
-    "name": "Mobbiinn",
-    "updatedAt": "2026-12-05T10:44:35.969Z",
-    "lastChangedAt": "2026-12-05T10:44:35.969Z",
-    "stale": false,
-    "recentXp": 83873,
-    "longerXp": 1837016,
-    "recentTop": [
-     "30 Thermy",
-     "29k xp defence",
-     "23k xp agility",
-     "14k xp farming"
-    ],
-    "longerTop": [
-     "251 Calvarion",
-     "190 Thermy",
-     "59 Royal Titans",
-     "614k xp defence",
-     "298k xp hitpoints",
-     "238k xp fletching"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 2
-   },
-   {
     "name": "ImChill",
     "updatedAt": "2026-12-05T17:41:16.430Z",
     "lastChangedAt": "2026-12-05T05:08:50.703Z",
@@ -267,6 +243,29 @@
     ],
     "clogRecent": 0,
     "clogLonger": 11
+   },
+   {
+    "name": "Mobbiinn",
+    "updatedAt": "2026-12-05T10:44:35.969Z",
+    "lastChangedAt": "2026-12-05T10:44:35.969Z",
+    "stale": false,
+    "recentXp": 16610,
+    "longerXp": 1837016,
+    "recentTop": [
+     "14k xp farming",
+     "1.8k xp magic",
+     "990 xp agility"
+    ],
+    "longerTop": [
+     "251 Calvarion",
+     "190 Thermy",
+     "59 Royal Titans",
+     "614k xp defence",
+     "298k xp hitpoints",
+     "238k xp fletching"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 2
    },
    {
     "name": "surelythiskc",
@@ -407,16 +406,17 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-05T17:29:30.567Z",
-    "lastChangedAt": "2026-12-05T17:29:30.567Z",
+    "updatedAt": "2026-12-05T18:20:59.756Z",
+    "lastChangedAt": "2026-12-05T18:20:59.756Z",
     "stale": false,
-    "recentXp": 671299,
-    "longerXp": 4240351,
+    "recentXp": 724885,
+    "longerXp": 4293937,
     "recentTop": [
      "55 Zulrah",
-     "196k xp attack",
-     "150k xp hitpoints",
-     "124k xp slayer"
+     "5 Araxxor",
+     "198k xp attack",
+     "161k xp hitpoints",
+     "133k xp slayer"
     ],
     "longerTop": [
      "230 Cerberus",
@@ -424,8 +424,8 @@
      "44 Royal Titans",
      "43 Vardorvis",
      "1.12m xp ranged",
-     "929k xp hitpoints",
-     "928k xp attack"
+     "940k xp hitpoints",
+     "929k xp attack"
     ],
     "clogRecent": 0,
     "clogLonger": 6
@@ -700,11 +700,11 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 11,
-     "score": 6.3,
+     "score": 5.3,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
       {
        "player": "dr loads",
@@ -717,12 +717,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "25k xp agility"
-      },
-      {
-       "player": "Mobbiinn",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "23k xp agility"
       },
       {
        "player": "DiscoSnail",
@@ -759,6 +753,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "176k xp agility"
+      },
+      {
+       "player": "Mobbiinn",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "233k xp agility"
       },
       {
        "player": "Reinagayde",
@@ -938,7 +938,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "124k xp slayer"
+       "text": "133k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1132,7 +1132,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "124k xp slayer"
+       "text": "133k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1424,23 +1424,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 6,
-     "score": 1.9,
+     "score": 1.4,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "possible",
      "evidence": [
       {
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
        "text": "77 Abyssal Sire"
-      },
-      {
-       "player": "Mobbiinn",
-       "window": "24h",
-       "strength": "partial",
-       "text": "30 Thermy"
       },
       {
        "player": "DiscoSnail",
@@ -1459,6 +1453,12 @@
        "window": "longer",
        "strength": "partial",
        "text": "3 Grotesque Guardians"
+      },
+      {
+       "player": "Mobbiinn",
+       "window": "longer",
+       "strength": "partial",
+       "text": "190 Thermy"
       },
       {
        "player": "surelythiskc",
@@ -1480,6 +1480,12 @@
        "window": "24h",
        "strength": "partial",
        "text": "55 Zulrah"
+      },
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "partial",
+       "text": "5 Araxxor"
       },
       {
        "player": "J usti",
@@ -2020,12 +2026,18 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 2,
-     "score": 0.3,
+     "score": 0.8,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "partial",
+       "text": "5 Araxxor"
+      },
       {
        "player": "J usti",
        "window": "longer",
@@ -2043,12 +2055,6 @@
        "window": "longer",
        "strength": "partial",
        "text": "3 Araxxor"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "longer",
-       "strength": "partial",
-       "text": "21 Vorkath"
       }
      ]
     }
@@ -2358,7 +2364,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "124k xp slayer"
+       "text": "133k xp slayer"
       },
       {
        "player": "air5wolf",
