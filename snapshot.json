@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T05:50:29.000Z",
+ "generatedAt": "2026-12-05T06:00:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T05:50:29.000Z",
-   "end": "2026-12-05T05:50:29.000Z"
+   "start": "2026-12-04T06:00:30.000Z",
+   "end": "2026-12-05T06:00:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T05:50:29.000Z",
-   "end": "2026-12-05T05:50:29.000Z"
+   "start": "2026-11-28T06:00:30.000Z",
+   "end": "2026-12-05T06:00:30.000Z"
   }
  },
  "players": {
@@ -245,11 +245,11 @@
    },
    {
     "name": "Reinagayde",
-    "updatedAt": "2026-12-04T04:12:26.315Z",
-    "lastChangedAt": "2026-12-04T04:12:26.315Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T05:51:42.591Z",
+    "lastChangedAt": "2026-12-05T05:51:42.591Z",
+    "stale": false,
     "recentXp": 0,
-    "longerXp": 2246646,
+    "longerXp": 2265860,
     "recentTop": [],
     "longerTop": [
      "7 GotR games",
@@ -415,6 +415,31 @@
     "clogLonger": 0
    },
    {
+    "name": "oDapperDano",
+    "updatedAt": "2026-12-05T05:53:41.016Z",
+    "lastChangedAt": "2026-12-05T05:53:41.016Z",
+    "stale": false,
+    "recentXp": 37108,
+    "longerXp": 1489273,
+    "recentTop": [
+     "4 Amoxliatl",
+     "11k xp strength",
+     "6.3k xp fletching",
+     "5k xp magic"
+    ],
+    "longerTop": [
+     "29 Brutus",
+     "11 Scurrius",
+     "8 Hueycoatl",
+     "7 Barrows chests",
+     "248k xp hitpoints",
+     "234k xp ranged",
+     "233k xp attack"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 8
+   },
+   {
     "name": "hoilmion",
     "updatedAt": "2026-12-04T20:28:16.380Z",
     "lastChangedAt": "2026-12-04T20:28:16.380Z",
@@ -564,26 +589,6 @@
     "longerTop": [],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "oDapperDano",
-    "updatedAt": "2026-12-05T02:01:53.529Z",
-    "lastChangedAt": "2026-12-05T00:18:00.582Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 1452165,
-    "recentTop": [],
-    "longerTop": [
-     "29 Brutus",
-     "11 Scurrius",
-     "8 Hueycoatl",
-     "7 Barrows chests",
-     "243k xp hitpoints",
-     "233k xp ranged",
-     "233k xp attack"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 7
    },
    {
     "name": "Im Triicky",
@@ -858,7 +863,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "143k xp combat, no boss KC"
+       "text": "144k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -915,7 +920,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "79k xp slayer"
+       "text": "80k xp slayer"
       }
      ]
     }
@@ -1046,7 +1051,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "143k xp combat, no boss KC"
+       "text": "144k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -1103,7 +1108,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "79k xp slayer"
+       "text": "80k xp slayer"
       }
      ]
     }
@@ -1527,17 +1532,17 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 2,
-     "score": 0.6,
+     "score": 1.6,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
       {
        "player": "oDapperDano",
-       "window": "longer",
+       "window": "24h",
        "strength": "tracked",
-       "text": "2 Amoxliatl"
+       "text": "4 Amoxliatl"
       },
       {
        "player": "VitamineMe",
@@ -2022,7 +2027,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "tracked",
-       "text": "124k xp farming"
+       "text": "143k xp farming"
       },
       {
        "player": "surelythiskc",
@@ -2181,7 +2186,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "143k xp combat, no boss KC"
+       "text": "144k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -2238,7 +2243,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "79k xp slayer"
+       "text": "80k xp slayer"
       }
      ]
     }
@@ -2284,7 +2289,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "tracked",
-       "text": "19k xp smithing"
+       "text": "23k xp smithing"
       }
      ]
     }
@@ -2711,7 +2716,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "143k xp combat, no boss KC"
+       "text": "144k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
