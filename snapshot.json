@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T11:50:33.000Z",
+ "generatedAt": "2026-12-05T12:00:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T11:50:33.000Z",
-   "end": "2026-12-05T11:50:33.000Z"
+   "start": "2026-12-04T12:00:33.000Z",
+   "end": "2026-12-05T12:00:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T11:50:33.000Z",
-   "end": "2026-12-05T11:50:33.000Z"
+   "start": "2026-11-28T12:00:33.000Z",
+   "end": "2026-12-05T12:00:33.000Z"
   }
  },
  "players": {
@@ -412,14 +412,14 @@
     "updatedAt": "2026-12-05T10:41:26.660Z",
     "lastChangedAt": "2026-12-04T23:51:22.034Z",
     "stale": false,
-    "recentXp": 772931,
+    "recentXp": 754762,
     "longerXp": 4265065,
     "recentTop": [
      "39 Cerberus",
      "31 Zulrah",
      "185k xp attack",
-     "169k xp hitpoints",
-     "156k xp ranged"
+     "164k xp hitpoints",
+     "142k xp ranged"
     ],
     "longerTop": [
      "230 Cerberus",
