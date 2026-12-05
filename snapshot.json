@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T09:40:30.000Z",
+ "generatedAt": "2026-12-05T09:50:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T09:40:30.000Z",
-   "end": "2026-12-05T09:40:30.000Z"
+   "start": "2026-12-04T09:50:29.000Z",
+   "end": "2026-12-05T09:50:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T09:40:30.000Z",
-   "end": "2026-12-05T09:40:30.000Z"
+   "start": "2026-11-28T09:50:29.000Z",
+   "end": "2026-12-05T09:50:29.000Z"
   }
  },
  "players": {
@@ -246,6 +246,29 @@
     "clogLonger": 8
    },
    {
+    "name": "DiscoSnail",
+    "updatedAt": "2026-12-05T09:44:53.664Z",
+    "lastChangedAt": "2026-12-05T09:44:53.664Z",
+    "stale": false,
+    "recentXp": 10500,
+    "longerXp": 2569528,
+    "recentTop": [
+     "9.2k xp farming",
+     "1.3k xp magic"
+    ],
+    "longerTop": [
+     "152 Kraken",
+     "2 Giant Mole",
+     "1 Barrows chests",
+     "1 Scurrius",
+     "395k xp ranged",
+     "380k xp hitpoints",
+     "359k xp attack"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 11
+   },
+   {
     "name": "surelythiskc",
     "updatedAt": "2026-12-05T01:00:32.888Z",
     "lastChangedAt": "2026-12-05T01:00:32.888Z",
@@ -326,26 +349,6 @@
     "clogLonger": 0
    },
    {
-    "name": "DiscoSnail",
-    "updatedAt": "2026-12-04T16:25:42.738Z",
-    "lastChangedAt": "2026-12-04T16:25:42.738Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 2559028,
-    "recentTop": [],
-    "longerTop": [
-     "152 Kraken",
-     "2 Giant Mole",
-     "1 Barrows chests",
-     "1 Scurrius",
-     "395k xp ranged",
-     "380k xp hitpoints",
-     "359k xp attack"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 11
-   },
-   {
     "name": "eileenie",
     "updatedAt": "2026-12-05T07:10:09.357Z",
     "lastChangedAt": "2026-12-05T07:10:09.357Z",
@@ -404,11 +407,11 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-05T08:12:56.788Z",
-    "lastChangedAt": "2026-12-05T08:12:56.788Z",
+    "updatedAt": "2026-12-05T09:49:09.935Z",
+    "lastChangedAt": "2026-12-05T09:49:09.935Z",
     "stale": false,
-    "recentXp": 378151,
-    "longerXp": 2117179,
+    "recentXp": 418920,
+    "longerXp": 2157948,
     "recentTop": [
      "68 Amoxliatl",
      "5 Corrupted Gauntlet",
@@ -751,12 +754,18 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.6,
+     "peopleNow": 1,
+     "peopleLonger": 3,
+     "score": 1.9,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "31k xp agility"
+      },
       {
        "player": "air5wolf",
        "window": "longer",
@@ -2021,7 +2030,7 @@
        "player": "DiscoSnail",
        "window": "longer",
        "strength": "tracked",
-       "text": "95k xp farming"
+       "text": "104k xp farming"
       },
       {
        "player": "eileenie",
