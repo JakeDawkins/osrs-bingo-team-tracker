@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T19:50:30.000Z",
+ "generatedAt": "2026-12-05T20:00:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T19:50:30.000Z",
-   "end": "2026-12-05T19:50:30.000Z"
+   "start": "2026-12-04T20:00:31.000Z",
+   "end": "2026-12-05T20:00:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T19:50:30.000Z",
-   "end": "2026-12-05T19:50:30.000Z"
+   "start": "2026-11-28T20:00:31.000Z",
+   "end": "2026-12-05T20:00:31.000Z"
   }
  },
  "players": {
@@ -66,29 +66,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-05T10:56:08.334Z",
-    "lastChangedAt": "2026-12-05T10:44:32.718Z",
-    "stale": false,
-    "recentXp": 372316,
-    "longerXp": 1776866,
-    "recentTop": [
-     "170k xp magic",
-     "94k xp hitpoints",
-     "55k xp slayer"
-    ],
-    "longerTop": [
-     "932 Brutus",
-     "47 Royal Titans",
-     "9 Grotesque Guardians",
-     "660k xp attack",
-     "390k xp hitpoints",
-     "212k xp magic"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 5
    },
    {
     "name": "Reinagayde",
@@ -292,23 +269,25 @@
     "clogLonger": 0
    },
    {
-    "name": "Girt",
-    "updatedAt": "2026-12-05T18:52:13.756Z",
-    "lastChangedAt": "2026-12-05T10:44:31.144Z",
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-05T10:56:08.334Z",
+    "lastChangedAt": "2026-12-05T10:44:32.718Z",
     "stale": false,
-    "recentXp": 7797,
-    "longerXp": 394383,
+    "recentXp": 4794,
+    "longerXp": 1776866,
     "recentTop": [
-     "7.8k xp farming"
+     "4.8k xp farming"
     ],
     "longerTop": [
-     "1 Hespori",
-     "112k xp farming",
-     "94k xp ranged",
-     "35k xp hitpoints"
+     "932 Brutus",
+     "47 Royal Titans",
+     "9 Grotesque Guardians",
+     "660k xp attack",
+     "390k xp hitpoints",
+     "212k xp magic"
     ],
     "clogRecent": 0,
-    "clogLonger": 3
+    "clogLonger": 5
    },
    {
     "name": "Menasos",
@@ -325,6 +304,23 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "Girt",
+    "updatedAt": "2026-12-05T18:52:13.756Z",
+    "lastChangedAt": "2026-12-05T10:44:31.144Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 394383,
+    "recentTop": [],
+    "longerTop": [
+     "1 Hespori",
+     "112k xp farming",
+     "94k xp ranged",
+     "35k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 3
    },
    {
     "name": "bigswifty69",
@@ -510,29 +506,6 @@
     "clogLonger": 8
    },
    {
-    "name": "hoilmion",
-    "updatedAt": "2026-12-05T19:18:38.769Z",
-    "lastChangedAt": "2026-12-04T20:28:16.380Z",
-    "stale": false,
-    "recentXp": 17308,
-    "longerXp": 1904298,
-    "recentTop": [
-     "17k xp prayer",
-     "607 xp woodcutting",
-     "76 xp magic"
-    ],
-    "longerTop": [
-     "28 Hueycoatl",
-     "21 Moons chests",
-     "4 Crazy Archaeologist",
-     "953k xp mining",
-     "380k xp prayer",
-     "245k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 26
-   },
-   {
     "name": "langilly",
     "updatedAt": "2026-12-05T10:41:28.976Z",
     "lastChangedAt": "2026-12-05T10:41:28.976Z",
@@ -682,6 +655,25 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "hoilmion",
+    "updatedAt": "2026-12-05T19:18:38.769Z",
+    "lastChangedAt": "2026-12-04T20:28:16.380Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 1904298,
+    "recentTop": [],
+    "longerTop": [
+     "28 Hueycoatl",
+     "21 Moons chests",
+     "4 Crazy Archaeologist",
+     "953k xp mining",
+     "380k xp prayer",
+     "245k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 26
    },
    {
     "name": "FatNuts",
@@ -870,9 +862,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 1.89,
+     "score": 1.54,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -881,18 +873,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "52k xp slayer"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "24h",
-       "strength": "guess",
-       "text": "55k xp slayer"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "24h",
-       "strength": "guess",
-       "text": "312k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -917,6 +897,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "144k xp combat, no boss KC"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "longer",
+       "strength": "guess",
+       "text": "123k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -1064,9 +1050,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 1.89,
+     "score": 1.54,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1075,18 +1061,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "52k xp slayer"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "24h",
-       "strength": "guess",
-       "text": "55k xp slayer"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "24h",
-       "strength": "guess",
-       "text": "312k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -1111,6 +1085,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "144k xp combat, no boss KC"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "longer",
+       "strength": "guess",
+       "text": "123k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -2338,9 +2318,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 1.89,
+     "score": 1.54,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2349,18 +2329,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "52k xp slayer"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "24h",
-       "strength": "guess",
-       "text": "55k xp slayer"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "24h",
-       "strength": "guess",
-       "text": "312k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
@@ -2385,6 +2353,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "144k xp combat, no boss KC"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "longer",
+       "strength": "guess",
+       "text": "123k xp slayer"
       },
       {
        "player": "Mobbiinn",
@@ -2911,18 +2885,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 6,
-     "score": 1.68,
+     "score": 1.33,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "IR0N RYAN",
-       "window": "24h",
-       "strength": "guess",
-       "text": "312k xp combat, no boss KC"
-      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
