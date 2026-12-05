@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T00:00:36.000Z",
+ "generatedAt": "2026-12-05T00:10:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T00:00:36.000Z",
-   "end": "2026-12-05T00:00:36.000Z"
+   "start": "2026-12-04T00:10:33.000Z",
+   "end": "2026-12-05T00:10:33.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T00:00:36.000Z",
-   "end": "2026-12-05T00:00:36.000Z"
+   "start": "2026-11-28T00:10:33.000Z",
+   "end": "2026-12-05T00:10:33.000Z"
   }
  },
  "players": {
@@ -67,13 +67,13 @@
     "updatedAt": "2026-12-04T23:38:33.622Z",
     "lastChangedAt": "2026-12-04T23:38:33.622Z",
     "stale": false,
-    "recentXp": 391288,
+    "recentXp": 299054,
     "longerXp": 1559694,
     "recentTop": [
-     "89 Abyssal Sire",
-     "170k xp strength",
-     "81k xp hitpoints",
-     "74k xp ranged"
+     "68 Abyssal Sire",
+     "130k xp strength",
+     "62k xp hitpoints",
+     "57k xp ranged"
     ],
     "longerTop": [
      "118 Abyssal Sire",
@@ -416,7 +416,7 @@
     "lastChangedAt": "2026-12-04T09:05:14.712Z",
     "stale": false,
     "recentXp": 135301,
-    "longerXp": 2108301,
+    "longerXp": 2084040,
     "recentTop": [
      "132k xp woodcutting",
      "2.5k xp sailing",
@@ -426,11 +426,11 @@
      "10 Corrupted Gauntlet",
      "2 Tempoross",
      "752k xp woodcutting",
-     "606k xp sailing",
+     "594k xp sailing",
      "301k xp ranged"
     ],
     "clogRecent": 0,
-    "clogLonger": 1
+    "clogLonger": 0
    },
    {
     "name": "langilly",
@@ -811,7 +811,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "60k xp slayer"
+       "text": "46k xp slayer"
       },
       {
        "player": "IR0N RYAN",
@@ -999,7 +999,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "60k xp slayer"
+       "text": "46k xp slayer"
       },
       {
        "player": "IR0N RYAN",
@@ -1358,7 +1358,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "89 Abyssal Sire"
+       "text": "68 Abyssal Sire"
       },
       {
        "player": "Mobbiinn",
@@ -1884,7 +1884,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "89 Abyssal Sire"
+       "text": "68 Abyssal Sire"
       }
      ]
     },
@@ -2128,7 +2128,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "60k xp slayer"
+       "text": "46k xp slayer"
       },
       {
        "player": "IR0N RYAN",
@@ -2390,7 +2390,7 @@
        "player": "i like plant",
        "window": "longer",
        "strength": "guess",
-       "text": "606k xp sailing"
+       "text": "594k xp sailing"
       },
       {
        "player": "wetcarr0t",
