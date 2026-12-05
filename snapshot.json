@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T22:10:28.000Z",
+ "generatedAt": "2026-12-05T22:20:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T22:10:28.000Z",
-   "end": "2026-12-05T22:10:28.000Z"
+   "start": "2026-12-04T22:20:30.000Z",
+   "end": "2026-12-05T22:20:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T22:10:28.000Z",
-   "end": "2026-12-05T22:10:28.000Z"
+   "start": "2026-11-28T22:20:30.000Z",
+   "end": "2026-12-05T22:20:30.000Z"
   }
  },
  "players": {
@@ -455,7 +455,7 @@
     "lastChangedAt": "2026-12-05T21:51:44.070Z",
     "stale": false,
     "recentXp": 278870,
-    "longerXp": 4413326,
+    "longerXp": 4010366,
     "recentTop": [
      "24 Zulrah",
      "12 Araxxor",
@@ -468,9 +468,9 @@
      "55 Zulrah",
      "44 Royal Titans",
      "43 Vardorvis",
-     "1.1m xp ranged",
-     "951k xp hitpoints",
-     "930k xp attack"
+     "1.03m xp ranged",
+     "873k xp attack",
+     "872k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 6
@@ -1577,7 +1577,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "tracked",
-       "text": "20k xp thieving"
+       "text": "17k xp thieving"
       }
      ]
     }
@@ -1941,7 +1941,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "20k xp thieving"
+       "text": "17k xp thieving"
       }
      ]
     }
@@ -2660,8 +2660,8 @@
     },
     "green": {
      "peopleNow": 0,
-     "peopleLonger": 3,
-     "score": 0.9,
+     "peopleLonger": 2,
+     "score": 0.6,
      "guessOnly": false,
      "activity": "earlier",
      "evidence": [
@@ -2676,12 +2676,6 @@
        "window": "longer",
        "strength": "strong",
        "text": "6 Scorpia"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "longer",
-       "strength": "strong",
-       "text": "30 Crazy Archaeologist"
       }
      ]
     }
@@ -2953,7 +2947,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "20k xp thieving"
+       "text": "17k xp thieving"
       }
      ]
     }
