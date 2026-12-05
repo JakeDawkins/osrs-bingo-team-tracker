@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T19:20:33.000Z",
+ "generatedAt": "2026-12-05T19:30:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T19:20:33.000Z",
-   "end": "2026-12-05T19:20:33.000Z"
+   "start": "2026-12-04T19:30:30.000Z",
+   "end": "2026-12-05T19:30:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T19:20:33.000Z",
-   "end": "2026-12-05T19:20:33.000Z"
+   "start": "2026-11-28T19:30:30.000Z",
+   "end": "2026-12-05T19:30:30.000Z"
   }
  },
  "players": {
@@ -411,7 +411,7 @@
     "lastChangedAt": "2026-12-05T19:19:40.377Z",
     "stale": false,
     "recentXp": 796570,
-    "longerXp": 4365622,
+    "longerXp": 4344774,
     "recentTop": [
      "55 Zulrah",
      "12 Araxxor",
@@ -424,8 +424,8 @@
      "55 Zulrah",
      "44 Royal Titans",
      "43 Vardorvis",
-     "1.12m xp ranged",
-     "955k xp hitpoints",
+     "1.1m xp ranged",
+     "951k xp hitpoints",
      "930k xp attack"
     ],
     "clogRecent": 0,
@@ -1574,7 +1574,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "tracked",
-       "text": "21k xp thieving"
+       "text": "20k xp thieving"
       }
      ]
     }
@@ -1938,7 +1938,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "21k xp thieving"
+       "text": "20k xp thieving"
       }
      ]
     }
@@ -2932,7 +2932,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "21k xp thieving"
+       "text": "20k xp thieving"
       }
      ]
     }
