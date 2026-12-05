@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T09:30:29.000Z",
+ "generatedAt": "2026-12-05T09:40:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T09:30:29.000Z",
-   "end": "2026-12-05T09:30:29.000Z"
+   "start": "2026-12-04T09:40:30.000Z",
+   "end": "2026-12-05T09:40:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T09:30:29.000Z",
-   "end": "2026-12-05T09:30:29.000Z"
+   "start": "2026-11-28T09:40:30.000Z",
+   "end": "2026-12-05T09:40:30.000Z"
   }
  },
  "players": {
@@ -96,7 +96,7 @@
     "lastChangedAt": "2026-12-04T18:57:17.727Z",
     "stale": false,
     "recentXp": 196067,
-    "longerXp": 5323844,
+    "longerXp": 5201727,
     "recentTop": [
      "122k xp thieving",
      "45k xp strength",
@@ -108,8 +108,8 @@
      "5 Moons chests",
      "4 Amoxliatl",
      "990k xp cooking",
-     "598k xp hitpoints",
-     "520k xp magic"
+     "581k xp hitpoints",
+     "509k xp magic"
     ],
     "clogRecent": 0,
     "clogLonger": 9
