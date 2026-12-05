@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T08:10:27.000Z",
+ "generatedAt": "2026-12-05T08:20:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T08:10:27.000Z",
-   "end": "2026-12-05T08:10:27.000Z"
+   "start": "2026-12-04T08:20:29.000Z",
+   "end": "2026-12-05T08:20:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T08:10:27.000Z",
-   "end": "2026-12-05T08:10:27.000Z"
+   "start": "2026-11-28T08:20:29.000Z",
+   "end": "2026-12-05T08:20:29.000Z"
   }
  },
  "players": {
@@ -403,6 +403,31 @@
     "clogLonger": 6
    },
    {
+    "name": "i like plant",
+    "updatedAt": "2026-12-05T08:12:56.788Z",
+    "lastChangedAt": "2026-12-05T08:12:56.788Z",
+    "stale": false,
+    "recentXp": 378151,
+    "longerXp": 2117179,
+    "recentTop": [
+     "68 Amoxliatl",
+     "5 Corrupted Gauntlet",
+     "132k xp strength",
+     "124k xp fletching",
+     "62k xp hitpoints"
+    ],
+    "longerTop": [
+     "68 Amoxliatl",
+     "15 Corrupted Gauntlet",
+     "2 Tempoross",
+     "752k xp woodcutting",
+     "469k xp sailing",
+     "189k xp ranged"
+    ],
+    "clogRecent": 3,
+    "clogLonger": 3
+   },
+   {
     "name": "oDapperDano",
     "updatedAt": "2026-12-05T05:53:41.016Z",
     "lastChangedAt": "2026-12-05T05:53:41.016Z",
@@ -426,29 +451,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 8
-   },
-   {
-    "name": "i like plant",
-    "updatedAt": "2026-12-05T05:17:53.560Z",
-    "lastChangedAt": "2026-12-05T04:00:44.684Z",
-    "stale": false,
-    "recentXp": 34194,
-    "longerXp": 1773222,
-    "recentTop": [
-     "4 Corrupted Gauntlet",
-     "11k xp ranged",
-     "9.4k xp hitpoints",
-     "7.6k xp magic"
-    ],
-    "longerTop": [
-     "14 Corrupted Gauntlet",
-     "2 Tempoross",
-     "752k xp woodcutting",
-     "469k xp sailing",
-     "186k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "hoilmion",
@@ -1560,12 +1562,18 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
-     "peopleLonger": 2,
-     "score": 1.6,
+     "peopleNow": 2,
+     "peopleLonger": 3,
+     "score": 2.9,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "68 Amoxliatl"
+      },
       {
        "player": "oDapperDano",
        "window": "24h",
@@ -2370,7 +2378,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "strong",
-       "text": "4 Corrupted Gauntlet"
+       "text": "5 Corrupted Gauntlet"
       },
       {
        "player": "J usti",
