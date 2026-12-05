@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T17:55:08.000Z",
+ "generatedAt": "2026-12-05T18:00:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T17:55:08.000Z",
-   "end": "2026-12-05T17:55:08.000Z"
+   "start": "2026-12-04T18:00:32.000Z",
+   "end": "2026-12-05T18:00:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T17:55:08.000Z",
-   "end": "2026-12-05T17:55:08.000Z"
+   "start": "2026-11-28T18:00:32.000Z",
+   "end": "2026-12-05T18:00:32.000Z"
   }
  },
  "players": {
@@ -138,6 +138,28 @@
     "clogLonger": 3
    },
    {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-05T17:55:11.465Z",
+    "lastChangedAt": "2026-12-05T17:55:11.465Z",
+    "stale": false,
+    "recentXp": 142021,
+    "longerXp": 2407881,
+    "recentTop": [
+     "112k xp farming",
+     "19k xp runecrafting",
+     "11k xp woodcutting"
+    ],
+    "longerTop": [
+     "7 GotR games",
+     "1 Hespori",
+     "961k xp crafting",
+     "309k xp hunter",
+     "256k xp farming"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 8
+   },
+   {
     "name": "matut0",
     "updatedAt": "2026-12-05T16:31:12.421Z",
     "lastChangedAt": "2026-12-05T16:31:12.421Z",
@@ -222,28 +244,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-05T10:44:38.287Z",
-    "lastChangedAt": "2026-12-05T06:10:52.901Z",
-    "stale": false,
-    "recentXp": 23568,
-    "longerXp": 2289428,
-    "recentTop": [
-     "19k xp runecrafting",
-     "4.9k xp farming",
-     "125 xp magic"
-    ],
-    "longerTop": [
-     "7 GotR games",
-     "1 Hespori",
-     "961k xp crafting",
-     "309k xp hunter",
-     "229k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 8
    },
    {
     "name": "DiscoSnail",
@@ -1781,8 +1781,8 @@
    "teams": {
     "red": {
      "peopleNow": 1,
-     "peopleLonger": 3,
-     "score": 0.66,
+     "peopleLonger": 4,
+     "score": 0.77,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1797,6 +1797,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "177k xp woodcutting"
+      },
+      {
+       "player": "Reinagayde",
+       "window": "longer",
+       "strength": "guess",
+       "text": "17k xp woodcutting"
       },
       {
        "player": "surelythiskc",
@@ -2103,9 +2109,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 4,
      "peopleLonger": 11,
-     "score": 6.3,
+     "score": 7.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -2126,6 +2132,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "33k xp farming"
+      },
+      {
+       "player": "Reinagayde",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "112k xp farming"
       },
       {
        "player": "DiscoSnail",
@@ -2162,12 +2174,6 @@
        "window": "longer",
        "strength": "tracked",
        "text": "63k xp farming"
-      },
-      {
-       "player": "Reinagayde",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "148k xp farming"
       },
       {
        "player": "surelythiskc",
