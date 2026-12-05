@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T12:50:27.000Z",
+ "generatedAt": "2026-12-05T13:00:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T12:50:27.000Z",
-   "end": "2026-12-05T12:50:27.000Z"
+   "start": "2026-12-04T13:00:32.000Z",
+   "end": "2026-12-05T13:00:32.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T12:50:27.000Z",
-   "end": "2026-12-05T12:50:27.000Z"
+   "start": "2026-11-28T13:00:32.000Z",
+   "end": "2026-12-05T13:00:32.000Z"
   }
  },
  "players": {
@@ -413,7 +413,7 @@
     "lastChangedAt": "2026-12-04T23:51:22.034Z",
     "stale": false,
     "recentXp": 650911,
-    "longerXp": 4195954,
+    "longerXp": 4155304,
     "recentTop": [
      "31 Zulrah",
      "15 Cerberus",
@@ -426,9 +426,9 @@
      "44 Royal Titans",
      "43 Vardorvis",
      "40 K'ril",
-     "1.13m xp ranged",
-     "918k xp hitpoints",
-     "917k xp attack"
+     "1.1m xp ranged",
+     "917k xp attack",
+     "909k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 6
@@ -2051,7 +2051,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "partial",
-       "text": "29 Vorkath"
+       "text": "21 Vorkath"
       }
      ]
     }
