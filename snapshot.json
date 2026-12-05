@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T18:10:30.000Z",
+ "generatedAt": "2026-12-05T18:20:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T18:10:30.000Z",
-   "end": "2026-12-05T18:10:30.000Z"
+   "start": "2026-12-04T18:20:29.000Z",
+   "end": "2026-12-05T18:20:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T18:10:30.000Z",
-   "end": "2026-12-05T18:10:30.000Z"
+   "start": "2026-11-28T18:20:29.000Z",
+   "end": "2026-12-05T18:20:29.000Z"
   }
  },
  "players": {
@@ -72,12 +72,12 @@
     "updatedAt": "2026-12-05T15:32:12.779Z",
     "lastChangedAt": "2026-12-05T15:32:12.779Z",
     "stale": false,
-    "recentXp": 612469,
+    "recentXp": 571758,
     "longerXp": 4980038,
     "recentTop": [
-     "522k xp thieving",
+     "487k xp thieving",
      "32k xp strength",
-     "21k xp hitpoints"
+     "20k xp hitpoints"
     ],
     "longerTop": [
      "6 Giant Mole",
@@ -96,12 +96,12 @@
     "updatedAt": "2026-12-05T10:56:08.334Z",
     "lastChangedAt": "2026-12-05T10:44:32.718Z",
     "stale": false,
-    "recentXp": 547048,
+    "recentXp": 372316,
     "longerXp": 1776866,
     "recentTop": [
      "170k xp magic",
-     "129k xp attack",
-     "124k xp hitpoints"
+     "94k xp hitpoints",
+     "55k xp slayer"
     ],
     "longerTop": [
      "932 Brutus",
@@ -410,14 +410,13 @@
     "updatedAt": "2026-12-05T17:29:30.567Z",
     "lastChangedAt": "2026-12-05T17:29:30.567Z",
     "stale": false,
-    "recentXp": 735958,
+    "recentXp": 671299,
     "longerXp": 4240351,
     "recentTop": [
      "55 Zulrah",
-     "15 Cerberus",
      "196k xp attack",
-     "163k xp hitpoints",
-     "134k xp slayer"
+     "150k xp hitpoints",
+     "124k xp slayer"
     ],
     "longerTop": [
      "230 Cerberus",
@@ -433,7 +432,7 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-05T10:41:44.235Z",
+    "updatedAt": "2026-12-05T18:19:26.109Z",
     "lastChangedAt": "2026-12-05T09:49:09.935Z",
     "stale": false,
     "recentXp": 418920,
@@ -589,7 +588,7 @@
    },
    {
     "name": "J usti",
-    "updatedAt": "2026-12-05T10:41:39.160Z",
+    "updatedAt": "2026-12-05T18:18:16.479Z",
     "lastChangedAt": "2026-12-05T07:14:49.549Z",
     "stale": false,
     "recentXp": 0,
@@ -876,19 +875,19 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "88k xp slayer"
+       "text": "55k xp slayer"
       },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "454k xp combat, no boss KC"
+       "text": "312k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "90k xp combat, no boss KC"
+       "text": "85k xp combat, no boss KC"
       },
       {
        "player": "DiscoSnail",
@@ -939,7 +938,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "134k xp slayer"
+       "text": "124k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1070,19 +1069,19 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "88k xp slayer"
+       "text": "55k xp slayer"
       },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "454k xp combat, no boss KC"
+       "text": "312k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "90k xp combat, no boss KC"
+       "text": "85k xp combat, no boss KC"
       },
       {
        "player": "DiscoSnail",
@@ -1133,7 +1132,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "134k xp slayer"
+       "text": "124k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -1480,12 +1479,6 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "partial",
-       "text": "15 Cerberus"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "24h",
-       "strength": "partial",
        "text": "55 Zulrah"
       },
       {
@@ -1535,7 +1528,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "522k xp thieving"
+       "text": "487k xp thieving"
       },
       {
        "player": "liymxd",
@@ -1899,7 +1892,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "522k xp thieving"
+       "text": "487k xp thieving"
       },
       {
        "player": "liymxd",
@@ -2302,19 +2295,19 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "88k xp slayer"
+       "text": "55k xp slayer"
       },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "454k xp combat, no boss KC"
+       "text": "312k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "90k xp combat, no boss KC"
+       "text": "85k xp combat, no boss KC"
       },
       {
        "player": "DiscoSnail",
@@ -2365,7 +2358,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "134k xp slayer"
+       "text": "124k xp slayer"
       },
       {
        "player": "air5wolf",
@@ -2863,19 +2856,19 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "454k xp combat, no boss KC"
+       "text": "312k xp combat, no boss KC"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "522k xp thieving"
+       "text": "487k xp thieving"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "90k xp combat, no boss KC"
+       "text": "85k xp combat, no boss KC"
       },
       {
        "player": "liymxd",
