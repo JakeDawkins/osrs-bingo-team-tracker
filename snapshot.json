@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T22:00:33.000Z",
+ "generatedAt": "2026-12-05T22:10:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T22:00:33.000Z",
-   "end": "2026-12-05T22:00:33.000Z"
+   "start": "2026-12-04T22:10:28.000Z",
+   "end": "2026-12-05T22:10:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T22:00:33.000Z",
-   "end": "2026-12-05T22:00:33.000Z"
+   "start": "2026-11-28T22:10:28.000Z",
+   "end": "2026-12-05T22:10:28.000Z"
   }
  },
  "players": {
@@ -69,23 +69,23 @@
    },
    {
     "name": "Reinagayde",
-    "updatedAt": "2026-12-05T18:44:37.982Z",
-    "lastChangedAt": "2026-12-05T18:44:37.982Z",
+    "updatedAt": "2026-12-05T22:02:31.913Z",
+    "lastChangedAt": "2026-12-05T22:02:31.913Z",
     "stale": false,
-    "recentXp": 331202,
-    "longerXp": 2597062,
+    "recentXp": 414675,
+    "longerXp": 2680535,
     "recentTop": [
      "1 Hespori",
-     "288k xp farming",
-     "22k xp woodcutting",
-     "19k xp runecrafting"
+     "308k xp farming",
+     "61k xp hunter",
+     "22k xp woodcutting"
     ],
     "longerTop": [
      "7 GotR games",
      "2 Hespori",
      "961k xp crafting",
-     "432k xp farming",
-     "309k xp hunter"
+     "452k xp farming",
+     "370k xp hunter"
     ],
     "clogRecent": 0,
     "clogLonger": 8
@@ -228,27 +228,6 @@
     "clogLonger": 0
    },
    {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-05T10:56:08.334Z",
-    "lastChangedAt": "2026-12-05T10:44:32.718Z",
-    "stale": false,
-    "recentXp": 4794,
-    "longerXp": 1776866,
-    "recentTop": [
-     "4.8k xp farming"
-    ],
-    "longerTop": [
-     "932 Brutus",
-     "47 Royal Titans",
-     "9 Grotesque Guardians",
-     "660k xp attack",
-     "390k xp hitpoints",
-     "212k xp magic"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 5
-   },
-   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-05T10:44:35.969Z",
     "lastChangedAt": "2026-12-05T10:44:35.969Z",
@@ -285,6 +264,25 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-05T10:56:08.334Z",
+    "lastChangedAt": "2026-12-05T10:44:32.718Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 1776866,
+    "recentTop": [],
+    "longerTop": [
+     "932 Brutus",
+     "47 Royal Titans",
+     "9 Grotesque Guardians",
+     "660k xp attack",
+     "390k xp hitpoints",
+     "212k xp magic"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 5
    },
    {
     "name": "Girt",
@@ -911,7 +909,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "146k xp combat, no boss KC"
+       "text": "147k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -1099,7 +1097,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "146k xp combat, no boss KC"
+       "text": "147k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -2160,7 +2158,7 @@
        "player": "Reinagayde",
        "window": "24h",
        "strength": "tracked",
-       "text": "288k xp farming"
+       "text": "308k xp farming"
       },
       {
        "player": "DiscoSnail",
@@ -2367,7 +2365,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "146k xp combat, no boss KC"
+       "text": "147k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -2922,7 +2920,7 @@
        "player": "Reinagayde",
        "window": "longer",
        "strength": "guess",
-       "text": "146k xp combat, no boss KC"
+       "text": "147k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
