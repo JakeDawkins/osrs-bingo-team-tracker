@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T07:10:27.000Z",
+ "generatedAt": "2026-12-05T07:20:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T07:10:27.000Z",
-   "end": "2026-12-05T07:10:27.000Z"
+   "start": "2026-12-04T07:20:28.000Z",
+   "end": "2026-12-05T07:20:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T07:10:27.000Z",
-   "end": "2026-12-05T07:10:27.000Z"
+   "start": "2026-11-28T07:20:28.000Z",
+   "end": "2026-12-05T07:20:28.000Z"
   }
  },
  "players": {
@@ -530,15 +530,22 @@
    },
    {
     "name": "alpheta314",
-    "updatedAt": "2026-12-04T03:08:21.149Z",
-    "lastChangedAt": "2026-12-04T03:08:21.149Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T07:19:03.868Z",
+    "lastChangedAt": "2026-12-05T07:19:03.868Z",
+    "stale": false,
     "recentXp": 0,
-    "longerXp": 0,
+    "longerXp": 2282236,
     "recentTop": [],
-    "longerTop": [],
+    "longerTop": [
+     "40 Maggot King",
+     "13 The Fractured Archive",
+     "1 Sol Heredit",
+     "741k xp strength",
+     "657k xp ranged",
+     "590k xp hitpoints"
+    ],
     "clogRecent": 0,
-    "clogLonger": 0
+    "clogLonger": 1
    },
    {
     "name": "Siehre",
@@ -554,20 +561,20 @@
    },
    {
     "name": "J usti",
-    "updatedAt": "2026-12-04T06:10:47.398Z",
-    "lastChangedAt": "2026-12-04T06:10:47.398Z",
-    "stale": true,
+    "updatedAt": "2026-12-05T07:14:49.549Z",
+    "lastChangedAt": "2026-12-05T07:14:49.549Z",
+    "stale": false,
     "recentXp": 0,
-    "longerXp": 3279996,
+    "longerXp": 3638669,
     "recentTop": [],
     "longerTop": [
      "41 Alchemical Hydra",
+     "16 The Fractured Archive",
      "15 Mad Angel",
-     "13 The Fractured Archive",
      "11 KQ",
-     "949k xp ranged",
-     "764k xp strength",
-     "650k xp hitpoints"
+     "1.07m xp ranged",
+     "887k xp strength",
+     "738k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -749,7 +756,7 @@
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
-       "text": "70k xp agility"
+       "text": "71k xp agility"
       }
      ]
     }
