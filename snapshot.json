@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T03:00:41.000Z",
+ "generatedAt": "2026-12-05T03:10:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T03:00:41.000Z",
-   "end": "2026-12-05T03:00:41.000Z"
+   "start": "2026-12-04T03:10:36.000Z",
+   "end": "2026-12-05T03:10:36.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T03:00:41.000Z",
-   "end": "2026-12-05T03:00:41.000Z"
+   "start": "2026-11-28T03:10:36.000Z",
+   "end": "2026-12-05T03:10:36.000Z"
   }
  },
  "players": {
@@ -408,10 +408,10 @@
     "updatedAt": "2026-12-04T07:26:57.820Z",
     "lastChangedAt": "2026-12-04T07:26:57.820Z",
     "stale": false,
-    "recentXp": 66564,
+    "recentXp": 51504,
     "longerXp": 1004074,
     "recentTop": [
-     "43k xp fishing",
+     "28k xp fishing",
      "8.7k xp ranged",
      "5.4k xp hitpoints"
     ],
@@ -493,7 +493,7 @@
     "name": "alpheta314",
     "updatedAt": "2026-12-04T03:08:21.149Z",
     "lastChangedAt": "2026-12-04T03:08:21.149Z",
-    "stale": false,
+    "stale": true,
     "recentXp": 0,
     "longerXp": 0,
     "recentTop": [],
