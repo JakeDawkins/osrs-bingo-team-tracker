@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T03:40:28.000Z",
+ "generatedAt": "2026-12-05T03:50:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,18 +27,43 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T03:40:28.000Z",
-   "end": "2026-12-05T03:40:28.000Z"
+   "start": "2026-12-04T03:50:29.000Z",
+   "end": "2026-12-05T03:50:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T03:40:28.000Z",
-   "end": "2026-12-05T03:40:28.000Z"
+   "start": "2026-11-28T03:50:29.000Z",
+   "end": "2026-12-05T03:50:29.000Z"
   }
  },
  "players": {
   "red": [
+   {
+    "name": "dr loads",
+    "updatedAt": "2026-12-05T03:46:50.003Z",
+    "lastChangedAt": "2026-12-05T03:46:50.003Z",
+    "stale": false,
+    "recentXp": 604550,
+    "longerXp": 1216799,
+    "recentTop": [
+     "142 Abyssal Sire",
+     "1 Scurrius",
+     "193k xp strength",
+     "134k xp hitpoints",
+     "108k xp ranged"
+    ],
+    "longerTop": [
+     "192 Abyssal Sire",
+     "4 Vardorvis",
+     "1 Scurrius",
+     "322k xp strength",
+     "255k xp hunter",
+     "204k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
    {
     "name": "IR0N RYAN",
     "updatedAt": "2026-12-04T22:03:59.384Z",
@@ -61,29 +86,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 5
-   },
-   {
-    "name": "dr loads",
-    "updatedAt": "2026-12-05T01:29:33.367Z",
-    "lastChangedAt": "2026-12-05T01:29:33.367Z",
-    "stale": false,
-    "recentXp": 453936,
-    "longerXp": 1066185,
-    "recentTop": [
-     "109 Abyssal Sire",
-     "130k xp strength",
-     "103k xp hitpoints",
-     "80k xp ranged"
-    ],
-    "longerTop": [
-     "159 Abyssal Sire",
-     "4 Vardorvis",
-     "258k xp strength",
-     "255k xp hunter",
-     "173k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
    },
    {
     "name": "kendarthe0rc",
@@ -801,7 +803,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "74k xp slayer"
+       "text": "96k xp slayer"
       },
       {
        "player": "IR0N RYAN",
@@ -989,7 +991,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "74k xp slayer"
+       "text": "96k xp slayer"
       },
       {
        "player": "IR0N RYAN",
@@ -1348,7 +1350,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "109 Abyssal Sire"
+       "text": "142 Abyssal Sire"
       },
       {
        "player": "Mobbiinn",
@@ -1874,7 +1876,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "109 Abyssal Sire"
+       "text": "142 Abyssal Sire"
       }
      ]
     },
@@ -2118,7 +2120,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "guess",
-       "text": "74k xp slayer"
+       "text": "96k xp slayer"
       },
       {
        "player": "IR0N RYAN",
@@ -2538,12 +2540,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 1,
-     "score": 0.3,
+     "peopleNow": 1,
+     "peopleLonger": 2,
+     "score": 1.6,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "dr loads",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "1 Scurrius"
+      },
       {
        "player": "DiscoSnail",
        "window": "longer",
