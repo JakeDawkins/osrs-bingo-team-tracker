@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T18:50:26.000Z",
+ "generatedAt": "2026-12-05T19:00:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T18:50:26.000Z",
-   "end": "2026-12-05T18:50:26.000Z"
+   "start": "2026-12-04T19:00:35.000Z",
+   "end": "2026-12-05T19:00:35.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T18:50:26.000Z",
-   "end": "2026-12-05T18:50:26.000Z"
+   "start": "2026-11-28T19:00:35.000Z",
+   "end": "2026-12-05T19:00:35.000Z"
   }
  },
  "players": {
@@ -66,30 +66,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-05T15:32:12.779Z",
-    "lastChangedAt": "2026-12-05T15:32:12.779Z",
-    "stale": false,
-    "recentXp": 571758,
-    "longerXp": 4980038,
-    "recentTop": [
-     "487k xp thieving",
-     "32k xp strength",
-     "20k xp hitpoints"
-    ],
-    "longerTop": [
-     "6 Giant Mole",
-     "5 Moons chests",
-     "4 Amoxliatl",
-     "3 Grotesque Guardians",
-     "990k xp cooking",
-     "829k xp thieving",
-     "478k xp magic"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 6
    },
    {
     "name": "IR0N RYAN",
@@ -161,6 +137,55 @@
     "clogLonger": 3
    },
    {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-05T15:32:12.779Z",
+    "lastChangedAt": "2026-12-05T15:32:12.779Z",
+    "stale": false,
+    "recentXp": 145051,
+    "longerXp": 4980038,
+    "recentTop": [
+     "96k xp thieving",
+     "32k xp strength",
+     "12k xp hitpoints"
+    ],
+    "longerTop": [
+     "6 Giant Mole",
+     "5 Moons chests",
+     "4 Amoxliatl",
+     "3 Grotesque Guardians",
+     "990k xp cooking",
+     "829k xp thieving",
+     "478k xp magic"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 6
+   },
+   {
+    "name": "ImChill",
+    "updatedAt": "2026-12-05T18:57:01.670Z",
+    "lastChangedAt": "2026-12-05T18:57:01.670Z",
+    "stale": false,
+    "recentXp": 83197,
+    "longerXp": 340397,
+    "recentTop": [
+     "13 Amoxliatl",
+     "4 Corrupted Gauntlet",
+     "34k xp attack",
+     "21k xp hitpoints",
+     "15k xp ranged"
+    ],
+    "longerTop": [
+     "42 Amoxliatl",
+     "10 Corrupted Gauntlet",
+     "7 Royal Titans",
+     "107k xp attack",
+     "68k xp hitpoints",
+     "45k xp ranged"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 3
+   },
+   {
     "name": "matut0",
     "updatedAt": "2026-12-05T16:31:12.421Z",
     "lastChangedAt": "2026-12-05T16:31:12.421Z",
@@ -178,31 +203,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "ImChill",
-    "updatedAt": "2026-12-05T17:41:16.430Z",
-    "lastChangedAt": "2026-12-05T05:08:50.703Z",
-    "stale": false,
-    "recentXp": 54756,
-    "longerXp": 311956,
-    "recentTop": [
-     "13 Amoxliatl",
-     "1 Corrupted Gauntlet",
-     "34k xp attack",
-     "14k xp hitpoints",
-     "3.6k xp ranged"
-    ],
-    "longerTop": [
-     "42 Amoxliatl",
-     "7 Corrupted Gauntlet",
-     "7 Royal Titans",
-     "107k xp attack",
-     "61k xp hitpoints",
-     "42k xp agility"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 3
    },
    {
     "name": "prae rafras",
@@ -293,7 +293,7 @@
    },
    {
     "name": "Girt",
-    "updatedAt": "2026-12-05T10:44:31.144Z",
+    "updatedAt": "2026-12-05T18:52:13.756Z",
     "lastChangedAt": "2026-12-05T10:44:31.144Z",
     "stale": false,
     "recentXp": 7797,
@@ -888,7 +888,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "85k xp combat, no boss KC"
+       "text": "48k xp combat, no boss KC"
       },
       {
        "player": "DiscoSnail",
@@ -1082,7 +1082,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "85k xp combat, no boss KC"
+       "text": "48k xp combat, no boss KC"
       },
       {
        "player": "DiscoSnail",
@@ -1535,7 +1535,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "487k xp thieving"
+       "text": "96k xp thieving"
       },
       {
        "player": "liymxd",
@@ -1899,7 +1899,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "487k xp thieving"
+       "text": "96k xp thieving"
       },
       {
        "player": "liymxd",
@@ -2314,7 +2314,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "85k xp combat, no boss KC"
+       "text": "48k xp combat, no boss KC"
       },
       {
        "player": "DiscoSnail",
@@ -2491,7 +2491,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "strong",
-       "text": "1 Corrupted Gauntlet"
+       "text": "4 Corrupted Gauntlet"
       }
      ]
     },
@@ -2869,13 +2869,13 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "487k xp thieving"
+       "text": "96k xp thieving"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "85k xp combat, no boss KC"
+       "text": "48k xp combat, no boss KC"
       },
       {
        "player": "liymxd",
