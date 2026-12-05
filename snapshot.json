@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-05T22:50:30.000Z",
+ "generatedAt": "2026-12-05T23:00:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-04T22:50:30.000Z",
-   "end": "2026-12-05T22:50:30.000Z"
+   "start": "2026-12-04T23:00:34.000Z",
+   "end": "2026-12-05T23:00:34.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-28T22:50:30.000Z",
-   "end": "2026-12-05T22:50:30.000Z"
+   "start": "2026-11-28T23:00:34.000Z",
+   "end": "2026-12-05T23:00:34.000Z"
   }
  },
  "players": {
@@ -205,29 +205,6 @@
     "clogLonger": 11
    },
    {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-05T10:44:17.727Z",
-    "lastChangedAt": "2026-12-05T10:44:17.727Z",
-    "stale": false,
-    "recentXp": 8511,
-    "longerXp": 1686410,
-    "recentTop": [
-     "6.9k xp farming",
-     "1.6k xp magic"
-    ],
-    "longerTop": [
-     "38 Cerberus",
-     "18 Hueycoatl",
-     "8 Royal Titans",
-     "1 Hespori",
-     "232k xp strength",
-     "220k xp herblore",
-     "202k xp woodcutting"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-05T10:44:35.969Z",
     "lastChangedAt": "2026-12-05T10:44:35.969Z",
@@ -248,6 +225,29 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
+   },
+   {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-05T10:44:17.727Z",
+    "lastChangedAt": "2026-12-05T10:44:17.727Z",
+    "stale": false,
+    "recentXp": 4423,
+    "longerXp": 1686410,
+    "recentTop": [
+     "3.6k xp farming",
+     "780 xp magic"
+    ],
+    "longerTop": [
+     "38 Cerberus",
+     "18 Hueycoatl",
+     "8 Royal Titans",
+     "1 Hespori",
+     "232k xp strength",
+     "220k xp herblore",
+     "202k xp woodcutting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "Menasos",
@@ -477,23 +477,24 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-05T10:41:47.648Z",
-    "lastChangedAt": "2026-12-05T05:53:41.016Z",
+    "updatedAt": "2026-12-05T22:52:34.531Z",
+    "lastChangedAt": "2026-12-05T22:52:34.531Z",
     "stale": false,
-    "recentXp": 37108,
-    "longerXp": 1489273,
+    "recentXp": 88805,
+    "longerXp": 1540970,
     "recentTop": [
+     "15 Brutus",
      "4 Amoxliatl",
-     "11k xp strength",
-     "6.3k xp fletching",
-     "5k xp magic"
+     "38k xp strength",
+     "19k xp defence",
+     "7.7k xp hitpoints"
     ],
     "longerTop": [
-     "29 Brutus",
+     "44 Brutus",
      "11 Scurrius",
      "8 Hueycoatl",
      "7 Barrows chests",
-     "248k xp hitpoints",
+     "251k xp hitpoints",
      "234k xp ranged",
      "233k xp attack"
     ],
