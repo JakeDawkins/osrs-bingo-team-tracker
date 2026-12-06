@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T04:40:29.000Z",
+ "generatedAt": "2026-12-06T04:50:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T04:40:29.000Z",
-   "end": "2026-12-06T04:40:29.000Z"
+   "start": "2026-12-05T04:50:29.000Z",
+   "end": "2026-12-06T04:50:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-29T04:40:29.000Z",
-   "end": "2026-12-06T04:40:29.000Z"
+   "start": "2026-11-29T04:50:29.000Z",
+   "end": "2026-12-06T04:50:29.000Z"
   }
  },
  "players": {
@@ -116,11 +116,11 @@
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T04:22:47.302Z",
-    "lastChangedAt": "2026-12-06T03:40:32.099Z",
+    "updatedAt": "2026-12-06T04:42:55.226Z",
+    "lastChangedAt": "2026-12-06T04:42:55.226Z",
     "stale": false,
-    "recentXp": 161622,
-    "longerXp": 630413,
+    "recentXp": 161919,
+    "longerXp": 630710,
     "recentTop": [
      "1 Giant Mole",
      "60k xp woodcutting",
@@ -245,6 +245,25 @@
     "clogLonger": 2
    },
    {
+    "name": "Girt",
+    "updatedAt": "2026-12-06T04:46:33.002Z",
+    "lastChangedAt": "2026-12-06T04:46:33.002Z",
+    "stale": false,
+    "recentXp": 7360,
+    "longerXp": 401743,
+    "recentTop": [
+     "7.4k xp farming"
+    ],
+    "longerTop": [
+     "1 Hespori",
+     "120k xp farming",
+     "94k xp ranged",
+     "35k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 3
+   },
+   {
     "name": "Menasos",
     "updatedAt": "2026-12-05T10:44:33.962Z",
     "lastChangedAt": "2026-12-01T20:57:21.792Z",
@@ -278,23 +297,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 5
-   },
-   {
-    "name": "Girt",
-    "updatedAt": "2026-12-05T18:52:13.756Z",
-    "lastChangedAt": "2026-12-05T10:44:31.144Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 394383,
-    "recentTop": [],
-    "longerTop": [
-     "1 Hespori",
-     "112k xp farming",
-     "94k xp ranged",
-     "35k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 3
    },
    {
     "name": "bigswifty69",
@@ -2188,7 +2190,7 @@
        "player": "Girt",
        "window": "longer",
        "strength": "tracked",
-       "text": "112k xp farming"
+       "text": "120k xp farming"
       },
       {
        "player": "ImChill",
