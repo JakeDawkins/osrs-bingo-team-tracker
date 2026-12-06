@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T08:10:30.000Z",
+ "generatedAt": "2026-12-06T08:20:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T08:10:30.000Z",
-   "end": "2026-12-06T08:10:30.000Z"
+   "start": "2026-12-05T08:20:28.000Z",
+   "end": "2026-12-06T08:20:28.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T08:10:30.000Z"
+   "end": "2026-12-06T08:20:28.000Z"
   }
  },
  "players": {
@@ -621,7 +621,7 @@
     "updatedAt": "2026-12-06T08:05:15.501Z",
     "lastChangedAt": "2026-12-06T06:47:51.520Z",
     "stale": false,
-    "recentXp": 471142,
+    "recentXp": 430373,
     "longerXp": 372024,
     "recentTop": [
      "33 Amoxliatl",
@@ -629,8 +629,8 @@
      "2 Corrupted Gauntlet",
      "1 Moons chests",
      "165k xp farming",
-     "89k xp agility",
-     "71k xp ranged"
+     "71k xp ranged",
+     "68k xp strength"
     ],
     "longerTop": [
      "33 Amoxliatl",
@@ -946,7 +946,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "tracked",
-       "text": "89k xp agility"
+       "text": "58k xp agility"
       },
       {
        "player": "Siehre",
