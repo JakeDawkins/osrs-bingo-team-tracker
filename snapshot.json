@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T06:30:34.000Z",
+ "generatedAt": "2026-12-06T06:40:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,39 +27,39 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T06:30:34.000Z",
-   "end": "2026-12-06T06:30:34.000Z"
+   "start": "2026-12-05T06:40:29.000Z",
+   "end": "2026-12-06T06:40:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T06:30:34.000Z"
+   "end": "2026-12-06T06:40:29.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "dr loads",
-    "updatedAt": "2026-12-06T05:52:45.373Z",
-    "lastChangedAt": "2026-12-06T05:52:45.373Z",
+    "updatedAt": "2026-12-06T06:39:25.977Z",
+    "lastChangedAt": "2026-12-06T06:39:25.977Z",
     "stale": false,
-    "recentXp": 2973003,
-    "longerXp": 161837,
+    "recentXp": 3130423,
+    "longerXp": 319257,
     "recentTop": [
      "120 Maggot King",
+     "45 Phantom Muspah",
      "42 Royal Titans",
-     "29 Phantom Muspah",
      "25 Vardorvis",
      "1.2m xp strength",
-     "823k xp hitpoints",
-     "502k xp magic"
+     "867k xp hitpoints",
+     "518k xp magic"
     ],
     "longerTop": [
      "21 Royal Titans",
-     "2 Phantom Muspah",
-     "79k xp strength",
-     "41k xp hitpoints",
-     "28k xp ranged"
+     "18 Phantom Muspah",
+     "115k xp ranged",
+     "85k xp hitpoints",
+     "79k xp strength"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -112,7 +112,7 @@
    },
    {
     "name": "prae rafras",
-    "updatedAt": "2026-12-06T05:50:58.179Z",
+    "updatedAt": "2026-12-06T06:39:47.413Z",
     "lastChangedAt": "2026-12-06T05:50:58.179Z",
     "stale": false,
     "recentXp": 1427788,
@@ -202,7 +202,7 @@
    },
    {
     "name": "Reinagayde",
-    "updatedAt": "2026-12-06T05:58:20.563Z",
+    "updatedAt": "2026-12-06T06:39:49.113Z",
     "lastChangedAt": "2026-12-06T05:28:01.863Z",
     "stale": false,
     "recentXp": 772606,
@@ -320,7 +320,7 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-06T05:54:03.119Z",
+    "updatedAt": "2026-12-06T06:39:48.872Z",
     "lastChangedAt": "2026-12-06T05:54:03.119Z",
     "stale": false,
     "recentXp": 345391,
@@ -366,21 +366,21 @@
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T06:05:51.200Z",
-    "lastChangedAt": "2026-12-06T06:05:51.200Z",
+    "updatedAt": "2026-12-06T06:39:47.511Z",
+    "lastChangedAt": "2026-12-06T06:39:47.511Z",
     "stale": false,
-    "recentXp": 151440,
-    "longerXp": 148475,
+    "recentXp": 161064,
+    "longerXp": 158099,
     "recentTop": [
-     "19 Royal Titans",
+     "23 Royal Titans",
      "62k xp agility",
-     "34k xp strength",
+     "40k xp strength",
      "29k xp smithing"
     ],
     "longerTop": [
-     "19 Royal Titans",
+     "23 Royal Titans",
      "62k xp agility",
-     "34k xp strength",
+     "39k xp strength",
      "29k xp smithing"
     ],
     "clogRecent": 0,
@@ -414,7 +414,7 @@
   "green": [
    {
     "name": "Darrow Sins",
-    "updatedAt": "2026-12-06T05:58:18.699Z",
+    "updatedAt": "2026-12-06T06:39:48.505Z",
     "lastChangedAt": "2026-12-06T05:25:08.644Z",
     "stale": false,
     "recentXp": 38858221,
@@ -560,7 +560,7 @@
    },
    {
     "name": "Koala Juice",
-    "updatedAt": "2026-12-06T05:49:25.686Z",
+    "updatedAt": "2026-12-06T06:39:48.888Z",
     "lastChangedAt": "2026-12-06T05:49:25.686Z",
     "stale": false,
     "recentXp": 548736,
@@ -610,7 +610,7 @@
    },
    {
     "name": "bbycakes",
-    "updatedAt": "2026-12-06T05:49:14.479Z",
+    "updatedAt": "2026-12-06T06:39:45.686Z",
     "lastChangedAt": "2026-12-06T04:56:11.331Z",
     "stale": false,
     "recentXp": 334149,
@@ -677,7 +677,7 @@
    },
    {
     "name": "FatNuts",
-    "updatedAt": "2026-12-06T05:49:24.223Z",
+    "updatedAt": "2026-12-06T06:39:46.819Z",
     "lastChangedAt": "2026-12-06T04:56:25.722Z",
     "stale": false,
     "recentXp": 102687,
@@ -710,7 +710,7 @@
    },
    {
     "name": "langilly",
-    "updatedAt": "2026-12-06T05:49:59.138Z",
+    "updatedAt": "2026-12-06T06:39:47.914Z",
     "lastChangedAt": "2026-12-06T05:49:59.138Z",
     "stale": false,
     "recentXp": 21864,
@@ -732,7 +732,7 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-06T05:54:22.379Z",
+    "updatedAt": "2026-12-06T06:39:47.763Z",
     "lastChangedAt": "2026-12-06T05:13:22.493Z",
     "stale": false,
     "recentXp": 12281,
@@ -749,7 +749,7 @@
    },
    {
     "name": "wetcarr0t",
-    "updatedAt": "2026-12-06T05:49:23.765Z",
+    "updatedAt": "2026-12-06T06:39:46.556Z",
     "lastChangedAt": "2026-12-05T10:41:34.297Z",
     "stale": false,
     "recentXp": 0,
@@ -761,7 +761,7 @@
    },
    {
     "name": "Im Triicky",
-    "updatedAt": "2026-12-06T05:49:18.977Z",
+    "updatedAt": "2026-12-06T06:39:46.391Z",
     "lastChangedAt": "2026-12-05T10:41:49.035Z",
     "stale": false,
     "recentXp": 0,
@@ -1215,7 +1215,7 @@
        "player": "liymxd",
        "window": "24h",
        "strength": "tracked",
-       "text": "19 Royal Titans"
+       "text": "23 Royal Titans"
       },
       {
        "player": "Mobbiinn",
@@ -1244,7 +1244,7 @@
    "unit": "kc",
    "metric": "the_royal_titans",
    "totals": {
-    "red": 202,
+    "red": 206,
     "green": 0
    }
   },
@@ -1375,7 +1375,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "tracked",
-       "text": "29 Phantom Muspah"
+       "text": "45 Phantom Muspah"
       }
      ]
     },
@@ -1392,7 +1392,7 @@
    "unit": "kc",
    "metric": "phantom_muspah",
    "totals": {
-    "red": 2,
+    "red": 18,
     "green": 0
    }
   },
