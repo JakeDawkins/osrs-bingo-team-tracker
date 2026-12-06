@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T10:50:31.000Z",
+ "generatedAt": "2026-12-06T11:00:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T10:50:31.000Z",
-   "end": "2026-12-06T10:50:31.000Z"
+   "start": "2026-12-05T11:00:31.000Z",
+   "end": "2026-12-06T11:00:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T10:50:31.000Z"
+   "end": "2026-12-06T11:00:31.000Z"
   }
  },
  "players": {
@@ -405,10 +405,10 @@
     "updatedAt": "2026-12-06T10:14:10.567Z",
     "lastChangedAt": "2026-12-06T05:03:32.313Z",
     "stale": false,
-    "recentXp": 241370,
+    "recentXp": 235072,
     "longerXp": 235072,
     "recentTop": [
-     "165k xp farming",
+     "159k xp farming",
      "76k xp agility"
     ],
     "longerTop": [
@@ -446,22 +446,22 @@
   "green": [
    {
     "name": "PuruFS",
-    "updatedAt": "2026-12-06T10:28:09.466Z",
-    "lastChangedAt": "2026-12-06T09:53:59.854Z",
+    "updatedAt": "2026-12-06T10:59:59.535Z",
+    "lastChangedAt": "2026-12-06T10:59:59.535Z",
     "stale": false,
-    "recentXp": 2039377,
-    "longerXp": 2027157,
+    "recentXp": 2212550,
+    "longerXp": 2200330,
     "recentTop": [
      "14 Tempoross",
-     "1.43m xp farming",
+     "1.44m xp farming",
      "456k xp smithing",
-     "81k xp fishing"
+     "225k xp construction"
     ],
     "longerTop": [
      "14 Tempoross",
-     "1.42m xp farming",
+     "1.43m xp farming",
      "456k xp smithing",
-     "81k xp fishing"
+     "225k xp construction"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -627,11 +627,11 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-06T10:44:45.526Z",
-    "lastChangedAt": "2026-12-06T10:44:45.526Z",
+    "updatedAt": "2026-12-06T10:59:59.179Z",
+    "lastChangedAt": "2026-12-06T10:59:59.179Z",
     "stale": false,
-    "recentXp": 650926,
-    "longerXp": 592577,
+    "recentXp": 691463,
+    "longerXp": 633114,
     "recentTop": [
      "33 Amoxliatl",
      "17 Corrupted Gauntlet",
@@ -639,7 +639,7 @@
      "1 Moons chests",
      "165k xp farming",
      "120k xp ranged",
-     "89k xp hitpoints"
+     "102k xp construction"
     ],
     "longerTop": [
      "33 Amoxliatl",
@@ -648,7 +648,7 @@
      "1 Moons chests",
      "165k xp farming",
      "120k xp ranged",
-     "89k xp hitpoints"
+     "102k xp construction"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -1817,7 +1817,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "tracked",
-       "text": "62k xp construction"
+       "text": "102k xp construction"
       },
       {
        "player": "J usti",
@@ -1841,7 +1841,7 @@
        "player": "PuruFS",
        "window": "24h",
        "strength": "tracked",
-       "text": "59k xp construction"
+       "text": "225k xp construction"
       },
       {
        "player": "VitamineMe",
@@ -1857,7 +1857,7 @@
    "metric": "construction",
    "totals": {
     "red": 4085,
-    "green": 1807757
+    "green": 2013518
    }
   },
   {
@@ -2219,7 +2219,7 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
-       "text": "165k xp farming"
+       "text": "159k xp farming"
       },
       {
        "player": "matut0",
@@ -2294,7 +2294,7 @@
        "player": "PuruFS",
        "window": "24h",
        "strength": "tracked",
-       "text": "1.43m xp farming"
+       "text": "1.44m xp farming"
       },
       {
        "player": "VitamineMe",
@@ -2310,7 +2310,7 @@
    "metric": "farming",
    "totals": {
     "red": 2947025,
-    "green": 2315288
+    "green": 2322439
    }
   },
   {
