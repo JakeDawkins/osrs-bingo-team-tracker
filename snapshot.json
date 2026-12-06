@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T18:40:31.000Z",
+ "generatedAt": "2026-12-06T18:50:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,38 +27,38 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T18:40:31.000Z",
-   "end": "2026-12-06T18:40:31.000Z"
+   "start": "2026-12-05T18:50:30.000Z",
+   "end": "2026-12-06T18:50:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T18:40:31.000Z"
+   "end": "2026-12-06T18:50:30.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "matut0",
-    "updatedAt": "2026-12-06T17:45:57.034Z",
-    "lastChangedAt": "2026-12-06T17:45:57.034Z",
+    "updatedAt": "2026-12-06T18:50:17.685Z",
+    "lastChangedAt": "2026-12-06T18:50:17.685Z",
     "stale": false,
-    "recentXp": 2307610,
-    "longerXp": 1559530,
+    "recentXp": 2463638,
+    "longerXp": 1715558,
     "recentTop": [
      "11 GotR games",
-     "3 Scurrius",
+     "6 Wintertodt",
+     "5 Scurrius",
      "1 Barrows chests",
-     "1 Hespori",
      "1.28m xp farming",
      "329k xp thieving",
      "244k xp smithing"
     ],
     "longerTop": [
      "11 GotR games",
-     "3 Scurrius",
+     "6 Wintertodt",
+     "5 Scurrius",
      "1 Barrows chests",
-     "1 Hespori",
      "532k xp farming",
      "329k xp thieving",
      "244k xp smithing"
@@ -68,15 +68,15 @@
    },
    {
     "name": "prae rafras",
-    "updatedAt": "2026-12-06T18:26:15.015Z",
-    "lastChangedAt": "2026-12-06T18:26:15.015Z",
+    "updatedAt": "2026-12-06T18:46:23.826Z",
+    "lastChangedAt": "2026-12-06T18:46:23.826Z",
     "stale": false,
-    "recentXp": 2131162,
-    "longerXp": 1126686,
+    "recentXp": 2221747,
+    "longerXp": 1217271,
     "recentTop": [
      "16 Amoxliatl",
      "14 Barrows chests",
-     "3 Wintertodt",
+     "7 Wintertodt",
      "3 GotR games",
      "1.01m xp farming",
      "394k xp agility",
@@ -85,7 +85,7 @@
     "longerTop": [
      "16 Amoxliatl",
      "14 Barrows chests",
-     "3 Wintertodt",
+     "7 Wintertodt",
      "3 GotR games",
      "394k xp agility",
      "243k xp thieving",
@@ -96,27 +96,27 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T18:38:12.880Z",
-    "lastChangedAt": "2026-12-06T18:38:12.880Z",
+    "updatedAt": "2026-12-06T18:48:58.388Z",
+    "lastChangedAt": "2026-12-06T18:48:58.388Z",
     "stale": false,
-    "recentXp": 2062771,
-    "longerXp": 1890098,
+    "recentXp": 2113439,
+    "longerXp": 1940766,
     "recentTop": [
      "19 GotR games",
-     "12 Wintertodt",
+     "14 Wintertodt",
      "2 Scurrius",
      "1 Barrows chests",
-     "378k xp agility",
-     "281k xp thieving",
-     "251k xp firemaking"
+     "379k xp agility",
+     "296k xp firemaking",
+     "281k xp thieving"
     ],
     "longerTop": [
      "19 GotR games",
-     "12 Wintertodt",
+     "14 Wintertodt",
      "2 Scurrius",
      "1 Barrows chests",
+     "296k xp firemaking",
      "281k xp thieving",
-     "251k xp firemaking",
      "248k xp smithing"
     ],
     "clogRecent": 0,
@@ -150,7 +150,7 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-06T14:40:30.381Z",
+    "updatedAt": "2026-12-06T18:49:49.213Z",
     "lastChangedAt": "2026-12-06T12:00:23.559Z",
     "stale": false,
     "recentXp": 1505923,
@@ -205,6 +205,32 @@
     "clogLonger": 3
    },
    {
+    "name": "Girt",
+    "updatedAt": "2026-12-06T18:47:00.314Z",
+    "lastChangedAt": "2026-12-06T18:47:00.314Z",
+    "stale": false,
+    "recentXp": 1382044,
+    "longerXp": 1374684,
+    "recentTop": [
+     "43 Wintertodt",
+     "7 Barrows chests",
+     "7 Scurrius",
+     "838k xp firemaking",
+     "360k xp farming",
+     "56k xp fletching"
+    ],
+    "longerTop": [
+     "43 Wintertodt",
+     "7 Barrows chests",
+     "7 Scurrius",
+     "838k xp firemaking",
+     "353k xp farming",
+     "56k xp fletching"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-06T18:31:57.757Z",
     "lastChangedAt": "2026-12-06T18:31:57.757Z",
@@ -233,46 +259,20 @@
     "clogLonger": 1
    },
    {
-    "name": "Girt",
-    "updatedAt": "2026-12-06T18:26:12.468Z",
-    "lastChangedAt": "2026-12-06T18:26:12.468Z",
-    "stale": false,
-    "recentXp": 1293118,
-    "longerXp": 1285758,
-    "recentTop": [
-     "39 Wintertodt",
-     "7 Barrows chests",
-     "7 Scurrius",
-     "757k xp firemaking",
-     "360k xp farming",
-     "51k xp fletching"
-    ],
-    "longerTop": [
-     "39 Wintertodt",
-     "7 Barrows chests",
-     "7 Scurrius",
-     "757k xp firemaking",
-     "353k xp farming",
-     "51k xp fletching"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-06T18:26:10.643Z",
-    "lastChangedAt": "2026-12-06T18:26:10.643Z",
+    "updatedAt": "2026-12-06T18:46:19.312Z",
+    "lastChangedAt": "2026-12-06T18:46:19.312Z",
     "stale": false,
-    "recentXp": 1202843,
-    "longerXp": 1199778,
+    "recentXp": 1311852,
+    "longerXp": 1308787,
     "recentTop": [
      "55 Giant Mole",
      "31 Scurrius",
      "30 Royal Titans",
      "12 GotR games",
      "321k xp farming",
-     "171k xp ranged",
-     "125k xp smithing"
+     "188k xp firemaking",
+     "171k xp ranged"
     ],
     "longerTop": [
      "55 Giant Mole",
@@ -280,15 +280,15 @@
      "30 Royal Titans",
      "12 GotR games",
      "319k xp farming",
-     "171k xp ranged",
-     "125k xp smithing"
+     "188k xp firemaking",
+     "171k xp ranged"
     ],
     "clogRecent": 1,
     "clogLonger": 1
    },
    {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T18:38:18.994Z",
+    "updatedAt": "2026-12-06T18:49:15.835Z",
     "lastChangedAt": "2026-12-06T18:38:18.994Z",
     "stale": false,
     "recentXp": 1029407,
@@ -314,27 +314,27 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-06T18:01:03.791Z",
-    "lastChangedAt": "2026-12-06T18:01:03.791Z",
+    "updatedAt": "2026-12-06T18:48:58.419Z",
+    "lastChangedAt": "2026-12-06T18:48:58.419Z",
     "stale": false,
-    "recentXp": 856711,
-    "longerXp": 677775,
+    "recentXp": 884268,
+    "longerXp": 705332,
     "recentTop": [
      "51 Giant Mole",
      "37 Amoxliatl",
+     "19 Scurrius",
      "19 Royal Titans",
-     "18 Scurrius",
-     "220k xp attack",
-     "191k xp smithing",
-     "129k xp hitpoints"
+     "221k xp attack",
+     "192k xp smithing",
+     "135k xp hitpoints"
     ],
     "longerTop": [
      "51 Giant Mole",
+     "19 Scurrius",
      "19 Royal Titans",
-     "18 Scurrius",
      "13 Barrows chests",
-     "191k xp smithing",
-     "98k xp ranged",
+     "192k xp smithing",
+     "108k xp ranged",
      "95k xp attack"
     ],
     "clogRecent": 3,
@@ -395,18 +395,46 @@
     "clogLonger": 2
    },
    {
+    "name": "liymxd",
+    "updatedAt": "2026-12-06T18:46:25.844Z",
+    "lastChangedAt": "2026-12-06T18:46:25.844Z",
+    "stale": false,
+    "recentXp": 656798,
+    "longerXp": 655466,
+    "recentTop": [
+     "25 Royal Titans",
+     "22 Giant Mole",
+     "14 Scurrius",
+     "12 GotR games",
+     "161k xp firemaking",
+     "131k xp smithing",
+     "105k xp strength"
+    ],
+    "longerTop": [
+     "25 Royal Titans",
+     "22 Giant Mole",
+     "14 Scurrius",
+     "12 GotR games",
+     "161k xp firemaking",
+     "131k xp smithing",
+     "105k xp strength"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "Reinagayde",
-    "updatedAt": "2026-12-06T14:40:27.044Z",
+    "updatedAt": "2026-12-06T18:49:49.218Z",
     "lastChangedAt": "2026-12-06T08:52:57.037Z",
     "stale": false,
-    "recentXp": 675054,
+    "recentXp": 591581,
     "longerXp": 577497,
     "recentTop": [
      "78 Giant Mole",
      "25 Amoxliatl",
      "5 Phantom Muspah",
      "3 GotR games",
-     "381k xp hunter",
+     "320k xp hunter",
      "131k xp strength",
      "60k xp hitpoints"
     ],
@@ -418,34 +446,6 @@
      "306k xp hunter",
      "131k xp strength",
      "60k xp hitpoints"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
-    "name": "liymxd",
-    "updatedAt": "2026-12-06T18:26:13.387Z",
-    "lastChangedAt": "2026-12-06T18:26:13.387Z",
-    "stale": false,
-    "recentXp": 558132,
-    "longerXp": 556800,
-    "recentTop": [
-     "25 Royal Titans",
-     "22 Giant Mole",
-     "14 Scurrius",
-     "12 GotR games",
-     "131k xp smithing",
-     "105k xp strength",
-     "71k xp firemaking"
-    ],
-    "longerTop": [
-     "25 Royal Titans",
-     "22 Giant Mole",
-     "14 Scurrius",
-     "12 GotR games",
-     "131k xp smithing",
-     "105k xp strength",
-     "71k xp firemaking"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -959,7 +959,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "378k xp agility"
+       "text": "379k xp agility"
       },
       {
        "player": "liymxd",
@@ -1019,7 +1019,7 @@
    "unit": "xp",
    "metric": "agility",
    "totals": {
-    "red": 1853560,
+    "red": 1854370,
     "green": 2329
    }
   },
@@ -1032,9 +1032,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 7,
-     "peopleLonger": 7,
-     "score": 9.1,
+     "peopleNow": 8,
+     "peopleLonger": 8,
+     "score": 10.4,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1048,7 +1048,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "39 Wintertodt"
+       "text": "43 Wintertodt"
       },
       {
        "player": "IR0N RYAN",
@@ -1060,25 +1060,31 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "12 Wintertodt"
+       "text": "14 Wintertodt"
       },
       {
        "player": "liymxd",
        "window": "24h",
        "strength": "tracked",
-       "text": "3 Wintertodt"
+       "text": "7 Wintertodt"
+      },
+      {
+       "player": "matut0",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "6 Wintertodt"
       },
       {
        "player": "prae rafras",
        "window": "24h",
        "strength": "tracked",
-       "text": "3 Wintertodt"
+       "text": "7 Wintertodt"
       },
       {
        "player": "surelythiskc",
        "window": "24h",
        "strength": "tracked",
-       "text": "3 Wintertodt"
+       "text": "7 Wintertodt"
       }
      ]
     },
@@ -1095,7 +1101,7 @@
    "unit": "kc",
    "metric": "wintertodt",
    "totals": {
-    "red": 98,
+    "red": 122,
     "green": 0
    }
   },
@@ -1974,7 +1980,7 @@
    "unit": "xp",
    "metric": "construction",
    "totals": {
-    "red": 17755,
+    "red": 21267,
     "green": 2053204
    }
   },
@@ -2023,7 +2029,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "guess",
-       "text": "35k xp woodcutting"
+       "text": "38k xp woodcutting"
       },
       {
        "player": "IR0N RYAN",
@@ -2328,9 +2334,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 10,
+     "peopleNow": 9,
      "peopleLonger": 7,
-     "score": 12.1,
+     "score": 11.1,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -2381,12 +2387,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "1.01m xp farming"
-      },
-      {
-       "player": "Reinagayde",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "20k xp farming"
       },
       {
        "player": "surelythiskc",
@@ -2452,7 +2452,7 @@
    "unit": "xp",
    "metric": "farming",
    "totals": {
-    "red": 2947169,
+    "red": 2947223,
     "green": 2322720
    }
   },
@@ -2620,7 +2620,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "191k xp smithing"
+       "text": "192k xp smithing"
       },
       {
        "player": "kendarthe0rc",
@@ -2716,7 +2716,7 @@
    "unit": "xp",
    "metric": "smithing",
    "totals": {
-    "red": 1607686,
+    "red": 1608771,
     "green": 1566843
    }
   },
@@ -2739,7 +2739,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "strong",
-       "text": "8 Corrupted Gauntlet"
+       "text": "10 Corrupted Gauntlet"
       }
      ]
     },
@@ -2980,7 +2980,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "18 Scurrius"
+       "text": "19 Scurrius"
       },
       {
        "player": "IR0N RYAN",
@@ -3004,7 +3004,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "3 Scurrius"
+       "text": "5 Scurrius"
       },
       {
        "player": "Mobbiinn",
@@ -3076,7 +3076,7 @@
    "unit": "kc",
    "metric": "scurrius",
    "totals": {
-    "red": 120,
+    "red": 123,
     "green": 202
    }
   },
@@ -3146,7 +3146,7 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 70555,
+    "red": 71640,
     "green": 1038058
    }
   },
