@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T02:20:31.000Z",
+ "generatedAt": "2026-12-06T02:30:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,42 +27,42 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T02:20:31.000Z",
-   "end": "2026-12-06T02:20:31.000Z"
+   "start": "2026-12-05T02:30:30.000Z",
+   "end": "2026-12-06T02:30:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-29T02:20:31.000Z",
-   "end": "2026-12-06T02:20:31.000Z"
+   "start": "2026-11-29T02:30:30.000Z",
+   "end": "2026-12-06T02:30:30.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "dr loads",
-    "updatedAt": "2026-12-05T23:17:44.414Z",
-    "lastChangedAt": "2026-12-05T23:17:44.414Z",
+    "updatedAt": "2026-12-06T02:25:17.751Z",
+    "lastChangedAt": "2026-12-06T02:25:17.751Z",
     "stale": false,
-    "recentXp": 2349657,
-    "longerXp": 3403594,
+    "recentXp": 3042156,
+    "longerXp": 4096093,
     "recentTop": [
-     "85 Maggot King",
+     "120 Maggot King",
      "39 Vardorvis",
      "29 Amoxliatl",
-     "21 Royal Titans",
-     "993k xp strength",
-     "629k xp hitpoints",
-     "388k xp magic"
+     "27 Phantom Muspah",
+     "1.24m xp strength",
+     "826k xp hitpoints",
+     "498k xp magic"
     ],
     "longerTop": [
      "195 Abyssal Sire",
-     "85 Maggot King",
+     "120 Maggot King",
      "39 Vardorvis",
      "29 Amoxliatl",
-     "1.3m xp strength",
-     "826k xp hitpoints",
-     "467k xp magic"
+     "1.55m xp strength",
+     "1.02m xp hitpoints",
+     "577k xp magic"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -712,7 +712,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "tracked",
-       "text": "36k xp agility"
+       "text": "40k xp agility"
       },
       {
        "player": "liymxd",
@@ -1402,7 +1402,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "tracked",
-       "text": "19 Phantom Muspah"
+       "text": "27 Phantom Muspah"
       }
      ]
     },
