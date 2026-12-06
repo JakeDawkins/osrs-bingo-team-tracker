@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T14:00:27.000Z",
+ "generatedAt": "2026-12-06T14:10:37.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T14:00:27.000Z",
-   "end": "2026-12-06T14:00:27.000Z"
+   "start": "2026-12-05T14:10:37.000Z",
+   "end": "2026-12-06T14:10:37.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T14:00:27.000Z"
+   "end": "2026-12-06T14:10:37.000Z"
   }
  },
  "players": {
@@ -68,7 +68,7 @@
    },
    {
     "name": "prae rafras",
-    "updatedAt": "2026-12-06T13:03:39.379Z",
+    "updatedAt": "2026-12-06T14:08:23.585Z",
     "lastChangedAt": "2026-12-06T10:00:35.050Z",
     "stale": false,
     "recentXp": 2062578,
@@ -94,15 +94,15 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T13:36:36.458Z",
-    "lastChangedAt": "2026-12-06T13:36:36.458Z",
+    "updatedAt": "2026-12-06T14:08:18.894Z",
+    "lastChangedAt": "2026-12-06T14:08:18.894Z",
     "stale": false,
-    "recentXp": 2022879,
-    "longerXp": 1422252,
+    "recentXp": 2056101,
+    "longerXp": 1455474,
     "recentTop": [
      "19 GotR games",
      "1 Barrows chests",
-     "600k xp thieving",
+     "634k xp thieving",
      "378k xp agility",
      "248k xp smithing"
     ],
@@ -110,8 +110,8 @@
      "19 GotR games",
      "1 Barrows chests",
      "248k xp smithing",
-     "205k xp agility",
-     "204k xp magic"
+     "215k xp thieving",
+     "205k xp agility"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -143,6 +143,32 @@
     "clogLonger": 0
    },
    {
+    "name": "eileenie",
+    "updatedAt": "2026-12-06T14:10:20.623Z",
+    "lastChangedAt": "2026-12-06T14:10:20.623Z",
+    "stale": false,
+    "recentXp": 1535147,
+    "longerXp": 1185823,
+    "recentTop": [
+     "33 Royal Titans",
+     "12 GotR games",
+     "1 Barrows chests",
+     "510k xp thieving",
+     "349k xp farming",
+     "232k xp agility"
+    ],
+    "longerTop": [
+     "33 Royal Titans",
+     "12 GotR games",
+     "1 Barrows chests",
+     "510k xp thieving",
+     "232k xp agility",
+     "174k xp smithing"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "DiscoSnail",
     "updatedAt": "2026-12-06T13:04:12.603Z",
     "lastChangedAt": "2026-12-06T12:00:23.559Z",
@@ -169,32 +195,6 @@
     ],
     "clogRecent": 7,
     "clogLonger": 7
-   },
-   {
-    "name": "eileenie",
-    "updatedAt": "2026-12-06T13:56:44.208Z",
-    "lastChangedAt": "2026-12-06T13:56:44.208Z",
-    "stale": false,
-    "recentXp": 1495494,
-    "longerXp": 1146170,
-    "recentTop": [
-     "33 Royal Titans",
-     "12 GotR games",
-     "1 Barrows chests",
-     "471k xp thieving",
-     "349k xp farming",
-     "232k xp agility"
-    ],
-    "longerTop": [
-     "33 Royal Titans",
-     "12 GotR games",
-     "1 Barrows chests",
-     "471k xp thieving",
-     "232k xp agility",
-     "174k xp smithing"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "Mobbiinn",
@@ -358,7 +358,7 @@
    },
    {
     "name": "Bubbasbeans",
-    "updatedAt": "2026-12-06T13:02:53.307Z",
+    "updatedAt": "2026-12-06T14:08:23.496Z",
     "lastChangedAt": "2026-12-06T12:07:02.305Z",
     "stale": false,
     "recentXp": 715928,
@@ -1575,13 +1575,13 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "tracked",
-       "text": "471k xp thieving"
+       "text": "510k xp thieving"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "600k xp thieving"
+       "text": "634k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -1623,7 +1623,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 1348582,
+    "red": 1421317,
     "green": 93297
    }
   },
@@ -2027,13 +2027,13 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "471k xp thieving"
+       "text": "510k xp thieving"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "600k xp thieving"
+       "text": "634k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -2938,7 +2938,7 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 68140,
+    "red": 68150,
     "green": 190627
    }
   },
@@ -2967,13 +2967,13 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "471k xp thieving"
+       "text": "510k xp thieving"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "600k xp thieving"
+       "text": "634k xp thieving"
       },
       {
        "player": "kendarthe0rc",
