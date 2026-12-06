@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T22:20:33.000Z",
+ "generatedAt": "2026-12-06T22:30:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T22:20:33.000Z",
-   "end": "2026-12-06T22:20:33.000Z"
+   "start": "2026-12-05T22:30:31.000Z",
+   "end": "2026-12-06T22:30:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T22:20:33.000Z"
+   "end": "2026-12-06T22:30:31.000Z"
   }
  },
  "players": {
@@ -500,16 +500,16 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-06T22:08:23.368Z",
-    "lastChangedAt": "2026-12-06T22:08:23.368Z",
+    "updatedAt": "2026-12-06T22:22:38.653Z",
+    "lastChangedAt": "2026-12-06T22:22:38.653Z",
     "stale": false,
-    "recentXp": 2072904,
-    "longerXp": 1739312,
+    "recentXp": 2083698,
+    "longerXp": 1750106,
     "recentTop": [
      "216 Chaos Elemental",
      "49 Zulrah",
      "35 Scurrius",
-     "29 Amoxliatl",
+     "32 General Graardor",
      "452k xp construction",
      "358k xp attack",
      "305k xp farming"
@@ -517,8 +517,8 @@
     "longerTop": [
      "49 Zulrah",
      "35 Scurrius",
+     "32 General Graardor",
      "29 Amoxliatl",
-     "27 General Graardor",
      "452k xp construction",
      "305k xp farming",
      "239k xp ranged"
@@ -665,6 +665,32 @@
     "clogLonger": 6
    },
    {
+    "name": "oDapperDano",
+    "updatedAt": "2026-12-06T22:22:24.164Z",
+    "lastChangedAt": "2026-12-06T22:22:24.164Z",
+    "stale": false,
+    "recentXp": 988759,
+    "longerXp": 912295,
+    "recentTop": [
+     "54 Tempoross",
+     "38 Scurrius",
+     "3 Amoxliatl",
+     "461k xp crafting",
+     "356k xp fishing",
+     "54k xp attack"
+    ],
+    "longerTop": [
+     "54 Tempoross",
+     "38 Scurrius",
+     "3 Amoxliatl",
+     "457k xp crafting",
+     "353k xp fishing",
+     "50k xp attack"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "wetcarr0t",
     "updatedAt": "2026-12-06T22:06:58.877Z",
     "lastChangedAt": "2026-12-06T22:06:58.877Z",
@@ -691,32 +717,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
-   },
-   {
-    "name": "oDapperDano",
-    "updatedAt": "2026-12-06T21:33:11.454Z",
-    "lastChangedAt": "2026-12-06T21:33:11.454Z",
-    "stale": false,
-    "recentXp": 851567,
-    "longerXp": 775103,
-    "recentTop": [
-     "54 Tempoross",
-     "38 Scurrius",
-     "3 Amoxliatl",
-     "356k xp fishing",
-     "326k xp crafting",
-     "54k xp attack"
-    ],
-    "longerTop": [
-     "54 Tempoross",
-     "38 Scurrius",
-     "3 Amoxliatl",
-     "353k xp fishing",
-     "321k xp crafting",
-     "50k xp attack"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "langilly",
@@ -855,18 +855,20 @@
    },
    {
     "name": "air5wolf",
-    "updatedAt": "2026-12-06T15:01:38.375Z",
-    "lastChangedAt": "2026-12-06T05:30:23.386Z",
+    "updatedAt": "2026-12-06T22:26:08.146Z",
+    "lastChangedAt": "2026-12-06T22:26:08.146Z",
     "stale": false,
-    "recentXp": 77576,
-    "longerXp": 0,
+    "recentXp": 77606,
+    "longerXp": 30,
     "recentTop": [
      "1 Hespori",
      "75k xp farming",
      "1.2k xp attack",
      "480 xp fletching"
     ],
-    "longerTop": [],
+    "longerTop": [
+     "30 xp magic"
+    ],
     "clogRecent": 0,
     "clogLonger": 0
    },
@@ -2411,7 +2413,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "strong",
-       "text": "27 General Graardor"
+       "text": "32 General Graardor"
       },
       {
        "player": "wetcarr0t",
@@ -3261,7 +3263,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "326k xp crafting"
+       "text": "461k xp crafting"
       },
       {
        "player": "PuruFS",
@@ -3289,7 +3291,7 @@
    "metric": "crafting",
    "totals": {
     "red": 71645,
-    "green": 1732396
+    "green": 1867833
    }
   },
   {
