@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T18:30:30.000Z",
+ "generatedAt": "2026-12-06T18:40:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T18:30:30.000Z",
-   "end": "2026-12-06T18:30:30.000Z"
+   "start": "2026-12-05T18:40:31.000Z",
+   "end": "2026-12-06T18:40:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T18:30:30.000Z"
+   "end": "2026-12-06T18:40:31.000Z"
   }
  },
  "players": {
@@ -96,28 +96,28 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T18:28:04.590Z",
-    "lastChangedAt": "2026-12-06T18:28:04.590Z",
+    "updatedAt": "2026-12-06T18:38:12.880Z",
+    "lastChangedAt": "2026-12-06T18:38:12.880Z",
     "stale": false,
-    "recentXp": 2011691,
-    "longerXp": 1839018,
+    "recentXp": 2062771,
+    "longerXp": 1890098,
     "recentTop": [
      "19 GotR games",
-     "10 Wintertodt",
+     "12 Wintertodt",
      "2 Scurrius",
      "1 Barrows chests",
      "378k xp agility",
      "281k xp thieving",
-     "248k xp smithing"
+     "251k xp firemaking"
     ],
     "longerTop": [
      "19 GotR games",
-     "10 Wintertodt",
+     "12 Wintertodt",
      "2 Scurrius",
      "1 Barrows chests",
      "281k xp thieving",
-     "248k xp smithing",
-     "220k xp magic"
+     "251k xp firemaking",
+     "248k xp smithing"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -206,31 +206,31 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-06T18:04:12.368Z",
-    "lastChangedAt": "2026-12-06T18:04:12.368Z",
+    "updatedAt": "2026-12-06T18:31:57.757Z",
+    "lastChangedAt": "2026-12-06T18:31:57.757Z",
     "stale": false,
-    "recentXp": 1328547,
-    "longerXp": 1291763,
+    "recentXp": 1367293,
+    "longerXp": 1330509,
     "recentTop": [
-     "42 Calvarion",
+     "55 Calvarion",
      "31 Scurrius",
      "31 Royal Titans",
      "1 Phantom Muspah",
      "349k xp farming",
-     "272k xp agility",
-     "258k xp ranged"
+     "275k xp strength",
+     "272k xp agility"
     ],
     "longerTop": [
-     "42 Calvarion",
+     "55 Calvarion",
      "31 Scurrius",
      "31 Royal Titans",
      "1 Phantom Muspah",
      "313k xp farming",
-     "272k xp agility",
-     "258k xp ranged"
+     "275k xp strength",
+     "272k xp agility"
     ],
-    "clogRecent": 0,
-    "clogLonger": 0
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "Girt",
@@ -288,24 +288,24 @@
    },
    {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T18:23:11.084Z",
-    "lastChangedAt": "2026-12-06T18:23:11.084Z",
+    "updatedAt": "2026-12-06T18:38:18.994Z",
+    "lastChangedAt": "2026-12-06T18:38:18.994Z",
     "stale": false,
-    "recentXp": 954826,
-    "longerXp": 954826,
+    "recentXp": 1029407,
+    "longerXp": 1029407,
     "recentTop": [
-     "21 Wintertodt",
+     "24 Wintertodt",
      "14 Scurrius",
      "9 GotR games",
-     "467k xp firemaking",
+     "534k xp firemaking",
      "159k xp farming",
      "76k xp agility"
     ],
     "longerTop": [
-     "21 Wintertodt",
+     "24 Wintertodt",
      "14 Scurrius",
      "9 GotR games",
-     "467k xp firemaking",
+     "534k xp firemaking",
      "159k xp farming",
      "76k xp agility"
     ],
@@ -797,7 +797,7 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-06T15:01:59.316Z",
+    "updatedAt": "2026-12-06T18:32:55.737Z",
     "lastChangedAt": "2026-12-06T10:28:09.655Z",
     "stale": false,
     "recentXp": 239462,
@@ -1019,7 +1019,7 @@
    "unit": "xp",
    "metric": "agility",
    "totals": {
-    "red": 1853074,
+    "red": 1853560,
     "green": 2329
    }
   },
@@ -1054,13 +1054,13 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
-       "text": "21 Wintertodt"
+       "text": "24 Wintertodt"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "10 Wintertodt"
+       "text": "12 Wintertodt"
       },
       {
        "player": "liymxd",
@@ -1095,7 +1095,7 @@
    "unit": "kc",
    "metric": "wintertodt",
    "totals": {
-    "red": 93,
+    "red": 98,
     "green": 0
    }
   },
@@ -1974,7 +1974,7 @@
    "unit": "xp",
    "metric": "construction",
    "totals": {
-    "red": 15823,
+    "red": 17755,
     "green": 2053204
    }
   },
@@ -2029,7 +2029,7 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "18k xp woodcutting"
+       "text": "20k xp woodcutting"
       }
      ]
     },
@@ -2908,7 +2908,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "strong",
-       "text": "42 Calvarion"
+       "text": "55 Calvarion"
       }
      ]
     },
