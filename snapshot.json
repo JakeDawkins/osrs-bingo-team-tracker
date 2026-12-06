@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T20:30:32.000Z",
+ "generatedAt": "2026-12-06T20:40:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T20:30:32.000Z",
-   "end": "2026-12-06T20:30:32.000Z"
+   "start": "2026-12-05T20:40:31.000Z",
+   "end": "2026-12-06T20:40:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T20:30:32.000Z"
+   "end": "2026-12-06T20:40:31.000Z"
   }
  },
  "players": {
@@ -68,16 +68,16 @@
    },
    {
     "name": "prae rafras",
-    "updatedAt": "2026-12-06T19:37:02.210Z",
-    "lastChangedAt": "2026-12-06T19:37:02.210Z",
+    "updatedAt": "2026-12-06T20:36:31.710Z",
+    "lastChangedAt": "2026-12-06T20:36:31.710Z",
     "stale": false,
-    "recentXp": 2445828,
-    "longerXp": 1441352,
+    "recentXp": 2503666,
+    "longerXp": 1499190,
     "recentTop": [
      "17 Wintertodt",
      "16 Amoxliatl",
      "14 Barrows chests",
-     "3 GotR games",
+     "5 Moons chests",
      "1.01m xp farming",
      "394k xp agility",
      "340k xp firemaking"
@@ -86,13 +86,13 @@
      "17 Wintertodt",
      "16 Amoxliatl",
      "14 Barrows chests",
-     "3 GotR games",
+     "5 Moons chests",
      "394k xp agility",
      "340k xp firemaking",
      "243k xp thieving"
     ],
-    "clogRecent": 0,
-    "clogLonger": 0
+    "clogRecent": 2,
+    "clogLonger": 2
    },
    {
     "name": "kendarthe0rc",
@@ -503,7 +503,7 @@
     "updatedAt": "2026-12-06T19:19:59.282Z",
     "lastChangedAt": "2026-12-06T19:19:59.282Z",
     "stale": false,
-    "recentXp": 1966031,
+    "recentXp": 1941759,
     "longerXp": 1572940,
     "recentTop": [
      "216 Chaos Elemental",
@@ -692,24 +692,24 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-06T19:23:55.191Z",
-    "lastChangedAt": "2026-12-06T19:23:55.191Z",
+    "updatedAt": "2026-12-06T20:30:48.084Z",
+    "lastChangedAt": "2026-12-06T20:30:48.084Z",
     "stale": false,
-    "recentXp": 635093,
-    "longerXp": 558629,
+    "recentXp": 690940,
+    "longerXp": 614476,
     "recentTop": [
-     "44 Tempoross",
+     "52 Tempoross",
      "38 Scurrius",
      "3 Amoxliatl",
-     "289k xp fishing",
+     "342k xp fishing",
      "180k xp crafting",
      "54k xp attack"
     ],
     "longerTop": [
-     "44 Tempoross",
+     "52 Tempoross",
      "38 Scurrius",
      "3 Amoxliatl",
-     "287k xp fishing",
+     "339k xp fishing",
      "176k xp crafting",
      "50k xp attack"
     ],
@@ -1480,12 +1480,19 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "active",
+     "evidence": [
+      {
+       "player": "prae rafras",
+       "window": "24h",
+       "strength": "strong",
+       "text": "3 Zalcano"
+      }
+     ]
     },
     "green": {
      "peopleNow": 0,
@@ -2516,12 +2523,19 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "active",
+     "evidence": [
+      {
+       "player": "prae rafras",
+       "window": "24h",
+       "strength": "strong",
+       "text": "5 Moons chests"
+      }
+     ]
     },
     "green": {
      "peopleNow": 10,
@@ -2760,7 +2774,7 @@
    "unit": "xp",
    "metric": "smithing",
    "totals": {
-    "red": 1608771,
+    "red": 1608911,
     "green": 1568648
    }
   },
@@ -3347,7 +3361,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "44 Tempoross"
+       "text": "52 Tempoross"
       },
       {
        "player": "PuruFS",
@@ -3369,7 +3383,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 151
+    "green": 159
    }
   }
  ]
