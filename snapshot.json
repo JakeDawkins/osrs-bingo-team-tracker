@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T01:10:28.000Z",
+ "generatedAt": "2026-12-06T01:20:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T01:10:28.000Z",
-   "end": "2026-12-06T01:10:28.000Z"
+   "start": "2026-12-05T01:20:31.000Z",
+   "end": "2026-12-06T01:20:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-29T01:10:28.000Z",
-   "end": "2026-12-06T01:10:28.000Z"
+   "start": "2026-11-29T01:20:31.000Z",
+   "end": "2026-12-06T01:20:31.000Z"
   }
  },
  "players": {
@@ -505,7 +505,7 @@
     "lastChangedAt": "2026-12-05T22:52:34.531Z",
     "stale": false,
     "recentXp": 88805,
-    "longerXp": 1531245,
+    "longerXp": 1496582,
     "recentTop": [
      "15 Brutus",
      "4 Amoxliatl",
@@ -517,8 +517,8 @@
      "44 Brutus",
      "11 Scurrius",
      "8 Hueycoatl",
-     "7 Barrows chests",
-     "251k xp hitpoints",
+     "6 Amoxliatl",
+     "242k xp hitpoints",
      "234k xp ranged",
      "233k xp attack"
     ],
@@ -977,7 +977,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "80k xp slayer"
+       "text": "75k xp slayer"
       }
      ]
     }
@@ -1165,7 +1165,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "80k xp slayer"
+       "text": "75k xp slayer"
       }
      ]
     }
@@ -1352,7 +1352,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "strong",
-       "text": "7 Barrows chests"
+       "text": "6 Barrows chests"
       }
      ]
     }
@@ -2440,7 +2440,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "80k xp slayer"
+       "text": "75k xp slayer"
       }
      ]
     }
