@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T03:40:32.000Z",
+ "generatedAt": "2026-12-06T03:50:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T03:40:32.000Z",
-   "end": "2026-12-06T03:40:32.000Z"
+   "start": "2026-12-05T03:50:29.000Z",
+   "end": "2026-12-06T03:50:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-29T03:40:32.000Z",
-   "end": "2026-12-06T03:40:32.000Z"
+   "start": "2026-11-29T03:50:29.000Z",
+   "end": "2026-12-06T03:50:29.000Z"
   }
  },
  "players": {
@@ -44,16 +44,16 @@
     "updatedAt": "2026-12-06T02:25:17.751Z",
     "lastChangedAt": "2026-12-06T02:25:17.751Z",
     "stale": false,
-    "recentXp": 3042156,
+    "recentXp": 2737089,
     "longerXp": 4096093,
     "recentTop": [
      "120 Maggot King",
-     "39 Vardorvis",
-     "29 Amoxliatl",
      "27 Phantom Muspah",
-     "1.24m xp strength",
-     "826k xp hitpoints",
-     "498k xp magic"
+     "25 Vardorvis",
+     "21 Royal Titans",
+     "1.12m xp strength",
+     "782k xp hitpoints",
+     "489k xp magic"
     ],
     "longerTop": [
      "195 Abyssal Sire",
@@ -144,8 +144,8 @@
     "updatedAt": "2026-12-06T03:40:32.099Z",
     "lastChangedAt": "2026-12-06T03:40:32.099Z",
     "stale": false,
-    "recentXp": 160670,
-    "longerXp": 629461,
+    "recentXp": 161622,
+    "longerXp": 630413,
     "recentTop": [
      "1 Giant Mole",
      "60k xp woodcutting",
@@ -712,7 +712,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "tracked",
-       "text": "40k xp agility"
+       "text": "24k xp agility"
       },
       {
        "player": "liymxd",
@@ -1189,7 +1189,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "strong",
-       "text": "39 Vardorvis"
+       "text": "25 Vardorvis"
       }
      ]
     },
@@ -1439,23 +1439,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 6,
-     "score": 1.4,
+     "score": 0.9,
      "guessOnly": false,
-     "activity": "possible",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "dr loads",
-       "window": "24h",
-       "strength": "partial",
-       "text": "3 Abyssal Sire"
-      },
       {
        "player": "DiscoSnail",
        "window": "longer",
        "strength": "partial",
        "text": "152 Kraken"
+      },
+      {
+       "player": "dr loads",
+       "window": "longer",
+       "strength": "partial",
+       "text": "195 Abyssal Sire"
       },
       {
        "player": "IR0N RYAN",
@@ -1610,23 +1610,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 3,
-     "score": 2.9,
+     "score": 1.9,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
-      {
-       "player": "dr loads",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "29 Amoxliatl"
-      },
       {
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
        "text": "24 Amoxliatl"
+      },
+      {
+       "player": "dr loads",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "29 Amoxliatl"
       },
       {
        "player": "kendarthe0rc",
@@ -2020,17 +2020,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 1,
-     "score": 0.65,
+     "score": 0.15,
      "guessOnly": false,
-     "activity": "possible",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "dr loads",
-       "window": "24h",
+       "window": "longer",
        "strength": "partial",
-       "text": "3 Abyssal Sire"
+       "text": "195 Abyssal Sire"
       }
      ]
     },
