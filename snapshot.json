@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T07:23:43.000Z",
+ "generatedAt": "2026-12-06T07:30:27.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T07:23:43.000Z",
-   "end": "2026-12-06T07:23:43.000Z"
+   "start": "2026-12-05T07:30:27.000Z",
+   "end": "2026-12-06T07:30:27.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T07:23:43.000Z"
+   "end": "2026-12-06T07:30:27.000Z"
   }
  },
  "players": {
@@ -205,7 +205,7 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-06T06:54:01.621Z",
+    "updatedAt": "2026-12-06T07:25:56.926Z",
     "lastChangedAt": "2026-12-06T06:54:01.621Z",
     "stale": false,
     "recentXp": 809798,
