@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T16:30:30.000Z",
+ "generatedAt": "2026-12-06T16:40:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T16:30:30.000Z",
-   "end": "2026-12-06T16:30:30.000Z"
+   "start": "2026-12-05T16:40:35.000Z",
+   "end": "2026-12-06T16:40:35.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T16:30:30.000Z"
+   "end": "2026-12-06T16:40:35.000Z"
   }
  },
  "players": {
@@ -197,6 +197,30 @@
     "clogLonger": 3
    },
    {
+    "name": "Girt",
+    "updatedAt": "2026-12-06T16:36:31.741Z",
+    "lastChangedAt": "2026-12-06T16:36:31.741Z",
+    "stale": false,
+    "recentXp": 1037957,
+    "longerXp": 1030597,
+    "recentTop": [
+     "29 Wintertodt",
+     "7 Barrows chests",
+     "556k xp firemaking",
+     "360k xp farming",
+     "37k xp fletching"
+    ],
+    "longerTop": [
+     "29 Wintertodt",
+     "7 Barrows chests",
+     "556k xp firemaking",
+     "353k xp farming",
+     "37k xp fletching"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-06T14:40:21.830Z",
     "lastChangedAt": "2026-12-06T07:50:28.373Z",
@@ -303,30 +327,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
-   },
-   {
-    "name": "Girt",
-    "updatedAt": "2026-12-06T15:19:09.046Z",
-    "lastChangedAt": "2026-12-06T08:42:18.341Z",
-    "stale": false,
-    "recentXp": 795465,
-    "longerXp": 788105,
-    "recentTop": [
-     "18 Wintertodt",
-     "7 Barrows chests",
-     "360k xp farming",
-     "340k xp firemaking",
-     "27k xp agility"
-    ],
-    "longerTop": [
-     "18 Wintertodt",
-     "7 Barrows chests",
-     "353k xp farming",
-     "340k xp firemaking",
-     "27k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "ImChill",
@@ -1022,7 +1022,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "18 Wintertodt"
+       "text": "29 Wintertodt"
       },
       {
        "player": "IR0N RYAN",
@@ -1045,7 +1045,7 @@
    "unit": "kc",
    "metric": "wintertodt",
    "totals": {
-    "red": 40,
+    "red": 51,
     "green": 0
    }
   },
@@ -1954,7 +1954,7 @@
    "unit": "xp",
    "metric": "construction",
    "totals": {
-    "red": 5705,
+    "red": 6137,
     "green": 2043021
    }
   },
@@ -2003,7 +2003,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "guess",
-       "text": "15k xp woodcutting"
+       "text": "25k xp woodcutting"
       }
      ]
     },
