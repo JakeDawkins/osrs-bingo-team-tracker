@@ -24,6 +24,9 @@
     },
     "mole": {
       "team": "red"
+    },
+    "bloodshard": {
+      "team": "red"
     }
   }
 }
