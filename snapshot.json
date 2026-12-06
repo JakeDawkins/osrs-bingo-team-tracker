@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T16:20:28.000Z",
+ "generatedAt": "2026-12-06T16:30:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T16:20:28.000Z",
-   "end": "2026-12-06T16:20:28.000Z"
+   "start": "2026-12-05T16:30:30.000Z",
+   "end": "2026-12-06T16:30:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T16:20:28.000Z"
+   "end": "2026-12-06T16:30:30.000Z"
   }
  },
  "players": {
@@ -385,6 +385,30 @@
     "clogLonger": 2
    },
    {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-06T16:23:36.358Z",
+    "lastChangedAt": "2026-12-06T16:23:36.358Z",
+    "stale": false,
+    "recentXp": 580920,
+    "longerXp": 580920,
+    "recentTop": [
+     "9 GotR games",
+     "8 Wintertodt",
+     "179k xp firemaking",
+     "159k xp farming",
+     "76k xp agility"
+    ],
+    "longerTop": [
+     "9 GotR games",
+     "8 Wintertodt",
+     "179k xp firemaking",
+     "159k xp farming",
+     "76k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "liymxd",
     "updatedAt": "2026-12-06T14:39:57.524Z",
     "lastChangedAt": "2026-12-06T11:39:00.710Z",
@@ -411,28 +435,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
-   },
-   {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T15:25:49.149Z",
-    "lastChangedAt": "2026-12-06T15:25:49.149Z",
-    "stale": false,
-    "recentXp": 383821,
-    "longerXp": 383821,
-    "recentTop": [
-     "9 GotR games",
-     "159k xp farming",
-     "76k xp agility",
-     "70k xp thieving"
-    ],
-    "longerTop": [
-     "9 GotR games",
-     "159k xp farming",
-     "76k xp agility",
-     "70k xp thieving"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "Menasos",
@@ -1004,11 +1006,11 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 2.6,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 3.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "Bird Baff",
@@ -1021,6 +1023,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "18 Wintertodt"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "8 Wintertodt"
       }
      ]
     },
@@ -1037,7 +1045,7 @@
    "unit": "kc",
    "metric": "wintertodt",
    "totals": {
-    "red": 32,
+    "red": 40,
     "green": 0
    }
   },
@@ -1946,7 +1954,7 @@
    "unit": "xp",
    "metric": "construction",
    "totals": {
-    "red": 4085,
+    "red": 5705,
     "green": 2043021
    }
   },
