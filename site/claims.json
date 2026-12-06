@@ -3,6 +3,9 @@
   "claims": {
     "farming": {
       "team": "green"
+    },
+    "amox": {
+      "team": "green"
     }
   }
 }
