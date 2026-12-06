@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T17:10:28.000Z",
+ "generatedAt": "2026-12-06T17:20:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T17:10:28.000Z",
-   "end": "2026-12-06T17:10:28.000Z"
+   "start": "2026-12-05T17:20:31.000Z",
+   "end": "2026-12-06T17:20:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T17:10:28.000Z"
+   "end": "2026-12-06T17:20:31.000Z"
   }
  },
  "players": {
@@ -197,6 +197,32 @@
     "clogLonger": 3
    },
    {
+    "name": "Mobbiinn",
+    "updatedAt": "2026-12-06T17:17:47.890Z",
+    "lastChangedAt": "2026-12-06T17:17:47.890Z",
+    "stale": false,
+    "recentXp": 1210249,
+    "longerXp": 1173465,
+    "recentTop": [
+     "42 Calvarion",
+     "31 Royal Titans",
+     "1 Phantom Muspah",
+     "349k xp farming",
+     "272k xp agility",
+     "258k xp ranged"
+    ],
+    "longerTop": [
+     "42 Calvarion",
+     "31 Royal Titans",
+     "1 Phantom Muspah",
+     "313k xp farming",
+     "272k xp agility",
+     "258k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "Girt",
     "updatedAt": "2026-12-06T16:59:36.771Z",
     "lastChangedAt": "2026-12-06T16:59:36.771Z",
@@ -216,32 +242,6 @@
      "634k xp firemaking",
      "353k xp farming",
      "43k xp fletching"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
-    "name": "Mobbiinn",
-    "updatedAt": "2026-12-06T14:40:21.830Z",
-    "lastChangedAt": "2026-12-06T07:50:28.373Z",
-    "stale": false,
-    "recentXp": 903816,
-    "longerXp": 867032,
-    "recentTop": [
-     "42 Calvarion",
-     "31 Royal Titans",
-     "1 Phantom Muspah",
-     "349k xp farming",
-     "272k xp agility",
-     "163k xp strength"
-    ],
-    "longerTop": [
-     "42 Calvarion",
-     "31 Royal Titans",
-     "1 Phantom Muspah",
-     "313k xp farming",
-     "272k xp agility",
-     "163k xp strength"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -303,6 +303,30 @@
     "clogLonger": 0
    },
    {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-06T17:15:44.138Z",
+    "lastChangedAt": "2026-12-06T17:15:44.138Z",
+    "stale": false,
+    "recentXp": 822303,
+    "longerXp": 822303,
+    "recentTop": [
+     "18 Wintertodt",
+     "9 GotR games",
+     "398k xp firemaking",
+     "159k xp farming",
+     "76k xp agility"
+    ],
+    "longerTop": [
+     "18 Wintertodt",
+     "9 GotR games",
+     "398k xp firemaking",
+     "159k xp farming",
+     "76k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "Bird Baff",
     "updatedAt": "2026-12-06T14:40:03.682Z",
     "lastChangedAt": "2026-12-06T09:13:33.846Z",
@@ -327,30 +351,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
-   },
-   {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T16:59:38.206Z",
-    "lastChangedAt": "2026-12-06T16:59:38.206Z",
-    "stale": false,
-    "recentXp": 752121,
-    "longerXp": 752121,
-    "recentTop": [
-     "15 Wintertodt",
-     "9 GotR games",
-     "335k xp firemaking",
-     "159k xp farming",
-     "76k xp agility"
-    ],
-    "longerTop": [
-     "15 Wintertodt",
-     "9 GotR games",
-     "335k xp firemaking",
-     "159k xp farming",
-     "76k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "ImChill",
@@ -620,15 +620,15 @@
    },
    {
     "name": "Siehre",
-    "updatedAt": "2026-12-06T15:01:47.872Z",
-    "lastChangedAt": "2026-12-06T07:01:57.240Z",
+    "updatedAt": "2026-12-06T17:10:31.176Z",
+    "lastChangedAt": "2026-12-06T17:10:31.176Z",
     "stale": false,
-    "recentXp": 912266,
-    "longerXp": 152454,
+    "recentXp": 930365,
+    "longerXp": 170553,
     "recentTop": [
      "190 Shellbane Gryphon",
      "25 Amoxliatl",
-     "8 Tempoross",
+     "9 Tempoross",
      "1 Moons chests",
      "356k xp strength",
      "151k xp prayer",
@@ -636,11 +636,11 @@
     ],
     "longerTop": [
      "25 Amoxliatl",
-     "8 Tempoross",
+     "9 Tempoross",
      "1 Moons chests",
      "1 Skotizo",
+     "71k xp fishing",
      "64k xp strength",
-     "63k xp fishing",
      "22k xp hitpoints"
     ],
     "clogRecent": 2,
@@ -1030,7 +1030,7 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
-       "text": "15 Wintertodt"
+       "text": "18 Wintertodt"
       }
      ]
     },
@@ -1047,7 +1047,7 @@
    "unit": "kc",
    "metric": "wintertodt",
    "totals": {
-    "red": 62,
+    "red": 65,
     "green": 0
    }
   },
@@ -1956,8 +1956,8 @@
    "unit": "xp",
    "metric": "construction",
    "totals": {
-    "red": 10208,
-    "green": 2043021
+    "red": 11535,
+    "green": 2053204
    }
   },
   {
@@ -1995,9 +1995,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 0.45,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 0.91,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2006,6 +2006,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "29k xp woodcutting"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "guess",
+       "text": "15k xp woodcutting"
       }
      ]
     },
@@ -3179,7 +3185,7 @@
        "player": "Siehre",
        "window": "24h",
        "strength": "tracked",
-       "text": "8 Tempoross"
+       "text": "9 Tempoross"
       }
      ]
     }
@@ -3189,7 +3195,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 113
+    "green": 114
    }
   }
  ]
