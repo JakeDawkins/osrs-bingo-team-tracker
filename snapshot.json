@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T19:40:31.000Z",
+ "generatedAt": "2026-12-06T19:50:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,27 +27,27 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T19:40:31.000Z",
-   "end": "2026-12-06T19:40:31.000Z"
+   "start": "2026-12-05T19:50:28.000Z",
+   "end": "2026-12-06T19:50:28.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T19:40:31.000Z"
+   "end": "2026-12-06T19:50:28.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "matut0",
-    "updatedAt": "2026-12-06T19:32:36.251Z",
-    "lastChangedAt": "2026-12-06T18:50:17.685Z",
+    "updatedAt": "2026-12-06T19:48:55.631Z",
+    "lastChangedAt": "2026-12-06T19:48:55.631Z",
     "stale": false,
-    "recentXp": 2463638,
-    "longerXp": 1715558,
+    "recentXp": 2503850,
+    "longerXp": 1755770,
     "recentTop": [
      "11 GotR games",
-     "6 Wintertodt",
+     "8 Wintertodt",
      "5 Scurrius",
      "1 Barrows chests",
      "1.28m xp farming",
@@ -56,7 +56,7 @@
     ],
     "longerTop": [
      "11 GotR games",
-     "6 Wintertodt",
+     "8 Wintertodt",
      "5 Scurrius",
      "1 Barrows chests",
      "532k xp farming",
@@ -1086,7 +1086,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "6 Wintertodt"
+       "text": "8 Wintertodt"
       },
       {
        "player": "prae rafras",
@@ -1121,7 +1121,7 @@
    "unit": "kc",
    "metric": "wintertodt",
    "totals": {
-    "red": 202,
+    "red": 204,
     "green": 0
    }
   },
