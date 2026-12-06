@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T20:00:32.000Z",
+ "generatedAt": "2026-12-06T20:10:27.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T20:00:32.000Z",
-   "end": "2026-12-06T20:00:32.000Z"
+   "start": "2026-12-05T20:10:27.000Z",
+   "end": "2026-12-06T20:10:27.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T20:00:32.000Z"
+   "end": "2026-12-06T20:10:27.000Z"
   }
  },
  "players": {
@@ -313,6 +313,34 @@
     "clogLonger": 0
    },
    {
+    "name": "liymxd",
+    "updatedAt": "2026-12-06T19:59:33.583Z",
+    "lastChangedAt": "2026-12-06T19:59:33.583Z",
+    "stale": false,
+    "recentXp": 876801,
+    "longerXp": 875469,
+    "recentTop": [
+     "25 Royal Titans",
+     "22 Giant Mole",
+     "15 Wintertodt",
+     "14 Scurrius",
+     "345k xp firemaking",
+     "131k xp smithing",
+     "105k xp strength"
+    ],
+    "longerTop": [
+     "25 Royal Titans",
+     "22 Giant Mole",
+     "15 Wintertodt",
+     "14 Scurrius",
+     "345k xp firemaking",
+     "131k xp smithing",
+     "105k xp strength"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "ImChill",
     "updatedAt": "2026-12-06T19:08:12.213Z",
     "lastChangedAt": "2026-12-06T18:48:58.419Z",
@@ -339,34 +367,6 @@
     ],
     "clogRecent": 3,
     "clogLonger": 3
-   },
-   {
-    "name": "liymxd",
-    "updatedAt": "2026-12-06T19:59:33.583Z",
-    "lastChangedAt": "2026-12-06T19:59:33.583Z",
-    "stale": false,
-    "recentXp": 857600,
-    "longerXp": 856268,
-    "recentTop": [
-     "25 Royal Titans",
-     "22 Giant Mole",
-     "15 Wintertodt",
-     "14 Scurrius",
-     "345k xp firemaking",
-     "131k xp smithing",
-     "105k xp strength"
-    ],
-    "longerTop": [
-     "25 Royal Titans",
-     "22 Giant Mole",
-     "15 Wintertodt",
-     "14 Scurrius",
-     "345k xp firemaking",
-     "131k xp smithing",
-     "105k xp strength"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
    },
    {
     "name": "Reinagayde",
@@ -896,9 +896,7 @@
   ]
  },
  "errors": {
-  "red": [
-   "liymxd: The read operation timed out"
-  ],
+  "red": [],
   "green": []
  },
  "tiles": [
@@ -2034,9 +2032,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
-     "peopleLonger": 4,
-     "score": 1.82,
+     "peopleNow": 5,
+     "peopleLonger": 5,
+     "score": 2.27,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2057,6 +2055,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "17k xp woodcutting"
+      },
+      {
+       "player": "liymxd",
+       "window": "24h",
+       "strength": "guess",
+       "text": "31k xp woodcutting"
       },
       {
        "player": "surelythiskc",
