@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T21:20:29.000Z",
+ "generatedAt": "2026-12-06T21:30:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T21:20:29.000Z",
-   "end": "2026-12-06T21:20:29.000Z"
+   "start": "2026-12-05T21:30:31.000Z",
+   "end": "2026-12-06T21:30:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T21:20:29.000Z"
+   "end": "2026-12-06T21:30:31.000Z"
   }
  },
  "players": {
@@ -500,11 +500,11 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-06T21:11:42.048Z",
-    "lastChangedAt": "2026-12-06T21:07:00.662Z",
+    "updatedAt": "2026-12-06T21:24:10.101Z",
+    "lastChangedAt": "2026-12-06T21:24:10.101Z",
     "stale": false,
-    "recentXp": 2044438,
-    "longerXp": 1675619,
+    "recentXp": 2043551,
+    "longerXp": 1686179,
     "recentTop": [
      "216 Chaos Elemental",
      "49 Zulrah",
@@ -2387,17 +2387,23 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 2.6,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 3.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "Darrow Sins",
        "window": "24h",
        "strength": "strong",
        "text": "19 K'ril"
+      },
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "strong",
+       "text": "5 General Graardor"
       },
       {
        "player": "wetcarr0t",
