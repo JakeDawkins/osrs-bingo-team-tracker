@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T23:30:29.000Z",
+ "generatedAt": "2026-12-06T23:40:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T23:30:29.000Z",
-   "end": "2026-12-06T23:30:29.000Z"
+   "start": "2026-12-05T23:40:32.000Z",
+   "end": "2026-12-06T23:40:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T23:30:29.000Z"
+   "end": "2026-12-06T23:40:32.000Z"
   }
  },
  "players": {
@@ -344,11 +344,11 @@
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T22:41:11.535Z",
-    "lastChangedAt": "2026-12-06T22:41:11.535Z",
+    "updatedAt": "2026-12-06T23:30:50.302Z",
+    "lastChangedAt": "2026-12-06T23:30:50.302Z",
     "stale": false,
-    "recentXp": 882463,
-    "longerXp": 881131,
+    "recentXp": 913721,
+    "longerXp": 912389,
     "recentTop": [
      "25 Royal Titans",
      "22 Giant Mole",
@@ -529,6 +529,34 @@
     "clogLonger": 1
    },
    {
+    "name": "alpheta314",
+    "updatedAt": "2026-12-06T23:35:52.755Z",
+    "lastChangedAt": "2026-12-06T23:35:52.755Z",
+    "stale": false,
+    "recentXp": 1710540,
+    "longerXp": 1244350,
+    "recentTop": [
+     "45 Amoxliatl",
+     "16 Phantom Muspah",
+     "8 ToA expert",
+     "1 Moons chests",
+     "409k xp hitpoints",
+     "318k xp ranged",
+     "304k xp strength"
+    ],
+    "longerTop": [
+     "45 Amoxliatl",
+     "16 Phantom Muspah",
+     "6 ToA expert",
+     "1 Moons chests",
+     "270k xp farming",
+     "267k xp ranged",
+     "266k xp hitpoints"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "J usti",
     "updatedAt": "2026-12-06T20:21:22.168Z",
     "lastChangedAt": "2026-12-06T20:21:22.168Z",
@@ -583,34 +611,6 @@
     ],
     "clogRecent": 3,
     "clogLonger": 3
-   },
-   {
-    "name": "alpheta314",
-    "updatedAt": "2026-12-06T15:01:32.705Z",
-    "lastChangedAt": "2026-12-06T10:15:05.577Z",
-    "stale": false,
-    "recentXp": 1449657,
-    "longerXp": 983467,
-    "recentTop": [
-     "45 Amoxliatl",
-     "16 Phantom Muspah",
-     "5 ToA expert",
-     "1 Moons chests",
-     "335k xp hitpoints",
-     "270k xp farming",
-     "251k xp ranged"
-    ],
-    "longerTop": [
-     "45 Amoxliatl",
-     "16 Phantom Muspah",
-     "3 ToA expert",
-     "1 Moons chests",
-     "270k xp farming",
-     "201k xp strength",
-     "200k xp ranged"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
    },
    {
     "name": "oDapperDano",
@@ -1035,7 +1035,7 @@
    "metric": "agility",
    "totals": {
     "red": 1855558,
-    "green": 2338
+    "green": 2353
    }
   },
   {
@@ -2081,7 +2081,7 @@
    "metric": "construction",
    "totals": {
     "red": 34767,
-    "green": 2056788
+    "green": 2056838
    }
   },
   {
@@ -2147,7 +2147,7 @@
        "player": "liymxd",
        "window": "24h",
        "strength": "guess",
-       "text": "37k xp woodcutting"
+       "text": "65k xp woodcutting"
       },
       {
        "player": "surelythiskc",
@@ -2588,7 +2588,7 @@
    "unit": "xp",
    "metric": "farming",
    "totals": {
-    "red": 2947274,
+    "red": 2949133,
     "green": 2322849
    }
   },
@@ -3129,7 +3129,7 @@
        "player": "alpheta314",
        "window": "24h",
        "strength": "strong",
-       "text": "5 ToA expert"
+       "text": "8 ToA expert"
       }
      ]
     }
