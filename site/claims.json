@@ -27,6 +27,9 @@
     },
     "bloodshard": {
       "team": "red"
+    },
+    "enhcrystal": {
+      "team": "red"
     }
   }
 }
