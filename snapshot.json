@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T12:50:34.000Z",
+ "generatedAt": "2026-12-06T13:00:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T12:50:34.000Z",
-   "end": "2026-12-06T12:50:34.000Z"
+   "start": "2026-12-05T13:00:36.000Z",
+   "end": "2026-12-06T13:00:36.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T12:50:34.000Z"
+   "end": "2026-12-06T13:00:36.000Z"
   }
  },
  "players": {
@@ -92,7 +92,7 @@
    },
    {
     "name": "prae rafras",
-    "updatedAt": "2026-12-06T12:38:26.014Z",
+    "updatedAt": "2026-12-06T13:00:02.590Z",
     "lastChangedAt": "2026-12-06T10:00:35.050Z",
     "stale": false,
     "recentXp": 2062578,
@@ -118,13 +118,13 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-06T12:47:39.885Z",
-    "lastChangedAt": "2026-12-06T12:47:39.885Z",
+    "updatedAt": "2026-12-06T12:56:55.152Z",
+    "lastChangedAt": "2026-12-06T12:56:55.152Z",
     "stale": false,
-    "recentXp": 1778735,
-    "longerXp": 1030655,
+    "recentXp": 1788213,
+    "longerXp": 1040133,
     "recentTop": [
-     "6 GotR games",
+     "7 GotR games",
      "1 Barrows chests",
      "1 Hespori",
      "1.28m xp farming",
@@ -132,7 +132,7 @@
      "190k xp agility"
     ],
     "longerTop": [
-     "6 GotR games",
+     "7 GotR games",
      "1 Barrows chests",
      "1 Hespori",
      "532k xp farming",
@@ -224,7 +224,7 @@
    },
    {
     "name": "Reinagayde",
-    "updatedAt": "2026-12-06T12:38:23.679Z",
+    "updatedAt": "2026-12-06T12:59:58.392Z",
     "lastChangedAt": "2026-12-06T08:52:57.037Z",
     "stale": false,
     "recentXp": 864235,
@@ -1795,7 +1795,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "6 GotR games"
+       "text": "7 GotR games"
       },
       {
        "player": "prae rafras",
@@ -1837,7 +1837,7 @@
    "unit": "kc",
    "metric": "guardians_of_the_rift",
    "totals": {
-    "red": 86,
+    "red": 87,
     "green": 5
    }
   },
@@ -2938,7 +2938,7 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 58745,
+    "red": 59570,
     "green": 190627
    }
   },
