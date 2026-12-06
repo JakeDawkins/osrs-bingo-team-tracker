@@ -18,6 +18,9 @@
     },
     "barrows": {
       "team": "red"
+    },
+    "slayerhelm": {
+      "team": "red"
     }
   }
 }
