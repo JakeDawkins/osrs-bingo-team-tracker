@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T11:30:31.000Z",
+ "generatedAt": "2026-12-06T11:40:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T11:30:31.000Z",
-   "end": "2026-12-06T11:30:31.000Z"
+   "start": "2026-12-05T11:40:29.000Z",
+   "end": "2026-12-06T11:40:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T11:30:31.000Z"
+   "end": "2026-12-06T11:40:29.000Z"
   }
  },
  "players": {
@@ -97,7 +97,7 @@
     "updatedAt": "2026-12-06T11:02:24.838Z",
     "lastChangedAt": "2026-12-06T11:02:24.838Z",
     "stale": false,
-    "recentXp": 2029679,
+    "recentXp": 2000854,
     "longerXp": 1293335,
     "recentTop": [
      "6 GotR games",
@@ -170,14 +170,14 @@
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-12-06T11:09:16.450Z",
-    "lastChangedAt": "2026-12-06T11:09:16.450Z",
+    "updatedAt": "2026-12-06T11:39:05.480Z",
+    "lastChangedAt": "2026-12-06T11:39:05.480Z",
     "stale": false,
-    "recentXp": 1350583,
-    "longerXp": 1001259,
+    "recentXp": 1360721,
+    "longerXp": 1011397,
     "recentTop": [
      "33 Royal Titans",
-     "11 GotR games",
+     "12 GotR games",
      "1 Barrows chests",
      "349k xp farming",
      "342k xp thieving",
@@ -185,7 +185,7 @@
     ],
     "longerTop": [
      "33 Royal Titans",
-     "11 GotR games",
+     "12 GotR games",
      "1 Barrows chests",
      "342k xp thieving",
      "232k xp agility",
@@ -250,15 +250,15 @@
    },
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-06T11:09:07.917Z",
-    "lastChangedAt": "2026-12-06T11:09:07.917Z",
+    "updatedAt": "2026-12-06T11:39:05.164Z",
+    "lastChangedAt": "2026-12-06T11:39:05.164Z",
     "stale": false,
-    "recentXp": 841990,
-    "longerXp": 838925,
+    "recentXp": 858206,
+    "longerXp": 855141,
     "recentTop": [
      "55 Giant Mole",
      "30 Royal Titans",
-     "10 GotR games",
+     "12 GotR games",
      "6 Barrows chests",
      "321k xp farming",
      "125k xp smithing",
@@ -267,7 +267,7 @@
     "longerTop": [
      "55 Giant Mole",
      "30 Royal Titans",
-     "10 GotR games",
+     "12 GotR games",
      "6 Barrows chests",
      "319k xp farming",
      "125k xp smithing",
@@ -328,11 +328,11 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-06T11:09:14.654Z",
-    "lastChangedAt": "2026-12-06T11:09:14.654Z",
+    "updatedAt": "2026-12-06T11:39:08.137Z",
+    "lastChangedAt": "2026-12-06T11:39:08.137Z",
     "stale": false,
-    "recentXp": 707327,
-    "longerXp": 499950,
+    "recentXp": 729723,
+    "longerXp": 522346,
     "recentTop": [
      "51 Giant Mole",
      "37 Amoxliatl",
@@ -346,10 +346,10 @@
      "51 Giant Mole",
      "19 Royal Titans",
      "13 Barrows chests",
-     "8 GotR games",
+     "11 GotR games",
      "188k xp smithing",
-     "65k xp ranged",
-     "61k xp runecrafting"
+     "80k xp runecrafting",
+     "65k xp ranged"
     ],
     "clogRecent": 2,
     "clogLonger": 2
@@ -382,31 +382,31 @@
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T11:09:08.166Z",
-    "lastChangedAt": "2026-12-06T11:09:08.166Z",
+    "updatedAt": "2026-12-06T11:39:00.710Z",
+    "lastChangedAt": "2026-12-06T11:39:00.710Z",
     "stale": false,
-    "recentXp": 370732,
-    "longerXp": 369400,
+    "recentXp": 389637,
+    "longerXp": 388305,
     "recentTop": [
      "25 Royal Titans",
      "22 Giant Mole",
-     "9 GotR games",
+     "12 GotR games",
      "5 Barrows chests",
      "131k xp smithing",
-     "62k xp agility",
-     "57k xp strength"
+     "68k xp runecrafting",
+     "62k xp agility"
     ],
     "longerTop": [
      "25 Royal Titans",
      "22 Giant Mole",
-     "9 GotR games",
+     "12 GotR games",
      "5 Barrows chests",
      "131k xp smithing",
-     "62k xp agility",
-     "56k xp strength"
+     "68k xp runecrafting",
+     "62k xp agility"
     ],
-    "clogRecent": 0,
-    "clogLonger": 0
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "IR0N RYAN",
@@ -1047,7 +1047,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "249k xp combat, no boss KC"
+       "text": "220k xp combat, no boss KC"
       }
      ]
     },
@@ -1125,7 +1125,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "249k xp combat, no boss KC"
+       "text": "220k xp combat, no boss KC"
       }
      ]
     },
@@ -1762,13 +1762,13 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "tracked",
-       "text": "11 GotR games"
+       "text": "12 GotR games"
       },
       {
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "8 GotR games"
+       "text": "11 GotR games"
       },
       {
        "player": "IR0N RYAN",
@@ -1786,7 +1786,7 @@
        "player": "liymxd",
        "window": "24h",
        "strength": "tracked",
-       "text": "9 GotR games"
+       "text": "12 GotR games"
       },
       {
        "player": "prae rafras",
@@ -1804,7 +1804,7 @@
        "player": "surelythiskc",
        "window": "24h",
        "strength": "tracked",
-       "text": "10 GotR games"
+       "text": "12 GotR games"
       }
      ]
     },
@@ -1828,7 +1828,7 @@
    "unit": "kc",
    "metric": "guardians_of_the_rift",
    "totals": {
-    "red": 63,
+    "red": 72,
     "green": 5
    }
   },
@@ -2467,7 +2467,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "249k xp combat, no boss KC"
+       "text": "220k xp combat, no boss KC"
       }
      ]
     },
@@ -2917,7 +2917,7 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 44035,
+    "red": 48805,
     "green": 37040
    }
   },
@@ -2958,7 +2958,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "249k xp combat, no boss KC"
+       "text": "220k xp combat, no boss KC"
       },
       {
        "player": "prae rafras",
