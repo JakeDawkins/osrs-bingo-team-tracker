@@ -6,6 +6,9 @@
     },
     "amox": {
       "team": "green"
+    },
+    "jar": {
+      "team": "red"
     }
   }
 }
