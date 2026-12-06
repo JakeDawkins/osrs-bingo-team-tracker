@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T20:10:27.000Z",
+ "generatedAt": "2026-12-06T20:20:26.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T20:10:27.000Z",
-   "end": "2026-12-06T20:10:27.000Z"
+   "start": "2026-12-05T20:20:26.000Z",
+   "end": "2026-12-06T20:20:26.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T20:10:27.000Z"
+   "end": "2026-12-06T20:20:26.000Z"
   }
  },
  "players": {
@@ -260,27 +260,27 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-06T18:31:57.757Z",
-    "lastChangedAt": "2026-12-06T18:31:57.757Z",
+    "updatedAt": "2026-12-06T20:13:03.319Z",
+    "lastChangedAt": "2026-12-06T20:13:03.319Z",
     "stale": false,
-    "recentXp": 1367293,
-    "longerXp": 1330509,
+    "recentXp": 1407994,
+    "longerXp": 1371210,
     "recentTop": [
-     "55 Calvarion",
+     "71 Calvarion",
      "31 Scurrius",
      "31 Royal Titans",
      "1 Phantom Muspah",
      "349k xp farming",
-     "275k xp strength",
+     "306k xp strength",
      "272k xp agility"
     ],
     "longerTop": [
-     "55 Calvarion",
+     "71 Calvarion",
      "31 Scurrius",
      "31 Royal Titans",
      "1 Phantom Muspah",
      "313k xp farming",
-     "275k xp strength",
+     "306k xp strength",
      "272k xp agility"
     ],
     "clogRecent": 1,
@@ -503,7 +503,7 @@
     "updatedAt": "2026-12-06T19:19:59.282Z",
     "lastChangedAt": "2026-12-06T19:19:59.282Z",
     "stale": false,
-    "recentXp": 1972854,
+    "recentXp": 1966031,
     "longerXp": 1572940,
     "recentTop": [
      "216 Chaos Elemental",
@@ -637,6 +637,32 @@
     "clogLonger": 6
    },
    {
+    "name": "wetcarr0t",
+    "updatedAt": "2026-12-06T20:17:38.229Z",
+    "lastChangedAt": "2026-12-06T20:17:38.229Z",
+    "stale": false,
+    "recentXp": 816116,
+    "longerXp": 816116,
+    "recentTop": [
+     "44 Scurrius",
+     "16 Moons chests",
+     "3 Hueycoatl",
+     "489k xp crafting",
+     "167k xp strength",
+     "74k xp hitpoints"
+    ],
+    "longerTop": [
+     "44 Scurrius",
+     "16 Moons chests",
+     "3 Hueycoatl",
+     "489k xp crafting",
+     "167k xp strength",
+     "74k xp hitpoints"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "i like plant",
     "updatedAt": "2026-12-06T18:16:19.543Z",
     "lastChangedAt": "2026-12-06T12:00:20.653Z",
@@ -745,50 +771,26 @@
     "clogLonger": 4
    },
    {
-    "name": "wetcarr0t",
-    "updatedAt": "2026-12-06T18:05:44.628Z",
-    "lastChangedAt": "2026-12-06T18:05:44.628Z",
-    "stale": false,
-    "recentXp": 418771,
-    "longerXp": 418771,
-    "recentTop": [
-     "44 Scurrius",
-     "16 Moons chests",
-     "151k xp strength",
-     "114k xp crafting",
-     "69k xp hitpoints"
-    ],
-    "longerTop": [
-     "44 Scurrius",
-     "16 Moons chests",
-     "151k xp strength",
-     "114k xp crafting",
-     "69k xp hitpoints"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "bestie grae",
-    "updatedAt": "2026-12-06T17:01:46.569Z",
-    "lastChangedAt": "2026-12-06T17:01:46.569Z",
+    "updatedAt": "2026-12-06T20:20:04.010Z",
+    "lastChangedAt": "2026-12-06T20:20:04.010Z",
     "stale": false,
-    "recentXp": 331996,
-    "longerXp": 119733,
+    "recentXp": 412076,
+    "longerXp": 199813,
     "recentTop": [
+     "18 Tempoross",
      "17 Amoxliatl",
-     "7 Tempoross",
      "1 Barrows chests",
      "1 Moons chests",
      "228k xp farming",
-     "43k xp fishing",
+     "118k xp fishing",
      "43k xp defence"
     ],
     "longerTop": [
+     "18 Tempoross",
      "17 Amoxliatl",
-     "7 Tempoross",
      "1 Barrows chests",
-     "43k xp fishing",
+     "118k xp fishing",
      "43k xp defence",
      "16k xp farming"
     ],
@@ -1175,14 +1177,20 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 1.3,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 2.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
       {
        "player": "VitamineMe",
+       "window": "24h",
+       "strength": "strong",
+       "text": "3 Hueycoatl"
+      },
+      {
+       "player": "wetcarr0t",
        "window": "24h",
        "strength": "strong",
        "text": "3 Hueycoatl"
@@ -1994,7 +2002,7 @@
    "metric": "construction",
    "totals": {
     "red": 34767,
-    "green": 2054120
+    "green": 2054464
    }
   },
   {
@@ -2926,7 +2934,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "strong",
-       "text": "55 Calvarion"
+       "text": "71 Calvarion"
       }
      ]
     },
@@ -3174,7 +3182,7 @@
        "player": "wetcarr0t",
        "window": "24h",
        "strength": "tracked",
-       "text": "114k xp crafting"
+       "text": "489k xp crafting"
       }
      ]
     }
@@ -3184,7 +3192,7 @@
    "metric": "crafting",
    "totals": {
     "red": 71640,
-    "green": 1099036
+    "green": 1474006
    }
   },
   {
@@ -3296,7 +3304,7 @@
        "player": "bestie grae",
        "window": "24h",
        "strength": "tracked",
-       "text": "7 Tempoross"
+       "text": "18 Tempoross"
       },
       {
        "player": "Darrow Sins",
@@ -3336,7 +3344,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 140
+    "green": 151
    }
   }
  ]
