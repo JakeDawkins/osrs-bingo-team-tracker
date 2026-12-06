@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T13:40:29.000Z",
+ "generatedAt": "2026-12-06T13:50:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T13:40:29.000Z",
-   "end": "2026-12-06T13:40:29.000Z"
+   "start": "2026-12-05T13:50:29.000Z",
+   "end": "2026-12-06T13:50:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T13:40:29.000Z"
+   "end": "2026-12-06T13:50:29.000Z"
   }
  },
  "players": {
@@ -172,24 +172,24 @@
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-12-06T13:04:23.370Z",
-    "lastChangedAt": "2026-12-06T12:30:45.270Z",
+    "updatedAt": "2026-12-06T13:43:25.609Z",
+    "lastChangedAt": "2026-12-06T13:43:25.609Z",
     "stale": false,
-    "recentXp": 1366501,
-    "longerXp": 1017177,
+    "recentXp": 1447209,
+    "longerXp": 1097885,
     "recentTop": [
      "33 Royal Titans",
      "12 GotR games",
      "1 Barrows chests",
+     "422k xp thieving",
      "349k xp farming",
-     "342k xp thieving",
      "232k xp agility"
     ],
     "longerTop": [
      "33 Royal Titans",
      "12 GotR games",
      "1 Barrows chests",
-     "342k xp thieving",
+     "422k xp thieving",
      "232k xp agility",
      "174k xp smithing"
     ],
@@ -1575,7 +1575,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "tracked",
-       "text": "342k xp thieving"
+       "text": "422k xp thieving"
       },
       {
        "player": "kendarthe0rc",
@@ -1623,7 +1623,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 1219589,
+    "red": 1300297,
     "green": 93297
    }
   },
@@ -2027,7 +2027,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "342k xp thieving"
+       "text": "422k xp thieving"
       },
       {
        "player": "kendarthe0rc",
@@ -2967,7 +2967,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "342k xp thieving"
+       "text": "422k xp thieving"
       },
       {
        "player": "kendarthe0rc",
