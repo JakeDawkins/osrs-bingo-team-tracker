@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T15:30:28.000Z",
+ "generatedAt": "2026-12-06T15:40:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T15:30:28.000Z",
-   "end": "2026-12-06T15:30:28.000Z"
+   "start": "2026-12-05T15:40:29.000Z",
+   "end": "2026-12-06T15:40:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T15:30:28.000Z"
+   "end": "2026-12-06T15:40:29.000Z"
   }
  },
  "players": {
@@ -93,30 +93,6 @@
     "clogLonger": 3
    },
    {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T14:57:09.816Z",
-    "lastChangedAt": "2026-12-06T14:57:09.816Z",
-    "stale": false,
-    "recentXp": 2122480,
-    "longerXp": 1521853,
-    "recentTop": [
-     "19 GotR games",
-     "1 Barrows chests",
-     "699k xp thieving",
-     "378k xp agility",
-     "248k xp smithing"
-    ],
-    "longerTop": [
-     "19 GotR games",
-     "1 Barrows chests",
-     "281k xp thieving",
-     "248k xp smithing",
-     "205k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "prae rafras",
     "updatedAt": "2026-12-06T14:40:35.628Z",
     "lastChangedAt": "2026-12-06T10:00:35.050Z",
@@ -138,6 +114,30 @@
      "394k xp agility",
      "243k xp thieving",
      "220k xp smithing"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-06T14:57:09.816Z",
+    "lastChangedAt": "2026-12-06T14:57:09.816Z",
+    "stale": false,
+    "recentXp": 1694526,
+    "longerXp": 1521853,
+    "recentTop": [
+     "19 GotR games",
+     "1 Barrows chests",
+     "378k xp agility",
+     "281k xp thieving",
+     "248k xp smithing"
+    ],
+    "longerTop": [
+     "19 GotR games",
+     "1 Barrows chests",
+     "281k xp thieving",
+     "248k xp smithing",
+     "205k xp agility"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -566,7 +566,7 @@
    },
    {
     "name": "Darrow Sins",
-    "updatedAt": "2026-12-06T15:01:54.704Z",
+    "updatedAt": "2026-12-06T15:39:38.191Z",
     "lastChangedAt": "2026-12-06T15:01:54.704Z",
     "stale": false,
     "recentXp": 1003397,
@@ -1063,7 +1063,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "213k xp combat, no boss KC"
+       "text": "205k xp combat, no boss KC"
       }
      ]
     },
@@ -1141,7 +1141,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "213k xp combat, no boss KC"
+       "text": "205k xp combat, no boss KC"
       }
      ]
     },
@@ -1605,7 +1605,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "699k xp thieving"
+       "text": "281k xp thieving"
       },
       {
        "player": "matut0",
@@ -2069,7 +2069,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "699k xp thieving"
+       "text": "281k xp thieving"
       },
       {
        "player": "matut0",
@@ -2530,7 +2530,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "213k xp combat, no boss KC"
+       "text": "205k xp combat, no boss KC"
       }
      ]
     },
@@ -3027,13 +3027,13 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "699k xp thieving"
+       "text": "281k xp thieving"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "213k xp combat, no boss KC"
+       "text": "205k xp combat, no boss KC"
       },
       {
        "player": "matut0",
