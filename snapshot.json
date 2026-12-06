@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T23:10:30.000Z",
+ "generatedAt": "2026-12-06T23:18:23.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T23:10:30.000Z",
-   "end": "2026-12-06T23:10:30.000Z"
+   "start": "2026-12-05T23:18:23.000Z",
+   "end": "2026-12-06T23:18:23.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T23:10:30.000Z"
+   "end": "2026-12-06T23:18:23.000Z"
   }
  },
  "players": {
@@ -179,34 +179,6 @@
     "clogLonger": 1
    },
    {
-    "name": "dr loads",
-    "updatedAt": "2026-12-06T20:55:35.334Z",
-    "lastChangedAt": "2026-12-06T20:55:35.334Z",
-    "stale": false,
-    "recentXp": 1730744,
-    "longerXp": 964168,
-    "recentTop": [
-     "113 Calvarion",
-     "35 Maggot King",
-     "30 Phantom Muspah",
-     "26 General Graardor",
-     "549k xp strength",
-     "396k xp hitpoints",
-     "204k xp ranged"
-    ],
-    "longerTop": [
-     "113 Calvarion",
-     "26 General Graardor",
-     "22 Phantom Muspah",
-     "21 Royal Titans",
-     "299k xp strength",
-     "199k xp hitpoints",
-     "191k xp firemaking"
-    ],
-    "clogRecent": 4,
-    "clogLonger": 4
-   },
-   {
     "name": "surelythiskc",
     "updatedAt": "2026-12-06T19:37:05.057Z",
     "lastChangedAt": "2026-12-06T19:37:05.057Z",
@@ -313,6 +285,34 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "dr loads",
+    "updatedAt": "2026-12-06T20:55:35.334Z",
+    "lastChangedAt": "2026-12-06T20:55:35.334Z",
+    "stale": false,
+    "recentXp": 1038245,
+    "longerXp": 964168,
+    "recentTop": [
+     "113 Calvarion",
+     "26 General Graardor",
+     "22 Phantom Muspah",
+     "21 Royal Titans",
+     "299k xp strength",
+     "199k xp hitpoints",
+     "191k xp firemaking"
+    ],
+    "longerTop": [
+     "113 Calvarion",
+     "26 General Graardor",
+     "22 Phantom Muspah",
+     "21 Royal Titans",
+     "299k xp strength",
+     "199k xp hitpoints",
+     "191k xp firemaking"
+    ],
+    "clogRecent": 4,
+    "clogLonger": 4
    },
    {
     "name": "Reinagayde",
@@ -940,7 +940,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "tracked",
-       "text": "77k xp agility"
+       "text": "74k xp agility"
       },
       {
        "player": "eileenie",
@@ -1555,7 +1555,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "tracked",
-       "text": "30 Phantom Muspah"
+       "text": "22 Phantom Muspah"
       },
       {
        "player": "Mobbiinn",
