@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T12:10:30.000Z",
+ "generatedAt": "2026-12-06T12:20:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T12:10:30.000Z",
-   "end": "2026-12-06T12:10:30.000Z"
+   "start": "2026-12-05T12:20:29.000Z",
+   "end": "2026-12-06T12:20:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T12:10:30.000Z"
+   "end": "2026-12-06T12:20:29.000Z"
   }
  },
  "players": {
@@ -43,16 +43,16 @@
     "updatedAt": "2026-12-06T12:06:07.072Z",
     "lastChangedAt": "2026-12-06T10:29:33.797Z",
     "stale": false,
-    "recentXp": 2551073,
+    "recentXp": 2433190,
     "longerXp": 731470,
     "recentTop": [
      "113 Calvarion",
      "79 Maggot King",
      "49 Phantom Muspah",
      "22 General Graardor",
-     "929k xp strength",
-     "693k xp hitpoints",
-     "399k xp magic"
+     "847k xp strength",
+     "663k xp hitpoints",
+     "393k xp magic"
     ],
     "longerTop": [
      "113 Calvarion",
@@ -118,13 +118,13 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-06T12:09:08.322Z",
-    "lastChangedAt": "2026-12-06T12:09:08.322Z",
+    "updatedAt": "2026-12-06T12:18:17.197Z",
+    "lastChangedAt": "2026-12-06T12:18:17.197Z",
     "stale": false,
-    "recentXp": 1741116,
-    "longerXp": 993036,
+    "recentXp": 1750288,
+    "longerXp": 1002208,
     "recentTop": [
-     "2 GotR games",
+     "3 GotR games",
      "1 Barrows chests",
      "1 Hespori",
      "1.28m xp farming",
@@ -132,7 +132,7 @@
      "190k xp agility"
     ],
     "longerTop": [
-     "2 GotR games",
+     "3 GotR games",
      "1 Barrows chests",
      "1 Hespori",
      "532k xp farming",
@@ -330,28 +330,28 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-06T12:09:22.062Z",
-    "lastChangedAt": "2026-12-06T11:39:08.137Z",
+    "updatedAt": "2026-12-06T12:11:30.410Z",
+    "lastChangedAt": "2026-12-06T12:11:30.410Z",
     "stale": false,
-    "recentXp": 729723,
-    "longerXp": 522346,
+    "recentXp": 748414,
+    "longerXp": 541037,
     "recentTop": [
      "51 Giant Mole",
      "37 Amoxliatl",
      "19 Royal Titans",
      "13 Barrows chests",
-     "189k xp smithing",
+     "190k xp smithing",
      "168k xp attack",
-     "97k xp hitpoints"
+     "102k xp hitpoints"
     ],
     "longerTop": [
      "51 Giant Mole",
      "19 Royal Titans",
      "13 Barrows chests",
      "11 GotR games",
-     "188k xp smithing",
+     "189k xp smithing",
      "80k xp runecrafting",
-     "65k xp ranged"
+     "73k xp ranged"
     ],
     "clogRecent": 2,
     "clogLonger": 2
@@ -1165,19 +1165,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 0,
-     "score": 1.0,
+     "score": 0.0,
      "guessOnly": false,
-     "activity": "active",
-     "evidence": [
-      {
-       "player": "dr loads",
-       "window": "24h",
-       "strength": "strong",
-       "text": "20 Vardorvis"
-      }
-     ]
+     "activity": "quiet",
+     "evidence": []
     },
     "green": {
      "peopleNow": 2,
@@ -1802,7 +1795,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "2 GotR games"
+       "text": "3 GotR games"
       },
       {
        "player": "prae rafras",
@@ -1844,7 +1837,7 @@
    "unit": "kc",
    "metric": "guardians_of_the_rift",
    "totals": {
-    "red": 80,
+    "red": 81,
     "green": 5
    }
   },
@@ -2379,7 +2372,7 @@
    "unit": "xp",
    "metric": "farming",
    "totals": {
-    "red": 2947025,
+    "red": 2947064,
     "green": 2322459
    }
   },
@@ -2553,7 +2546,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "189k xp smithing"
+       "text": "190k xp smithing"
       },
       {
        "player": "kendarthe0rc",
@@ -2649,7 +2642,7 @@
    "unit": "xp",
    "metric": "smithing",
    "totals": {
-    "red": 1604261,
+    "red": 1605001,
     "green": 1563048
    }
   },
@@ -2672,7 +2665,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "strong",
-       "text": "4 Corrupted Gauntlet"
+       "text": "6 Corrupted Gauntlet"
       }
      ]
     },
@@ -2945,7 +2938,7 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 53940,
+    "red": 55505,
     "green": 165787
    }
   },
