@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T18:10:30.000Z",
+ "generatedAt": "2026-12-06T18:20:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T18:10:30.000Z",
-   "end": "2026-12-06T18:10:30.000Z"
+   "start": "2026-12-05T18:20:29.000Z",
+   "end": "2026-12-06T18:20:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T18:10:30.000Z"
+   "end": "2026-12-06T18:20:29.000Z"
   }
  },
  "players": {
@@ -551,34 +551,6 @@
     "clogLonger": 1
    },
    {
-    "name": "J usti",
-    "updatedAt": "2026-12-06T18:05:12.999Z",
-    "lastChangedAt": "2026-12-06T18:05:12.999Z",
-    "stale": false,
-    "recentXp": 1694950,
-    "longerXp": 1346494,
-    "recentTop": [
-     "35 Scurrius",
-     "31 Amoxliatl",
-     "10 Phantom Muspah",
-     "1 Moons chests",
-     "419k xp ranged",
-     "232k xp construction",
-     "197k xp hitpoints"
-    ],
-    "longerTop": [
-     "35 Scurrius",
-     "31 Amoxliatl",
-     "10 Phantom Muspah",
-     "1 Moons chests",
-     "323k xp ranged",
-     "232k xp construction",
-     "170k xp attack"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Darrow Sins",
     "updatedAt": "2026-12-06T18:05:44.476Z",
     "lastChangedAt": "2026-12-06T18:05:44.476Z",
@@ -605,6 +577,34 @@
     ],
     "clogRecent": 3,
     "clogLonger": 3
+   },
+   {
+    "name": "J usti",
+    "updatedAt": "2026-12-06T18:05:12.999Z",
+    "lastChangedAt": "2026-12-06T18:05:12.999Z",
+    "stale": false,
+    "recentXp": 1440752,
+    "longerXp": 1346494,
+    "recentTop": [
+     "35 Scurrius",
+     "31 Amoxliatl",
+     "10 Phantom Muspah",
+     "1 Moons chests",
+     "328k xp ranged",
+     "232k xp construction",
+     "170k xp attack"
+    ],
+    "longerTop": [
+     "35 Scurrius",
+     "31 Amoxliatl",
+     "10 Phantom Muspah",
+     "1 Moons chests",
+     "323k xp ranged",
+     "232k xp construction",
+     "170k xp attack"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "Koala Juice",
@@ -662,10 +662,10 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-06T15:57:52.635Z",
+    "updatedAt": "2026-12-06T18:16:19.543Z",
     "lastChangedAt": "2026-12-06T12:00:20.653Z",
     "stale": false,
-    "recentXp": 839702,
+    "recentXp": 813362,
     "longerXp": 781353,
     "recentTop": [
      "33 Amoxliatl",
@@ -1000,7 +1000,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "tracked",
-       "text": "58k xp agility"
+       "text": "31k xp agility"
       },
       {
        "player": "Siehre",
