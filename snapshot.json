@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T17:03:28.000Z",
+ "generatedAt": "2026-12-06T17:10:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T17:03:28.000Z",
-   "end": "2026-12-06T17:03:28.000Z"
+   "start": "2026-12-05T17:10:28.000Z",
+   "end": "2026-12-06T17:10:28.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T17:03:28.000Z"
+   "end": "2026-12-06T17:10:28.000Z"
   }
  },
  "players": {
@@ -752,6 +752,28 @@
     "clogLonger": 1
    },
    {
+    "name": "wetcarr0t",
+    "updatedAt": "2026-12-06T17:09:58.672Z",
+    "lastChangedAt": "2026-12-06T17:09:58.672Z",
+    "stale": false,
+    "recentXp": 293281,
+    "longerXp": 293281,
+    "recentTop": [
+     "16 Moons chests",
+     "114k xp crafting",
+     "65k xp strength",
+     "39k xp attack"
+    ],
+    "longerTop": [
+     "16 Moons chests",
+     "114k xp crafting",
+     "65k xp strength",
+     "39k xp attack"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "hoilmion",
     "updatedAt": "2026-12-06T15:01:59.316Z",
     "lastChangedAt": "2026-12-06T10:28:09.655Z",
@@ -799,28 +821,6 @@
     ],
     "clogRecent": 4,
     "clogLonger": 4
-   },
-   {
-    "name": "wetcarr0t",
-    "updatedAt": "2026-12-06T15:00:34.730Z",
-    "lastChangedAt": "2026-12-06T15:00:34.730Z",
-    "stale": false,
-    "recentXp": 179181,
-    "longerXp": 179181,
-    "recentTop": [
-     "16 Moons chests",
-     "65k xp strength",
-     "39k xp attack",
-     "38k xp hitpoints"
-    ],
-    "longerTop": [
-     "16 Moons chests",
-     "65k xp strength",
-     "39k xp attack",
-     "38k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "air5wolf",
@@ -2981,9 +2981,9 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 5,
-     "peopleLonger": 5,
-     "score": 6.5,
+     "peopleNow": 6,
+     "peopleLonger": 6,
+     "score": 7.8,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -3016,6 +3016,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "96k xp crafting"
+      },
+      {
+       "player": "wetcarr0t",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "114k xp crafting"
       }
      ]
     }
@@ -3025,7 +3031,7 @@
    "metric": "crafting",
    "totals": {
     "red": 68170,
-    "green": 644653
+    "green": 758753
    }
   },
   {
