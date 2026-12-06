@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T22:40:36.000Z",
+ "generatedAt": "2026-12-06T22:50:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T22:40:36.000Z",
-   "end": "2026-12-06T22:40:36.000Z"
+   "start": "2026-12-05T22:50:30.000Z",
+   "end": "2026-12-06T22:50:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T22:40:36.000Z"
+   "end": "2026-12-06T22:50:30.000Z"
   }
  },
  "players": {
@@ -344,11 +344,11 @@
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T19:59:33.583Z",
-    "lastChangedAt": "2026-12-06T19:59:33.583Z",
+    "updatedAt": "2026-12-06T22:41:11.535Z",
+    "lastChangedAt": "2026-12-06T22:41:11.535Z",
     "stale": false,
-    "recentXp": 876801,
-    "longerXp": 875469,
+    "recentXp": 882463,
+    "longerXp": 881131,
     "recentTop": [
      "25 Royal Titans",
      "22 Giant Mole",
@@ -505,7 +505,7 @@
     "updatedAt": "2026-12-06T22:33:20.550Z",
     "lastChangedAt": "2026-12-06T22:33:20.550Z",
     "stale": false,
-    "recentXp": 2095357,
+    "recentXp": 2080072,
     "longerXp": 1761765,
     "recentTop": [
      "216 Chaos Elemental",
@@ -614,16 +614,16 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-06T22:39:40.201Z",
-    "lastChangedAt": "2026-12-06T22:39:40.201Z",
+    "updatedAt": "2026-12-06T22:46:55.567Z",
+    "lastChangedAt": "2026-12-06T22:46:55.567Z",
     "stale": false,
-    "recentXp": 1049122,
-    "longerXp": 972658,
+    "recentXp": 1073322,
+    "longerXp": 996858,
     "recentTop": [
      "54 Tempoross",
      "38 Scurrius",
      "3 Amoxliatl",
-     "522k xp crafting",
+     "546k xp crafting",
      "356k xp fishing",
      "54k xp attack"
     ],
@@ -631,7 +631,7 @@
      "54 Tempoross",
      "38 Scurrius",
      "3 Amoxliatl",
-     "517k xp crafting",
+     "541k xp crafting",
      "353k xp fishing",
      "50k xp attack"
     ],
@@ -2125,7 +2125,7 @@
        "player": "liymxd",
        "window": "24h",
        "strength": "guess",
-       "text": "31k xp woodcutting"
+       "text": "37k xp woodcutting"
       },
       {
        "player": "surelythiskc",
@@ -3283,7 +3283,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "522k xp crafting"
+       "text": "546k xp crafting"
       },
       {
        "player": "PuruFS",
@@ -3311,7 +3311,7 @@
    "metric": "crafting",
    "totals": {
     "red": 71645,
-    "green": 1928196
+    "green": 1952396
    }
   },
   {
