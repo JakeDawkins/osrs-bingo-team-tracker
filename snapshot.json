@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T17:20:31.000Z",
+ "generatedAt": "2026-12-06T17:30:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T17:20:31.000Z",
-   "end": "2026-12-06T17:20:31.000Z"
+   "start": "2026-12-05T17:30:29.000Z",
+   "end": "2026-12-06T17:30:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T17:20:31.000Z"
+   "end": "2026-12-06T17:30:29.000Z"
   }
  },
  "players": {
@@ -145,14 +145,14 @@
     "updatedAt": "2026-12-06T14:40:30.381Z",
     "lastChangedAt": "2026-12-06T12:00:23.559Z",
     "stale": false,
-    "recentXp": 1529395,
+    "recentXp": 1505923,
     "longerXp": 1504873,
     "recentTop": [
      "43 Giant Mole",
      "33 Royal Titans",
      "8 Barrows chests",
      "8 GotR games",
-     "866k xp farming",
+     "846k xp farming",
      "254k xp smithing",
      "143k xp agility"
     ],
@@ -354,31 +354,31 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-06T15:54:40.847Z",
-    "lastChangedAt": "2026-12-06T12:11:30.410Z",
+    "updatedAt": "2026-12-06T17:25:06.325Z",
+    "lastChangedAt": "2026-12-06T17:25:06.325Z",
     "stale": false,
-    "recentXp": 748414,
-    "longerXp": 541037,
+    "recentXp": 805475,
+    "longerXp": 598098,
     "recentTop": [
      "51 Giant Mole",
      "37 Amoxliatl",
      "19 Royal Titans",
      "13 Barrows chests",
-     "190k xp smithing",
-     "168k xp attack",
-     "102k xp hitpoints"
+     "192k xp smithing",
+     "169k xp attack",
+     "116k xp hitpoints"
     ],
     "longerTop": [
      "51 Giant Mole",
      "19 Royal Titans",
      "13 Barrows chests",
      "11 GotR games",
-     "189k xp smithing",
-     "80k xp runecrafting",
-     "73k xp ranged"
+     "191k xp smithing",
+     "96k xp ranged",
+     "80k xp runecrafting"
     ],
-    "clogRecent": 2,
-    "clogLonger": 2
+    "clogRecent": 3,
+    "clogLonger": 3
    },
    {
     "name": "Bubbasbeans",
@@ -486,24 +486,25 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-06T16:46:13.347Z",
-    "lastChangedAt": "2026-12-06T16:46:13.347Z",
+    "updatedAt": "2026-12-06T17:26:59.629Z",
+    "lastChangedAt": "2026-12-06T17:26:59.629Z",
     "stale": false,
-    "recentXp": 1848765,
-    "longerXp": 1297570,
+    "recentXp": 1867478,
+    "longerXp": 1369869,
     "recentTop": [
      "216 Chaos Elemental",
      "29 Amoxliatl",
      "19 Phantom Muspah",
-     "12 Araxxor",
+     "7 Araxxor",
      "452k xp construction",
      "305k xp farming",
-     "297k xp attack"
+     "298k xp attack"
     ],
     "longerTop": [
      "29 Amoxliatl",
      "19 Phantom Muspah",
      "1 Moons chests",
+     "1 Scurrius",
      "452k xp construction",
      "305k xp farming",
      "164k xp ranged"
@@ -702,14 +703,15 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-06T16:59:38.823Z",
-    "lastChangedAt": "2026-12-06T16:59:38.823Z",
+    "updatedAt": "2026-12-06T17:22:21.514Z",
+    "lastChangedAt": "2026-12-06T17:22:21.514Z",
     "stale": false,
-    "recentXp": 524809,
-    "longerXp": 448345,
+    "recentXp": 541207,
+    "longerXp": 464743,
     "recentTop": [
      "38 Tempoross",
      "3 Amoxliatl",
+     "3 Scurrius",
      "251k xp fishing",
      "180k xp crafting",
      "40k xp strength"
@@ -717,6 +719,7 @@
     "longerTop": [
      "38 Tempoross",
      "3 Amoxliatl",
+     "3 Scurrius",
      "248k xp fishing",
      "176k xp crafting",
      "13k xp cooking"
@@ -753,22 +756,24 @@
    },
    {
     "name": "wetcarr0t",
-    "updatedAt": "2026-12-06T17:09:58.672Z",
-    "lastChangedAt": "2026-12-06T17:09:58.672Z",
+    "updatedAt": "2026-12-06T17:25:05.741Z",
+    "lastChangedAt": "2026-12-06T17:25:05.741Z",
     "stale": false,
-    "recentXp": 293281,
-    "longerXp": 293281,
+    "recentXp": 329759,
+    "longerXp": 329759,
     "recentTop": [
      "16 Moons chests",
+     "9 Scurrius",
      "114k xp crafting",
-     "65k xp strength",
-     "39k xp attack"
+     "87k xp strength",
+     "47k xp hitpoints"
     ],
     "longerTop": [
      "16 Moons chests",
+     "9 Scurrius",
      "114k xp crafting",
-     "65k xp strength",
-     "39k xp attack"
+     "87k xp strength",
+     "47k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -923,7 +928,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "58k xp agility"
+       "text": "59k xp agility"
       },
       {
        "player": "IR0N RYAN",
@@ -995,7 +1000,7 @@
    "unit": "xp",
    "metric": "agility",
    "totals": {
-    "red": 1852158,
+    "red": 1852938,
     "green": 2320
    }
   },
@@ -1081,9 +1086,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 0,
-     "score": 0.7,
+     "score": 0.35,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1092,12 +1097,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "76k xp slayer"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "24h",
-       "strength": "guess",
-       "text": "21k xp slayer"
       }
      ]
     }
@@ -1159,9 +1158,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 0,
-     "score": 0.7,
+     "score": 0.35,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1170,12 +1169,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "76k xp slayer"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "24h",
-       "strength": "guess",
-       "text": "21k xp slayer"
       }
      ]
     }
@@ -1575,7 +1568,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "partial",
-       "text": "12 Araxxor"
+       "text": "7 Araxxor"
       }
      ]
     }
@@ -2249,7 +2242,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "partial",
-       "text": "12 Araxxor"
+       "text": "7 Araxxor"
       }
      ]
     }
@@ -2332,7 +2325,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "tracked",
-       "text": "866k xp farming"
+       "text": "846k xp farming"
       },
       {
        "player": "eileenie",
@@ -2440,7 +2433,7 @@
    "unit": "xp",
    "metric": "farming",
    "totals": {
-    "red": 2947064,
+    "red": 2947169,
     "green": 2322715
    }
   },
@@ -2561,9 +2554,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 0,
-     "score": 0.7,
+     "score": 0.35,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2572,12 +2565,6 @@
        "window": "24h",
        "strength": "guess",
        "text": "76k xp slayer"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "24h",
-       "strength": "guess",
-       "text": "21k xp slayer"
       }
      ]
     }
@@ -2620,7 +2607,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "190k xp smithing"
+       "text": "192k xp smithing"
       },
       {
        "player": "kendarthe0rc",
@@ -2716,7 +2703,7 @@
    "unit": "xp",
    "metric": "smithing",
    "totals": {
-    "red": 1605001,
+    "red": 1607386,
     "green": 1566408
    }
   },
@@ -2739,7 +2726,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "strong",
-       "text": "6 Corrupted Gauntlet"
+       "text": "11 Corrupted Gauntlet"
       }
      ]
     },
@@ -2954,12 +2941,31 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 3.9,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "hot",
+     "evidence": [
+      {
+       "player": "oDapperDano",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "3 Scurrius"
+      },
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "1 Scurrius"
+      },
+      {
+       "player": "wetcarr0t",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "9 Scurrius"
+      }
+     ]
     }
    },
    "target": 200,
@@ -2967,7 +2973,7 @@
    "metric": "scurrius",
    "totals": {
     "red": 0,
-    "green": 0
+    "green": 13
    }
   },
   {
@@ -3021,7 +3027,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "tracked",
-       "text": "96k xp crafting"
+       "text": "104k xp crafting"
       },
       {
        "player": "wetcarr0t",
@@ -3036,8 +3042,8 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 68170,
-    "green": 758753
+    "red": 70555,
+    "green": 767460
    }
   },
   {
