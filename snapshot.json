@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T07:50:30.000Z",
+ "generatedAt": "2026-12-06T08:00:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T07:50:30.000Z",
-   "end": "2026-12-06T07:50:30.000Z"
+   "start": "2026-12-05T08:00:34.000Z",
+   "end": "2026-12-06T08:00:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T07:50:30.000Z"
+   "end": "2026-12-06T08:00:34.000Z"
   }
  },
  "players": {
@@ -422,21 +422,25 @@
   "green": [
    {
     "name": "Darrow Sins",
-    "updatedAt": "2026-12-06T07:22:48.520Z",
-    "lastChangedAt": "2026-12-06T05:25:08.644Z",
+    "updatedAt": "2026-12-06T07:52:19.411Z",
+    "lastChangedAt": "2026-12-06T07:52:19.411Z",
     "stale": false,
-    "recentXp": 38858221,
-    "longerXp": 0,
+    "recentXp": 38962670,
+    "longerXp": 104449,
     "recentTop": [
+     "15 Tempoross",
      "14 KBD",
      "11 Vorkath",
      "10 Skotizo",
-     "7 Tztok Jad",
      "5.38m xp farming",
      "4.85m xp hitpoints",
      "3.66m xp magic"
     ],
-    "longerTop": [],
+    "longerTop": [
+     "15 Tempoross",
+     "104k xp fishing",
+     "340 xp construction"
+    ],
     "clogRecent": 43,
     "clogLonger": 0
    },
@@ -696,6 +700,29 @@
     "clogLonger": 0
    },
    {
+    "name": "hoilmion",
+    "updatedAt": "2026-12-06T07:56:59.815Z",
+    "lastChangedAt": "2026-12-06T07:56:59.815Z",
+    "stale": false,
+    "recentXp": 139717,
+    "longerXp": 127436,
+    "recentTop": [
+     "20 Tempoross",
+     "1 Moons chests",
+     "118k xp fishing",
+     "7.8k xp cooking",
+     "6.4k xp strength"
+    ],
+    "longerTop": [
+     "20 Tempoross",
+     "117k xp fishing",
+     "6.9k xp cooking",
+     "3.2k xp construction"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "FatNuts",
     "updatedAt": "2026-12-06T07:22:47.714Z",
     "lastChangedAt": "2026-12-06T07:22:47.714Z",
@@ -755,23 +782,6 @@
     ],
     "clogRecent": 2,
     "clogLonger": 2
-   },
-   {
-    "name": "hoilmion",
-    "updatedAt": "2026-12-06T07:22:49.879Z",
-    "lastChangedAt": "2026-12-06T05:13:22.493Z",
-    "stale": false,
-    "recentXp": 12281,
-    "longerXp": 0,
-    "recentTop": [
-     "1 Moons chests",
-     "6.4k xp strength",
-     "2.7k xp hitpoints",
-     "995 xp defence"
-    ],
-    "longerTop": [],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "wetcarr0t",
@@ -1795,7 +1805,7 @@
    "metric": "construction",
    "totals": {
     "red": 173,
-    "green": 1284
+    "green": 4796
    }
   },
   {
@@ -2846,12 +2856,24 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 3,
-     "peopleLonger": 3,
-     "score": 3.9,
+     "peopleNow": 5,
+     "peopleLonger": 5,
+     "score": 6.5,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
+      {
+       "player": "Darrow Sins",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "15 Tempoross"
+      },
+      {
+       "player": "hoilmion",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "20 Tempoross"
+      },
       {
        "player": "oDapperDano",
        "window": "24h",
@@ -2878,7 +2900,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 40
+    "green": 75
    }
   }
  ]
