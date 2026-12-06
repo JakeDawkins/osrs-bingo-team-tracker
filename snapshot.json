@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T06:40:29.000Z",
+ "generatedAt": "2026-12-06T06:50:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T06:40:29.000Z",
-   "end": "2026-12-06T06:40:29.000Z"
+   "start": "2026-12-05T06:50:36.000Z",
+   "end": "2026-12-06T06:50:36.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T06:40:29.000Z"
+   "end": "2026-12-06T06:50:36.000Z"
   }
  },
  "players": {
@@ -179,6 +179,31 @@
     "clogLonger": 0
    },
    {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-06T06:43:36.244Z",
+    "lastChangedAt": "2026-12-06T06:43:36.244Z",
+    "stale": false,
+    "recentXp": 858723,
+    "longerXp": 453532,
+    "recentTop": [
+     "25 Amoxliatl",
+     "4 Phantom Muspah",
+     "1 Hespori",
+     "381k xp hunter",
+     "303k xp farming",
+     "65k xp strength"
+    ],
+    "longerTop": [
+     "25 Amoxliatl",
+     "4 Phantom Muspah",
+     "306k xp hunter",
+     "64k xp strength",
+     "43k xp ranged"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-06T06:16:16.701Z",
     "lastChangedAt": "2026-12-06T06:16:16.701Z",
@@ -196,29 +221,6 @@
      "313k xp farming",
      "272k xp agility",
      "78k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-06T06:39:49.113Z",
-    "lastChangedAt": "2026-12-06T05:28:01.863Z",
-    "stale": false,
-    "recentXp": 772606,
-    "longerXp": 367415,
-    "recentTop": [
-     "17 Amoxliatl",
-     "1 Hespori",
-     "381k xp hunter",
-     "303k xp farming",
-     "46k xp strength"
-    ],
-    "longerTop": [
-     "17 Amoxliatl",
-     "306k xp hunter",
-     "44k xp strength",
-     "15k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -434,26 +436,27 @@
    },
    {
     "name": "alpheta314",
-    "updatedAt": "2026-12-06T06:20:30.316Z",
-    "lastChangedAt": "2026-12-06T05:47:30.631Z",
+    "updatedAt": "2026-12-06T06:49:37.173Z",
+    "lastChangedAt": "2026-12-06T06:49:37.173Z",
     "stale": false,
-    "recentXp": 2460190,
-    "longerXp": 407238,
+    "recentXp": 2627687,
+    "longerXp": 574735,
     "recentTop": [
      "48 Maggot King",
      "45 Amoxliatl",
+     "16 Phantom Muspah",
      "4 The Fractured Archive",
-     "2 ToA expert",
      "687k xp strength",
-     "594k xp hitpoints",
-     "365k xp magic"
+     "641k xp hitpoints",
+     "444k xp ranged"
     ],
     "longerTop": [
      "45 Amoxliatl",
+     "16 Phantom Muspah",
      "1 Moons chests",
      "270k xp farming",
      "100k xp strength",
-     "33k xp hitpoints"
+     "90k xp ranged"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -509,51 +512,54 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-06T06:21:56.996Z",
-    "lastChangedAt": "2026-12-06T05:47:28.681Z",
+    "updatedAt": "2026-12-06T06:47:14.863Z",
+    "lastChangedAt": "2026-12-06T06:47:14.863Z",
     "stale": false,
-    "recentXp": 1034145,
-    "longerXp": 397903,
+    "recentXp": 1225271,
+    "longerXp": 589029,
     "recentTop": [
      "216 Chaos Elemental",
      "29 Amoxliatl",
      "24 Zulrah",
-     "12 Araxxor",
+     "18 Phantom Muspah",
      "309k xp attack",
      "305k xp farming",
-     "145k xp hitpoints"
+     "197k xp hitpoints"
     ],
     "longerTop": [
      "29 Amoxliatl",
+     "18 Phantom Muspah",
      "1 Moons chests",
      "305k xp farming",
-     "66k xp attack",
-     "23k xp hitpoints"
+     "116k xp ranged",
+     "75k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 0
    },
    {
     "name": "J usti",
-    "updatedAt": "2026-12-06T06:12:32.097Z",
-    "lastChangedAt": "2026-12-06T06:12:32.097Z",
+    "updatedAt": "2026-12-06T06:47:15.201Z",
+    "lastChangedAt": "2026-12-06T06:47:15.201Z",
     "stale": false,
-    "recentXp": 629382,
-    "longerXp": 280926,
+    "recentXp": 725846,
+    "longerXp": 377390,
     "recentTop": [
      "31 Amoxliatl",
+     "10 Phantom Muspah",
      "1 Moons chests",
      "1 The Fractured Archive",
-     "140k xp farming",
-     "128k xp hitpoints",
-     "127k xp ranged"
+     "182k xp ranged",
+     "154k xp hitpoints",
+     "140k xp farming"
     ],
     "longerTop": [
      "31 Amoxliatl",
+     "10 Phantom Muspah",
      "1 Moons chests",
      "140k xp farming",
-     "75k xp attack",
-     "35k xp hitpoints"
+     "85k xp ranged",
+     "75k xp attack"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -586,24 +592,28 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-06T06:21:19.197Z",
-    "lastChangedAt": "2026-12-06T05:47:58.380Z",
+    "updatedAt": "2026-12-06T06:47:51.520Z",
+    "lastChangedAt": "2026-12-06T06:47:51.520Z",
     "stale": false,
-    "recentXp": 365137,
-    "longerXp": 266019,
+    "recentXp": 471142,
+    "longerXp": 372024,
     "recentTop": [
      "33 Amoxliatl",
+     "9 Phantom Muspah",
+     "2 Corrupted Gauntlet",
      "1 Moons chests",
      "165k xp farming",
      "89k xp agility",
-     "68k xp strength"
+     "71k xp ranged"
     ],
     "longerTop": [
      "33 Amoxliatl",
+     "9 Phantom Muspah",
+     "2 Corrupted Gauntlet",
      "1 Moons chests",
      "165k xp farming",
-     "68k xp strength",
-     "24k xp hitpoints"
+     "71k xp ranged",
+     "68k xp strength"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -1365,9 +1375,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 1.3,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 2.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -1376,24 +1386,55 @@
        "window": "24h",
        "strength": "tracked",
        "text": "45 Phantom Muspah"
+      },
+      {
+       "player": "Reinagayde",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "4 Phantom Muspah"
       }
      ]
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 4,
+     "peopleLonger": 4,
+     "score": 5.2,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "hot",
+     "evidence": [
+      {
+       "player": "alpheta314",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "16 Phantom Muspah"
+      },
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "9 Phantom Muspah"
+      },
+      {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "10 Phantom Muspah"
+      },
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "18 Phantom Muspah"
+      }
+     ]
     }
    },
    "target": 50,
    "unit": "kc",
    "metric": "phantom_muspah",
    "totals": {
-    "red": 18,
-    "green": 0
+    "red": 22,
+    "green": 53
    }
   },
   {
@@ -1568,7 +1609,7 @@
        "player": "Reinagayde",
        "window": "24h",
        "strength": "tracked",
-       "text": "17 Amoxliatl"
+       "text": "25 Amoxliatl"
       }
      ]
     },
@@ -1640,7 +1681,7 @@
    "unit": "kc",
    "metric": "amoxliatl",
    "totals": {
-    "red": 41,
+    "red": 49,
     "green": 209
    }
   },
@@ -2162,7 +2203,7 @@
    "metric": "farming",
    "totals": {
     "red": 2919579,
-    "green": 2315014
+    "green": 2315026
    }
   },
   {
@@ -2360,7 +2401,7 @@
    "metric": "smithing",
    "totals": {
     "red": 109605,
-    "green": 0
+    "green": 280
    }
   },
   {
@@ -2387,17 +2428,23 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
-     "peopleLonger": 0,
-     "score": 2.0,
+     "peopleNow": 3,
+     "peopleLonger": 1,
+     "score": 3.3,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "bbycakes",
        "window": "24h",
        "strength": "strong",
        "text": "1 Corrupted Gauntlet"
+      },
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "strong",
+       "text": "2 Corrupted Gauntlet"
       },
       {
        "player": "Siehre",
@@ -2662,7 +2709,7 @@
    "metric": "crafting",
    "totals": {
     "red": 345,
-    "green": 0
+    "green": 280
    }
   },
   {
