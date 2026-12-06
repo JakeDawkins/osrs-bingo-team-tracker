@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T06:00:31.000Z",
+ "generatedAt": "2026-12-06T06:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T06:00:31.000Z",
-   "end": "2026-12-06T06:00:31.000Z"
+   "start": "2026-12-05T06:10:30.000Z",
+   "end": "2026-12-06T06:10:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T06:00:31.000Z"
+   "end": "2026-12-06T06:10:30.000Z"
   }
  },
  "players": {
@@ -364,22 +364,22 @@
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T05:29:32.049Z",
-    "lastChangedAt": "2026-12-06T05:29:32.049Z",
+    "updatedAt": "2026-12-06T06:05:51.200Z",
+    "lastChangedAt": "2026-12-06T06:05:51.200Z",
     "stale": false,
-    "recentXp": 114141,
-    "longerXp": 111176,
+    "recentXp": 151440,
+    "longerXp": 148475,
     "recentTop": [
-     "7 Royal Titans",
+     "19 Royal Titans",
      "62k xp agility",
-     "29k xp smithing",
-     "12k xp strength"
+     "34k xp strength",
+     "29k xp smithing"
     ],
     "longerTop": [
-     "7 Royal Titans",
+     "19 Royal Titans",
      "62k xp agility",
-     "29k xp smithing",
-     "12k xp strength"
+     "34k xp strength",
+     "29k xp smithing"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -1205,7 +1205,7 @@
        "player": "liymxd",
        "window": "24h",
        "strength": "tracked",
-       "text": "7 Royal Titans"
+       "text": "19 Royal Titans"
       },
       {
        "player": "Mobbiinn",
@@ -1234,7 +1234,7 @@
    "unit": "kc",
    "metric": "the_royal_titans",
    "totals": {
-    "red": 131,
+    "red": 143,
     "green": 0
    }
   },
