@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T08:20:28.000Z",
+ "generatedAt": "2026-12-06T08:30:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T08:20:28.000Z",
-   "end": "2026-12-06T08:20:28.000Z"
+   "start": "2026-12-05T08:30:30.000Z",
+   "end": "2026-12-06T08:30:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T08:20:28.000Z"
+   "end": "2026-12-06T08:30:30.000Z"
   }
  },
  "players": {
@@ -90,7 +90,7 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T07:45:18.800Z",
+    "updatedAt": "2026-12-06T08:21:29.247Z",
     "lastChangedAt": "2026-12-06T05:19:36.082Z",
     "stale": false,
     "recentXp": 1820924,
@@ -162,7 +162,7 @@
    },
    {
     "name": "Bird Baff",
-    "updatedAt": "2026-12-06T07:45:23.412Z",
+    "updatedAt": "2026-12-06T08:21:30.743Z",
     "lastChangedAt": "2026-12-06T07:45:23.412Z",
     "stale": false,
     "recentXp": 1051493,
@@ -237,7 +237,7 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-06T07:50:28.373Z",
+    "updatedAt": "2026-12-06T08:21:31.393Z",
     "lastChangedAt": "2026-12-06T07:50:28.373Z",
     "stale": false,
     "recentXp": 912197,
@@ -259,6 +259,33 @@
      "163k xp strength"
     ],
     "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
+    "name": "Bubbasbeans",
+    "updatedAt": "2026-12-06T08:21:28.883Z",
+    "lastChangedAt": "2026-12-06T08:21:28.883Z",
+    "stale": false,
+    "recentXp": 638774,
+    "longerXp": 374797,
+    "recentTop": [
+     "27 Amoxliatl",
+     "24 Royal Titans",
+     "4 Barrows chests",
+     "1 Vorkath",
+     "201k xp thieving",
+     "120k xp agility",
+     "108k xp attack"
+    ],
+    "longerTop": [
+     "24 Royal Titans",
+     "4 Barrows chests",
+     "1 Vorkath",
+     "200k xp thieving",
+     "46k xp attack",
+     "44k xp hitpoints"
+    ],
+    "clogRecent": 4,
     "clogLonger": 0
    },
    {
@@ -317,7 +344,7 @@
    },
    {
     "name": "Girt",
-    "updatedAt": "2026-12-06T07:45:34.028Z",
+    "updatedAt": "2026-12-06T08:21:32.968Z",
     "lastChangedAt": "2026-12-06T07:04:01.132Z",
     "stale": false,
     "recentXp": 416469,
@@ -338,35 +365,34 @@
     "clogLonger": 0
    },
    {
-    "name": "Bubbasbeans",
-    "updatedAt": "2026-12-06T07:45:17.159Z",
-    "lastChangedAt": "2026-12-06T06:19:39.923Z",
+    "name": "liymxd",
+    "updatedAt": "2026-12-06T08:25:45.549Z",
+    "lastChangedAt": "2026-12-06T08:25:45.549Z",
     "stale": false,
-    "recentXp": 409667,
-    "longerXp": 145690,
+    "recentXp": 264215,
+    "longerXp": 261250,
     "recentTop": [
-     "27 Amoxliatl",
-     "22 Royal Titans",
-     "1 Barrows chests",
-     "1 Vorkath",
-     "120k xp agility",
-     "106k xp attack",
-     "69k xp hitpoints"
+     "25 Royal Titans",
+     "22 Giant Mole",
+     "5 Barrows chests",
+     "82k xp smithing",
+     "62k xp agility",
+     "57k xp strength"
     ],
     "longerTop": [
-     "22 Royal Titans",
-     "1 Barrows chests",
-     "1 Vorkath",
-     "45k xp attack",
-     "38k xp hitpoints",
-     "24k xp defence"
+     "25 Royal Titans",
+     "22 Giant Mole",
+     "5 Barrows chests",
+     "82k xp smithing",
+     "62k xp agility",
+     "56k xp strength"
     ],
-    "clogRecent": 4,
+    "clogRecent": 0,
     "clogLonger": 0
    },
    {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T07:45:26.332Z",
+    "updatedAt": "2026-12-06T08:21:29.924Z",
     "lastChangedAt": "2026-12-06T05:03:32.313Z",
     "stale": false,
     "recentXp": 241370,
@@ -383,34 +409,8 @@
     "clogLonger": 0
    },
    {
-    "name": "liymxd",
-    "updatedAt": "2026-12-06T08:04:35.702Z",
-    "lastChangedAt": "2026-12-06T08:04:35.702Z",
-    "stale": false,
-    "recentXp": 211556,
-    "longerXp": 208591,
-    "recentTop": [
-     "25 Royal Titans",
-     "22 Giant Mole",
-     "5 Barrows chests",
-     "62k xp agility",
-     "57k xp strength",
-     "29k xp smithing"
-    ],
-    "longerTop": [
-     "25 Royal Titans",
-     "22 Giant Mole",
-     "5 Barrows chests",
-     "62k xp agility",
-     "56k xp strength",
-     "29k xp smithing"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Menasos",
-    "updatedAt": "2026-12-06T07:45:27.300Z",
+    "updatedAt": "2026-12-06T08:21:29.657Z",
     "lastChangedAt": "2026-12-01T20:57:21.792Z",
     "stale": false,
     "recentXp": 0,
@@ -422,7 +422,7 @@
    },
    {
     "name": "bigswifty69",
-    "updatedAt": "2026-12-06T07:45:18.935Z",
+    "updatedAt": "2026-12-06T08:21:33.212Z",
     "lastChangedAt": "2026-12-05T10:44:29.595Z",
     "stale": false,
     "recentXp": 0,
@@ -509,7 +509,7 @@
    },
    {
     "name": "Siehre",
-    "updatedAt": "2026-12-06T07:45:25.659Z",
+    "updatedAt": "2026-12-06T08:21:30.714Z",
     "lastChangedAt": "2026-12-06T07:01:57.240Z",
     "stale": false,
     "recentXp": 1295337,
@@ -591,7 +591,7 @@
    },
    {
     "name": "Koala Juice",
-    "updatedAt": "2026-12-06T07:50:23.503Z",
+    "updatedAt": "2026-12-06T08:21:31.294Z",
     "lastChangedAt": "2026-12-06T07:50:23.503Z",
     "stale": false,
     "recentXp": 633358,
@@ -665,7 +665,7 @@
    },
    {
     "name": "bestie grae",
-    "updatedAt": "2026-12-06T07:45:27.730Z",
+    "updatedAt": "2026-12-06T08:21:30.749Z",
     "lastChangedAt": "2026-12-06T06:29:45.134Z",
     "stale": false,
     "recentXp": 286266,
@@ -690,7 +690,7 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-06T07:49:33.061Z",
+    "updatedAt": "2026-12-06T08:21:32.565Z",
     "lastChangedAt": "2026-12-06T07:49:33.061Z",
     "stale": false,
     "recentXp": 266043,
@@ -756,7 +756,7 @@
    },
    {
     "name": "air5wolf",
-    "updatedAt": "2026-12-06T07:45:18.929Z",
+    "updatedAt": "2026-12-06T08:21:29.083Z",
     "lastChangedAt": "2026-12-06T05:30:23.386Z",
     "stale": false,
     "recentXp": 77576,
@@ -1241,7 +1241,7 @@
        "player": "Bubbasbeans",
        "window": "24h",
        "strength": "tracked",
-       "text": "22 Royal Titans"
+       "text": "24 Royal Titans"
       },
       {
        "player": "DiscoSnail",
@@ -1300,7 +1300,7 @@
    "unit": "kc",
    "metric": "the_royal_titans",
    "totals": {
-    "red": 214,
+    "red": 216,
     "green": 0
    }
   },
@@ -1329,7 +1329,7 @@
        "player": "Bubbasbeans",
        "window": "24h",
        "strength": "strong",
-       "text": "1 Barrows chests"
+       "text": "4 Barrows chests"
       },
       {
        "player": "DiscoSnail",
@@ -1604,12 +1604,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
-     "peopleLonger": 3,
-     "score": 3.9,
+     "peopleNow": 4,
+     "peopleLonger": 4,
+     "score": 5.2,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
+      {
+       "player": "Bubbasbeans",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "201k xp thieving"
+      },
       {
        "player": "eileenie",
        "window": "24h",
@@ -1656,7 +1662,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 604058,
+    "red": 804156,
     "green": 0
    }
   },
@@ -1960,12 +1966,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
-     "peopleLonger": 3,
-     "score": 1.36,
+     "peopleNow": 4,
+     "peopleLonger": 4,
+     "score": 1.82,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "Bubbasbeans",
+       "window": "24h",
+       "strength": "guess",
+       "text": "201k xp thieving"
+      },
       {
        "player": "eileenie",
        "window": "24h",
@@ -2513,7 +2525,7 @@
        "player": "liymxd",
        "window": "24h",
        "strength": "tracked",
-       "text": "29k xp smithing"
+       "text": "82k xp smithing"
       },
       {
        "player": "matut0",
@@ -2549,7 +2561,7 @@
    "unit": "xp",
    "metric": "smithing",
    "totals": {
-    "red": 448906,
+    "red": 501565,
     "green": 2850
    }
   },
@@ -2883,12 +2895,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
-     "peopleLonger": 3,
-     "score": 1.36,
+     "peopleNow": 4,
+     "peopleLonger": 4,
+     "score": 1.82,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "Bubbasbeans",
+       "window": "24h",
+       "strength": "guess",
+       "text": "201k xp thieving"
+      },
       {
        "player": "eileenie",
        "window": "24h",
