@@ -9,6 +9,9 @@
     },
     "jar": {
       "team": "red"
+    },
+    "titans": {
+      "team": "red"
     }
   }
 }
