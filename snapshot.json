@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T01:20:31.000Z",
+ "generatedAt": "2026-12-06T01:30:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T01:20:31.000Z",
-   "end": "2026-12-06T01:20:31.000Z"
+   "start": "2026-12-05T01:30:28.000Z",
+   "end": "2026-12-06T01:30:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-29T01:20:31.000Z",
-   "end": "2026-12-06T01:20:31.000Z"
+   "start": "2026-11-29T01:30:28.000Z",
+   "end": "2026-12-06T01:30:28.000Z"
   }
  },
  "players": {
@@ -44,16 +44,16 @@
     "updatedAt": "2026-12-05T23:17:44.414Z",
     "lastChangedAt": "2026-12-05T23:17:44.414Z",
     "stale": false,
-    "recentXp": 2500271,
+    "recentXp": 2349657,
     "longerXp": 3403594,
     "recentTop": [
      "85 Maggot King",
      "39 Vardorvis",
-     "36 Abyssal Sire",
      "29 Amoxliatl",
-     "1.06m xp strength",
-     "660k xp hitpoints",
-     "391k xp magic"
+     "21 Royal Titans",
+     "993k xp strength",
+     "629k xp hitpoints",
+     "388k xp magic"
     ],
     "longerTop": [
      "195 Abyssal Sire",
@@ -454,7 +454,7 @@
     "lastChangedAt": "2026-12-05T23:22:04.877Z",
     "stale": false,
     "recentXp": 317935,
-    "longerXp": 4049431,
+    "longerXp": 3551006,
     "recentTop": [
      "24 Zulrah",
      "12 Araxxor",
@@ -463,13 +463,13 @@
      "46k xp hitpoints"
     ],
     "longerTop": [
-     "230 Cerberus",
+     "187 Cerberus",
      "55 Zulrah",
      "44 Royal Titans",
-     "43 Vardorvis",
-     "1.03m xp ranged",
-     "873k xp attack",
-     "872k xp hitpoints"
+     "37 Vardorvis",
+     "945k xp ranged",
+     "762k xp hitpoints",
+     "726k xp attack"
     ],
     "clogRecent": 0,
     "clogLonger": 6
@@ -862,18 +862,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 8,
-     "score": 1.54,
+     "score": 1.19,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "dr loads",
-       "window": "24h",
-       "strength": "guess",
-       "text": "25k xp slayer"
-      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -885,6 +879,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
+      },
+      {
+       "player": "dr loads",
+       "window": "longer",
+       "strength": "guess",
+       "text": "151k xp slayer"
       },
       {
        "player": "Girt",
@@ -1050,18 +1050,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 8,
-     "score": 1.54,
+     "score": 1.19,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "dr loads",
-       "window": "24h",
-       "strength": "guess",
-       "text": "25k xp slayer"
-      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -1073,6 +1067,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
+      },
+      {
+       "player": "dr loads",
+       "window": "longer",
+       "strength": "guess",
+       "text": "151k xp slayer"
       },
       {
        "player": "Girt",
@@ -1229,7 +1229,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "strong",
-       "text": "43 Vardorvis"
+       "text": "37 Vardorvis"
       }
      ]
     }
@@ -1450,7 +1450,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "36 Abyssal Sire"
+       "text": "3 Abyssal Sire"
       },
       {
        "player": "DiscoSnail",
@@ -1589,7 +1589,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "tracked",
-       "text": "17k xp thieving"
+       "text": "15k xp thieving"
       }
      ]
     }
@@ -1639,8 +1639,8 @@
     },
     "green": {
      "peopleNow": 2,
-     "peopleLonger": 3,
-     "score": 2.9,
+     "peopleLonger": 2,
+     "score": 2.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -1655,12 +1655,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "4 Amoxliatl"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "5 Amoxliatl"
       }
      ]
     }
@@ -1953,7 +1947,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "17k xp thieving"
+       "text": "15k xp thieving"
       }
      ]
     }
@@ -2037,7 +2031,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "partial",
-       "text": "36 Abyssal Sire"
+       "text": "3 Abyssal Sire"
       }
      ]
     },
@@ -2128,12 +2122,6 @@
        "window": "longer",
        "strength": "strong",
        "text": "30 Commander Zilyana"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "longer",
-       "strength": "strong",
-       "text": "40 K'ril"
       }
      ]
     }
@@ -2325,18 +2313,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 8,
-     "score": 1.54,
+     "score": 1.19,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "dr loads",
-       "window": "24h",
-       "strength": "guess",
-       "text": "25k xp slayer"
-      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -2348,6 +2330,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "299k xp slayer"
+      },
+      {
+       "player": "dr loads",
+       "window": "longer",
+       "strength": "guess",
+       "text": "151k xp slayer"
       },
       {
        "player": "Girt",
@@ -2778,7 +2766,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "tracked",
-       "text": "17 Scurrius"
+       "text": "16 Scurrius"
       },
       {
        "player": "DiscoSnail",
@@ -2965,7 +2953,7 @@
        "player": "VitamineMe",
        "window": "longer",
        "strength": "guess",
-       "text": "17k xp thieving"
+       "text": "15k xp thieving"
       }
      ]
     }
