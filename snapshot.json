@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T12:00:30.000Z",
+ "generatedAt": "2026-12-06T12:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,20 +27,20 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T12:00:30.000Z",
-   "end": "2026-12-06T12:00:30.000Z"
+   "start": "2026-12-05T12:10:30.000Z",
+   "end": "2026-12-06T12:10:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T12:00:30.000Z"
+   "end": "2026-12-06T12:10:30.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "dr loads",
-    "updatedAt": "2026-12-06T10:29:33.797Z",
+    "updatedAt": "2026-12-06T12:06:07.072Z",
     "lastChangedAt": "2026-12-06T10:29:33.797Z",
     "stale": false,
     "recentXp": 2551073,
@@ -68,7 +68,7 @@
    },
    {
     "name": "prae rafras",
-    "updatedAt": "2026-12-06T10:00:35.050Z",
+    "updatedAt": "2026-12-06T12:09:14.285Z",
     "lastChangedAt": "2026-12-06T10:00:35.050Z",
     "stale": false,
     "recentXp": 2062578,
@@ -94,7 +94,7 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T12:00:11.317Z",
+    "updatedAt": "2026-12-06T12:09:27.982Z",
     "lastChangedAt": "2026-12-06T12:00:11.317Z",
     "stale": false,
     "recentXp": 2045232,
@@ -118,23 +118,23 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-06T11:58:55.905Z",
-    "lastChangedAt": "2026-12-06T11:58:55.905Z",
+    "updatedAt": "2026-12-06T12:09:08.322Z",
+    "lastChangedAt": "2026-12-06T12:09:08.322Z",
     "stale": false,
-    "recentXp": 1731477,
-    "longerXp": 983397,
+    "recentXp": 1741116,
+    "longerXp": 993036,
     "recentTop": [
+     "2 GotR games",
      "1 Barrows chests",
      "1 Hespori",
-     "1 GotR games",
      "1.28m xp farming",
      "244k xp smithing",
      "190k xp agility"
     ],
     "longerTop": [
+     "2 GotR games",
      "1 Barrows chests",
      "1 Hespori",
-     "1 GotR games",
      "532k xp farming",
      "244k xp smithing",
      "190k xp agility"
@@ -144,7 +144,7 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-06T12:00:23.559Z",
+    "updatedAt": "2026-12-06T12:09:19.534Z",
     "lastChangedAt": "2026-12-06T12:00:23.559Z",
     "stale": false,
     "recentXp": 1529395,
@@ -172,7 +172,7 @@
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-12-06T12:00:23.653Z",
+    "updatedAt": "2026-12-06T12:09:26.608Z",
     "lastChangedAt": "2026-12-06T12:00:23.653Z",
     "stale": false,
     "recentXp": 1363680,
@@ -198,7 +198,7 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-06T10:16:46.521Z",
+    "updatedAt": "2026-12-06T12:07:13.565Z",
     "lastChangedAt": "2026-12-06T07:50:28.373Z",
     "stale": false,
     "recentXp": 903816,
@@ -224,7 +224,7 @@
    },
    {
     "name": "Reinagayde",
-    "updatedAt": "2026-12-06T10:16:44.522Z",
+    "updatedAt": "2026-12-06T12:09:11.679Z",
     "lastChangedAt": "2026-12-06T08:52:57.037Z",
     "stale": false,
     "recentXp": 864235,
@@ -252,7 +252,7 @@
    },
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-06T12:00:28.353Z",
+    "updatedAt": "2026-12-06T12:09:30.258Z",
     "lastChangedAt": "2026-12-06T12:00:28.353Z",
     "stale": false,
     "recentXp": 858291,
@@ -280,7 +280,7 @@
    },
    {
     "name": "Bird Baff",
-    "updatedAt": "2026-12-06T10:16:44.738Z",
+    "updatedAt": "2026-12-06T12:06:03.981Z",
     "lastChangedAt": "2026-12-06T09:13:33.846Z",
     "stale": false,
     "recentXp": 814718,
@@ -306,7 +306,7 @@
    },
    {
     "name": "Girt",
-    "updatedAt": "2026-12-06T10:16:49.271Z",
+    "updatedAt": "2026-12-06T12:06:53.573Z",
     "lastChangedAt": "2026-12-06T08:42:18.341Z",
     "stale": false,
     "recentXp": 795465,
@@ -330,7 +330,7 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-06T12:00:30.243Z",
+    "updatedAt": "2026-12-06T12:09:22.062Z",
     "lastChangedAt": "2026-12-06T11:39:08.137Z",
     "stale": false,
     "recentXp": 729723,
@@ -358,33 +358,35 @@
    },
    {
     "name": "Bubbasbeans",
-    "updatedAt": "2026-12-06T10:16:46.719Z",
-    "lastChangedAt": "2026-12-06T10:16:46.719Z",
+    "updatedAt": "2026-12-06T12:07:02.305Z",
+    "lastChangedAt": "2026-12-06T12:07:02.305Z",
     "stale": false,
-    "recentXp": 649863,
-    "longerXp": 649863,
+    "recentXp": 715928,
+    "longerXp": 715928,
     "recentTop": [
      "24 Royal Titans",
+     "14 Commander Zilyana",
      "4 Barrows chests",
      "1 Vorkath",
      "452k xp thieving",
-     "46k xp attack",
-     "44k xp hitpoints"
+     "76k xp ranged",
+     "56k xp hitpoints"
     ],
     "longerTop": [
      "24 Royal Titans",
+     "14 Commander Zilyana",
      "4 Barrows chests",
      "1 Vorkath",
      "452k xp thieving",
-     "46k xp attack",
-     "44k xp hitpoints"
+     "76k xp ranged",
+     "56k xp hitpoints"
     ],
     "clogRecent": 2,
     "clogLonger": 2
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T12:00:29.100Z",
+    "updatedAt": "2026-12-06T12:09:24.054Z",
     "lastChangedAt": "2026-12-06T11:39:00.710Z",
     "stale": false,
     "recentXp": 389637,
@@ -412,7 +414,7 @@
    },
    {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T12:00:23.570Z",
+    "updatedAt": "2026-12-06T12:09:17.753Z",
     "lastChangedAt": "2026-12-06T11:09:14.844Z",
     "stale": false,
     "recentXp": 279167,
@@ -434,7 +436,7 @@
    },
    {
     "name": "Menasos",
-    "updatedAt": "2026-12-06T10:16:47.327Z",
+    "updatedAt": "2026-12-06T12:07:08.218Z",
     "lastChangedAt": "2026-12-01T20:57:21.792Z",
     "stale": false,
     "recentXp": 0,
@@ -446,7 +448,7 @@
    },
    {
     "name": "bigswifty69",
-    "updatedAt": "2026-12-06T10:16:46.421Z",
+    "updatedAt": "2026-12-06T12:07:00.641Z",
     "lastChangedAt": "2026-12-05T10:44:29.595Z",
     "stale": false,
     "recentXp": 0,
@@ -974,7 +976,7 @@
    "unit": "xp",
    "metric": "agility",
    "totals": {
-    "red": 1852124,
+    "red": 1852158,
     "green": 2301
    }
   },
@@ -1800,7 +1802,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "1 GotR games"
+       "text": "2 GotR games"
       },
       {
        "player": "prae rafras",
@@ -1842,7 +1844,7 @@
    "unit": "kc",
    "metric": "guardians_of_the_rift",
    "totals": {
-    "red": 79,
+    "red": 80,
     "green": 5
    }
   },
@@ -2208,12 +2210,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 1.3,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 2.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
+      {
+       "player": "Bubbasbeans",
+       "window": "24h",
+       "strength": "strong",
+       "text": "14 Commander Zilyana"
+      },
       {
        "player": "dr loads",
        "window": "24h",
@@ -2937,7 +2945,7 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 53190,
+    "red": 53940,
     "green": 165787
    }
   },
