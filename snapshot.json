@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T23:20:29.000Z",
+ "generatedAt": "2026-12-06T23:30:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T23:20:29.000Z",
-   "end": "2026-12-06T23:20:29.000Z"
+   "start": "2026-12-05T23:30:29.000Z",
+   "end": "2026-12-06T23:30:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T23:20:29.000Z"
+   "end": "2026-12-06T23:30:29.000Z"
   }
  },
  "players": {
@@ -151,6 +151,34 @@
     "clogLonger": 10
    },
    {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-06T23:27:58.185Z",
+    "lastChangedAt": "2026-12-06T23:27:58.185Z",
+    "stale": false,
+    "recentXp": 2020405,
+    "longerXp": 2017340,
+    "recentTop": [
+     "55 Giant Mole",
+     "31 Scurrius",
+     "30 Royal Titans",
+     "28 Hueycoatl",
+     "416k xp firemaking",
+     "321k xp farming",
+     "273k xp attack"
+    ],
+    "longerTop": [
+     "55 Giant Mole",
+     "31 Scurrius",
+     "30 Royal Titans",
+     "28 Hueycoatl",
+     "416k xp firemaking",
+     "319k xp farming",
+     "273k xp attack"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "eileenie",
     "updatedAt": "2026-12-06T22:39:15.294Z",
     "lastChangedAt": "2026-12-06T22:39:15.294Z",
@@ -174,34 +202,6 @@
      "640k xp thieving",
      "232k xp agility",
      "174k xp smithing"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-06T19:37:05.057Z",
-    "lastChangedAt": "2026-12-06T19:37:05.057Z",
-    "stale": false,
-    "recentXp": 1564193,
-    "longerXp": 1561128,
-    "recentTop": [
-     "55 Giant Mole",
-     "31 Scurrius",
-     "30 Royal Titans",
-     "17 Wintertodt",
-     "416k xp firemaking",
-     "321k xp farming",
-     "171k xp ranged"
-    ],
-    "longerTop": [
-     "55 Giant Mole",
-     "31 Scurrius",
-     "30 Royal Titans",
-     "17 Wintertodt",
-     "416k xp firemaking",
-     "319k xp farming",
-     "171k xp ranged"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -505,16 +505,16 @@
     "updatedAt": "2026-12-06T22:50:37.541Z",
     "lastChangedAt": "2026-12-06T22:50:37.541Z",
     "stale": false,
-    "recentXp": 2140392,
+    "recentXp": 1834265,
     "longerXp": 1822085,
     "recentTop": [
-     "216 Chaos Elemental",
      "49 Zulrah",
      "41 General Graardor",
      "35 Scurrius",
+     "29 Amoxliatl",
      "452k xp construction",
-     "358k xp attack",
-     "305k xp farming"
+     "305k xp farming",
+     "239k xp ranged"
     ],
     "longerTop": [
      "49 Zulrah",
@@ -857,19 +857,23 @@
    },
    {
     "name": "air5wolf",
-    "updatedAt": "2026-12-06T22:26:08.146Z",
-    "lastChangedAt": "2026-12-06T22:26:08.146Z",
+    "updatedAt": "2026-12-06T23:28:13.354Z",
+    "lastChangedAt": "2026-12-06T23:28:13.354Z",
     "stale": false,
-    "recentXp": 77606,
-    "longerXp": 30,
+    "recentXp": 143104,
+    "longerXp": 65528,
     "recentTop": [
+     "8 Tempoross",
      "1 Hespori",
      "75k xp farming",
-     "1.2k xp attack",
-     "480 xp fletching"
+     "60k xp fishing",
+     "2.9k xp cooking"
     ],
     "longerTop": [
-     "30 xp magic"
+     "8 Tempoross",
+     "60k xp fishing",
+     "2.9k xp cooking",
+     "2.3k xp construction"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -1143,9 +1147,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 0.91,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 1.36,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1160,6 +1164,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "80k xp slayer"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "22k xp slayer"
       }
      ]
     },
@@ -1182,11 +1192,11 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 2.6,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 3.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "kendarthe0rc",
@@ -1199,6 +1209,12 @@
        "window": "24h",
        "strength": "strong",
        "text": "6 Hueycoatl"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "strong",
+       "text": "28 Hueycoatl"
       }
      ]
     },
@@ -1240,9 +1256,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 0.91,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 1.36,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1257,6 +1273,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "80k xp slayer"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "22k xp slayer"
       }
      ]
     },
@@ -2059,7 +2081,7 @@
    "metric": "construction",
    "totals": {
     "red": 34767,
-    "green": 2054464
+    "green": 2056788
    }
   },
   {
@@ -2679,9 +2701,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 0.91,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 1.36,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2696,6 +2718,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "80k xp slayer"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "22k xp slayer"
       }
      ]
     },
@@ -3413,12 +3441,18 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 6,
-     "peopleLonger": 6,
-     "score": 7.8,
+     "peopleNow": 7,
+     "peopleLonger": 7,
+     "score": 9.1,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
+      {
+       "player": "air5wolf",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "8 Tempoross"
+      },
       {
        "player": "bestie grae",
        "window": "24h",
@@ -3463,7 +3497,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 169
+    "green": 177
    }
   }
  ]
