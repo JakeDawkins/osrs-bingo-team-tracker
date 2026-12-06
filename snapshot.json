@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T15:50:28.000Z",
+ "generatedAt": "2026-12-06T16:00:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T15:50:28.000Z",
-   "end": "2026-12-06T15:50:28.000Z"
+   "start": "2026-12-05T16:00:31.000Z",
+   "end": "2026-12-06T16:00:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T15:50:28.000Z"
+   "end": "2026-12-06T16:00:31.000Z"
   }
  },
  "players": {
@@ -330,7 +330,7 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-06T14:40:10.731Z",
+    "updatedAt": "2026-12-06T15:54:40.847Z",
     "lastChangedAt": "2026-12-06T12:11:30.410Z",
     "stale": false,
     "recentXp": 748414,
@@ -566,26 +566,29 @@
    },
    {
     "name": "Darrow Sins",
-    "updatedAt": "2026-12-06T15:39:38.191Z",
-    "lastChangedAt": "2026-12-06T15:01:54.704Z",
+    "updatedAt": "2026-12-06T15:59:12.996Z",
+    "lastChangedAt": "2026-12-06T15:59:12.996Z",
     "stale": false,
-    "recentXp": 1003397,
-    "longerXp": 988726,
+    "recentXp": 1236761,
+    "longerXp": 1222090,
     "recentTop": [
      "18 Tempoross",
-     "4 Skotizo",
+     "9 K'ril",
+     "5 Skotizo",
      "510k xp construction",
      "337k xp smithing",
-     "126k xp fishing"
+     "182k xp crafting"
     ],
     "longerTop": [
      "18 Tempoross",
+     "9 K'ril",
+     "1 Skotizo",
      "510k xp construction",
      "337k xp smithing",
-     "126k xp fishing"
+     "182k xp crafting"
     ],
-    "clogRecent": 0,
-    "clogLonger": 0
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "Koala Juice",
@@ -643,7 +646,7 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-06T15:01:44.597Z",
+    "updatedAt": "2026-12-06T15:57:52.635Z",
     "lastChangedAt": "2026-12-06T12:00:20.653Z",
     "stale": false,
     "recentXp": 839702,
@@ -989,7 +992,7 @@
    "metric": "agility",
    "totals": {
     "red": 1852158,
-    "green": 2311
+    "green": 2320
    }
   },
   {
@@ -1541,8 +1544,8 @@
     },
     "green": {
      "peopleNow": 3,
-     "peopleLonger": 1,
-     "score": 1.65,
+     "peopleLonger": 2,
+     "score": 1.8,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -1550,7 +1553,7 @@
        "player": "Darrow Sins",
        "window": "24h",
        "strength": "partial",
-       "text": "4 Skotizo"
+       "text": "5 Skotizo"
       },
       {
        "player": "Siehre",
@@ -2209,8 +2212,8 @@
     },
     "green": {
      "peopleNow": 3,
-     "peopleLonger": 1,
-     "score": 1.65,
+     "peopleLonger": 2,
+     "score": 1.8,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2218,7 +2221,7 @@
        "player": "Darrow Sins",
        "window": "24h",
        "strength": "partial",
-       "text": "4 Skotizo"
+       "text": "5 Skotizo"
       },
       {
        "player": "Siehre",
@@ -2272,12 +2275,19 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "active",
+     "evidence": [
+      {
+       "player": "Darrow Sins",
+       "window": "24h",
+       "strength": "strong",
+       "text": "9 K'ril"
+      }
+     ]
     }
    }
   },
@@ -2961,12 +2971,18 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 2.6,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 3.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
+      {
+       "player": "Darrow Sins",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "182k xp crafting"
+      },
       {
        "player": "i like plant",
        "window": "24h",
@@ -2987,7 +3003,7 @@
    "metric": "crafting",
    "totals": {
     "red": 68170,
-    "green": 190627
+    "green": 373067
    }
   },
   {
