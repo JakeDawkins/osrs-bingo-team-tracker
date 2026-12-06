@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T08:50:29.000Z",
+ "generatedAt": "2026-12-06T09:00:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T08:50:29.000Z",
-   "end": "2026-12-06T08:50:29.000Z"
+   "start": "2026-12-05T09:00:30.000Z",
+   "end": "2026-12-06T09:00:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T08:50:29.000Z"
+   "end": "2026-12-06T09:00:30.000Z"
   }
  },
  "players": {
@@ -66,11 +66,11 @@
    },
    {
     "name": "prae rafras",
-    "updatedAt": "2026-12-06T08:44:07.340Z",
-    "lastChangedAt": "2026-12-06T08:44:07.340Z",
+    "updatedAt": "2026-12-06T08:59:00.472Z",
+    "lastChangedAt": "2026-12-06T08:59:00.472Z",
     "stale": false,
-    "recentXp": 1934472,
-    "longerXp": 908846,
+    "recentXp": 1983941,
+    "longerXp": 958315,
     "recentTop": [
      "16 Amoxliatl",
      "14 Barrows chests",
@@ -83,7 +83,7 @@
      "14 Barrows chests",
      "394k xp agility",
      "243k xp thieving",
-     "95k xp smithing"
+     "144k xp smithing"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -136,37 +136,37 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-06T08:04:39.698Z",
-    "lastChangedAt": "2026-12-06T08:04:39.698Z",
+    "updatedAt": "2026-12-06T08:58:43.879Z",
+    "lastChangedAt": "2026-12-06T08:58:43.879Z",
     "stale": false,
-    "recentXp": 1228811,
-    "longerXp": 1187554,
+    "recentXp": 1412553,
+    "longerXp": 1371296,
     "recentTop": [
      "43 Giant Mole",
      "33 Royal Titans",
      "8 Barrows chests",
      "881k xp farming",
-     "143k xp agility",
-     "91k xp attack"
+     "184k xp smithing",
+     "143k xp agility"
     ],
     "longerTop": [
      "43 Giant Mole",
      "33 Royal Titans",
      "8 Barrows chests",
      "845k xp farming",
-     "143k xp agility",
-     "91k xp attack"
+     "184k xp smithing",
+     "143k xp agility"
     ],
     "clogRecent": 7,
     "clogLonger": 7
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-12-06T08:39:39.156Z",
-    "lastChangedAt": "2026-12-06T08:39:39.156Z",
+    "updatedAt": "2026-12-06T08:58:51.756Z",
+    "lastChangedAt": "2026-12-06T08:58:51.756Z",
     "stale": false,
-    "recentXp": 1098762,
-    "longerXp": 746563,
+    "recentXp": 1174880,
+    "longerXp": 822681,
     "recentTop": [
      "33 Royal Titans",
      "1 Barrows chests",
@@ -210,16 +210,16 @@
    },
    {
     "name": "Reinagayde",
-    "updatedAt": "2026-12-06T08:36:46.964Z",
-    "lastChangedAt": "2026-12-06T08:36:46.964Z",
+    "updatedAt": "2026-12-06T08:52:57.037Z",
+    "lastChangedAt": "2026-12-06T08:52:57.037Z",
     "stale": false,
-    "recentXp": 958127,
-    "longerXp": 552936,
+    "recentXp": 982688,
+    "longerXp": 577497,
     "recentTop": [
      "78 Giant Mole",
      "25 Amoxliatl",
      "5 Phantom Muspah",
-     "1 Hespori",
+     "3 GotR games",
      "381k xp hunter",
      "303k xp farming",
      "132k xp strength"
@@ -228,6 +228,7 @@
      "78 Giant Mole",
      "25 Amoxliatl",
      "5 Phantom Muspah",
+     "3 GotR games",
      "306k xp hunter",
      "131k xp strength",
      "60k xp hitpoints"
@@ -286,6 +287,32 @@
     "clogLonger": 0
    },
    {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-06T08:58:54.058Z",
+    "lastChangedAt": "2026-12-06T08:58:54.058Z",
+    "stale": false,
+    "recentXp": 701711,
+    "longerXp": 698646,
+    "recentTop": [
+     "55 Giant Mole",
+     "30 Royal Titans",
+     "6 Barrows chests",
+     "321k xp farming",
+     "106k xp agility",
+     "77k xp ranged"
+    ],
+    "longerTop": [
+     "55 Giant Mole",
+     "30 Royal Titans",
+     "6 Barrows chests",
+     "319k xp farming",
+     "106k xp agility",
+     "77k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "Bubbasbeans",
     "updatedAt": "2026-12-06T08:21:28.883Z",
     "lastChangedAt": "2026-12-06T08:21:28.883Z",
@@ -313,38 +340,12 @@
     "clogLonger": 0
    },
    {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-06T08:04:35.885Z",
-    "lastChangedAt": "2026-12-06T08:04:35.885Z",
-    "stale": false,
-    "recentXp": 624324,
-    "longerXp": 621259,
-    "recentTop": [
-     "55 Giant Mole",
-     "30 Royal Titans",
-     "6 Barrows chests",
-     "321k xp farming",
-     "106k xp agility",
-     "76k xp ranged"
-    ],
-    "longerTop": [
-     "55 Giant Mole",
-     "30 Royal Titans",
-     "6 Barrows chests",
-     "319k xp farming",
-     "106k xp agility",
-     "76k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "ImChill",
-    "updatedAt": "2026-12-06T08:48:17.258Z",
-    "lastChangedAt": "2026-12-06T08:48:17.258Z",
+    "updatedAt": "2026-12-06T08:58:43.917Z",
+    "lastChangedAt": "2026-12-06T08:58:43.917Z",
     "stale": false,
-    "recentXp": 501591,
-    "longerXp": 294214,
+    "recentXp": 542494,
+    "longerXp": 335117,
     "recentTop": [
      "51 Giant Mole",
      "37 Amoxliatl",
@@ -352,32 +353,32 @@
      "13 Barrows chests",
      "168k xp attack",
      "97k xp hitpoints",
-     "79k xp ranged"
+     "97k xp smithing"
     ],
     "longerTop": [
      "51 Giant Mole",
      "19 Royal Titans",
      "13 Barrows chests",
      "5 Zulrah",
+     "95k xp smithing",
      "65k xp ranged",
-     "58k xp agility",
-     "54k xp smithing"
+     "58k xp agility"
     ],
     "clogRecent": 2,
     "clogLonger": 2
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T08:35:55.626Z",
-    "lastChangedAt": "2026-12-06T08:25:45.549Z",
+    "updatedAt": "2026-12-06T08:58:56.927Z",
+    "lastChangedAt": "2026-12-06T08:58:56.927Z",
     "stale": false,
-    "recentXp": 264215,
-    "longerXp": 261250,
+    "recentXp": 288973,
+    "longerXp": 286008,
     "recentTop": [
      "25 Royal Titans",
      "22 Giant Mole",
      "5 Barrows chests",
-     "82k xp smithing",
+     "107k xp smithing",
      "62k xp agility",
      "57k xp strength"
     ],
@@ -385,7 +386,7 @@
      "25 Royal Titans",
      "22 Giant Mole",
      "5 Barrows chests",
-     "82k xp smithing",
+     "107k xp smithing",
      "62k xp agility",
      "56k xp strength"
     ],
@@ -1816,12 +1817,19 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "active",
+     "evidence": [
+      {
+       "player": "Reinagayde",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "3 GotR games"
+      }
+     ]
     },
     "green": {
      "peopleNow": 0,
@@ -1836,7 +1844,7 @@
    "unit": "kc",
    "metric": "guardians_of_the_rift",
    "totals": {
-    "red": 0,
+    "red": 3,
     "green": 0
    }
   },
@@ -2549,17 +2557,29 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
-     "peopleLonger": 5,
-     "score": 6.5,
+     "peopleNow": 8,
+     "peopleLonger": 8,
+     "score": 10.4,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
       {
+       "player": "DiscoSnail",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "184k xp smithing"
+      },
+      {
+       "player": "eileenie",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "76k xp smithing"
+      },
+      {
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "56k xp smithing"
+       "text": "97k xp smithing"
       },
       {
        "player": "kendarthe0rc",
@@ -2571,7 +2591,7 @@
        "player": "liymxd",
        "window": "24h",
        "strength": "tracked",
-       "text": "82k xp smithing"
+       "text": "107k xp smithing"
       },
       {
        "player": "matut0",
@@ -2583,7 +2603,13 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "tracked",
-       "text": "95k xp smithing"
+       "text": "144k xp smithing"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "70k xp smithing"
       }
      ]
     },
@@ -2607,7 +2633,7 @@
    "unit": "xp",
    "metric": "smithing",
    "totals": {
-    "red": 555710,
+    "red": 1000862,
     "green": 89949
    }
   },
@@ -2935,7 +2961,7 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 545,
+    "red": 2495,
     "green": 2850
    }
   },
