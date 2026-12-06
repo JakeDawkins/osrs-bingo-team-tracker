@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T15:00:31.000Z",
+ "generatedAt": "2026-12-06T15:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T15:00:31.000Z",
-   "end": "2026-12-06T15:00:31.000Z"
+   "start": "2026-12-05T15:10:30.000Z",
+   "end": "2026-12-06T15:10:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T15:00:31.000Z"
+   "end": "2026-12-06T15:10:30.000Z"
   }
  },
  "players": {
@@ -43,16 +43,16 @@
     "updatedAt": "2026-12-06T14:40:16.761Z",
     "lastChangedAt": "2026-12-06T10:29:33.797Z",
     "stale": false,
-    "recentXp": 2433190,
+    "recentXp": 2124696,
     "longerXp": 731470,
     "recentTop": [
      "113 Calvarion",
-     "79 Maggot King",
+     "61 Maggot King",
      "49 Phantom Muspah",
      "22 General Graardor",
-     "847k xp strength",
-     "663k xp hitpoints",
-     "393k xp magic"
+     "721k xp strength",
+     "570k xp hitpoints",
+     "319k xp magic"
     ],
     "longerTop": [
      "113 Calvarion",
@@ -91,6 +91,32 @@
     "clogLonger": 0
    },
    {
+    "name": "matut0",
+    "updatedAt": "2026-12-06T15:06:50.859Z",
+    "lastChangedAt": "2026-12-06T15:06:50.859Z",
+    "stale": false,
+    "recentXp": 2097775,
+    "longerXp": 1349695,
+    "recentTop": [
+     "11 GotR games",
+     "1 Barrows chests",
+     "1 Hespori",
+     "1.28m xp farming",
+     "273k xp thieving",
+     "244k xp smithing"
+    ],
+    "longerTop": [
+     "11 GotR games",
+     "1 Barrows chests",
+     "1 Hespori",
+     "532k xp farming",
+     "273k xp thieving",
+     "244k xp smithing"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "prae rafras",
     "updatedAt": "2026-12-06T14:40:35.628Z",
     "lastChangedAt": "2026-12-06T10:00:35.050Z",
@@ -112,32 +138,6 @@
      "394k xp agility",
      "243k xp thieving",
      "220k xp smithing"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
-    "name": "matut0",
-    "updatedAt": "2026-12-06T14:45:00.328Z",
-    "lastChangedAt": "2026-12-06T14:32:27.706Z",
-    "stale": false,
-    "recentXp": 1824980,
-    "longerXp": 1076900,
-    "recentTop": [
-     "11 GotR games",
-     "1 Barrows chests",
-     "1 Hespori",
-     "1.28m xp farming",
-     "244k xp smithing",
-     "190k xp agility"
-    ],
-    "longerTop": [
-     "11 GotR games",
-     "1 Barrows chests",
-     "1 Hespori",
-     "532k xp farming",
-     "244k xp smithing",
-     "190k xp agility"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -414,11 +414,11 @@
    },
    {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T14:54:20.143Z",
-    "lastChangedAt": "2026-12-06T14:54:20.143Z",
+    "updatedAt": "2026-12-06T15:09:36.796Z",
+    "lastChangedAt": "2026-12-06T15:09:36.796Z",
     "stale": false,
-    "recentXp": 348265,
-    "longerXp": 348265,
+    "recentXp": 368470,
+    "longerXp": 368470,
     "recentTop": [
      "9 GotR games",
      "159k xp farming",
@@ -462,7 +462,7 @@
   "green": [
    {
     "name": "PuruFS",
-    "updatedAt": "2026-12-06T12:41:34.778Z",
+    "updatedAt": "2026-12-06T15:01:52.773Z",
     "lastChangedAt": "2026-12-06T12:41:34.778Z",
     "stale": false,
     "recentXp": 2216013,
@@ -484,7 +484,7 @@
    },
    {
     "name": "alpheta314",
-    "updatedAt": "2026-12-06T10:28:13.984Z",
+    "updatedAt": "2026-12-06T15:01:32.705Z",
     "lastChangedAt": "2026-12-06T10:15:05.577Z",
     "stale": false,
     "recentXp": 1787929,
@@ -512,7 +512,7 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-06T10:28:07.905Z",
+    "updatedAt": "2026-12-06T15:00:46.837Z",
     "lastChangedAt": "2026-12-06T09:57:33.972Z",
     "stale": false,
     "recentXp": 1752576,
@@ -539,7 +539,7 @@
    },
    {
     "name": "J usti",
-    "updatedAt": "2026-12-06T10:28:08.042Z",
+    "updatedAt": "2026-12-06T15:01:24.891Z",
     "lastChangedAt": "2026-12-06T09:56:03.753Z",
     "stale": false,
     "recentXp": 1271206,
@@ -566,21 +566,21 @@
    },
    {
     "name": "Darrow Sins",
-    "updatedAt": "2026-12-06T12:41:43.773Z",
-    "lastChangedAt": "2026-12-06T10:15:24.439Z",
+    "updatedAt": "2026-12-06T15:01:54.704Z",
+    "lastChangedAt": "2026-12-06T15:01:54.704Z",
     "stale": false,
-    "recentXp": 977357,
-    "longerXp": 962686,
+    "recentXp": 1003397,
+    "longerXp": 988726,
     "recentTop": [
      "18 Tempoross",
      "4 Skotizo",
-     "484k xp construction",
+     "510k xp construction",
      "337k xp smithing",
      "126k xp fishing"
     ],
     "longerTop": [
      "18 Tempoross",
-     "484k xp construction",
+     "510k xp construction",
      "337k xp smithing",
      "126k xp fishing"
     ],
@@ -589,7 +589,7 @@
    },
    {
     "name": "Siehre",
-    "updatedAt": "2026-12-06T12:41:29.894Z",
+    "updatedAt": "2026-12-06T15:01:47.872Z",
     "lastChangedAt": "2026-12-06T07:01:57.240Z",
     "stale": false,
     "recentXp": 912266,
@@ -617,7 +617,7 @@
    },
    {
     "name": "Koala Juice",
-    "updatedAt": "2026-12-06T12:26:43.935Z",
+    "updatedAt": "2026-12-06T15:01:04.120Z",
     "lastChangedAt": "2026-12-06T12:26:43.935Z",
     "stale": false,
     "recentXp": 886795,
@@ -643,7 +643,7 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-06T12:00:20.653Z",
+    "updatedAt": "2026-12-06T15:01:44.597Z",
     "lastChangedAt": "2026-12-06T12:00:20.653Z",
     "stale": false,
     "recentXp": 839702,
@@ -671,7 +671,7 @@
    },
    {
     "name": "langilly",
-    "updatedAt": "2026-12-06T10:28:07.230Z",
+    "updatedAt": "2026-12-06T15:01:42.096Z",
     "lastChangedAt": "2026-12-06T10:15:18.358Z",
     "stale": false,
     "recentXp": 598784,
@@ -697,7 +697,7 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-06T12:41:55.378Z",
+    "updatedAt": "2026-12-06T15:02:01.245Z",
     "lastChangedAt": "2026-12-06T12:41:55.378Z",
     "stale": false,
     "recentXp": 328781,
@@ -721,7 +721,7 @@
    },
    {
     "name": "bestie grae",
-    "updatedAt": "2026-12-06T10:16:49.602Z",
+    "updatedAt": "2026-12-06T15:00:53.367Z",
     "lastChangedAt": "2026-12-06T06:29:45.134Z",
     "stale": false,
     "recentXp": 286266,
@@ -746,7 +746,7 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-06T12:41:48.983Z",
+    "updatedAt": "2026-12-06T15:01:59.316Z",
     "lastChangedAt": "2026-12-06T10:28:09.655Z",
     "stale": false,
     "recentXp": 239462,
@@ -770,8 +770,54 @@
     "clogLonger": 0
    },
    {
+    "name": "bbycakes",
+    "updatedAt": "2026-12-06T15:01:13.364Z",
+    "lastChangedAt": "2026-12-06T15:01:13.364Z",
+    "stale": false,
+    "recentXp": 207978,
+    "longerXp": 207978,
+    "recentTop": [
+     "52 Duke Sucellus",
+     "1 Moons chests",
+     "138k xp defence",
+     "49k xp hitpoints",
+     "9k xp strength"
+    ],
+    "longerTop": [
+     "52 Duke Sucellus",
+     "1 Moons chests",
+     "138k xp defence",
+     "49k xp hitpoints",
+     "9k xp strength"
+    ],
+    "clogRecent": 4,
+    "clogLonger": 4
+   },
+   {
+    "name": "wetcarr0t",
+    "updatedAt": "2026-12-06T15:00:34.730Z",
+    "lastChangedAt": "2026-12-06T15:00:34.730Z",
+    "stale": false,
+    "recentXp": 179181,
+    "longerXp": 179181,
+    "recentTop": [
+     "16 Moons chests",
+     "65k xp strength",
+     "39k xp attack",
+     "38k xp hitpoints"
+    ],
+    "longerTop": [
+     "16 Moons chests",
+     "65k xp strength",
+     "39k xp attack",
+     "38k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "air5wolf",
-    "updatedAt": "2026-12-06T10:16:44.846Z",
+    "updatedAt": "2026-12-06T15:01:38.375Z",
     "lastChangedAt": "2026-12-06T05:30:23.386Z",
     "stale": false,
     "recentXp": 77576,
@@ -783,28 +829,6 @@
      "480 xp fletching"
     ],
     "longerTop": [],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
-    "name": "wetcarr0t",
-    "updatedAt": "2026-12-06T09:56:04.476Z",
-    "lastChangedAt": "2026-12-06T09:56:04.476Z",
-    "stale": false,
-    "recentXp": 31436,
-    "longerXp": 31436,
-    "recentTop": [
-     "2 Moons chests",
-     "19k xp smithing",
-     "4.7k xp strength",
-     "2.7k xp attack"
-    ],
-    "longerTop": [
-     "2 Moons chests",
-     "19k xp smithing",
-     "4.7k xp strength",
-     "2.7k xp attack"
-    ],
     "clogRecent": 0,
     "clogLonger": 0
    },
@@ -825,20 +849,8 @@
     "clogLonger": 0
    },
    {
-    "name": "bbycakes",
-    "updatedAt": "2026-12-06T10:16:44.548Z",
-    "lastChangedAt": "2026-12-06T04:56:11.331Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 0,
-    "recentTop": [],
-    "longerTop": [],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Im Triicky",
-    "updatedAt": "2026-12-06T10:16:46.197Z",
+    "updatedAt": "2026-12-06T15:00:40.203Z",
     "lastChangedAt": "2026-12-05T10:41:49.035Z",
     "stale": false,
     "recentXp": 0,
@@ -886,7 +898,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "tracked",
-       "text": "94k xp agility"
+       "text": "93k xp agility"
       },
       {
        "player": "eileenie",
@@ -1173,12 +1185,18 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 2.6,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 3.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
+      {
+       "player": "bbycakes",
+       "window": "24h",
+       "strength": "strong",
+       "text": "52 Duke Sucellus"
+      },
       {
        "player": "i like plant",
        "window": "24h",
@@ -1559,9 +1577,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
-     "peopleLonger": 5,
-     "score": 6.5,
+     "peopleNow": 6,
+     "peopleLonger": 6,
+     "score": 7.8,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1581,13 +1599,19 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
-       "text": "35k xp thieving"
+       "text": "55k xp thieving"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
        "text": "699k xp thieving"
+      },
+      {
+       "player": "matut0",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "273k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -1629,7 +1653,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 1625883,
+    "red": 1918883,
     "green": 93297
    }
   },
@@ -1874,7 +1898,7 @@
        "player": "Darrow Sins",
        "window": "24h",
        "strength": "tracked",
-       "text": "484k xp construction"
+       "text": "510k xp construction"
       },
       {
        "player": "i like plant",
@@ -1920,7 +1944,7 @@
    "metric": "construction",
    "totals": {
     "red": 4085,
-    "green": 2016981
+    "green": 2043021
    }
   },
   {
@@ -2017,9 +2041,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
-     "peopleLonger": 5,
-     "score": 2.27,
+     "peopleNow": 6,
+     "peopleLonger": 6,
+     "score": 2.73,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2039,13 +2063,19 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "35k xp thieving"
+       "text": "55k xp thieving"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
        "text": "699k xp thieving"
+      },
+      {
+       "player": "matut0",
+       "window": "24h",
+       "strength": "guess",
+       "text": "273k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -2385,7 +2415,7 @@
    "metric": "farming",
    "totals": {
     "red": 2947064,
-    "green": 2322459
+    "green": 2322715
    }
   },
   {
@@ -2405,14 +2435,20 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 9,
-     "peopleLonger": 7,
-     "score": 11.1,
+     "peopleNow": 10,
+     "peopleLonger": 8,
+     "score": 12.4,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
       {
        "player": "alpheta314",
+       "window": "24h",
+       "strength": "strong",
+       "text": "1 Moons chests"
+      },
+      {
+       "player": "bbycakes",
        "window": "24h",
        "strength": "strong",
        "text": "1 Moons chests"
@@ -2463,7 +2499,7 @@
        "player": "wetcarr0t",
        "window": "24h",
        "strength": "strong",
-       "text": "2 Moons chests"
+       "text": "16 Moons chests"
       }
      ]
     }
@@ -2963,9 +2999,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
-     "peopleLonger": 5,
-     "score": 2.27,
+     "peopleNow": 6,
+     "peopleLonger": 6,
+     "score": 2.73,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2985,7 +3021,7 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "35k xp thieving"
+       "text": "55k xp thieving"
       },
       {
        "player": "kendarthe0rc",
@@ -2998,6 +3034,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "213k xp combat, no boss KC"
+      },
+      {
+       "player": "matut0",
+       "window": "24h",
+       "strength": "guess",
+       "text": "273k xp thieving"
       },
       {
        "player": "prae rafras",
