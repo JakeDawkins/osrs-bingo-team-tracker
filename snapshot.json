@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T11:00:31.000Z",
+ "generatedAt": "2026-12-06T11:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T11:00:31.000Z",
-   "end": "2026-12-06T11:00:31.000Z"
+   "start": "2026-12-05T11:10:30.000Z",
+   "end": "2026-12-06T11:10:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T11:00:31.000Z"
+   "end": "2026-12-06T11:10:30.000Z"
   }
  },
  "players": {
@@ -94,24 +94,24 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T10:16:48.690Z",
-    "lastChangedAt": "2026-12-06T10:16:48.690Z",
+    "updatedAt": "2026-12-06T11:02:24.838Z",
+    "lastChangedAt": "2026-12-06T11:02:24.838Z",
     "stale": false,
-    "recentXp": 1992779,
-    "longerXp": 1256435,
+    "recentXp": 2029679,
+    "longerXp": 1293335,
     "recentTop": [
-     "2 GotR games",
+     "6 GotR games",
      "1 Barrows chests",
      "665k xp thieving",
      "378k xp agility",
      "248k xp smithing"
     ],
     "longerTop": [
-     "2 GotR games",
+     "6 GotR games",
      "1 Barrows chests",
      "248k xp smithing",
      "205k xp agility",
-     "201k xp magic"
+     "202k xp magic"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -142,15 +142,16 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-06T09:56:05.056Z",
-    "lastChangedAt": "2026-12-06T09:56:05.056Z",
+    "updatedAt": "2026-12-06T11:04:31.087Z",
+    "lastChangedAt": "2026-12-06T11:04:31.087Z",
     "stale": false,
-    "recentXp": 1465650,
-    "longerXp": 1441128,
+    "recentXp": 1528675,
+    "longerXp": 1504153,
     "recentTop": [
      "43 Giant Mole",
      "33 Royal Titans",
      "8 Barrows chests",
+     "8 GotR games",
      "866k xp farming",
      "254k xp smithing",
      "143k xp agility"
@@ -159,6 +160,7 @@
      "43 Giant Mole",
      "33 Royal Titans",
      "8 Barrows chests",
+     "8 GotR games",
      "845k xp farming",
      "254k xp smithing",
      "143k xp agility"
@@ -168,13 +170,14 @@
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-12-06T09:56:06.151Z",
-    "lastChangedAt": "2026-12-06T09:21:11.210Z",
+    "updatedAt": "2026-12-06T11:09:16.450Z",
+    "lastChangedAt": "2026-12-06T11:09:16.450Z",
     "stale": false,
-    "recentXp": 1269737,
-    "longerXp": 920413,
+    "recentXp": 1350583,
+    "longerXp": 1001259,
     "recentTop": [
      "33 Royal Titans",
+     "11 GotR games",
      "1 Barrows chests",
      "349k xp farming",
      "342k xp thieving",
@@ -182,6 +185,7 @@
     ],
     "longerTop": [
      "33 Royal Titans",
+     "11 GotR games",
      "1 Barrows chests",
      "342k xp thieving",
      "232k xp agility",
@@ -245,6 +249,34 @@
     "clogLonger": 1
    },
    {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-06T11:09:07.917Z",
+    "lastChangedAt": "2026-12-06T11:09:07.917Z",
+    "stale": false,
+    "recentXp": 841990,
+    "longerXp": 838925,
+    "recentTop": [
+     "55 Giant Mole",
+     "30 Royal Titans",
+     "10 GotR games",
+     "6 Barrows chests",
+     "321k xp farming",
+     "125k xp smithing",
+     "106k xp agility"
+    ],
+    "longerTop": [
+     "55 Giant Mole",
+     "30 Royal Titans",
+     "10 GotR games",
+     "6 Barrows chests",
+     "319k xp farming",
+     "125k xp smithing",
+     "106k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "Bird Baff",
     "updatedAt": "2026-12-06T10:16:44.738Z",
     "lastChangedAt": "2026-12-06T09:13:33.846Z",
@@ -295,30 +327,32 @@
     "clogLonger": 0
    },
    {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-06T09:56:06.269Z",
-    "lastChangedAt": "2026-12-06T09:56:06.269Z",
+    "name": "ImChill",
+    "updatedAt": "2026-12-06T11:09:14.654Z",
+    "lastChangedAt": "2026-12-06T11:09:14.654Z",
     "stale": false,
-    "recentXp": 756337,
-    "longerXp": 753272,
+    "recentXp": 707327,
+    "longerXp": 499950,
     "recentTop": [
-     "55 Giant Mole",
-     "30 Royal Titans",
-     "6 Barrows chests",
-     "321k xp farming",
-     "125k xp smithing",
-     "106k xp agility"
+     "51 Giant Mole",
+     "37 Amoxliatl",
+     "19 Royal Titans",
+     "13 Barrows chests",
+     "189k xp smithing",
+     "168k xp attack",
+     "97k xp hitpoints"
     ],
     "longerTop": [
-     "55 Giant Mole",
-     "30 Royal Titans",
-     "6 Barrows chests",
-     "319k xp farming",
-     "125k xp smithing",
-     "106k xp agility"
+     "51 Giant Mole",
+     "19 Royal Titans",
+     "13 Barrows chests",
+     "8 GotR games",
+     "188k xp smithing",
+     "65k xp ranged",
+     "61k xp runecrafting"
     ],
-    "clogRecent": 0,
-    "clogLonger": 0
+    "clogRecent": 2,
+    "clogLonger": 2
    },
    {
     "name": "Bubbasbeans",
@@ -347,43 +381,16 @@
     "clogLonger": 2
    },
    {
-    "name": "ImChill",
-    "updatedAt": "2026-12-06T09:56:05.995Z",
-    "lastChangedAt": "2026-12-06T09:56:05.995Z",
-    "stale": false,
-    "recentXp": 635035,
-    "longerXp": 427658,
-    "recentTop": [
-     "51 Giant Mole",
-     "37 Amoxliatl",
-     "19 Royal Titans",
-     "13 Barrows chests",
-     "189k xp smithing",
-     "168k xp attack",
-     "97k xp hitpoints"
-    ],
-    "longerTop": [
-     "51 Giant Mole",
-     "19 Royal Titans",
-     "13 Barrows chests",
-     "5 Zulrah",
-     "188k xp smithing",
-     "65k xp ranged",
-     "58k xp agility"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 2
-   },
-   {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T09:56:06.876Z",
-    "lastChangedAt": "2026-12-06T09:56:06.876Z",
+    "updatedAt": "2026-12-06T11:09:08.166Z",
+    "lastChangedAt": "2026-12-06T11:09:08.166Z",
     "stale": false,
-    "recentXp": 311288,
-    "longerXp": 309956,
+    "recentXp": 370732,
+    "longerXp": 369400,
     "recentTop": [
      "25 Royal Titans",
      "22 Giant Mole",
+     "9 GotR games",
      "5 Barrows chests",
      "131k xp smithing",
      "62k xp agility",
@@ -392,6 +399,7 @@
     "longerTop": [
      "25 Royal Titans",
      "22 Giant Mole",
+     "9 GotR games",
      "5 Barrows chests",
      "131k xp smithing",
      "62k xp agility",
@@ -402,18 +410,22 @@
    },
    {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T10:14:10.567Z",
-    "lastChangedAt": "2026-12-06T05:03:32.313Z",
+    "updatedAt": "2026-12-06T11:09:14.844Z",
+    "lastChangedAt": "2026-12-06T11:09:14.844Z",
     "stale": false,
-    "recentXp": 235072,
-    "longerXp": 235072,
+    "recentXp": 279167,
+    "longerXp": 279167,
     "recentTop": [
+     "5 GotR games",
      "159k xp farming",
-     "76k xp agility"
+     "76k xp agility",
+     "39k xp runecrafting"
     ],
     "longerTop": [
+     "5 GotR games",
      "159k xp farming",
-     "76k xp agility"
+     "76k xp agility",
+     "39k xp runecrafting"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -1035,7 +1047,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "248k xp combat, no boss KC"
+       "text": "249k xp combat, no boss KC"
       }
      ]
     },
@@ -1113,7 +1125,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "248k xp combat, no boss KC"
+       "text": "249k xp combat, no boss KC"
       }
      ]
     },
@@ -1734,17 +1746,47 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
-     "peopleLonger": 3,
-     "score": 3.9,
+     "peopleNow": 9,
+     "peopleLonger": 9,
+     "score": 11.7,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
       {
+       "player": "DiscoSnail",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "8 GotR games"
+      },
+      {
+       "player": "eileenie",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "11 GotR games"
+      },
+      {
+       "player": "ImChill",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "8 GotR games"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "5 GotR games"
+      },
+      {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "2 GotR games"
+       "text": "6 GotR games"
+      },
+      {
+       "player": "liymxd",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "9 GotR games"
       },
       {
        "player": "prae rafras",
@@ -1757,6 +1799,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "3 GotR games"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "10 GotR games"
       }
      ]
     },
@@ -1780,7 +1828,7 @@
    "unit": "kc",
    "metric": "guardians_of_the_rift",
    "totals": {
-    "red": 8,
+    "red": 63,
     "green": 5
    }
   },
@@ -2419,7 +2467,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "248k xp combat, no boss KC"
+       "text": "249k xp combat, no boss KC"
       }
      ]
     },
@@ -2869,7 +2917,7 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 6540,
+    "red": 44035,
     "green": 37040
    }
   },
@@ -2910,7 +2958,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "248k xp combat, no boss KC"
+       "text": "249k xp combat, no boss KC"
       },
       {
        "player": "prae rafras",
