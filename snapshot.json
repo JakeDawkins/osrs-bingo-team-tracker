@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T10:20:28.000Z",
+ "generatedAt": "2026-12-06T10:30:27.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,42 +27,44 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T10:20:28.000Z",
-   "end": "2026-12-06T10:20:28.000Z"
+   "start": "2026-12-05T10:30:27.000Z",
+   "end": "2026-12-06T10:30:27.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T10:20:28.000Z"
+   "end": "2026-12-06T10:30:27.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "dr loads",
-    "updatedAt": "2026-12-06T10:16:48.023Z",
-    "lastChangedAt": "2026-12-06T06:50:52.668Z",
+    "updatedAt": "2026-12-06T10:29:33.797Z",
+    "lastChangedAt": "2026-12-06T10:29:33.797Z",
     "stale": false,
-    "recentXp": 3167877,
-    "longerXp": 356711,
+    "recentXp": 3542636,
+    "longerXp": 731470,
     "recentTop": [
      "120 Maggot King",
+     "113 Calvarion",
      "49 Phantom Muspah",
      "42 Royal Titans",
-     "25 Vardorvis",
-     "1.2m xp strength",
-     "877k xp hitpoints",
-     "522k xp magic"
+     "1.4m xp strength",
+     "976k xp hitpoints",
+     "578k xp magic"
     ],
     "longerTop": [
+     "113 Calvarion",
+     "22 General Graardor",
      "22 Phantom Muspah",
      "21 Royal Titans",
-     "136k xp ranged",
-     "95k xp hitpoints",
-     "79k xp strength"
+     "285k xp strength",
+     "194k xp hitpoints",
+     "136k xp ranged"
     ],
-    "clogRecent": 1,
-    "clogLonger": 1
+    "clogRecent": 3,
+    "clogLonger": 3
    },
    {
     "name": "prae rafras",
@@ -445,7 +447,7 @@
   "green": [
    {
     "name": "Darrow Sins",
-    "updatedAt": "2026-12-06T10:15:24.439Z",
+    "updatedAt": "2026-12-06T10:28:08.062Z",
     "lastChangedAt": "2026-12-06T10:15:24.439Z",
     "stale": false,
     "recentXp": 39820907,
@@ -470,7 +472,7 @@
    },
    {
     "name": "PuruFS",
-    "updatedAt": "2026-12-06T10:15:24.836Z",
+    "updatedAt": "2026-12-06T10:28:09.466Z",
     "lastChangedAt": "2026-12-06T09:53:59.854Z",
     "stale": false,
     "recentXp": 2062407,
@@ -492,7 +494,7 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-06T10:15:23.582Z",
+    "updatedAt": "2026-12-06T10:28:07.905Z",
     "lastChangedAt": "2026-12-06T09:57:33.972Z",
     "stale": false,
     "recentXp": 1837623,
@@ -519,7 +521,7 @@
    },
    {
     "name": "alpheta314",
-    "updatedAt": "2026-12-06T10:15:05.577Z",
+    "updatedAt": "2026-12-06T10:28:13.984Z",
     "lastChangedAt": "2026-12-06T10:15:05.577Z",
     "stale": false,
     "recentXp": 1787929,
@@ -547,7 +549,7 @@
    },
    {
     "name": "Siehre",
-    "updatedAt": "2026-12-06T10:16:46.164Z",
+    "updatedAt": "2026-12-06T10:28:12.546Z",
     "lastChangedAt": "2026-12-06T07:01:57.240Z",
     "stale": false,
     "recentXp": 1295337,
@@ -575,7 +577,7 @@
    },
    {
     "name": "J usti",
-    "updatedAt": "2026-12-06T10:15:24.503Z",
+    "updatedAt": "2026-12-06T10:28:08.042Z",
     "lastChangedAt": "2026-12-06T09:56:03.753Z",
     "stale": false,
     "recentXp": 1271206,
@@ -602,7 +604,7 @@
    },
    {
     "name": "Koala Juice",
-    "updatedAt": "2026-12-06T10:18:02.936Z",
+    "updatedAt": "2026-12-06T10:28:08.011Z",
     "lastChangedAt": "2026-12-06T10:18:02.936Z",
     "stale": false,
     "recentXp": 1174756,
@@ -629,7 +631,7 @@
    },
    {
     "name": "langilly",
-    "updatedAt": "2026-12-06T10:15:18.358Z",
+    "updatedAt": "2026-12-06T10:28:07.230Z",
     "lastChangedAt": "2026-12-06T10:15:18.358Z",
     "stale": false,
     "recentXp": 598784,
@@ -655,35 +657,35 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-06T09:56:06.097Z",
-    "lastChangedAt": "2026-12-06T09:21:10.368Z",
+    "updatedAt": "2026-12-06T10:20:59.790Z",
+    "lastChangedAt": "2026-12-06T10:20:59.790Z",
     "stale": false,
-    "recentXp": 542853,
-    "longerXp": 484504,
+    "recentXp": 587305,
+    "longerXp": 528956,
     "recentTop": [
      "33 Amoxliatl",
-     "12 Corrupted Gauntlet",
+     "17 Corrupted Gauntlet",
      "9 Phantom Muspah",
      "1 Moons chests",
      "165k xp farming",
-     "106k xp ranged",
-     "77k xp hitpoints"
+     "120k xp ranged",
+     "89k xp hitpoints"
     ],
     "longerTop": [
      "33 Amoxliatl",
-     "12 Corrupted Gauntlet",
+     "17 Corrupted Gauntlet",
      "9 Phantom Muspah",
      "1 Moons chests",
      "165k xp farming",
-     "106k xp ranged",
-     "77k xp hitpoints"
+     "120k xp ranged",
+     "89k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 0
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-06T10:15:25.793Z",
+    "updatedAt": "2026-12-06T10:28:10.174Z",
     "lastChangedAt": "2026-12-06T10:13:21.936Z",
     "stale": false,
     "recentXp": 373748,
@@ -752,25 +754,25 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-06T10:15:24.733Z",
-    "lastChangedAt": "2026-12-06T09:59:50.991Z",
+    "updatedAt": "2026-12-06T10:28:09.655Z",
+    "lastChangedAt": "2026-12-06T10:28:09.655Z",
     "stale": false,
-    "recentXp": 229554,
-    "longerXp": 217273,
+    "recentXp": 239462,
+    "longerXp": 227181,
     "recentTop": [
-     "27 Tempoross",
+     "28 Tempoross",
      "5 GotR games",
      "1 Moons chests",
-     "164k xp fishing",
+     "173k xp fishing",
      "33k xp runecrafting",
-     "9.9k xp cooking"
+     "10k xp cooking"
     ],
     "longerTop": [
-     "27 Tempoross",
+     "28 Tempoross",
      "5 GotR games",
-     "163k xp fishing",
+     "173k xp fishing",
      "33k xp runecrafting",
-     "9k xp cooking"
+     "9.2k xp cooking"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -1965,7 +1967,7 @@
    "metric": "construction",
    "totals": {
     "red": 4085,
-    "green": 1745152
+    "green": 1745396
    }
   },
   {
@@ -2298,12 +2300,25 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "active",
+     "evidence": [
+      {
+       "player": "dr loads",
+       "window": "24h",
+       "strength": "strong",
+       "text": "22 General Graardor"
+      },
+      {
+       "player": "dr loads",
+       "window": "24h",
+       "strength": "strong",
+       "text": "8 Kree'arra"
+      }
+     ]
     },
     "green": {
      "peopleNow": 1,
@@ -2480,7 +2495,7 @@
    "metric": "farming",
    "totals": {
     "red": 2947025,
-    "green": 2315259
+    "green": 2315288
    }
   },
   {
@@ -2722,7 +2737,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "tracked",
-       "text": "17k xp smithing"
+       "text": "21k xp smithing"
       },
       {
        "player": "J usti",
@@ -2768,7 +2783,7 @@
    "metric": "smithing",
    "totals": {
     "red": 1604261,
-    "green": 1559263
+    "green": 1563048
    }
   },
   {
@@ -2811,7 +2826,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "strong",
-       "text": "12 Corrupted Gauntlet"
+       "text": "17 Corrupted Gauntlet"
       },
       {
        "player": "Koala Juice",
@@ -2950,12 +2965,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 1.3,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 2.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
+      {
+       "player": "dr loads",
+       "window": "24h",
+       "strength": "strong",
+       "text": "113 Calvarion"
+      },
       {
        "player": "Mobbiinn",
        "window": "24h",
@@ -3102,7 +3123,7 @@
    "metric": "crafting",
    "totals": {
     "red": 6540,
-    "green": 36290
+    "green": 37040
    }
   },
   {
@@ -3226,7 +3247,7 @@
        "player": "hoilmion",
        "window": "24h",
        "strength": "tracked",
-       "text": "27 Tempoross"
+       "text": "28 Tempoross"
       },
       {
        "player": "oDapperDano",
@@ -3254,7 +3275,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 101
+    "green": 102
    }
   }
  ]
