@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T11:50:30.000Z",
+ "generatedAt": "2026-12-06T12:00:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T11:50:30.000Z",
-   "end": "2026-12-06T11:50:30.000Z"
+   "start": "2026-12-05T12:00:30.000Z",
+   "end": "2026-12-06T12:00:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T11:50:30.000Z"
+   "end": "2026-12-06T12:00:30.000Z"
   }
  },
  "players": {
@@ -94,20 +94,20 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T11:49:08.940Z",
-    "lastChangedAt": "2026-12-06T11:49:08.940Z",
+    "updatedAt": "2026-12-06T12:00:11.317Z",
+    "lastChangedAt": "2026-12-06T12:00:11.317Z",
     "stale": false,
-    "recentXp": 2037453,
-    "longerXp": 1329934,
+    "recentXp": 2045232,
+    "longerXp": 1337713,
     "recentTop": [
-     "11 GotR games",
+     "12 GotR games",
      "1 Barrows chests",
      "665k xp thieving",
      "378k xp agility",
      "248k xp smithing"
     ],
     "longerTop": [
-     "11 GotR games",
+     "12 GotR games",
      "1 Barrows chests",
      "248k xp smithing",
      "205k xp agility",
@@ -118,14 +118,15 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-06T11:41:18.618Z",
-    "lastChangedAt": "2026-12-06T07:19:32.121Z",
+    "updatedAt": "2026-12-06T11:58:55.905Z",
+    "lastChangedAt": "2026-12-06T11:58:55.905Z",
     "stale": false,
-    "recentXp": 1719739,
-    "longerXp": 971659,
+    "recentXp": 1731477,
+    "longerXp": 983397,
     "recentTop": [
      "1 Barrows chests",
      "1 Hespori",
+     "1 GotR games",
      "1.28m xp farming",
      "244k xp smithing",
      "190k xp agility"
@@ -133,6 +134,7 @@
     "longerTop": [
      "1 Barrows chests",
      "1 Hespori",
+     "1 GotR games",
      "532k xp farming",
      "244k xp smithing",
      "190k xp agility"
@@ -142,11 +144,11 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-06T11:04:31.087Z",
-    "lastChangedAt": "2026-12-06T11:04:31.087Z",
+    "updatedAt": "2026-12-06T12:00:23.559Z",
+    "lastChangedAt": "2026-12-06T12:00:23.559Z",
     "stale": false,
-    "recentXp": 1528675,
-    "longerXp": 1504153,
+    "recentXp": 1529395,
+    "longerXp": 1504873,
     "recentTop": [
      "43 Giant Mole",
      "33 Royal Titans",
@@ -170,11 +172,11 @@
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-12-06T11:39:05.480Z",
-    "lastChangedAt": "2026-12-06T11:39:05.480Z",
+    "updatedAt": "2026-12-06T12:00:23.653Z",
+    "lastChangedAt": "2026-12-06T12:00:23.653Z",
     "stale": false,
-    "recentXp": 1360721,
-    "longerXp": 1011397,
+    "recentXp": 1363680,
+    "longerXp": 1014356,
     "recentTop": [
      "33 Royal Titans",
      "12 GotR games",
@@ -250,11 +252,11 @@
    },
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-06T11:39:05.164Z",
-    "lastChangedAt": "2026-12-06T11:39:05.164Z",
+    "updatedAt": "2026-12-06T12:00:28.353Z",
+    "lastChangedAt": "2026-12-06T12:00:28.353Z",
     "stale": false,
-    "recentXp": 858206,
-    "longerXp": 855141,
+    "recentXp": 858291,
+    "longerXp": 855226,
     "recentTop": [
      "55 Giant Mole",
      "30 Royal Titans",
@@ -328,7 +330,7 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-06T11:39:08.137Z",
+    "updatedAt": "2026-12-06T12:00:30.243Z",
     "lastChangedAt": "2026-12-06T11:39:08.137Z",
     "stale": false,
     "recentXp": 729723,
@@ -382,7 +384,7 @@
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T11:39:00.710Z",
+    "updatedAt": "2026-12-06T12:00:29.100Z",
     "lastChangedAt": "2026-12-06T11:39:00.710Z",
     "stale": false,
     "recentXp": 389637,
@@ -410,7 +412,7 @@
    },
    {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T11:09:14.844Z",
+    "updatedAt": "2026-12-06T12:00:23.570Z",
     "lastChangedAt": "2026-12-06T11:09:14.844Z",
     "stale": false,
     "recentXp": 279167,
@@ -612,6 +614,34 @@
     "clogLonger": 1
    },
    {
+    "name": "i like plant",
+    "updatedAt": "2026-12-06T12:00:20.653Z",
+    "lastChangedAt": "2026-12-06T12:00:20.653Z",
+    "stale": false,
+    "recentXp": 839702,
+    "longerXp": 781353,
+    "recentTop": [
+     "33 Amoxliatl",
+     "17 Corrupted Gauntlet",
+     "9 Phantom Muspah",
+     "5 Duke Sucellus",
+     "165k xp farming",
+     "132k xp crafting",
+     "120k xp ranged"
+    ],
+    "longerTop": [
+     "33 Amoxliatl",
+     "17 Corrupted Gauntlet",
+     "9 Phantom Muspah",
+     "5 Duke Sucellus",
+     "165k xp farming",
+     "132k xp crafting",
+     "120k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "Koala Juice",
     "updatedAt": "2026-12-06T10:28:08.011Z",
     "lastChangedAt": "2026-12-06T10:18:02.936Z",
@@ -636,34 +666,6 @@
     ],
     "clogRecent": 3,
     "clogLonger": 3
-   },
-   {
-    "name": "i like plant",
-    "updatedAt": "2026-12-06T10:59:59.179Z",
-    "lastChangedAt": "2026-12-06T10:59:59.179Z",
-    "stale": false,
-    "recentXp": 691463,
-    "longerXp": 633114,
-    "recentTop": [
-     "33 Amoxliatl",
-     "17 Corrupted Gauntlet",
-     "9 Phantom Muspah",
-     "1 Moons chests",
-     "165k xp farming",
-     "120k xp ranged",
-     "102k xp construction"
-    ],
-    "longerTop": [
-     "33 Amoxliatl",
-     "17 Corrupted Gauntlet",
-     "9 Phantom Muspah",
-     "1 Moons chests",
-     "165k xp farming",
-     "120k xp ranged",
-     "102k xp construction"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "langilly",
@@ -1047,7 +1049,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "221k xp combat, no boss KC"
+       "text": "222k xp combat, no boss KC"
       }
      ]
     },
@@ -1125,7 +1127,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "221k xp combat, no boss KC"
+       "text": "222k xp combat, no boss KC"
       }
      ]
     },
@@ -1176,12 +1178,18 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 1.3,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 2.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "strong",
+       "text": "5 Duke Sucellus"
+      },
       {
        "player": "langilly",
        "window": "24h",
@@ -1620,7 +1628,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 1186552,
+    "red": 1187272,
     "green": 93297
    }
   },
@@ -1746,9 +1754,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 9,
-     "peopleLonger": 9,
-     "score": 11.7,
+     "peopleNow": 10,
+     "peopleLonger": 10,
+     "score": 13.0,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1780,13 +1788,19 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "11 GotR games"
+       "text": "12 GotR games"
       },
       {
        "player": "liymxd",
        "window": "24h",
        "strength": "tracked",
        "text": "12 GotR games"
+      },
+      {
+       "player": "matut0",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "1 GotR games"
       },
       {
        "player": "prae rafras",
@@ -1828,7 +1842,7 @@
    "unit": "kc",
    "metric": "guardians_of_the_rift",
    "totals": {
-    "red": 77,
+    "red": 79,
     "green": 5
    }
   },
@@ -2358,7 +2372,7 @@
    "metric": "farming",
    "totals": {
     "red": 2947025,
-    "green": 2322439
+    "green": 2322459
    }
   },
   {
@@ -2467,7 +2481,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "221k xp combat, no boss KC"
+       "text": "222k xp combat, no boss KC"
       }
      ]
     },
@@ -2898,12 +2912,18 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 1.3,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 2.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "132k xp crafting"
+      },
       {
        "player": "Koala Juice",
        "window": "24h",
@@ -2917,8 +2937,8 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 51395,
-    "green": 37040
+    "red": 53190,
+    "green": 165787
    }
   },
   {
@@ -2958,7 +2978,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "221k xp combat, no boss KC"
+       "text": "222k xp combat, no boss KC"
       },
       {
        "player": "prae rafras",
