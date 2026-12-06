@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T05:30:27.000Z",
+ "generatedAt": "2026-12-06T05:40:27.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T05:30:27.000Z",
-   "end": "2026-12-06T05:30:27.000Z"
+   "start": "2026-12-05T05:40:27.000Z",
+   "end": "2026-12-06T05:40:27.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T05:30:27.000Z"
+   "end": "2026-12-06T05:40:27.000Z"
   }
  },
  "players": {
@@ -198,7 +198,7 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-06T05:29:43.490Z",
+    "updatedAt": "2026-12-06T05:37:44.466Z",
     "lastChangedAt": "2026-12-06T05:29:43.490Z",
     "stale": false,
     "recentXp": 630216,
@@ -280,27 +280,27 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-06T05:21:38.266Z",
-    "lastChangedAt": "2026-12-06T05:21:38.266Z",
+    "updatedAt": "2026-12-06T05:33:10.059Z",
+    "lastChangedAt": "2026-12-06T05:33:10.059Z",
     "stale": false,
-    "recentXp": 312950,
-    "longerXp": 105573,
+    "recentXp": 320533,
+    "longerXp": 113156,
     "recentTop": [
      "37 Amoxliatl",
-     "8 Royal Titans",
+     "11 Royal Titans",
      "4 Corrupted Gauntlet",
      "1 Skotizo",
-     "149k xp attack",
-     "61k xp hitpoints",
+     "154k xp attack",
+     "63k xp hitpoints",
      "58k xp agility"
     ],
     "longerTop": [
-     "8 Royal Titans",
+     "11 Royal Titans",
      "1 Skotizo",
      "1 Corrupted Gauntlet",
      "58k xp agility",
-     "23k xp attack",
-     "11k xp hitpoints"
+     "28k xp attack",
+     "13k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -505,7 +505,7 @@
    },
    {
     "name": "J usti",
-    "updatedAt": "2026-12-06T05:05:46.202Z",
+    "updatedAt": "2026-12-06T05:35:59.845Z",
     "lastChangedAt": "2026-12-06T05:05:46.202Z",
     "stale": false,
     "recentXp": 488873,
@@ -544,6 +544,30 @@
     "clogLonger": 0
    },
    {
+    "name": "i like plant",
+    "updatedAt": "2026-12-06T05:40:26.707Z",
+    "lastChangedAt": "2026-12-06T05:40:26.707Z",
+    "stale": false,
+    "recentXp": 346465,
+    "longerXp": 247347,
+    "recentTop": [
+     "27 Amoxliatl",
+     "1 Moons chests",
+     "165k xp farming",
+     "89k xp agility",
+     "56k xp strength"
+    ],
+    "longerTop": [
+     "27 Amoxliatl",
+     "1 Moons chests",
+     "165k xp farming",
+     "56k xp strength",
+     "20k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "bbycakes",
     "updatedAt": "2026-12-06T05:17:43.585Z",
     "lastChangedAt": "2026-12-06T04:56:11.331Z",
@@ -563,53 +587,31 @@
     "clogLonger": 0
    },
    {
-    "name": "i like plant",
-    "updatedAt": "2026-12-06T05:15:36.295Z",
-    "lastChangedAt": "2026-12-06T05:08:00.182Z",
-    "stale": false,
-    "recentXp": 264462,
-    "longerXp": 165344,
-    "recentTop": [
-     "1 Moons chests",
-     "165k xp farming",
-     "89k xp agility",
-     "5.8k xp crafting"
-    ],
-    "longerTop": [
-     "1 Moons chests",
-     "165k xp farming",
-     "55 xp magic",
-     "17 xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "bestie grae",
-    "updatedAt": "2026-12-06T05:25:57.270Z",
-    "lastChangedAt": "2026-12-06T05:25:57.270Z",
+    "updatedAt": "2026-12-06T05:40:23.031Z",
+    "lastChangedAt": "2026-12-06T05:40:23.031Z",
     "stale": false,
-    "recentXp": 260071,
-    "longerXp": 47808,
+    "recentXp": 286094,
+    "longerXp": 73831,
     "recentTop": [
-     "9 Amoxliatl",
+     "17 Amoxliatl",
      "1 Moons chests",
      "228k xp farming",
-     "23k xp defence",
-     "7.7k xp hitpoints"
+     "43k xp defence",
+     "14k xp hitpoints"
     ],
     "longerTop": [
-     "9 Amoxliatl",
-     "23k xp defence",
+     "17 Amoxliatl",
+     "43k xp defence",
      "16k xp farming",
-     "7.7k xp hitpoints"
+     "14k xp hitpoints"
     ],
-    "clogRecent": 0,
-    "clogLonger": 0
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-06T05:15:20.774Z",
+    "updatedAt": "2026-12-06T05:31:50.016Z",
     "lastChangedAt": "2026-12-06T05:15:20.774Z",
     "stale": false,
     "recentXp": 138798,
@@ -1166,7 +1168,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "8 Royal Titans"
+       "text": "11 Royal Titans"
       },
       {
        "player": "liymxd",
@@ -1189,7 +1191,7 @@
    "unit": "kc",
    "metric": "the_royal_titans",
    "totals": {
-    "red": 53,
+    "red": 56,
     "green": 0
    }
   },
@@ -1488,17 +1490,23 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 2.6,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 3.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "bestie grae",
        "window": "24h",
        "strength": "tracked",
-       "text": "9 Amoxliatl"
+       "text": "17 Amoxliatl"
+      },
+      {
+       "player": "i like plant",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "27 Amoxliatl"
       },
       {
        "player": "oDapperDano",
@@ -1514,7 +1522,7 @@
    "metric": "amoxliatl",
    "totals": {
     "red": 30,
-    "green": 12
+    "green": 47
    }
   },
   {
