@@ -39,6 +39,9 @@
     },
     "smithing": {
       "team": "green"
+    },
+    "construction": {
+      "team": "green"
     }
   }
 }
