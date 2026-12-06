@@ -1,5 +1,8 @@
 {
   "_how": "Add one line per claimed tile, like \"zulrah\": {\"team\": \"red\", \"note\": \"Tanzanite fang, by PlayerName\"}. team is red or green; note is optional. Each tile's id shows on its panel on the page. XP/KC goal tiles count as claimed when a team's WOM total reaches the target, so list those only to correct them (team none un-claims). The page picks up changes within about 5 minutes.",
   "claims": {
+    "farming": {
+      "team": "green"
+    }
   }
 }
