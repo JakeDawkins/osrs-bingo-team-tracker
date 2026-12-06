@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T20:50:30.000Z",
+ "generatedAt": "2026-12-06T21:00:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T20:50:30.000Z",
-   "end": "2026-12-06T20:50:30.000Z"
+   "start": "2026-12-05T21:00:32.000Z",
+   "end": "2026-12-06T21:00:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T20:50:30.000Z"
+   "end": "2026-12-06T21:00:32.000Z"
   }
  },
  "players": {
@@ -152,27 +152,27 @@
    },
    {
     "name": "dr loads",
-    "updatedAt": "2026-12-06T19:32:36.924Z",
-    "lastChangedAt": "2026-12-06T19:07:11.330Z",
+    "updatedAt": "2026-12-06T20:55:35.334Z",
+    "lastChangedAt": "2026-12-06T20:55:35.334Z",
     "stale": false,
-    "recentXp": 1711748,
-    "longerXp": 945172,
+    "recentXp": 1730744,
+    "longerXp": 964168,
     "recentTop": [
      "113 Calvarion",
      "35 Maggot King",
      "30 Phantom Muspah",
-     "22 General Graardor",
-     "536k xp strength",
-     "391k xp hitpoints",
+     "26 General Graardor",
+     "549k xp strength",
+     "396k xp hitpoints",
      "204k xp ranged"
     ],
     "longerTop": [
      "113 Calvarion",
-     "22 General Graardor",
+     "26 General Graardor",
      "22 Phantom Muspah",
      "21 Royal Titans",
-     "285k xp strength",
-     "194k xp hitpoints",
+     "299k xp strength",
+     "199k xp hitpoints",
      "191k xp firemaking"
     ],
     "clogRecent": 4,
@@ -692,24 +692,24 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-06T20:30:48.084Z",
-    "lastChangedAt": "2026-12-06T20:30:48.084Z",
+    "updatedAt": "2026-12-06T20:50:57.150Z",
+    "lastChangedAt": "2026-12-06T20:50:57.150Z",
     "stale": false,
-    "recentXp": 690940,
-    "longerXp": 614476,
+    "recentXp": 705920,
+    "longerXp": 629456,
     "recentTop": [
-     "52 Tempoross",
+     "54 Tempoross",
      "38 Scurrius",
      "3 Amoxliatl",
-     "342k xp fishing",
+     "356k xp fishing",
      "180k xp crafting",
      "54k xp attack"
     ],
     "longerTop": [
-     "52 Tempoross",
+     "54 Tempoross",
      "38 Scurrius",
      "3 Amoxliatl",
-     "339k xp fishing",
+     "353k xp fishing",
      "176k xp crafting",
      "50k xp attack"
     ],
@@ -2356,7 +2356,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "strong",
-       "text": "22 General Graardor"
+       "text": "26 General Graardor"
       },
       {
        "player": "dr loads",
@@ -3361,7 +3361,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "52 Tempoross"
+       "text": "54 Tempoross"
       },
       {
        "player": "PuruFS",
@@ -3383,7 +3383,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 159
+    "green": 161
    }
   }
  ]
