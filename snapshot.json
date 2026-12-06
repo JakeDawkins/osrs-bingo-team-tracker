@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T02:30:30.000Z",
+ "generatedAt": "2026-12-06T02:40:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T02:30:30.000Z",
-   "end": "2026-12-06T02:30:30.000Z"
+   "start": "2026-12-05T02:40:31.000Z",
+   "end": "2026-12-06T02:40:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-29T02:30:30.000Z",
-   "end": "2026-12-06T02:30:30.000Z"
+   "start": "2026-11-29T02:40:31.000Z",
+   "end": "2026-12-06T02:40:31.000Z"
   }
  },
  "players": {
@@ -115,6 +115,31 @@
     "clogLonger": 8
    },
    {
+    "name": "ImChill",
+    "updatedAt": "2026-12-06T02:33:48.985Z",
+    "lastChangedAt": "2026-12-06T02:33:48.985Z",
+    "stale": false,
+    "recentXp": 169902,
+    "longerXp": 427102,
+    "recentTop": [
+     "24 Amoxliatl",
+     "4 Corrupted Gauntlet",
+     "91k xp attack",
+     "40k xp hitpoints",
+     "18k xp ranged"
+    ],
+    "longerTop": [
+     "53 Amoxliatl",
+     "10 Corrupted Gauntlet",
+     "7 Royal Titans",
+     "163k xp attack",
+     "87k xp hitpoints",
+     "47k xp ranged"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 3
+   },
+   {
     "name": "liymxd",
     "updatedAt": "2026-12-06T00:58:11.510Z",
     "lastChangedAt": "2026-12-06T00:58:11.510Z",
@@ -135,31 +160,6 @@
      "70k xp mining"
     ],
     "clogRecent": 3,
-    "clogLonger": 3
-   },
-   {
-    "name": "ImChill",
-    "updatedAt": "2026-12-05T21:14:11.067Z",
-    "lastChangedAt": "2026-12-05T21:14:11.067Z",
-    "stale": false,
-    "recentXp": 94055,
-    "longerXp": 351255,
-    "recentTop": [
-     "13 Amoxliatl",
-     "4 Corrupted Gauntlet",
-     "39k xp attack",
-     "23k xp hitpoints",
-     "18k xp ranged"
-    ],
-    "longerTop": [
-     "42 Amoxliatl",
-     "10 Corrupted Gauntlet",
-     "7 Royal Titans",
-     "111k xp attack",
-     "70k xp hitpoints",
-     "47k xp ranged"
-    ],
-    "clogRecent": 1,
     "clogLonger": 3
    },
    {
@@ -501,25 +501,25 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-05T22:52:34.531Z",
-    "lastChangedAt": "2026-12-05T22:52:34.531Z",
+    "updatedAt": "2026-12-06T02:36:13.980Z",
+    "lastChangedAt": "2026-12-06T02:36:13.980Z",
     "stale": false,
-    "recentXp": 51697,
-    "longerXp": 1496582,
+    "recentXp": 128126,
+    "longerXp": 1573011,
     "recentTop": [
      "15 Brutus",
-     "27k xp strength",
-     "19k xp defence",
-     "2.7k xp hitpoints"
+     "59k xp strength",
+     "21k xp defence",
+     "16k xp hitpoints"
     ],
     "longerTop": [
      "44 Brutus",
      "11 Scurrius",
      "8 Hueycoatl",
      "6 Amoxliatl",
-     "242k xp hitpoints",
-     "234k xp ranged",
-     "233k xp attack"
+     "255k xp hitpoints",
+     "237k xp attack",
+     "236k xp ranged"
     ],
     "clogRecent": 0,
     "clogLonger": 8
@@ -1582,7 +1582,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "tracked",
-       "text": "50k xp thieving"
+       "text": "53k xp thieving"
       },
       {
        "player": "VitamineMe",
@@ -1626,7 +1626,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "13 Amoxliatl"
+       "text": "24 Amoxliatl"
       },
       {
        "player": "kendarthe0rc",
@@ -1940,7 +1940,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "50k xp thieving"
+       "text": "53k xp thieving"
       },
       {
        "player": "VitamineMe",
@@ -2851,7 +2851,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "tracked",
-       "text": "23k xp crafting"
+       "text": "28k xp crafting"
       }
      ]
     }
@@ -2946,7 +2946,7 @@
        "player": "oDapperDano",
        "window": "longer",
        "strength": "guess",
-       "text": "50k xp thieving"
+       "text": "53k xp thieving"
       },
       {
        "player": "VitamineMe",
