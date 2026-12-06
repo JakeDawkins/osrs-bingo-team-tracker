@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T00:20:29.000Z",
+ "generatedAt": "2026-12-06T00:30:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T00:20:29.000Z",
-   "end": "2026-12-06T00:20:29.000Z"
+   "start": "2026-12-05T00:30:30.000Z",
+   "end": "2026-12-06T00:30:30.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-29T00:20:29.000Z",
-   "end": "2026-12-06T00:20:29.000Z"
+   "start": "2026-11-29T00:30:30.000Z",
+   "end": "2026-12-06T00:30:30.000Z"
   }
  },
  "players": {
@@ -224,14 +224,14 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-05T10:44:35.969Z",
-    "lastChangedAt": "2026-12-05T10:44:35.969Z",
+    "updatedAt": "2026-12-06T00:25:38.577Z",
+    "lastChangedAt": "2026-12-06T00:25:38.577Z",
     "stale": false,
-    "recentXp": 4476,
-    "longerXp": 1837016,
+    "recentXp": 12857,
+    "longerXp": 1845397,
     "recentTop": [
-     "4k xp farming",
-     "520 xp magic"
+     "11k xp farming",
+     "1.5k xp magic"
     ],
     "longerTop": [
      "251 Calvarion",
@@ -2215,7 +2215,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "tracked",
-       "text": "63k xp farming"
+       "text": "70k xp farming"
       },
       {
        "player": "surelythiskc",
