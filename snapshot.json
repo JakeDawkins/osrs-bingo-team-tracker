@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T07:20:28.000Z",
+ "generatedAt": "2026-12-06T07:23:43.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,20 +27,20 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T07:20:28.000Z",
-   "end": "2026-12-06T07:20:28.000Z"
+   "start": "2026-12-05T07:23:43.000Z",
+   "end": "2026-12-06T07:23:43.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T07:20:28.000Z"
+   "end": "2026-12-06T07:23:43.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "dr loads",
-    "updatedAt": "2026-12-06T06:50:52.668Z",
+    "updatedAt": "2026-12-06T07:22:49.028Z",
     "lastChangedAt": "2026-12-06T06:50:52.668Z",
     "stale": false,
     "recentXp": 3167877,
@@ -112,7 +112,7 @@
    },
    {
     "name": "prae rafras",
-    "updatedAt": "2026-12-06T06:39:47.413Z",
+    "updatedAt": "2026-12-06T07:22:51.420Z",
     "lastChangedAt": "2026-12-06T05:50:58.179Z",
     "stale": false,
     "recentXp": 1427788,
@@ -180,7 +180,7 @@
    },
    {
     "name": "Reinagayde",
-    "updatedAt": "2026-12-06T06:43:36.244Z",
+    "updatedAt": "2026-12-06T07:22:48.557Z",
     "lastChangedAt": "2026-12-06T06:43:36.244Z",
     "stale": false,
     "recentXp": 858723,
@@ -370,7 +370,7 @@
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T06:39:47.511Z",
+    "updatedAt": "2026-12-06T07:22:47.801Z",
     "lastChangedAt": "2026-12-06T06:39:47.511Z",
     "stale": false,
     "recentXp": 161064,
@@ -418,7 +418,7 @@
   "green": [
    {
     "name": "Darrow Sins",
-    "updatedAt": "2026-12-06T06:39:48.505Z",
+    "updatedAt": "2026-12-06T07:22:48.520Z",
     "lastChangedAt": "2026-12-06T05:25:08.644Z",
     "stale": false,
     "recentXp": 38858221,
@@ -460,7 +460,7 @@
    },
    {
     "name": "alpheta314",
-    "updatedAt": "2026-12-06T06:49:37.173Z",
+    "updatedAt": "2026-12-06T07:22:50.066Z",
     "lastChangedAt": "2026-12-06T06:49:37.173Z",
     "stale": false,
     "recentXp": 1379197,
@@ -515,7 +515,7 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-06T06:47:14.863Z",
+    "updatedAt": "2026-12-06T07:22:49.065Z",
     "lastChangedAt": "2026-12-06T06:47:14.863Z",
     "stale": false,
     "recentXp": 1225271,
@@ -542,7 +542,7 @@
    },
    {
     "name": "J usti",
-    "updatedAt": "2026-12-06T06:47:15.201Z",
+    "updatedAt": "2026-12-06T07:22:51.108Z",
     "lastChangedAt": "2026-12-06T06:47:15.201Z",
     "stale": false,
     "recentXp": 725846,
@@ -569,7 +569,7 @@
    },
    {
     "name": "Koala Juice",
-    "updatedAt": "2026-12-06T06:39:48.888Z",
+    "updatedAt": "2026-12-06T07:22:48.729Z",
     "lastChangedAt": "2026-12-06T05:49:25.686Z",
     "stale": false,
     "recentXp": 548736,
@@ -595,7 +595,7 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-06T06:47:51.520Z",
+    "updatedAt": "2026-12-06T07:22:51.014Z",
     "lastChangedAt": "2026-12-06T06:47:51.520Z",
     "stale": false,
     "recentXp": 471142,
@@ -623,7 +623,7 @@
    },
    {
     "name": "bbycakes",
-    "updatedAt": "2026-12-06T06:39:45.686Z",
+    "updatedAt": "2026-12-06T07:22:49.898Z",
     "lastChangedAt": "2026-12-06T04:56:11.331Z",
     "stale": false,
     "recentXp": 334149,
@@ -690,17 +690,19 @@
    },
    {
     "name": "FatNuts",
-    "updatedAt": "2026-12-06T06:39:46.819Z",
-    "lastChangedAt": "2026-12-06T04:56:25.722Z",
+    "updatedAt": "2026-12-06T07:22:47.714Z",
+    "lastChangedAt": "2026-12-06T07:22:47.714Z",
     "stale": false,
-    "recentXp": 102687,
-    "longerXp": 0,
+    "recentXp": 126823,
+    "longerXp": 24136,
     "recentTop": [
-     "58k xp fletching",
+     "82k xp fletching",
      "28k xp ranged",
      "11k xp hitpoints"
     ],
-    "longerTop": [],
+    "longerTop": [
+     "24k xp fletching"
+    ],
     "clogRecent": 0,
     "clogLonger": 0
    },
@@ -749,7 +751,7 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-06T06:39:47.763Z",
+    "updatedAt": "2026-12-06T07:22:49.879Z",
     "lastChangedAt": "2026-12-06T05:13:22.493Z",
     "stale": false,
     "recentXp": 12281,
@@ -766,7 +768,7 @@
    },
    {
     "name": "wetcarr0t",
-    "updatedAt": "2026-12-06T06:39:46.556Z",
+    "updatedAt": "2026-12-06T07:22:50.132Z",
     "lastChangedAt": "2026-12-05T10:41:34.297Z",
     "stale": false,
     "recentXp": 0,
@@ -778,7 +780,7 @@
    },
    {
     "name": "Im Triicky",
-    "updatedAt": "2026-12-06T06:39:46.391Z",
+    "updatedAt": "2026-12-06T07:22:51.030Z",
     "lastChangedAt": "2026-12-05T10:41:49.035Z",
     "stale": false,
     "recentXp": 0,
