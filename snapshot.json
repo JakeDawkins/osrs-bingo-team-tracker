@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T21:50:28.000Z",
+ "generatedAt": "2026-12-06T22:00:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T21:50:28.000Z",
-   "end": "2026-12-06T21:50:28.000Z"
+   "start": "2026-12-05T22:00:33.000Z",
+   "end": "2026-12-06T22:00:33.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T21:50:28.000Z"
+   "end": "2026-12-06T22:00:33.000Z"
   }
  },
  "players": {
@@ -500,11 +500,11 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-06T21:43:19.967Z",
-    "lastChangedAt": "2026-12-06T21:43:19.967Z",
+    "updatedAt": "2026-12-06T21:54:34.058Z",
+    "lastChangedAt": "2026-12-06T21:54:34.058Z",
     "stale": false,
-    "recentXp": 2065303,
-    "longerXp": 1707931,
+    "recentXp": 2052328,
+    "longerXp": 1718736,
     "recentTop": [
      "216 Chaos Elemental",
      "49 Zulrah",
@@ -666,28 +666,28 @@
    },
    {
     "name": "wetcarr0t",
-    "updatedAt": "2026-12-06T21:49:47.213Z",
-    "lastChangedAt": "2026-12-06T21:49:47.213Z",
+    "updatedAt": "2026-12-06T21:58:38.017Z",
+    "lastChangedAt": "2026-12-06T21:58:38.017Z",
     "stale": false,
-    "recentXp": 899772,
-    "longerXp": 899772,
+    "recentXp": 911333,
+    "longerXp": 911333,
     "recentTop": [
      "44 Scurrius",
      "20 Moons chests",
-     "3 General Graardor",
+     "4 General Graardor",
      "3 Hueycoatl",
      "489k xp crafting",
      "218k xp strength",
-     "94k xp hitpoints"
+     "97k xp hitpoints"
     ],
     "longerTop": [
      "44 Scurrius",
      "20 Moons chests",
-     "3 General Graardor",
+     "4 General Graardor",
      "3 Hueycoatl",
      "489k xp crafting",
      "218k xp strength",
-     "94k xp hitpoints"
+     "97k xp hitpoints"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -2404,13 +2404,13 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "strong",
-       "text": "14 General Graardor"
+       "text": "19 General Graardor"
       },
       {
        "player": "wetcarr0t",
        "window": "24h",
        "strength": "strong",
-       "text": "3 General Graardor"
+       "text": "4 General Graardor"
       }
      ]
     }
