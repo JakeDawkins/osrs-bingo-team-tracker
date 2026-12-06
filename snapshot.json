@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T04:00:29.000Z",
+ "generatedAt": "2026-12-06T04:10:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T04:00:29.000Z",
-   "end": "2026-12-06T04:00:29.000Z"
+   "start": "2026-12-05T04:10:29.000Z",
+   "end": "2026-12-06T04:10:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-29T04:00:29.000Z",
-   "end": "2026-12-06T04:00:29.000Z"
+   "start": "2026-11-29T04:10:29.000Z",
+   "end": "2026-12-06T04:10:29.000Z"
   }
  },
  "players": {
@@ -396,6 +396,33 @@
     "clogLonger": 1
    },
    {
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-06T04:09:16.800Z",
+    "lastChangedAt": "2026-12-06T04:09:16.800Z",
+    "stale": false,
+    "recentXp": 624062,
+    "longerXp": 3857133,
+    "recentTop": [
+     "210 Chaos Elemental",
+     "24 Zulrah",
+     "12 Araxxor",
+     "236k xp attack",
+     "120k xp hitpoints",
+     "117k xp mining"
+    ],
+    "longerTop": [
+     "210 Chaos Elemental",
+     "187 Cerberus",
+     "55 Zulrah",
+     "44 Royal Titans",
+     "948k xp attack",
+     "945k xp ranged",
+     "836k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 6
+   },
+   {
     "name": "i like plant",
     "updatedAt": "2026-12-05T23:43:48.448Z",
     "lastChangedAt": "2026-12-05T23:43:48.448Z",
@@ -447,32 +474,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 3
-   },
-   {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-05T23:22:04.877Z",
-    "lastChangedAt": "2026-12-05T23:22:04.877Z",
-    "stale": false,
-    "recentXp": 317935,
-    "longerXp": 3551006,
-    "recentTop": [
-     "24 Zulrah",
-     "12 Araxxor",
-     "108k xp mining",
-     "75k xp strength",
-     "46k xp hitpoints"
-    ],
-    "longerTop": [
-     "187 Cerberus",
-     "55 Zulrah",
-     "44 Royal Titans",
-     "37 Vardorvis",
-     "945k xp ranged",
-     "762k xp hitpoints",
-     "726k xp attack"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 6
    },
    {
     "name": "J usti",
