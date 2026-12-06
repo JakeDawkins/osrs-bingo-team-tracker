@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T00:50:32.000Z",
+ "generatedAt": "2026-12-06T01:00:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T00:50:32.000Z",
-   "end": "2026-12-06T00:50:32.000Z"
+   "start": "2026-12-05T01:00:31.000Z",
+   "end": "2026-12-06T01:00:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-29T00:50:32.000Z",
-   "end": "2026-12-06T00:50:32.000Z"
+   "start": "2026-11-29T01:00:31.000Z",
+   "end": "2026-12-06T01:00:31.000Z"
   }
  },
  "players": {
@@ -93,15 +93,15 @@
    },
    {
     "name": "Reinagayde",
-    "updatedAt": "2026-12-05T22:02:31.913Z",
-    "lastChangedAt": "2026-12-05T22:02:31.913Z",
+    "updatedAt": "2026-12-06T01:00:06.375Z",
+    "lastChangedAt": "2026-12-06T01:00:06.375Z",
     "stale": false,
-    "recentXp": 414675,
-    "longerXp": 2680535,
+    "recentXp": 428759,
+    "longerXp": 2694619,
     "recentTop": [
      "1 Hespori",
      "308k xp farming",
-     "61k xp hunter",
+     "75k xp hunter",
      "22k xp woodcutting"
     ],
     "longerTop": [
@@ -109,18 +109,18 @@
      "2 Hespori",
      "961k xp crafting",
      "452k xp farming",
-     "370k xp hunter"
+     "384k xp hunter"
     ],
     "clogRecent": 0,
     "clogLonger": 8
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-05T10:44:08.484Z",
-    "lastChangedAt": "2026-12-05T10:44:08.484Z",
+    "updatedAt": "2026-12-06T00:58:11.510Z",
+    "lastChangedAt": "2026-12-06T00:58:11.510Z",
     "stale": false,
-    "recentXp": 270045,
-    "longerXp": 627828,
+    "recentXp": 271678,
+    "longerXp": 629461,
     "recentTop": [
      "1 Giant Mole",
      "70k xp mining",
@@ -2167,7 +2167,7 @@
        "player": "liymxd",
        "window": "24h",
        "strength": "tracked",
-       "text": "16k xp farming"
+       "text": "17k xp farming"
       },
       {
        "player": "matut0",
