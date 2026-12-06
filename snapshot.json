@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T06:10:30.000Z",
+ "generatedAt": "2026-12-06T06:20:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T06:10:30.000Z",
-   "end": "2026-12-06T06:10:30.000Z"
+   "start": "2026-12-05T06:20:29.000Z",
+   "end": "2026-12-06T06:20:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T06:10:30.000Z"
+   "end": "2026-12-06T06:20:29.000Z"
   }
  },
  "players": {
@@ -179,6 +179,28 @@
     "clogLonger": 0
    },
    {
+    "name": "Mobbiinn",
+    "updatedAt": "2026-12-06T06:16:16.701Z",
+    "lastChangedAt": "2026-12-06T06:16:16.701Z",
+    "stale": false,
+    "recentXp": 773257,
+    "longerXp": 728092,
+    "recentTop": [
+     "28 Royal Titans",
+     "356k xp farming",
+     "272k xp agility",
+     "78k xp strength"
+    ],
+    "longerTop": [
+     "28 Royal Titans",
+     "313k xp farming",
+     "272k xp agility",
+     "78k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "Reinagayde",
     "updatedAt": "2026-12-06T05:58:20.563Z",
     "lastChangedAt": "2026-12-06T05:28:01.863Z",
@@ -197,28 +219,6 @@
      "306k xp hunter",
      "44k xp strength",
      "15k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
-    "name": "Mobbiinn",
-    "updatedAt": "2026-12-06T05:54:11.697Z",
-    "lastChangedAt": "2026-12-06T05:54:11.697Z",
-    "stale": false,
-    "recentXp": 727129,
-    "longerXp": 681964,
-    "recentTop": [
-     "19 Royal Titans",
-     "356k xp farming",
-     "272k xp agility",
-     "54k xp strength"
-    ],
-    "longerTop": [
-     "19 Royal Titans",
-     "313k xp farming",
-     "272k xp agility",
-     "54k xp strength"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -249,24 +249,51 @@
    },
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-06T05:54:10.312Z",
-    "lastChangedAt": "2026-12-06T05:54:10.312Z",
+    "updatedAt": "2026-12-06T06:15:49.080Z",
+    "lastChangedAt": "2026-12-06T06:15:49.080Z",
     "stale": false,
-    "recentXp": 499757,
-    "longerXp": 496692,
+    "recentXp": 533017,
+    "longerXp": 529952,
     "recentTop": [
-     "18 Royal Titans",
+     "27 Royal Titans",
      "321k xp farming",
      "106k xp agility",
-     "27k xp strength"
+     "39k xp strength"
     ],
     "longerTop": [
-     "18 Royal Titans",
+     "27 Royal Titans",
      "319k xp farming",
      "106k xp agility",
-     "27k xp strength"
+     "39k xp strength"
     ],
     "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
+    "name": "Bubbasbeans",
+    "updatedAt": "2026-12-06T06:19:39.923Z",
+    "lastChangedAt": "2026-12-06T06:19:39.923Z",
+    "stale": false,
+    "recentXp": 409667,
+    "longerXp": 145690,
+    "recentTop": [
+     "27 Amoxliatl",
+     "22 Royal Titans",
+     "1 Barrows chests",
+     "1 Vorkath",
+     "120k xp agility",
+     "106k xp attack",
+     "69k xp hitpoints"
+    ],
+    "longerTop": [
+     "22 Royal Titans",
+     "1 Barrows chests",
+     "1 Vorkath",
+     "45k xp attack",
+     "38k xp hitpoints",
+     "24k xp defence"
+    ],
+    "clogRecent": 4,
     "clogLonger": 0
    },
    {
@@ -318,35 +345,8 @@
     "clogLonger": 1
    },
    {
-    "name": "Bubbasbeans",
-    "updatedAt": "2026-12-06T05:29:57.776Z",
-    "lastChangedAt": "2026-12-06T05:29:57.776Z",
-    "stale": false,
-    "recentXp": 312287,
-    "longerXp": 48310,
-    "recentTop": [
-     "27 Amoxliatl",
-     "7 Royal Titans",
-     "1 Barrows chests",
-     "1 Vorkath",
-     "120k xp agility",
-     "76k xp attack",
-     "43k xp hitpoints"
-    ],
-    "longerTop": [
-     "7 Royal Titans",
-     "1 Barrows chests",
-     "1 Vorkath",
-     "14k xp attack",
-     "12k xp hitpoints",
-     "8.9k xp ranged"
-    ],
-    "clogRecent": 4,
-    "clogLonger": 0
-   },
-   {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T05:30:03.320Z",
+    "updatedAt": "2026-12-06T06:19:30.655Z",
     "lastChangedAt": "2026-12-06T05:03:32.313Z",
     "stale": false,
     "recentXp": 241370,
@@ -474,11 +474,11 @@
    },
    {
     "name": "Siehre",
-    "updatedAt": "2026-12-06T05:47:17.153Z",
-    "lastChangedAt": "2026-12-06T05:47:17.153Z",
+    "updatedAt": "2026-12-06T06:20:04.100Z",
+    "lastChangedAt": "2026-12-06T06:20:04.100Z",
     "stale": false,
-    "recentXp": 1231686,
-    "longerXp": 88803,
+    "recentXp": 1231716,
+    "longerXp": 88833,
     "recentTop": [
      "190 Shellbane Gryphon",
      "25 Amoxliatl",
@@ -527,25 +527,25 @@
    },
    {
     "name": "J usti",
-    "updatedAt": "2026-12-06T05:55:56.825Z",
-    "lastChangedAt": "2026-12-06T05:55:56.825Z",
+    "updatedAt": "2026-12-06T06:12:32.097Z",
+    "lastChangedAt": "2026-12-06T06:12:32.097Z",
     "stale": false,
-    "recentXp": 590500,
-    "longerXp": 242044,
+    "recentXp": 629382,
+    "longerXp": 280926,
     "recentTop": [
      "31 Amoxliatl",
      "1 Moons chests",
      "1 The Fractured Archive",
      "140k xp farming",
-     "118k xp hitpoints",
-     "97k xp ranged"
+     "128k xp hitpoints",
+     "127k xp ranged"
     ],
     "longerTop": [
      "31 Amoxliatl",
      "1 Moons chests",
      "140k xp farming",
      "75k xp attack",
-     "25k xp hitpoints"
+     "35k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -644,7 +644,7 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-06T05:31:50.016Z",
+    "updatedAt": "2026-12-06T06:20:11.533Z",
     "lastChangedAt": "2026-12-06T05:15:20.774Z",
     "stale": false,
     "recentXp": 138798,
@@ -683,7 +683,7 @@
    },
    {
     "name": "air5wolf",
-    "updatedAt": "2026-12-06T05:30:23.386Z",
+    "updatedAt": "2026-12-06T06:19:01.068Z",
     "lastChangedAt": "2026-12-06T05:30:23.386Z",
     "stale": false,
     "recentXp": 77576,
@@ -902,7 +902,7 @@
    "metric": "agility",
    "totals": {
     "red": 1800199,
-    "green": 27
+    "green": 36
    }
   },
   {
@@ -1175,7 +1175,7 @@
        "player": "Bubbasbeans",
        "window": "24h",
        "strength": "tracked",
-       "text": "7 Royal Titans"
+       "text": "22 Royal Titans"
       },
       {
        "player": "DiscoSnail",
@@ -1211,13 +1211,13 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "tracked",
-       "text": "19 Royal Titans"
+       "text": "28 Royal Titans"
       },
       {
        "player": "surelythiskc",
        "window": "24h",
        "strength": "tracked",
-       "text": "18 Royal Titans"
+       "text": "27 Royal Titans"
       }
      ]
     },
@@ -1234,7 +1234,7 @@
    "unit": "kc",
    "metric": "the_royal_titans",
    "totals": {
-    "red": 143,
+    "red": 176,
     "green": 0
    }
   },
