@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T16:40:35.000Z",
+ "generatedAt": "2026-12-06T16:50:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T16:40:35.000Z",
-   "end": "2026-12-06T16:40:35.000Z"
+   "start": "2026-12-05T16:50:31.000Z",
+   "end": "2026-12-06T16:50:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T16:40:35.000Z"
+   "end": "2026-12-06T16:50:31.000Z"
   }
  },
  "players": {
@@ -485,6 +485,33 @@
     "clogLonger": 0
    },
    {
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-06T16:46:13.347Z",
+    "lastChangedAt": "2026-12-06T16:46:13.347Z",
+    "stale": false,
+    "recentXp": 1848765,
+    "longerXp": 1297570,
+    "recentTop": [
+     "216 Chaos Elemental",
+     "29 Amoxliatl",
+     "19 Phantom Muspah",
+     "12 Araxxor",
+     "452k xp construction",
+     "305k xp farming",
+     "297k xp attack"
+    ],
+    "longerTop": [
+     "29 Amoxliatl",
+     "19 Phantom Muspah",
+     "1 Moons chests",
+     "452k xp construction",
+     "305k xp farming",
+     "164k xp ranged"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "alpheta314",
     "updatedAt": "2026-12-06T15:01:32.705Z",
     "lastChangedAt": "2026-12-06T10:15:05.577Z",
@@ -508,33 +535,6 @@
      "270k xp farming",
      "201k xp strength",
      "200k xp ranged"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-06T15:00:46.837Z",
-    "lastChangedAt": "2026-12-06T09:57:33.972Z",
-    "stale": false,
-    "recentXp": 1752576,
-    "longerXp": 1201381,
-    "recentTop": [
-     "216 Chaos Elemental",
-     "29 Amoxliatl",
-     "19 Phantom Muspah",
-     "12 Araxxor",
-     "452k xp construction",
-     "305k xp farming",
-     "297k xp attack"
-    ],
-    "longerTop": [
-     "29 Amoxliatl",
-     "19 Phantom Muspah",
-     "1 Moons chests",
-     "452k xp construction",
-     "305k xp farming",
-     "164k xp ranged"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -2979,9 +2979,9 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 3,
-     "peopleLonger": 3,
-     "score": 3.9,
+     "peopleNow": 4,
+     "peopleLonger": 4,
+     "score": 5.2,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -3002,6 +3002,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "54k xp crafting"
+      },
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "96k xp crafting"
       }
      ]
     }
@@ -3011,7 +3017,7 @@
    "metric": "crafting",
    "totals": {
     "red": 68170,
-    "green": 373067
+    "green": 468742
    }
   },
   {
