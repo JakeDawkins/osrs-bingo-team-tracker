@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T17:40:29.000Z",
+ "generatedAt": "2026-12-06T17:50:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,26 +27,27 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T17:40:29.000Z",
-   "end": "2026-12-06T17:40:29.000Z"
+   "start": "2026-12-05T17:50:30.000Z",
+   "end": "2026-12-06T17:50:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T17:40:29.000Z"
+   "end": "2026-12-06T17:50:30.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "matut0",
-    "updatedAt": "2026-12-06T15:22:45.740Z",
-    "lastChangedAt": "2026-12-06T15:22:45.740Z",
+    "updatedAt": "2026-12-06T17:45:57.034Z",
+    "lastChangedAt": "2026-12-06T17:45:57.034Z",
     "stale": false,
-    "recentXp": 2153497,
-    "longerXp": 1405417,
+    "recentXp": 2307610,
+    "longerXp": 1559530,
     "recentTop": [
      "11 GotR games",
+     "3 Scurrius",
      "1 Barrows chests",
      "1 Hespori",
      "1.28m xp farming",
@@ -55,6 +56,7 @@
     ],
     "longerTop": [
      "11 GotR games",
+     "3 Scurrius",
      "1 Barrows chests",
      "1 Hespori",
      "532k xp farming",
@@ -249,6 +251,34 @@
     "clogLonger": 0
    },
    {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-06T17:44:58.030Z",
+    "lastChangedAt": "2026-12-06T17:44:58.030Z",
+    "stale": false,
+    "recentXp": 1064399,
+    "longerXp": 1061334,
+    "recentTop": [
+     "55 Giant Mole",
+     "30 Royal Titans",
+     "20 Scurrius",
+     "12 GotR games",
+     "321k xp farming",
+     "171k xp ranged",
+     "125k xp smithing"
+    ],
+    "longerTop": [
+     "55 Giant Mole",
+     "30 Royal Titans",
+     "20 Scurrius",
+     "12 GotR games",
+     "319k xp farming",
+     "171k xp ranged",
+     "125k xp smithing"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "Reinagayde",
     "updatedAt": "2026-12-06T14:40:27.044Z",
     "lastChangedAt": "2026-12-06T08:52:57.037Z",
@@ -277,32 +307,32 @@
     "clogLonger": 1
    },
    {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-06T15:26:11.632Z",
-    "lastChangedAt": "2026-12-06T12:00:28.353Z",
+    "name": "ImChill",
+    "updatedAt": "2026-12-06T17:47:21.557Z",
+    "lastChangedAt": "2026-12-06T17:47:21.557Z",
     "stale": false,
-    "recentXp": 858291,
-    "longerXp": 855226,
+    "recentXp": 825530,
+    "longerXp": 646594,
     "recentTop": [
-     "55 Giant Mole",
-     "30 Royal Titans",
-     "12 GotR games",
-     "6 Barrows chests",
-     "321k xp farming",
-     "125k xp smithing",
-     "106k xp agility"
+     "51 Giant Mole",
+     "37 Amoxliatl",
+     "19 Royal Titans",
+     "13 Barrows chests",
+     "203k xp attack",
+     "191k xp smithing",
+     "121k xp hitpoints"
     ],
     "longerTop": [
-     "55 Giant Mole",
-     "30 Royal Titans",
-     "12 GotR games",
-     "6 Barrows chests",
-     "319k xp farming",
-     "125k xp smithing",
-     "106k xp agility"
+     "51 Giant Mole",
+     "19 Royal Titans",
+     "13 Barrows chests",
+     "11 Scurrius",
+     "191k xp smithing",
+     "98k xp ranged",
+     "80k xp runecrafting"
     ],
-    "clogRecent": 0,
-    "clogLonger": 0
+    "clogRecent": 3,
+    "clogLonger": 3
    },
    {
     "name": "IR0N RYAN",
@@ -355,34 +385,6 @@
     "clogLonger": 1
    },
    {
-    "name": "ImChill",
-    "updatedAt": "2026-12-06T17:25:06.325Z",
-    "lastChangedAt": "2026-12-06T17:25:06.325Z",
-    "stale": false,
-    "recentXp": 805475,
-    "longerXp": 598098,
-    "recentTop": [
-     "51 Giant Mole",
-     "37 Amoxliatl",
-     "19 Royal Titans",
-     "13 Barrows chests",
-     "192k xp smithing",
-     "169k xp attack",
-     "116k xp hitpoints"
-    ],
-    "longerTop": [
-     "51 Giant Mole",
-     "19 Royal Titans",
-     "13 Barrows chests",
-     "11 GotR games",
-     "191k xp smithing",
-     "96k xp ranged",
-     "80k xp runecrafting"
-    ],
-    "clogRecent": 3,
-    "clogLonger": 3
-   },
-   {
     "name": "Bubbasbeans",
     "updatedAt": "2026-12-06T14:40:40.146Z",
     "lastChangedAt": "2026-12-06T12:07:02.305Z",
@@ -412,28 +414,28 @@
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T14:39:57.524Z",
-    "lastChangedAt": "2026-12-06T11:39:00.710Z",
+    "updatedAt": "2026-12-06T17:42:32.120Z",
+    "lastChangedAt": "2026-12-06T17:42:32.120Z",
     "stale": false,
-    "recentXp": 389637,
-    "longerXp": 388305,
+    "recentXp": 451317,
+    "longerXp": 449985,
     "recentTop": [
      "25 Royal Titans",
      "22 Giant Mole",
      "12 GotR games",
-     "5 Barrows chests",
+     "9 Scurrius",
      "131k xp smithing",
-     "68k xp runecrafting",
-     "62k xp agility"
+     "84k xp strength",
+     "68k xp runecrafting"
     ],
     "longerTop": [
      "25 Royal Titans",
      "22 Giant Mole",
      "12 GotR games",
-     "5 Barrows chests",
+     "9 Scurrius",
      "131k xp smithing",
-     "68k xp runecrafting",
-     "62k xp agility"
+     "83k xp strength",
+     "68k xp runecrafting"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -623,15 +625,15 @@
    },
    {
     "name": "Siehre",
-    "updatedAt": "2026-12-06T17:10:31.176Z",
-    "lastChangedAt": "2026-12-06T17:10:31.176Z",
+    "updatedAt": "2026-12-06T17:42:49.691Z",
+    "lastChangedAt": "2026-12-06T17:42:49.691Z",
     "stale": false,
-    "recentXp": 930365,
-    "longerXp": 170553,
+    "recentXp": 956526,
+    "longerXp": 196714,
     "recentTop": [
      "190 Shellbane Gryphon",
      "25 Amoxliatl",
-     "9 Tempoross",
+     "12 Tempoross",
      "1 Moons chests",
      "356k xp strength",
      "151k xp prayer",
@@ -639,10 +641,10 @@
     ],
     "longerTop": [
      "25 Amoxliatl",
-     "9 Tempoross",
+     "12 Tempoross",
      "1 Moons chests",
      "1 Skotizo",
-     "71k xp fishing",
+     "97k xp fishing",
      "64k xp strength",
      "22k xp hitpoints"
     ],
@@ -2609,7 +2611,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "192k xp smithing"
+       "text": "191k xp smithing"
       },
       {
        "player": "kendarthe0rc",
@@ -2728,7 +2730,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "strong",
-       "text": "11 Corrupted Gauntlet"
+       "text": "8 Corrupted Gauntlet"
       }
      ]
     },
@@ -2764,9 +2766,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 0.45,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 1.36,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2775,6 +2777,18 @@
        "window": "24h",
        "strength": "guess",
        "text": "52k xp sailing"
+      },
+      {
+       "player": "matut0",
+       "window": "24h",
+       "strength": "guess",
+       "text": "57k xp sailing"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "27k xp sailing"
       }
      ]
     },
@@ -2935,17 +2949,41 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 1.3,
+     "peopleNow": 5,
+     "peopleLonger": 5,
+     "score": 6.5,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
        "text": "3 Scurrius"
+      },
+      {
+       "player": "ImChill",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "11 Scurrius"
+      },
+      {
+       "player": "liymxd",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "9 Scurrius"
+      },
+      {
+       "player": "matut0",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "3 Scurrius"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "20 Scurrius"
       }
      ]
     },
@@ -2981,7 +3019,7 @@
    "unit": "kc",
    "metric": "scurrius",
    "totals": {
-    "red": 3,
+    "red": 46,
     "green": 13
    }
   },
@@ -3200,7 +3238,7 @@
        "player": "Siehre",
        "window": "24h",
        "strength": "tracked",
-       "text": "9 Tempoross"
+       "text": "12 Tempoross"
       }
      ]
     }
@@ -3210,7 +3248,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 114
+    "green": 117
    }
   }
  ]
