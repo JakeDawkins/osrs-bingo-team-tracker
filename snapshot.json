@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T12:20:29.000Z",
+ "generatedAt": "2026-12-06T12:30:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T12:20:29.000Z",
-   "end": "2026-12-06T12:20:29.000Z"
+   "start": "2026-12-05T12:30:29.000Z",
+   "end": "2026-12-06T12:30:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T12:20:29.000Z"
+   "end": "2026-12-06T12:30:29.000Z"
   }
  },
  "players": {
@@ -67,8 +67,32 @@
     "clogLonger": 3
    },
    {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-06T12:26:47.570Z",
+    "lastChangedAt": "2026-12-06T12:26:47.570Z",
+    "stale": false,
+    "recentXp": 2077549,
+    "longerXp": 1370030,
+    "recentTop": [
+     "12 GotR games",
+     "1 Barrows chests",
+     "697k xp thieving",
+     "378k xp agility",
+     "248k xp smithing"
+    ],
+    "longerTop": [
+     "12 GotR games",
+     "1 Barrows chests",
+     "248k xp smithing",
+     "205k xp agility",
+     "203k xp magic"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "prae rafras",
-    "updatedAt": "2026-12-06T12:09:14.285Z",
+    "updatedAt": "2026-12-06T12:30:21.320Z",
     "lastChangedAt": "2026-12-06T10:00:35.050Z",
     "stale": false,
     "recentXp": 2062578,
@@ -93,38 +117,14 @@
     "clogLonger": 0
    },
    {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T12:09:27.982Z",
-    "lastChangedAt": "2026-12-06T12:00:11.317Z",
-    "stale": false,
-    "recentXp": 2045232,
-    "longerXp": 1337713,
-    "recentTop": [
-     "12 GotR games",
-     "1 Barrows chests",
-     "665k xp thieving",
-     "378k xp agility",
-     "248k xp smithing"
-    ],
-    "longerTop": [
-     "12 GotR games",
-     "1 Barrows chests",
-     "248k xp smithing",
-     "205k xp agility",
-     "203k xp magic"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "matut0",
-    "updatedAt": "2026-12-06T12:18:17.197Z",
-    "lastChangedAt": "2026-12-06T12:18:17.197Z",
+    "updatedAt": "2026-12-06T12:30:23.483Z",
+    "lastChangedAt": "2026-12-06T12:30:23.483Z",
     "stale": false,
-    "recentXp": 1750288,
-    "longerXp": 1002208,
+    "recentXp": 1759845,
+    "longerXp": 1011765,
     "recentTop": [
-     "3 GotR games",
+     "4 GotR games",
      "1 Barrows chests",
      "1 Hespori",
      "1.28m xp farming",
@@ -132,7 +132,7 @@
      "190k xp agility"
     ],
     "longerTop": [
-     "3 GotR games",
+     "4 GotR games",
      "1 Barrows chests",
      "1 Hespori",
      "532k xp farming",
@@ -144,7 +144,7 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-06T12:09:19.534Z",
+    "updatedAt": "2026-12-06T12:30:29.544Z",
     "lastChangedAt": "2026-12-06T12:00:23.559Z",
     "stale": false,
     "recentXp": 1529395,
@@ -224,7 +224,7 @@
    },
    {
     "name": "Reinagayde",
-    "updatedAt": "2026-12-06T12:09:11.679Z",
+    "updatedAt": "2026-12-06T12:30:18.469Z",
     "lastChangedAt": "2026-12-06T08:52:57.037Z",
     "stale": false,
     "recentXp": 864235,
@@ -414,7 +414,7 @@
    },
    {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T12:09:17.753Z",
+    "updatedAt": "2026-12-06T12:30:27.061Z",
     "lastChangedAt": "2026-12-06T11:09:14.844Z",
     "stale": false,
     "recentXp": 279167,
@@ -616,6 +616,32 @@
     "clogLonger": 1
    },
    {
+    "name": "Koala Juice",
+    "updatedAt": "2026-12-06T12:26:43.935Z",
+    "lastChangedAt": "2026-12-06T12:26:43.935Z",
+    "stale": false,
+    "recentXp": 886795,
+    "longerXp": 785502,
+    "recentTop": [
+     "19 Amoxliatl",
+     "9 Corrupted Gauntlet",
+     "7 Moons chests",
+     "410k xp smithing",
+     "110k xp construction",
+     "101k xp strength"
+    ],
+    "longerTop": [
+     "19 Amoxliatl",
+     "9 Corrupted Gauntlet",
+     "7 Moons chests",
+     "410k xp smithing",
+     "110k xp construction",
+     "85k xp strength"
+    ],
+    "clogRecent": 6,
+    "clogLonger": 6
+   },
+   {
     "name": "i like plant",
     "updatedAt": "2026-12-06T12:00:20.653Z",
     "lastChangedAt": "2026-12-06T12:00:20.653Z",
@@ -642,32 +668,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "Koala Juice",
-    "updatedAt": "2026-12-06T10:28:08.011Z",
-    "lastChangedAt": "2026-12-06T10:18:02.936Z",
-    "stale": false,
-    "recentXp": 787960,
-    "longerXp": 686667,
-    "recentTop": [
-     "19 Amoxliatl",
-     "9 Corrupted Gauntlet",
-     "1 Moons chests",
-     "407k xp smithing",
-     "110k xp construction",
-     "64k xp strength"
-    ],
-    "longerTop": [
-     "19 Amoxliatl",
-     "9 Corrupted Gauntlet",
-     "1 Moons chests",
-     "407k xp smithing",
-     "110k xp construction",
-     "47k xp strength"
-    ],
-    "clogRecent": 3,
-    "clogLonger": 3
    },
    {
     "name": "langilly",
@@ -977,7 +977,7 @@
    "metric": "agility",
    "totals": {
     "red": 1852158,
-    "green": 2301
+    "green": 2311
    }
   },
   {
@@ -1581,7 +1581,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "665k xp thieving"
+       "text": "697k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -1623,7 +1623,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 1187272,
+    "red": 1219589,
     "green": 93297
    }
   },
@@ -1795,7 +1795,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "3 GotR games"
+       "text": "4 GotR games"
       },
       {
        "player": "prae rafras",
@@ -1837,7 +1837,7 @@
    "unit": "kc",
    "metric": "guardians_of_the_rift",
    "totals": {
-    "red": 81,
+    "red": 82,
     "green": 5
    }
   },
@@ -2033,7 +2033,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "665k xp thieving"
+       "text": "697k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -2433,7 +2433,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "strong",
-       "text": "1 Moons chests"
+       "text": "7 Moons chests"
       },
       {
        "player": "Siehre",
@@ -2609,7 +2609,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "tracked",
-       "text": "407k xp smithing"
+       "text": "410k xp smithing"
       },
       {
        "player": "langilly",
@@ -2643,7 +2643,7 @@
    "metric": "smithing",
    "totals": {
     "red": 1605001,
-    "green": 1563048
+    "green": 1566408
    }
   },
   {
@@ -2929,7 +2929,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "tracked",
-       "text": "29k xp crafting"
+       "text": "54k xp crafting"
       }
      ]
     }
@@ -2938,8 +2938,8 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 55505,
-    "green": 165787
+    "red": 56325,
+    "green": 190627
    }
   },
   {
@@ -2973,7 +2973,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "665k xp thieving"
+       "text": "697k xp thieving"
       },
       {
        "player": "kendarthe0rc",
