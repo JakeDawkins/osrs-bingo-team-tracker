@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T12:40:30.000Z",
+ "generatedAt": "2026-12-06T12:50:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T12:40:30.000Z",
-   "end": "2026-12-06T12:40:30.000Z"
+   "start": "2026-12-05T12:50:34.000Z",
+   "end": "2026-12-06T12:50:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T12:40:30.000Z"
+   "end": "2026-12-06T12:50:34.000Z"
   }
  },
  "players": {
@@ -68,20 +68,20 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T12:38:39.543Z",
-    "lastChangedAt": "2026-12-06T12:26:47.570Z",
+    "updatedAt": "2026-12-06T12:47:35.693Z",
+    "lastChangedAt": "2026-12-06T12:47:35.693Z",
     "stale": false,
-    "recentXp": 2077549,
-    "longerXp": 1370030,
+    "recentXp": 2090503,
+    "longerXp": 1382984,
     "recentTop": [
-     "12 GotR games",
+     "14 GotR games",
      "1 Barrows chests",
      "697k xp thieving",
      "378k xp agility",
      "248k xp smithing"
     ],
     "longerTop": [
-     "12 GotR games",
+     "14 GotR games",
      "1 Barrows chests",
      "248k xp smithing",
      "205k xp agility",
@@ -118,13 +118,13 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-06T12:37:27.888Z",
-    "lastChangedAt": "2026-12-06T12:37:27.888Z",
+    "updatedAt": "2026-12-06T12:47:39.885Z",
+    "lastChangedAt": "2026-12-06T12:47:39.885Z",
     "stale": false,
-    "recentXp": 1769132,
-    "longerXp": 1021052,
+    "recentXp": 1778735,
+    "longerXp": 1030655,
     "recentTop": [
-     "5 GotR games",
+     "6 GotR games",
      "1 Barrows chests",
      "1 Hespori",
      "1.28m xp farming",
@@ -132,7 +132,7 @@
      "190k xp agility"
     ],
     "longerTop": [
-     "5 GotR games",
+     "6 GotR games",
      "1 Barrows chests",
      "1 Hespori",
      "532k xp farming",
@@ -462,22 +462,22 @@
   "green": [
    {
     "name": "PuruFS",
-    "updatedAt": "2026-12-06T10:59:59.535Z",
-    "lastChangedAt": "2026-12-06T10:59:59.535Z",
+    "updatedAt": "2026-12-06T12:41:34.778Z",
+    "lastChangedAt": "2026-12-06T12:41:34.778Z",
     "stale": false,
-    "recentXp": 2212550,
-    "longerXp": 2200330,
+    "recentXp": 2216013,
+    "longerXp": 2203793,
     "recentTop": [
      "14 Tempoross",
      "1.44m xp farming",
      "456k xp smithing",
-     "225k xp construction"
+     "228k xp construction"
     ],
     "longerTop": [
      "14 Tempoross",
      "1.43m xp farming",
      "456k xp smithing",
-     "225k xp construction"
+     "228k xp construction"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -566,7 +566,7 @@
    },
    {
     "name": "Darrow Sins",
-    "updatedAt": "2026-12-06T10:28:08.062Z",
+    "updatedAt": "2026-12-06T12:41:43.773Z",
     "lastChangedAt": "2026-12-06T10:15:24.439Z",
     "stale": false,
     "recentXp": 977357,
@@ -589,7 +589,7 @@
    },
    {
     "name": "Siehre",
-    "updatedAt": "2026-12-06T10:28:12.546Z",
+    "updatedAt": "2026-12-06T12:41:29.894Z",
     "lastChangedAt": "2026-12-06T07:01:57.240Z",
     "stale": false,
     "recentXp": 912266,
@@ -697,22 +697,22 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-06T10:28:10.174Z",
-    "lastChangedAt": "2026-12-06T10:13:21.936Z",
+    "updatedAt": "2026-12-06T12:41:55.378Z",
+    "lastChangedAt": "2026-12-06T12:41:55.378Z",
     "stale": false,
-    "recentXp": 322051,
-    "longerXp": 245587,
+    "recentXp": 328781,
+    "longerXp": 252317,
     "recentTop": [
-     "34 Tempoross",
+     "35 Tempoross",
      "3 Amoxliatl",
-     "226k xp fishing",
+     "232k xp fishing",
      "40k xp strength",
      "16k xp hitpoints"
     ],
     "longerTop": [
-     "34 Tempoross",
+     "35 Tempoross",
      "3 Amoxliatl",
-     "223k xp fishing",
+     "229k xp fishing",
      "12k xp cooking",
      "8k xp strength"
     ],
@@ -746,7 +746,7 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-06T10:28:09.655Z",
+    "updatedAt": "2026-12-06T12:41:48.983Z",
     "lastChangedAt": "2026-12-06T10:28:09.655Z",
     "stale": false,
     "recentXp": 239462,
@@ -1783,7 +1783,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "12 GotR games"
+       "text": "14 GotR games"
       },
       {
        "player": "liymxd",
@@ -1795,7 +1795,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "5 GotR games"
+       "text": "6 GotR games"
       },
       {
        "player": "prae rafras",
@@ -1837,7 +1837,7 @@
    "unit": "kc",
    "metric": "guardians_of_the_rift",
    "totals": {
-    "red": 83,
+    "red": 86,
     "green": 5
    }
   },
@@ -1898,7 +1898,7 @@
        "player": "PuruFS",
        "window": "24h",
        "strength": "tracked",
-       "text": "225k xp construction"
+       "text": "228k xp construction"
       },
       {
        "player": "VitamineMe",
@@ -1914,7 +1914,7 @@
    "metric": "construction",
    "totals": {
     "red": 4085,
-    "green": 2013518
+    "green": 2016981
    }
   },
   {
@@ -2938,7 +2938,7 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 57160,
+    "red": 58745,
     "green": 190627
    }
   },
@@ -3057,7 +3057,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "34 Tempoross"
+       "text": "35 Tempoross"
       },
       {
        "player": "PuruFS",
@@ -3079,7 +3079,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 102
+    "green": 103
    }
   }
  ]
