@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T23:40:32.000Z",
+ "generatedAt": "2026-12-06T23:50:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,45 +27,17 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T23:40:32.000Z",
-   "end": "2026-12-06T23:40:32.000Z"
+   "start": "2026-12-05T23:50:30.000Z",
+   "end": "2026-12-06T23:50:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T23:40:32.000Z"
+   "end": "2026-12-06T23:50:30.000Z"
   }
  },
  "players": {
   "red": [
-   {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-06T23:07:05.473Z",
-    "lastChangedAt": "2026-12-06T23:07:05.473Z",
-    "stale": false,
-    "recentXp": 2615234,
-    "longerXp": 1610758,
-    "recentTop": [
-     "20 Zalcano",
-     "17 Wintertodt",
-     "16 Amoxliatl",
-     "14 Barrows chests",
-     "1.01m xp farming",
-     "394k xp agility",
-     "340k xp firemaking"
-    ],
-    "longerTop": [
-     "20 Zalcano",
-     "17 Wintertodt",
-     "16 Amoxliatl",
-     "14 Barrows chests",
-     "394k xp agility",
-     "340k xp firemaking",
-     "243k xp thieving"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 2
-   },
    {
     "name": "matut0",
     "updatedAt": "2026-12-06T19:48:55.631Z",
@@ -205,6 +177,34 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
+   },
+   {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-06T23:07:05.473Z",
+    "lastChangedAt": "2026-12-06T23:07:05.473Z",
+    "stale": false,
+    "recentXp": 1610758,
+    "longerXp": 1610758,
+    "recentTop": [
+     "20 Zalcano",
+     "17 Wintertodt",
+     "16 Amoxliatl",
+     "14 Barrows chests",
+     "394k xp agility",
+     "340k xp firemaking",
+     "243k xp thieving"
+    ],
+    "longerTop": [
+     "20 Zalcano",
+     "17 Wintertodt",
+     "16 Amoxliatl",
+     "14 Barrows chests",
+     "394k xp agility",
+     "340k xp firemaking",
+     "243k xp thieving"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 2
    },
    {
     "name": "Mobbiinn",
@@ -529,34 +529,6 @@
     "clogLonger": 1
    },
    {
-    "name": "alpheta314",
-    "updatedAt": "2026-12-06T23:35:52.755Z",
-    "lastChangedAt": "2026-12-06T23:35:52.755Z",
-    "stale": false,
-    "recentXp": 1710540,
-    "longerXp": 1244350,
-    "recentTop": [
-     "45 Amoxliatl",
-     "16 Phantom Muspah",
-     "8 ToA expert",
-     "1 Moons chests",
-     "409k xp hitpoints",
-     "318k xp ranged",
-     "304k xp strength"
-    ],
-    "longerTop": [
-     "45 Amoxliatl",
-     "16 Phantom Muspah",
-     "6 ToA expert",
-     "1 Moons chests",
-     "270k xp farming",
-     "267k xp ranged",
-     "266k xp hitpoints"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "J usti",
     "updatedAt": "2026-12-06T20:21:22.168Z",
     "lastChangedAt": "2026-12-06T20:21:22.168Z",
@@ -611,6 +583,34 @@
     ],
     "clogRecent": 3,
     "clogLonger": 3
+   },
+   {
+    "name": "alpheta314",
+    "updatedAt": "2026-12-06T23:35:52.755Z",
+    "lastChangedAt": "2026-12-06T23:35:52.755Z",
+    "stale": false,
+    "recentXp": 1413936,
+    "longerXp": 1244350,
+    "recentTop": [
+     "45 Amoxliatl",
+     "16 Phantom Muspah",
+     "8 ToA expert",
+     "1 Moons chests",
+     "315k xp hitpoints",
+     "308k xp ranged",
+     "304k xp strength"
+    ],
+    "longerTop": [
+     "45 Amoxliatl",
+     "16 Phantom Muspah",
+     "6 ToA expert",
+     "1 Moons chests",
+     "270k xp farming",
+     "267k xp ranged",
+     "266k xp hitpoints"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "oDapperDano",
@@ -803,6 +803,32 @@
     "clogLonger": 1
    },
    {
+    "name": "hoilmion",
+    "updatedAt": "2026-12-06T23:40:46.681Z",
+    "lastChangedAt": "2026-12-06T23:40:46.681Z",
+    "stale": false,
+    "recentXp": 511610,
+    "longerXp": 499329,
+    "recentTop": [
+     "35 Tempoross",
+     "22 Moons chests",
+     "5 GotR games",
+     "223k xp fishing",
+     "128k xp strength",
+     "55k xp hitpoints"
+    ],
+    "longerTop": [
+     "35 Tempoross",
+     "21 Moons chests",
+     "5 GotR games",
+     "223k xp fishing",
+     "122k xp strength",
+     "52k xp hitpoints"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "bestie grae",
     "updatedAt": "2026-12-06T21:39:48.155Z",
     "lastChangedAt": "2026-12-06T21:39:48.155Z",
@@ -829,31 +855,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
-   },
-   {
-    "name": "hoilmion",
-    "updatedAt": "2026-12-06T19:29:51.719Z",
-    "lastChangedAt": "2026-12-06T19:29:51.719Z",
-    "stale": false,
-    "recentXp": 282352,
-    "longerXp": 270071,
-    "recentTop": [
-     "34 Tempoross",
-     "5 GotR games",
-     "1 Moons chests",
-     "214k xp fishing",
-     "33k xp runecrafting",
-     "12k xp cooking"
-    ],
-    "longerTop": [
-     "34 Tempoross",
-     "5 GotR games",
-     "213k xp fishing",
-     "33k xp runecrafting",
-     "11k xp cooking"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "air5wolf",
@@ -2470,9 +2471,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 9,
+     "peopleNow": 8,
      "peopleLonger": 7,
-     "score": 11.1,
+     "score": 10.1,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -2517,12 +2518,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "349k xp farming"
-      },
-      {
-       "player": "prae rafras",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "1.01m xp farming"
       },
       {
        "player": "surelythiskc",
@@ -2623,8 +2618,8 @@
     },
     "green": {
      "peopleNow": 10,
-     "peopleLonger": 9,
-     "score": 12.7,
+     "peopleLonger": 10,
+     "score": 13.0,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -2650,7 +2645,7 @@
        "player": "hoilmion",
        "window": "24h",
        "strength": "strong",
-       "text": "1 Moons chests"
+       "text": "22 Moons chests"
       },
       {
        "player": "i like plant",
@@ -3469,7 +3464,7 @@
        "player": "hoilmion",
        "window": "24h",
        "strength": "tracked",
-       "text": "34 Tempoross"
+       "text": "35 Tempoross"
       },
       {
        "player": "oDapperDano",
@@ -3497,7 +3492,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 177
+    "green": 178
    }
   }
  ]
