@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T14:40:27.000Z",
+ "generatedAt": "2026-12-06T14:50:27.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T14:40:27.000Z",
-   "end": "2026-12-06T14:40:27.000Z"
+   "start": "2026-12-05T14:50:27.000Z",
+   "end": "2026-12-06T14:50:27.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T14:40:27.000Z"
+   "end": "2026-12-06T14:50:27.000Z"
   }
  },
  "players": {
@@ -68,7 +68,7 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T14:32:23.485Z",
+    "updatedAt": "2026-12-06T14:40:37.967Z",
     "lastChangedAt": "2026-12-06T14:32:23.485Z",
     "stale": false,
     "recentXp": 2090288,
@@ -92,7 +92,7 @@
    },
    {
     "name": "prae rafras",
-    "updatedAt": "2026-12-06T14:32:23.342Z",
+    "updatedAt": "2026-12-06T14:40:35.628Z",
     "lastChangedAt": "2026-12-06T10:00:35.050Z",
     "stale": false,
     "recentXp": 2062578,
@@ -118,7 +118,7 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-06T14:40:23.965Z",
+    "updatedAt": "2026-12-06T14:45:00.328Z",
     "lastChangedAt": "2026-12-06T14:32:27.706Z",
     "stale": false,
     "recentXp": 1824980,
@@ -144,16 +144,16 @@
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-12-06T14:32:20.278Z",
-    "lastChangedAt": "2026-12-06T14:23:51.558Z",
+    "updatedAt": "2026-12-06T14:44:45.102Z",
+    "lastChangedAt": "2026-12-06T14:44:45.102Z",
     "stale": false,
-    "recentXp": 1564417,
-    "longerXp": 1215093,
+    "recentXp": 1596490,
+    "longerXp": 1247166,
     "recentTop": [
      "33 Royal Titans",
      "12 GotR games",
      "1 Barrows chests",
-     "540k xp thieving",
+     "572k xp thieving",
      "349k xp farming",
      "232k xp agility"
     ],
@@ -161,7 +161,7 @@
      "33 Royal Titans",
      "12 GotR games",
      "1 Barrows chests",
-     "540k xp thieving",
+     "572k xp thieving",
      "232k xp agility",
      "174k xp smithing"
     ],
@@ -170,7 +170,7 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-06T14:32:24.569Z",
+    "updatedAt": "2026-12-06T14:40:30.381Z",
     "lastChangedAt": "2026-12-06T12:00:23.559Z",
     "stale": false,
     "recentXp": 1529395,
@@ -358,7 +358,7 @@
    },
    {
     "name": "Bubbasbeans",
-    "updatedAt": "2026-12-06T14:32:23.895Z",
+    "updatedAt": "2026-12-06T14:40:40.146Z",
     "lastChangedAt": "2026-12-06T12:07:02.305Z",
     "stale": false,
     "recentXp": 715928,
@@ -414,7 +414,7 @@
    },
    {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T14:32:30.303Z",
+    "updatedAt": "2026-12-06T14:40:32.479Z",
     "lastChangedAt": "2026-12-06T14:19:22.958Z",
     "stale": false,
     "recentXp": 329874,
@@ -1575,7 +1575,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "tracked",
-       "text": "540k xp thieving"
+       "text": "572k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -1629,7 +1629,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 1501373,
+    "red": 1533446,
     "green": 93297
    }
   },
@@ -2033,7 +2033,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "540k xp thieving"
+       "text": "572k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -2979,7 +2979,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "540k xp thieving"
+       "text": "572k xp thieving"
       },
       {
        "player": "IR0N RYAN",
