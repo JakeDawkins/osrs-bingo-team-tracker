@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T21:10:30.000Z",
+ "generatedAt": "2026-12-06T21:20:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T21:10:30.000Z",
-   "end": "2026-12-06T21:10:30.000Z"
+   "start": "2026-12-05T21:20:29.000Z",
+   "end": "2026-12-06T21:20:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T21:10:30.000Z"
+   "end": "2026-12-06T21:20:29.000Z"
   }
  },
  "players": {
@@ -124,11 +124,11 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-06T19:36:50.965Z",
-    "lastChangedAt": "2026-12-06T19:36:50.965Z",
+    "updatedAt": "2026-12-06T21:16:14.341Z",
+    "lastChangedAt": "2026-12-06T21:16:14.341Z",
     "stale": false,
-    "recentXp": 1753952,
-    "longerXp": 1752902,
+    "recentXp": 1962082,
+    "longerXp": 1961032,
     "recentTop": [
      "43 Giant Mole",
      "33 Royal Titans",
@@ -147,8 +147,8 @@
      "254k xp smithing",
      "223k xp firemaking"
     ],
-    "clogRecent": 7,
-    "clogLonger": 7
+    "clogRecent": 10,
+    "clogLonger": 10
    },
    {
     "name": "dr loads",
@@ -341,34 +341,6 @@
     "clogLonger": 1
    },
    {
-    "name": "ImChill",
-    "updatedAt": "2026-12-06T19:08:12.213Z",
-    "lastChangedAt": "2026-12-06T18:48:58.419Z",
-    "stale": false,
-    "recentXp": 873410,
-    "longerXp": 705332,
-    "recentTop": [
-     "51 Giant Mole",
-     "37 Amoxliatl",
-     "19 Scurrius",
-     "19 Royal Titans",
-     "216k xp attack",
-     "192k xp smithing",
-     "133k xp hitpoints"
-    ],
-    "longerTop": [
-     "51 Giant Mole",
-     "19 Scurrius",
-     "19 Royal Titans",
-     "13 Barrows chests",
-     "192k xp smithing",
-     "108k xp ranged",
-     "95k xp attack"
-    ],
-    "clogRecent": 3,
-    "clogLonger": 3
-   },
-   {
     "name": "Reinagayde",
     "updatedAt": "2026-12-06T19:36:54.242Z",
     "lastChangedAt": "2026-12-06T19:36:54.242Z",
@@ -421,6 +393,34 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
+   },
+   {
+    "name": "ImChill",
+    "updatedAt": "2026-12-06T19:08:12.213Z",
+    "lastChangedAt": "2026-12-06T18:48:58.419Z",
+    "stale": false,
+    "recentXp": 797563,
+    "longerXp": 705332,
+    "recentTop": [
+     "51 Giant Mole",
+     "26 Amoxliatl",
+     "19 Scurrius",
+     "19 Royal Titans",
+     "192k xp smithing",
+     "164k xp attack",
+     "115k xp hitpoints"
+    ],
+    "longerTop": [
+     "51 Giant Mole",
+     "19 Scurrius",
+     "19 Royal Titans",
+     "13 Barrows chests",
+     "192k xp smithing",
+     "108k xp ranged",
+     "95k xp attack"
+    ],
+    "clogRecent": 3,
+    "clogLonger": 3
    },
    {
     "name": "Bubbasbeans",
@@ -500,7 +500,7 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-06T21:07:00.662Z",
+    "updatedAt": "2026-12-06T21:11:42.048Z",
     "lastChangedAt": "2026-12-06T21:07:00.662Z",
     "stale": false,
     "recentXp": 2044438,
@@ -522,34 +522,6 @@
      "452k xp construction",
      "305k xp farming",
      "239k xp ranged"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
-    "name": "alpheta314",
-    "updatedAt": "2026-12-06T15:01:32.705Z",
-    "lastChangedAt": "2026-12-06T10:15:05.577Z",
-    "stale": false,
-    "recentXp": 1787929,
-    "longerXp": 983467,
-    "recentTop": [
-     "45 Amoxliatl",
-     "16 Phantom Muspah",
-     "5 ToA expert",
-     "1 Moons chests",
-     "420k xp hitpoints",
-     "371k xp ranged",
-     "357k xp strength"
-    ],
-    "longerTop": [
-     "45 Amoxliatl",
-     "16 Phantom Muspah",
-     "3 ToA expert",
-     "1 Moons chests",
-     "270k xp farming",
-     "201k xp strength",
-     "200k xp ranged"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -584,11 +556,11 @@
    },
    {
     "name": "Darrow Sins",
-    "updatedAt": "2026-12-06T18:05:44.476Z",
-    "lastChangedAt": "2026-12-06T18:05:44.476Z",
+    "updatedAt": "2026-12-06T21:11:39.981Z",
+    "lastChangedAt": "2026-12-06T21:11:39.981Z",
     "stale": false,
-    "recentXp": 1620099,
-    "longerXp": 1605428,
+    "recentXp": 1622245,
+    "longerXp": 1607574,
     "recentTop": [
      "30 Scurrius",
      "19 K'ril",
@@ -609,6 +581,34 @@
     ],
     "clogRecent": 3,
     "clogLonger": 3
+   },
+   {
+    "name": "alpheta314",
+    "updatedAt": "2026-12-06T15:01:32.705Z",
+    "lastChangedAt": "2026-12-06T10:15:05.577Z",
+    "stale": false,
+    "recentXp": 1449657,
+    "longerXp": 983467,
+    "recentTop": [
+     "45 Amoxliatl",
+     "16 Phantom Muspah",
+     "5 ToA expert",
+     "1 Moons chests",
+     "335k xp hitpoints",
+     "270k xp farming",
+     "251k xp ranged"
+    ],
+    "longerTop": [
+     "45 Amoxliatl",
+     "16 Phantom Muspah",
+     "3 ToA expert",
+     "1 Moons chests",
+     "270k xp farming",
+     "201k xp strength",
+     "200k xp ranged"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "Koala Juice",
@@ -638,7 +638,7 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-06T20:20:56.923Z",
+    "updatedAt": "2026-12-06T21:11:40.742Z",
     "lastChangedAt": "2026-12-06T20:20:56.923Z",
     "stale": false,
     "recentXp": 912842,
@@ -666,33 +666,35 @@
    },
    {
     "name": "wetcarr0t",
-    "updatedAt": "2026-12-06T20:17:38.229Z",
-    "lastChangedAt": "2026-12-06T20:17:38.229Z",
+    "updatedAt": "2026-12-06T21:19:55.360Z",
+    "lastChangedAt": "2026-12-06T21:19:55.360Z",
     "stale": false,
-    "recentXp": 816116,
-    "longerXp": 816116,
+    "recentXp": 874725,
+    "longerXp": 874725,
     "recentTop": [
      "44 Scurrius",
-     "16 Moons chests",
+     "20 Moons chests",
      "3 Hueycoatl",
+     "2 General Graardor",
      "489k xp crafting",
-     "167k xp strength",
-     "74k xp hitpoints"
+     "203k xp strength",
+     "88k xp hitpoints"
     ],
     "longerTop": [
      "44 Scurrius",
-     "16 Moons chests",
+     "20 Moons chests",
      "3 Hueycoatl",
+     "2 General Graardor",
      "489k xp crafting",
-     "167k xp strength",
-     "74k xp hitpoints"
+     "203k xp strength",
+     "88k xp hitpoints"
     ],
     "clogRecent": 1,
     "clogLonger": 1
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-06T20:50:57.150Z",
+    "updatedAt": "2026-12-06T21:11:40.733Z",
     "lastChangedAt": "2026-12-06T20:50:57.150Z",
     "stale": false,
     "recentXp": 705920,
@@ -744,7 +746,7 @@
    },
    {
     "name": "bbycakes",
-    "updatedAt": "2026-12-06T19:22:14.880Z",
+    "updatedAt": "2026-12-06T21:11:42.940Z",
     "lastChangedAt": "2026-12-06T19:22:14.880Z",
     "stale": false,
     "recentXp": 489566,
@@ -772,25 +774,25 @@
    },
    {
     "name": "bestie grae",
-    "updatedAt": "2026-12-06T20:20:04.010Z",
-    "lastChangedAt": "2026-12-06T20:20:04.010Z",
+    "updatedAt": "2026-12-06T21:16:43.305Z",
+    "lastChangedAt": "2026-12-06T21:16:43.305Z",
     "stale": false,
-    "recentXp": 412076,
-    "longerXp": 199813,
+    "recentXp": 462427,
+    "longerXp": 250164,
     "recentTop": [
-     "18 Tempoross",
+     "25 Tempoross",
      "17 Amoxliatl",
      "1 Barrows chests",
      "1 Moons chests",
      "228k xp farming",
-     "118k xp fishing",
+     "166k xp fishing",
      "43k xp defence"
     ],
     "longerTop": [
-     "18 Tempoross",
+     "25 Tempoross",
      "17 Amoxliatl",
      "1 Barrows chests",
-     "118k xp fishing",
+     "166k xp fishing",
      "43k xp defence",
      "16k xp farming"
     ],
@@ -1024,7 +1026,7 @@
    "metric": "agility",
    "totals": {
     "red": 1855558,
-    "green": 2329
+    "green": 2338
    }
   },
   {
@@ -1136,12 +1138,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 0.45,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 0.91,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "DiscoSnail",
+       "window": "24h",
+       "strength": "guess",
+       "text": "33k xp slayer"
+      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -1214,12 +1222,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 0.45,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 0.91,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "DiscoSnail",
+       "window": "24h",
+       "strength": "guess",
+       "text": "33k xp slayer"
+      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -1765,7 +1779,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "37 Amoxliatl"
+       "text": "26 Amoxliatl"
       },
       {
        "player": "prae rafras",
@@ -2373,9 +2387,9 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 1.3,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 2.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2384,6 +2398,12 @@
        "window": "24h",
        "strength": "strong",
        "text": "19 K'ril"
+      },
+      {
+       "player": "wetcarr0t",
+       "window": "24h",
+       "strength": "strong",
+       "text": "2 General Graardor"
       }
      ]
     }
@@ -2608,7 +2628,7 @@
        "player": "wetcarr0t",
        "window": "24h",
        "strength": "strong",
-       "text": "16 Moons chests"
+       "text": "20 Moons chests"
       }
      ]
     }
@@ -2623,12 +2643,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 0.45,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 0.91,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
+      {
+       "player": "DiscoSnail",
+       "window": "24h",
+       "strength": "guess",
+       "text": "33k xp slayer"
+      },
       {
        "player": "kendarthe0rc",
        "window": "24h",
@@ -3355,7 +3381,7 @@
        "player": "bestie grae",
        "window": "24h",
        "strength": "tracked",
-       "text": "18 Tempoross"
+       "text": "25 Tempoross"
       },
       {
        "player": "Darrow Sins",
@@ -3395,7 +3421,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 161
+    "green": 168
    }
   }
  ]
