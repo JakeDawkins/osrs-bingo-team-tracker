@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T14:30:29.000Z",
+ "generatedAt": "2026-12-06T14:40:27.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,20 +27,20 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T14:30:29.000Z",
-   "end": "2026-12-06T14:30:29.000Z"
+   "start": "2026-12-05T14:40:27.000Z",
+   "end": "2026-12-06T14:40:27.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T14:30:29.000Z"
+   "end": "2026-12-06T14:40:27.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "dr loads",
-    "updatedAt": "2026-12-06T13:02:22.250Z",
+    "updatedAt": "2026-12-06T14:40:16.761Z",
     "lastChangedAt": "2026-12-06T10:29:33.797Z",
     "stale": false,
     "recentXp": 2433190,
@@ -67,8 +67,32 @@
     "clogLonger": 3
    },
    {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-06T14:32:23.485Z",
+    "lastChangedAt": "2026-12-06T14:32:23.485Z",
+    "stale": false,
+    "recentXp": 2090288,
+    "longerXp": 1489661,
+    "recentTop": [
+     "19 GotR games",
+     "1 Barrows chests",
+     "667k xp thieving",
+     "378k xp agility",
+     "248k xp smithing"
+    ],
+    "longerTop": [
+     "19 GotR games",
+     "1 Barrows chests",
+     "249k xp thieving",
+     "248k xp smithing",
+     "205k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "prae rafras",
-    "updatedAt": "2026-12-06T14:08:23.585Z",
+    "updatedAt": "2026-12-06T14:32:23.342Z",
     "lastChangedAt": "2026-12-06T10:00:35.050Z",
     "stale": false,
     "recentXp": 2062578,
@@ -93,36 +117,12 @@
     "clogLonger": 0
    },
    {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T14:08:18.894Z",
-    "lastChangedAt": "2026-12-06T14:08:18.894Z",
-    "stale": false,
-    "recentXp": 2056101,
-    "longerXp": 1455474,
-    "recentTop": [
-     "19 GotR games",
-     "1 Barrows chests",
-     "634k xp thieving",
-     "378k xp agility",
-     "248k xp smithing"
-    ],
-    "longerTop": [
-     "19 GotR games",
-     "1 Barrows chests",
-     "248k xp smithing",
-     "215k xp thieving",
-     "205k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "matut0",
-    "updatedAt": "2026-12-06T13:35:45.476Z",
-    "lastChangedAt": "2026-12-06T13:35:45.476Z",
+    "updatedAt": "2026-12-06T14:40:23.965Z",
+    "lastChangedAt": "2026-12-06T14:32:27.706Z",
     "stale": false,
-    "recentXp": 1824643,
-    "longerXp": 1076563,
+    "recentXp": 1824980,
+    "longerXp": 1076900,
     "recentTop": [
      "11 GotR games",
      "1 Barrows chests",
@@ -144,7 +144,7 @@
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-12-06T14:23:51.558Z",
+    "updatedAt": "2026-12-06T14:32:20.278Z",
     "lastChangedAt": "2026-12-06T14:23:51.558Z",
     "stale": false,
     "recentXp": 1564417,
@@ -170,7 +170,7 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-06T13:04:12.603Z",
+    "updatedAt": "2026-12-06T14:32:24.569Z",
     "lastChangedAt": "2026-12-06T12:00:23.559Z",
     "stale": false,
     "recentXp": 1529395,
@@ -198,7 +198,7 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-06T13:03:22.119Z",
+    "updatedAt": "2026-12-06T14:40:21.830Z",
     "lastChangedAt": "2026-12-06T07:50:28.373Z",
     "stale": false,
     "recentXp": 903816,
@@ -224,7 +224,7 @@
    },
    {
     "name": "Reinagayde",
-    "updatedAt": "2026-12-06T13:03:32.069Z",
+    "updatedAt": "2026-12-06T14:40:27.044Z",
     "lastChangedAt": "2026-12-06T08:52:57.037Z",
     "stale": false,
     "recentXp": 864235,
@@ -252,7 +252,7 @@
    },
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-06T13:04:25.298Z",
+    "updatedAt": "2026-12-06T14:40:13.974Z",
     "lastChangedAt": "2026-12-06T12:00:28.353Z",
     "stale": false,
     "recentXp": 858291,
@@ -280,7 +280,7 @@
    },
    {
     "name": "Bird Baff",
-    "updatedAt": "2026-12-06T13:02:13.681Z",
+    "updatedAt": "2026-12-06T14:40:03.682Z",
     "lastChangedAt": "2026-12-06T09:13:33.846Z",
     "stale": false,
     "recentXp": 814718,
@@ -306,7 +306,7 @@
    },
    {
     "name": "Girt",
-    "updatedAt": "2026-12-06T13:02:30.955Z",
+    "updatedAt": "2026-12-06T14:39:54.689Z",
     "lastChangedAt": "2026-12-06T08:42:18.341Z",
     "stale": false,
     "recentXp": 795465,
@@ -330,7 +330,7 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-06T13:04:15.948Z",
+    "updatedAt": "2026-12-06T14:40:10.731Z",
     "lastChangedAt": "2026-12-06T12:11:30.410Z",
     "stale": false,
     "recentXp": 748414,
@@ -358,7 +358,7 @@
    },
    {
     "name": "Bubbasbeans",
-    "updatedAt": "2026-12-06T14:08:23.496Z",
+    "updatedAt": "2026-12-06T14:32:23.895Z",
     "lastChangedAt": "2026-12-06T12:07:02.305Z",
     "stale": false,
     "recentXp": 715928,
@@ -386,7 +386,7 @@
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T13:04:18.364Z",
+    "updatedAt": "2026-12-06T14:39:57.524Z",
     "lastChangedAt": "2026-12-06T11:39:00.710Z",
     "stale": false,
     "recentXp": 389637,
@@ -414,7 +414,7 @@
    },
    {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T14:19:22.958Z",
+    "updatedAt": "2026-12-06T14:32:30.303Z",
     "lastChangedAt": "2026-12-06T14:19:22.958Z",
     "stale": false,
     "recentXp": 329874,
@@ -436,7 +436,7 @@
    },
    {
     "name": "Menasos",
-    "updatedAt": "2026-12-06T13:03:02.264Z",
+    "updatedAt": "2026-12-06T14:40:19.006Z",
     "lastChangedAt": "2026-12-01T20:57:21.792Z",
     "stale": false,
     "recentXp": 0,
@@ -448,7 +448,7 @@
    },
    {
     "name": "bigswifty69",
-    "updatedAt": "2026-12-06T13:02:40.412Z",
+    "updatedAt": "2026-12-06T14:40:07.933Z",
     "lastChangedAt": "2026-12-05T10:44:29.595Z",
     "stale": false,
     "recentXp": 0,
@@ -1051,7 +1051,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "212k xp combat, no boss KC"
+       "text": "213k xp combat, no boss KC"
       }
      ]
     },
@@ -1129,7 +1129,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "212k xp combat, no boss KC"
+       "text": "213k xp combat, no boss KC"
       }
      ]
     },
@@ -1587,7 +1587,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "634k xp thieving"
+       "text": "667k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -1629,7 +1629,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 1467324,
+    "red": 1501373,
     "green": 93297
    }
   },
@@ -2045,7 +2045,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "634k xp thieving"
+       "text": "667k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -2494,7 +2494,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "212k xp combat, no boss KC"
+       "text": "213k xp combat, no boss KC"
       }
      ]
     },
@@ -2950,7 +2950,7 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 68150,
+    "red": 68170,
     "green": 190627
    }
   },
@@ -2991,13 +2991,13 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "634k xp thieving"
+       "text": "667k xp thieving"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "212k xp combat, no boss KC"
+       "text": "213k xp combat, no boss KC"
       },
       {
        "player": "prae rafras",
