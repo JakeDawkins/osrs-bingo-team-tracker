@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T01:00:31.000Z",
+ "generatedAt": "2026-12-06T01:10:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T01:00:31.000Z",
-   "end": "2026-12-06T01:00:31.000Z"
+   "start": "2026-12-05T01:10:28.000Z",
+   "end": "2026-12-06T01:10:28.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-29T01:00:31.000Z",
-   "end": "2026-12-06T01:00:31.000Z"
+   "start": "2026-11-29T01:10:28.000Z",
+   "end": "2026-12-06T01:10:28.000Z"
   }
  },
  "players": {
@@ -245,29 +245,6 @@
     "clogLonger": 2
    },
    {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-05T10:44:17.727Z",
-    "lastChangedAt": "2026-12-05T10:44:17.727Z",
-    "stale": false,
-    "recentXp": 4423,
-    "longerXp": 1686410,
-    "recentTop": [
-     "3.6k xp farming",
-     "780 xp magic"
-    ],
-    "longerTop": [
-     "38 Cerberus",
-     "18 Hueycoatl",
-     "8 Royal Titans",
-     "1 Hespori",
-     "232k xp strength",
-     "220k xp herblore",
-     "202k xp woodcutting"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Menasos",
     "updatedAt": "2026-12-05T10:44:33.962Z",
     "lastChangedAt": "2026-12-01T20:57:21.792Z",
@@ -340,6 +317,26 @@
     "longerXp": 0,
     "recentTop": [],
     "longerTop": [],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-05T10:44:17.727Z",
+    "lastChangedAt": "2026-12-05T10:44:17.727Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 1686410,
+    "recentTop": [],
+    "longerTop": [
+     "38 Cerberus",
+     "18 Hueycoatl",
+     "8 Royal Titans",
+     "1 Hespori",
+     "232k xp strength",
+     "220k xp herblore",
+     "202k xp woodcutting"
+    ],
     "clogRecent": 0,
     "clogLonger": 0
    },
