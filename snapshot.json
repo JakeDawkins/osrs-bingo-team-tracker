@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T09:00:30.000Z",
+ "generatedAt": "2026-12-06T09:10:37.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T09:00:30.000Z",
-   "end": "2026-12-06T09:00:30.000Z"
+   "start": "2026-12-05T09:10:37.000Z",
+   "end": "2026-12-06T09:10:37.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T09:00:30.000Z"
+   "end": "2026-12-06T09:10:37.000Z"
   }
  },
  "players": {
@@ -485,6 +485,33 @@
     "clogLonger": 0
    },
    {
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-06T09:01:22.827Z",
+    "lastChangedAt": "2026-12-06T09:01:22.827Z",
+    "stale": false,
+    "recentXp": 1531113,
+    "longerXp": 894871,
+    "recentTop": [
+     "216 Chaos Elemental",
+     "29 Amoxliatl",
+     "24 Zulrah",
+     "19 Phantom Muspah",
+     "309k xp attack",
+     "305k xp farming",
+     "231k xp construction"
+    ],
+    "longerTop": [
+     "29 Amoxliatl",
+     "19 Phantom Muspah",
+     "1 Moons chests",
+     "305k xp farming",
+     "231k xp construction",
+     "164k xp ranged"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "alpheta314",
     "updatedAt": "2026-12-06T08:05:22.057Z",
     "lastChangedAt": "2026-12-06T06:49:37.173Z",
@@ -538,33 +565,6 @@
     ],
     "clogRecent": 3,
     "clogLonger": 1
-   },
-   {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-06T08:05:16.489Z",
-    "lastChangedAt": "2026-12-06T06:47:14.863Z",
-    "stale": false,
-    "recentXp": 1225271,
-    "longerXp": 589029,
-    "recentTop": [
-     "216 Chaos Elemental",
-     "29 Amoxliatl",
-     "24 Zulrah",
-     "18 Phantom Muspah",
-     "309k xp attack",
-     "305k xp farming",
-     "197k xp hitpoints"
-    ],
-    "longerTop": [
-     "29 Amoxliatl",
-     "18 Phantom Muspah",
-     "1 Moons chests",
-     "305k xp farming",
-     "116k xp ranged",
-     "75k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "J usti",
@@ -1517,7 +1517,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "tracked",
-       "text": "18 Phantom Muspah"
+       "text": "19 Phantom Muspah"
       }
      ]
     }
@@ -1527,7 +1527,7 @@
    "metric": "phantom_muspah",
    "totals": {
     "red": 28,
-    "green": 53
+    "green": 54
    }
   },
   {
@@ -1654,9 +1654,9 @@
      ]
     },
     "green": {
-     "peopleNow": 3,
-     "peopleLonger": 1,
-     "score": 3.3,
+     "peopleNow": 4,
+     "peopleLonger": 2,
+     "score": 4.6,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1677,6 +1677,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "95k xp thieving"
+      },
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "23k xp thieving"
       }
      ]
     }
@@ -1686,7 +1692,7 @@
    "metric": "thieving",
    "totals": {
     "red": 935084,
-    "green": 73042
+    "green": 93297
    }
   },
   {
@@ -1865,11 +1871,11 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 2,
-     "peopleLonger": 1,
-     "score": 2.3,
+     "peopleNow": 3,
+     "peopleLonger": 2,
+     "score": 3.6,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "Darrow Sins",
@@ -1882,6 +1888,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "232k xp construction"
+      },
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "231k xp construction"
       }
      ]
     }
@@ -1891,7 +1903,7 @@
    "metric": "construction",
    "totals": {
     "red": 2333,
-    "green": 237522
+    "green": 468912
    }
   },
   {
@@ -2041,9 +2053,9 @@
      ]
     },
     "green": {
-     "peopleNow": 3,
-     "peopleLonger": 1,
-     "score": 1.15,
+     "peopleNow": 4,
+     "peopleLonger": 2,
+     "score": 1.61,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2064,6 +2076,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "95k xp thieving"
+      },
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "guess",
+       "text": "23k xp thieving"
       }
      ]
     }
@@ -3013,9 +3031,9 @@
      ]
     },
     "green": {
-     "peopleNow": 4,
-     "peopleLonger": 1,
-     "score": 1.5,
+     "peopleNow": 5,
+     "peopleLonger": 2,
+     "score": 1.96,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -3042,6 +3060,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "95k xp thieving"
+      },
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "guess",
+       "text": "23k xp thieving"
       }
      ]
     }
