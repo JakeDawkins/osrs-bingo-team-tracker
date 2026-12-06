@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T14:20:30.000Z",
+ "generatedAt": "2026-12-06T14:30:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T14:20:30.000Z",
-   "end": "2026-12-06T14:20:30.000Z"
+   "start": "2026-12-05T14:30:29.000Z",
+   "end": "2026-12-06T14:30:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T14:20:30.000Z"
+   "end": "2026-12-06T14:30:29.000Z"
   }
  },
  "players": {
@@ -144,16 +144,16 @@
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-12-06T14:10:20.623Z",
-    "lastChangedAt": "2026-12-06T14:10:20.623Z",
+    "updatedAt": "2026-12-06T14:23:51.558Z",
+    "lastChangedAt": "2026-12-06T14:23:51.558Z",
     "stale": false,
-    "recentXp": 1535147,
-    "longerXp": 1185823,
+    "recentXp": 1564417,
+    "longerXp": 1215093,
     "recentTop": [
      "33 Royal Titans",
      "12 GotR games",
      "1 Barrows chests",
-     "510k xp thieving",
+     "540k xp thieving",
      "349k xp farming",
      "232k xp agility"
     ],
@@ -161,7 +161,7 @@
      "33 Royal Titans",
      "12 GotR games",
      "1 Barrows chests",
-     "510k xp thieving",
+     "540k xp thieving",
      "232k xp agility",
      "174k xp smithing"
     ],
@@ -1575,7 +1575,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "tracked",
-       "text": "510k xp thieving"
+       "text": "540k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -1629,7 +1629,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 1438054,
+    "red": 1467324,
     "green": 93297
    }
   },
@@ -2033,7 +2033,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "510k xp thieving"
+       "text": "540k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -2979,7 +2979,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "510k xp thieving"
+       "text": "540k xp thieving"
       },
       {
        "player": "IR0N RYAN",
