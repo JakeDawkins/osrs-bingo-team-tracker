@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T04:20:29.000Z",
+ "generatedAt": "2026-12-06T04:30:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T04:20:29.000Z",
-   "end": "2026-12-06T04:20:29.000Z"
+   "start": "2026-12-05T04:30:31.000Z",
+   "end": "2026-12-06T04:30:31.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-29T04:20:29.000Z",
-   "end": "2026-12-06T04:20:29.000Z"
+   "start": "2026-11-29T04:30:31.000Z",
+   "end": "2026-12-06T04:30:31.000Z"
   }
  },
  "players": {
@@ -116,7 +116,7 @@
    },
    {
     "name": "liymxd",
-    "updatedAt": "2026-12-06T03:40:32.099Z",
+    "updatedAt": "2026-12-06T04:22:47.302Z",
     "lastChangedAt": "2026-12-06T03:40:32.099Z",
     "stale": false,
     "recentXp": 161622,
@@ -227,11 +227,11 @@
     "updatedAt": "2026-12-06T00:25:38.577Z",
     "lastChangedAt": "2026-12-06T00:25:38.577Z",
     "stale": false,
-    "recentXp": 12857,
+    "recentXp": 8381,
     "longerXp": 1845397,
     "recentTop": [
-     "11k xp farming",
-     "1.5k xp magic"
+     "7.4k xp farming",
+     "975 xp magic"
     ],
     "longerTop": [
      "251 Calvarion",
@@ -396,6 +396,34 @@
     "clogLonger": 1
    },
    {
+    "name": "Siehre",
+    "updatedAt": "2026-12-06T04:25:50.526Z",
+    "lastChangedAt": "2026-12-06T04:25:50.526Z",
+    "stale": false,
+    "recentXp": 1126873,
+    "longerXp": 2900932,
+    "recentTop": [
+     "190 Shellbane Gryphon",
+     "1 Commander Zilyana",
+     "1 Dagannoth Prime",
+     "1 Dagannoth Rex",
+     "307k xp strength",
+     "202k xp prayer",
+     "179k xp hitpoints"
+    ],
+    "longerTop": [
+     "290 Shellbane Gryphon",
+     "107 Kraken",
+     "1 Commander Zilyana",
+     "1 Dagannoth Prime",
+     "988k xp smithing",
+     "456k xp strength",
+     "284k xp hitpoints"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 3
+   },
+   {
     "name": "VitamineMe",
     "updatedAt": "2026-12-06T04:09:16.800Z",
     "lastChangedAt": "2026-12-06T04:09:16.800Z",
@@ -445,34 +473,6 @@
      "189k xp ranged"
     ],
     "clogRecent": 3,
-    "clogLonger": 3
-   },
-   {
-    "name": "Siehre",
-    "updatedAt": "2026-12-05T19:30:44.755Z",
-    "lastChangedAt": "2026-12-05T19:30:44.755Z",
-    "stale": false,
-    "recentXp": 383071,
-    "longerXp": 2157130,
-    "recentTop": [
-     "1 Commander Zilyana",
-     "1 Dagannoth Prime",
-     "1 Dagannoth Rex",
-     "1 Dagannoth Supreme",
-     "96k xp magic",
-     "76k xp hitpoints",
-     "68k xp ranged"
-    ],
-    "longerTop": [
-     "107 Kraken",
-     "100 Shellbane Gryphon",
-     "1 Commander Zilyana",
-     "1 Dagannoth Prime",
-     "988k xp smithing",
-     "220k xp woodcutting",
-     "181k xp hitpoints"
-    ],
-    "clogRecent": 1,
     "clogLonger": 3
    },
    {
@@ -778,9 +778,9 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
-     "peopleLonger": 3,
-     "score": 1.9,
+     "peopleNow": 2,
+     "peopleLonger": 4,
+     "score": 3.2,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -789,6 +789,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "57k xp agility"
+      },
+      {
+       "player": "Siehre",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "39k xp agility"
       },
       {
        "player": "air5wolf",
@@ -941,7 +947,7 @@
        "player": "Siehre",
        "window": "24h",
        "strength": "guess",
-       "text": "64k xp slayer"
+       "text": "140k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -1129,7 +1135,7 @@
        "player": "Siehre",
        "window": "24h",
        "strength": "guess",
-       "text": "64k xp slayer"
+       "text": "140k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -2392,7 +2398,7 @@
        "player": "Siehre",
        "window": "24h",
        "strength": "guess",
-       "text": "64k xp slayer"
+       "text": "140k xp slayer"
       },
       {
        "player": "VitamineMe",
@@ -2581,12 +2587,18 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 3,
-     "score": 0.31,
-     "guessOnly": false,
-     "activity": "earlier",
+     "peopleNow": 1,
+     "peopleLonger": 4,
+     "score": 0.77,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "Siehre",
+       "window": "24h",
+       "strength": "guess",
+       "text": "35k xp sailing"
+      },
       {
        "player": "air5wolf",
        "window": "longer",
