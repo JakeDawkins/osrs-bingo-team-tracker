@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T19:10:29.000Z",
+ "generatedAt": "2026-12-06T19:20:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T19:10:29.000Z",
-   "end": "2026-12-06T19:10:29.000Z"
+   "start": "2026-12-05T19:20:32.000Z",
+   "end": "2026-12-06T19:20:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T19:10:29.000Z"
+   "end": "2026-12-06T19:20:32.000Z"
   }
  },
  "players": {
@@ -96,26 +96,26 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T19:09:25.047Z",
-    "lastChangedAt": "2026-12-06T19:09:25.047Z",
+    "updatedAt": "2026-12-06T19:18:40.290Z",
+    "lastChangedAt": "2026-12-06T19:18:40.290Z",
     "stale": false,
-    "recentXp": 2211370,
-    "longerXp": 2038697,
+    "recentXp": 2257449,
+    "longerXp": 2084776,
     "recentTop": [
+     "20 Wintertodt",
      "19 GotR games",
-     "18 Wintertodt",
      "2 Scurrius",
      "1 Barrows chests",
-     "382k xp firemaking",
+     "424k xp firemaking",
      "380k xp agility",
      "281k xp thieving"
     ],
     "longerTop": [
+     "20 Wintertodt",
      "19 GotR games",
-     "18 Wintertodt",
      "2 Scurrius",
      "1 Barrows chests",
-     "382k xp firemaking",
+     "424k xp firemaking",
      "281k xp thieving",
      "248k xp smithing"
     ],
@@ -500,28 +500,28 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-06T18:05:44.521Z",
-    "lastChangedAt": "2026-12-06T18:05:44.521Z",
+    "updatedAt": "2026-12-06T19:19:59.282Z",
+    "lastChangedAt": "2026-12-06T19:19:59.282Z",
     "stale": false,
-    "recentXp": 1903950,
-    "longerXp": 1478026,
+    "recentXp": 1972854,
+    "longerXp": 1572940,
     "recentTop": [
      "216 Chaos Elemental",
      "35 Scurrius",
      "29 Amoxliatl",
-     "19 Phantom Muspah",
+     "26 Callisto",
      "452k xp construction",
-     "349k xp attack",
+     "358k xp attack",
      "305k xp farming"
     ],
     "longerTop": [
      "35 Scurrius",
      "29 Amoxliatl",
+     "26 Callisto",
      "19 Phantom Muspah",
-     "1 Moons chests",
      "452k xp construction",
      "305k xp farming",
-     "164k xp ranged"
+     "205k xp ranged"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -611,6 +611,34 @@
     "clogLonger": 0
    },
    {
+    "name": "Siehre",
+    "updatedAt": "2026-12-06T19:12:01.729Z",
+    "lastChangedAt": "2026-12-06T19:12:01.729Z",
+    "stale": false,
+    "recentXp": 1039423,
+    "longerXp": 279611,
+    "recentTop": [
+     "190 Shellbane Gryphon",
+     "25 Amoxliatl",
+     "20 Tempoross",
+     "8 Scurrius",
+     "370k xp strength",
+     "161k xp fishing",
+     "151k xp prayer"
+    ],
+    "longerTop": [
+     "25 Amoxliatl",
+     "20 Tempoross",
+     "8 Scurrius",
+     "1 Moons chests",
+     "161k xp fishing",
+     "78k xp strength",
+     "27k xp hitpoints"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 1
+   },
+   {
     "name": "Koala Juice",
     "updatedAt": "2026-12-06T15:29:10.264Z",
     "lastChangedAt": "2026-12-06T15:29:10.264Z",
@@ -635,34 +663,6 @@
     ],
     "clogRecent": 6,
     "clogLonger": 6
-   },
-   {
-    "name": "Siehre",
-    "updatedAt": "2026-12-06T18:05:41.505Z",
-    "lastChangedAt": "2026-12-06T18:02:56.777Z",
-    "stale": false,
-    "recentXp": 975346,
-    "longerXp": 215534,
-    "recentTop": [
-     "190 Shellbane Gryphon",
-     "25 Amoxliatl",
-     "12 Tempoross",
-     "8 Scurrius",
-     "370k xp strength",
-     "151k xp prayer",
-     "130k xp hitpoints"
-    ],
-    "longerTop": [
-     "25 Amoxliatl",
-     "12 Tempoross",
-     "8 Scurrius",
-     "1 Moons chests",
-     "97k xp fishing",
-     "78k xp strength",
-     "27k xp hitpoints"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 1
    },
    {
     "name": "i like plant",
@@ -1072,7 +1072,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "18 Wintertodt"
+       "text": "20 Wintertodt"
       },
       {
        "player": "liymxd",
@@ -1119,7 +1119,7 @@
    "unit": "kc",
    "metric": "wintertodt",
    "totals": {
-    "red": 165,
+    "red": 167,
     "green": 0
    }
   },
@@ -1180,12 +1180,19 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "active",
+     "evidence": [
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "strong",
+       "text": "3 Hueycoatl"
+      }
+     ]
     }
    }
   },
@@ -2037,9 +2044,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
-     "peopleLonger": 3,
-     "score": 1.36,
+     "peopleNow": 4,
+     "peopleLonger": 4,
+     "score": 1.82,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2054,6 +2061,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "24k xp woodcutting"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "24h",
+       "strength": "guess",
+       "text": "15k xp woodcutting"
       },
       {
        "player": "surelythiskc",
@@ -2937,12 +2950,19 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "active",
+     "evidence": [
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "strong",
+       "text": "26 Callisto"
+      }
+     ]
     }
    }
   },
@@ -3313,7 +3333,7 @@
        "player": "Siehre",
        "window": "24h",
        "strength": "tracked",
-       "text": "12 Tempoross"
+       "text": "20 Tempoross"
       }
      ]
     }
@@ -3323,7 +3343,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 117
+    "green": 125
    }
   }
  ]
