@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T14:10:37.000Z",
+ "generatedAt": "2026-12-06T14:20:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T14:10:37.000Z",
-   "end": "2026-12-06T14:10:37.000Z"
+   "start": "2026-12-05T14:20:30.000Z",
+   "end": "2026-12-06T14:20:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T14:10:37.000Z"
+   "end": "2026-12-06T14:20:30.000Z"
   }
  },
  "players": {
@@ -414,11 +414,11 @@
    },
    {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T13:35:44.751Z",
-    "lastChangedAt": "2026-12-06T13:35:44.751Z",
+    "updatedAt": "2026-12-06T14:19:22.958Z",
+    "lastChangedAt": "2026-12-06T14:19:22.958Z",
     "stale": false,
-    "recentXp": 312972,
-    "longerXp": 312972,
+    "recentXp": 329874,
+    "longerXp": 329874,
     "recentTop": [
      "9 GotR games",
      "159k xp farming",
@@ -1559,9 +1559,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
-     "peopleLonger": 4,
-     "score": 5.2,
+     "peopleNow": 5,
+     "peopleLonger": 5,
+     "score": 6.5,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1576,6 +1576,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "510k xp thieving"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "17k xp thieving"
       },
       {
        "player": "kendarthe0rc",
@@ -1623,7 +1629,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 1421317,
+    "red": 1438054,
     "green": 93297
    }
   },
@@ -2011,9 +2017,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
-     "peopleLonger": 4,
-     "score": 1.82,
+     "peopleNow": 5,
+     "peopleLonger": 5,
+     "score": 2.27,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2028,6 +2034,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "510k xp thieving"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "guess",
+       "text": "17k xp thieving"
       },
       {
        "player": "kendarthe0rc",
@@ -2951,9 +2963,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
-     "peopleLonger": 4,
-     "score": 1.82,
+     "peopleNow": 5,
+     "peopleLonger": 5,
+     "score": 2.27,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2968,6 +2980,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "510k xp thieving"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "guess",
+       "text": "17k xp thieving"
       },
       {
        "player": "kendarthe0rc",
