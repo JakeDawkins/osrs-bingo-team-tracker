@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T06:50:36.000Z",
+ "generatedAt": "2026-12-06T07:00:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,38 +27,38 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T06:50:36.000Z",
-   "end": "2026-12-06T06:50:36.000Z"
+   "start": "2026-12-05T07:00:29.000Z",
+   "end": "2026-12-06T07:00:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T06:50:36.000Z"
+   "end": "2026-12-06T07:00:29.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "dr loads",
-    "updatedAt": "2026-12-06T06:39:25.977Z",
-    "lastChangedAt": "2026-12-06T06:39:25.977Z",
+    "updatedAt": "2026-12-06T06:50:52.668Z",
+    "lastChangedAt": "2026-12-06T06:50:52.668Z",
     "stale": false,
-    "recentXp": 3130423,
-    "longerXp": 319257,
+    "recentXp": 3167877,
+    "longerXp": 356711,
     "recentTop": [
      "120 Maggot King",
-     "45 Phantom Muspah",
+     "49 Phantom Muspah",
      "42 Royal Titans",
      "25 Vardorvis",
      "1.2m xp strength",
-     "867k xp hitpoints",
-     "518k xp magic"
+     "877k xp hitpoints",
+     "522k xp magic"
     ],
     "longerTop": [
+     "22 Phantom Muspah",
      "21 Royal Titans",
-     "18 Phantom Muspah",
-     "115k xp ranged",
-     "85k xp hitpoints",
+     "136k xp ranged",
+     "95k xp hitpoints",
      "79k xp strength"
     ],
     "clogRecent": 1,
@@ -205,22 +205,24 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-06T06:16:16.701Z",
-    "lastChangedAt": "2026-12-06T06:16:16.701Z",
+    "updatedAt": "2026-12-06T06:54:01.621Z",
+    "lastChangedAt": "2026-12-06T06:54:01.621Z",
     "stale": false,
-    "recentXp": 773257,
-    "longerXp": 728092,
+    "recentXp": 809798,
+    "longerXp": 764633,
     "recentTop": [
-     "28 Royal Titans",
+     "31 Royal Titans",
+     "1 Phantom Muspah",
      "356k xp farming",
      "272k xp agility",
-     "78k xp strength"
+     "88k xp strength"
     ],
     "longerTop": [
-     "28 Royal Titans",
+     "31 Royal Titans",
+     "1 Phantom Muspah",
      "313k xp farming",
      "272k xp agility",
-     "78k xp strength"
+     "88k xp strength"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -322,8 +324,8 @@
    },
    {
     "name": "ImChill",
-    "updatedAt": "2026-12-06T06:39:48.872Z",
-    "lastChangedAt": "2026-12-06T05:54:03.119Z",
+    "updatedAt": "2026-12-06T07:00:29.491Z",
+    "lastChangedAt": "2026-12-06T07:00:29.491Z",
     "stale": false,
     "recentXp": 345391,
     "longerXp": 138014,
@@ -1231,7 +1233,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "tracked",
-       "text": "28 Royal Titans"
+       "text": "31 Royal Titans"
       },
       {
        "player": "surelythiskc",
@@ -1254,7 +1256,7 @@
    "unit": "kc",
    "metric": "the_royal_titans",
    "totals": {
-    "red": 206,
+    "red": 209,
     "green": 0
    }
   },
@@ -1375,17 +1377,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 2.6,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 3.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "dr loads",
        "window": "24h",
        "strength": "tracked",
-       "text": "45 Phantom Muspah"
+       "text": "49 Phantom Muspah"
+      },
+      {
+       "player": "Mobbiinn",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "1 Phantom Muspah"
       },
       {
        "player": "Reinagayde",
@@ -1433,7 +1441,7 @@
    "unit": "kc",
    "metric": "phantom_muspah",
    "totals": {
-    "red": 22,
+    "red": 27,
     "green": 53
    }
   },
