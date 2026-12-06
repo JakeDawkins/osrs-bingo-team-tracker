@@ -33,6 +33,9 @@
     },
     "revenant": {
       "team": "green"
+    },
+    "champion": {
+      "team": "green"
     }
   }
 }
