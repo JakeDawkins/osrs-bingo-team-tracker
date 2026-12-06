@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T07:10:28.000Z",
+ "generatedAt": "2026-12-06T07:20:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T07:10:28.000Z",
-   "end": "2026-12-06T07:10:28.000Z"
+   "start": "2026-12-05T07:20:28.000Z",
+   "end": "2026-12-06T07:20:28.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T07:10:28.000Z"
+   "end": "2026-12-06T07:20:28.000Z"
   }
  },
  "players": {
@@ -88,24 +88,24 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-06T07:02:45.712Z",
-    "lastChangedAt": "2026-12-06T07:02:45.712Z",
+    "updatedAt": "2026-12-06T07:19:32.121Z",
+    "lastChangedAt": "2026-12-06T07:19:32.121Z",
     "stale": false,
-    "recentXp": 1701166,
-    "longerXp": 894272,
+    "recentXp": 1778553,
+    "longerXp": 971659,
     "recentTop": [
      "1 Barrows chests",
      "1 Hespori",
      "1.34m xp farming",
-     "190k xp agility",
-     "167k xp smithing"
+     "244k xp smithing",
+     "190k xp agility"
     ],
     "longerTop": [
      "1 Barrows chests",
      "1 Hespori",
      "532k xp farming",
-     "190k xp agility",
-     "167k xp smithing"
+     "244k xp smithing",
+     "190k xp agility"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -253,7 +253,7 @@
    },
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-06T06:15:49.080Z",
+    "updatedAt": "2026-12-06T07:12:44.218Z",
     "lastChangedAt": "2026-12-06T06:15:49.080Z",
     "stale": false,
     "recentXp": 533017,
@@ -437,20 +437,42 @@
     "clogLonger": 0
    },
    {
+    "name": "PuruFS",
+    "updatedAt": "2026-12-06T07:19:01.903Z",
+    "lastChangedAt": "2026-12-06T07:19:01.903Z",
+    "stale": false,
+    "recentXp": 1548128,
+    "longerXp": 1512878,
+    "recentTop": [
+     "14 Tempoross",
+     "1.45m xp farming",
+     "81k xp fishing",
+     "8.6k xp strength"
+    ],
+    "longerTop": [
+     "14 Tempoross",
+     "1.42m xp farming",
+     "81k xp fishing",
+     "8.6k xp strength"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "alpheta314",
     "updatedAt": "2026-12-06T06:49:37.173Z",
     "lastChangedAt": "2026-12-06T06:49:37.173Z",
     "stale": false,
-    "recentXp": 2627687,
+    "recentXp": 1379197,
     "longerXp": 574735,
     "recentTop": [
-     "48 Maggot King",
      "45 Amoxliatl",
      "16 Phantom Muspah",
-     "4 The Fractured Archive",
-     "687k xp strength",
-     "641k xp hitpoints",
-     "444k xp ranged"
+     "2 ToA expert",
+     "1 Moons chests",
+     "307k xp hitpoints",
+     "270k xp farming",
+     "261k xp ranged"
     ],
     "longerTop": [
      "45 Amoxliatl",
@@ -464,30 +486,8 @@
     "clogLonger": 1
    },
    {
-    "name": "PuruFS",
-    "updatedAt": "2026-12-06T07:02:06.259Z",
-    "lastChangedAt": "2026-12-06T06:28:52.721Z",
-    "stale": false,
-    "recentXp": 1516574,
-    "longerXp": 1481324,
-    "recentTop": [
-     "9 Tempoross",
-     "1.45m xp farming",
-     "54k xp fishing",
-     "5.5k xp strength"
-    ],
-    "longerTop": [
-     "9 Tempoross",
-     "1.42m xp farming",
-     "54k xp fishing",
-     "5.5k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Siehre",
-    "updatedAt": "2026-12-06T07:01:57.240Z",
+    "updatedAt": "2026-12-06T07:13:25.349Z",
     "lastChangedAt": "2026-12-06T07:01:57.240Z",
     "stale": false,
     "recentXp": 1295337,
@@ -723,22 +723,26 @@
    },
    {
     "name": "langilly",
-    "updatedAt": "2026-12-06T06:39:47.914Z",
-    "lastChangedAt": "2026-12-06T05:49:59.138Z",
+    "updatedAt": "2026-12-06T07:17:19.144Z",
+    "lastChangedAt": "2026-12-06T07:17:19.144Z",
     "stale": false,
-    "recentXp": 21864,
-    "longerXp": 21864,
+    "recentXp": 76718,
+    "longerXp": 76718,
     "recentTop": [
+     "14 Duke Sucellus",
      "7 Amoxliatl",
-     "16k xp strength",
-     "5.4k xp hitpoints",
-     "525 xp attack"
+     "1 Barrows chests",
+     "36k xp attack",
+     "19k xp hitpoints",
+     "18k xp strength"
     ],
     "longerTop": [
+     "14 Duke Sucellus",
      "7 Amoxliatl",
-     "16k xp strength",
-     "5.4k xp hitpoints",
-     "525 xp attack"
+     "1 Barrows chests",
+     "36k xp attack",
+     "19k xp hitpoints",
+     "18k xp strength"
     ],
     "clogRecent": 2,
     "clogLonger": 2
@@ -1151,12 +1155,18 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
-     "peopleLonger": 0,
-     "score": 0.5,
+     "peopleNow": 2,
+     "peopleLonger": 1,
+     "score": 1.8,
      "guessOnly": false,
-     "activity": "possible",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "langilly",
+       "window": "24h",
+       "strength": "strong",
+       "text": "14 Duke Sucellus"
+      },
       {
        "player": "Siehre",
        "window": "24h",
@@ -1321,11 +1331,11 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
-     "peopleLonger": 1,
-     "score": 2.3,
+     "peopleNow": 3,
+     "peopleLonger": 2,
+     "score": 3.6,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "bestie grae",
@@ -1338,6 +1348,12 @@
        "window": "24h",
        "strength": "strong",
        "text": "2 Barrows chests"
+      },
+      {
+       "player": "langilly",
+       "window": "24h",
+       "strength": "strong",
+       "text": "1 Barrows chests"
       }
      ]
     }
@@ -2212,7 +2228,7 @@
    "metric": "farming",
    "totals": {
     "red": 2919579,
-    "green": 2315026
+    "green": 2315098
    }
   },
   {
@@ -2391,7 +2407,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "167k xp smithing"
+       "text": "244k xp smithing"
       }
      ]
     },
@@ -2415,7 +2431,7 @@
    "unit": "xp",
    "metric": "smithing",
    "totals": {
-    "red": 276519,
+    "red": 353906,
     "green": 280
    }
   },
@@ -2812,7 +2828,7 @@
        "player": "PuruFS",
        "window": "24h",
        "strength": "tracked",
-       "text": "9 Tempoross"
+       "text": "14 Tempoross"
       },
       {
        "player": "Siehre",
@@ -2828,7 +2844,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 17
+    "green": 22
    }
   }
  ]
