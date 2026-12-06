@@ -36,6 +36,9 @@
     },
     "champion": {
       "team": "green"
+    },
+    "smithing": {
+      "team": "green"
     }
   }
 }
