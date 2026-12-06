@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T17:00:31.000Z",
+ "generatedAt": "2026-12-06T17:03:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T17:00:31.000Z",
-   "end": "2026-12-06T17:00:31.000Z"
+   "start": "2026-12-05T17:03:28.000Z",
+   "end": "2026-12-06T17:03:28.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T17:00:31.000Z"
+   "end": "2026-12-06T17:03:28.000Z"
   }
  },
  "players": {
@@ -92,11 +92,11 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T14:57:09.816Z",
-    "lastChangedAt": "2026-12-06T14:57:09.816Z",
+    "updatedAt": "2026-12-06T17:01:55.082Z",
+    "lastChangedAt": "2026-12-06T17:01:55.082Z",
     "stale": false,
-    "recentXp": 1694526,
-    "longerXp": 1521853,
+    "recentXp": 1771923,
+    "longerXp": 1599250,
     "recentTop": [
      "19 GotR games",
      "1 Barrows chests",
@@ -109,7 +109,7 @@
      "1 Barrows chests",
      "281k xp thieving",
      "248k xp smithing",
-     "205k xp agility"
+     "216k xp magic"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -726,25 +726,27 @@
    },
    {
     "name": "bestie grae",
-    "updatedAt": "2026-12-06T15:00:53.367Z",
-    "lastChangedAt": "2026-12-06T06:29:45.134Z",
+    "updatedAt": "2026-12-06T17:01:46.569Z",
+    "lastChangedAt": "2026-12-06T17:01:46.569Z",
     "stale": false,
-    "recentXp": 286266,
-    "longerXp": 74003,
+    "recentXp": 331996,
+    "longerXp": 119733,
     "recentTop": [
      "17 Amoxliatl",
+     "7 Tempoross",
      "1 Barrows chests",
      "1 Moons chests",
      "228k xp farming",
-     "43k xp defence",
-     "14k xp hitpoints"
+     "43k xp fishing",
+     "43k xp defence"
     ],
     "longerTop": [
      "17 Amoxliatl",
+     "7 Tempoross",
      "1 Barrows chests",
+     "43k xp fishing",
      "43k xp defence",
-     "16k xp farming",
-     "14k xp hitpoints"
+     "16k xp farming"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -1074,7 +1076,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "205k xp combat, no boss KC"
+       "text": "263k xp combat, no boss KC"
       }
      ]
     },
@@ -1152,7 +1154,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "205k xp combat, no boss KC"
+       "text": "263k xp combat, no boss KC"
       }
      ]
     },
@@ -1954,7 +1956,7 @@
    "unit": "xp",
    "metric": "construction",
    "totals": {
-    "red": 7541,
+    "red": 10208,
     "green": 2043021
    }
   },
@@ -2548,7 +2550,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "205k xp combat, no boss KC"
+       "text": "263k xp combat, no boss KC"
       }
      ]
     },
@@ -2777,7 +2779,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "35k xp sailing"
+       "text": "52k xp sailing"
       }
      ]
     },
@@ -3069,7 +3071,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "205k xp combat, no boss KC"
+       "text": "263k xp combat, no boss KC"
       },
       {
        "player": "matut0",
@@ -3131,12 +3133,18 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 5,
-     "peopleLonger": 5,
-     "score": 6.5,
+     "peopleNow": 6,
+     "peopleLonger": 6,
+     "score": 7.8,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
+      {
+       "player": "bestie grae",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "7 Tempoross"
+      },
       {
        "player": "Darrow Sins",
        "window": "24h",
@@ -3175,7 +3183,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 106
+    "green": 113
    }
   }
  ]
