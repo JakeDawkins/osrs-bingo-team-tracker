@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T02:00:31.000Z",
+ "generatedAt": "2026-12-06T02:10:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T02:00:31.000Z",
-   "end": "2026-12-06T02:00:31.000Z"
+   "start": "2026-12-05T02:10:29.000Z",
+   "end": "2026-12-06T02:10:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-29T02:00:31.000Z",
-   "end": "2026-12-06T02:00:31.000Z"
+   "start": "2026-11-29T02:10:29.000Z",
+   "end": "2026-12-06T02:10:29.000Z"
   }
  },
  "players": {
@@ -119,13 +119,13 @@
     "updatedAt": "2026-12-06T00:58:11.510Z",
     "lastChangedAt": "2026-12-06T00:58:11.510Z",
     "stale": false,
-    "recentXp": 271678,
+    "recentXp": 160670,
     "longerXp": 629461,
     "recentTop": [
      "1 Giant Mole",
-     "70k xp mining",
      "60k xp woodcutting",
-     "50k xp cooking"
+     "25k xp thieving",
+     "25k xp agility"
     ],
     "longerTop": [
      "9 Royal Titans",
@@ -322,7 +322,7 @@
    },
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-05T10:44:17.727Z",
+    "updatedAt": "2026-12-06T02:04:36.608Z",
     "lastChangedAt": "2026-12-05T10:44:17.727Z",
     "stale": false,
     "recentXp": 0,
@@ -504,14 +504,13 @@
     "updatedAt": "2026-12-05T22:52:34.531Z",
     "lastChangedAt": "2026-12-05T22:52:34.531Z",
     "stale": false,
-    "recentXp": 88805,
+    "recentXp": 51697,
     "longerXp": 1496582,
     "recentTop": [
      "15 Brutus",
-     "4 Amoxliatl",
-     "38k xp strength",
+     "27k xp strength",
      "19k xp defence",
-     "7.7k xp hitpoints"
+     "2.7k xp hitpoints"
     ],
     "longerTop": [
      "44 Brutus",
@@ -522,7 +521,7 @@
      "234k xp ranged",
      "233k xp attack"
     ],
-    "clogRecent": 1,
+    "clogRecent": 0,
     "clogLonger": 8
    },
    {
@@ -1638,9 +1637,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 2,
-     "score": 2.6,
+     "score": 1.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -1652,9 +1651,9 @@
       },
       {
        "player": "oDapperDano",
-       "window": "24h",
+       "window": "longer",
        "strength": "tracked",
-       "text": "4 Amoxliatl"
+       "text": "6 Amoxliatl"
       }
      ]
     }
