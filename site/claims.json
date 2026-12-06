@@ -42,6 +42,18 @@
     },
     "construction": {
       "team": "green"
+    },
+    "gotr": {
+      "team": "red"
+    },
+    "thieving": {
+      "team": "red"
+    },
+    "inky": {
+      "team": "red"
+    },
+    "scurrius": {
+      "team": "green"
     }
   }
 }
