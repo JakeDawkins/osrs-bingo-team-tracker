@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T21:30:31.000Z",
+ "generatedAt": "2026-12-06T21:40:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T21:30:31.000Z",
-   "end": "2026-12-06T21:30:31.000Z"
+   "start": "2026-12-05T21:40:31.000Z",
+   "end": "2026-12-06T21:40:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T21:30:31.000Z"
+   "end": "2026-12-06T21:40:31.000Z"
   }
  },
  "players": {
@@ -500,11 +500,11 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-06T21:24:10.101Z",
-    "lastChangedAt": "2026-12-06T21:24:10.101Z",
+    "updatedAt": "2026-12-06T21:31:25.444Z",
+    "lastChangedAt": "2026-12-06T21:31:25.444Z",
     "stale": false,
-    "recentXp": 2043551,
-    "longerXp": 1686179,
+    "recentXp": 2054472,
+    "longerXp": 1697100,
     "recentTop": [
      "216 Chaos Elemental",
      "49 Zulrah",
@@ -666,19 +666,19 @@
    },
    {
     "name": "wetcarr0t",
-    "updatedAt": "2026-12-06T21:19:55.360Z",
-    "lastChangedAt": "2026-12-06T21:19:55.360Z",
+    "updatedAt": "2026-12-06T21:31:20.280Z",
+    "lastChangedAt": "2026-12-06T21:31:20.280Z",
     "stale": false,
-    "recentXp": 874725,
-    "longerXp": 874725,
+    "recentXp": 885609,
+    "longerXp": 885609,
     "recentTop": [
      "44 Scurrius",
      "20 Moons chests",
      "3 Hueycoatl",
      "2 General Graardor",
      "489k xp crafting",
-     "203k xp strength",
-     "88k xp hitpoints"
+     "211k xp strength",
+     "91k xp hitpoints"
     ],
     "longerTop": [
      "44 Scurrius",
@@ -686,25 +686,25 @@
      "3 Hueycoatl",
      "2 General Graardor",
      "489k xp crafting",
-     "203k xp strength",
-     "88k xp hitpoints"
+     "211k xp strength",
+     "91k xp hitpoints"
     ],
     "clogRecent": 1,
     "clogLonger": 1
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-06T21:11:40.733Z",
-    "lastChangedAt": "2026-12-06T20:50:57.150Z",
+    "updatedAt": "2026-12-06T21:33:11.454Z",
+    "lastChangedAt": "2026-12-06T21:33:11.454Z",
     "stale": false,
-    "recentXp": 705920,
-    "longerXp": 629456,
+    "recentXp": 851567,
+    "longerXp": 775103,
     "recentTop": [
      "54 Tempoross",
      "38 Scurrius",
      "3 Amoxliatl",
      "356k xp fishing",
-     "180k xp crafting",
+     "326k xp crafting",
      "54k xp attack"
     ],
     "longerTop": [
@@ -712,7 +712,7 @@
      "38 Scurrius",
      "3 Amoxliatl",
      "353k xp fishing",
-     "176k xp crafting",
+     "321k xp crafting",
      "50k xp attack"
     ],
     "clogRecent": 0,
@@ -774,27 +774,28 @@
    },
    {
     "name": "bestie grae",
-    "updatedAt": "2026-12-06T21:16:43.305Z",
-    "lastChangedAt": "2026-12-06T21:16:43.305Z",
+    "updatedAt": "2026-12-06T21:39:48.155Z",
+    "lastChangedAt": "2026-12-06T21:39:48.155Z",
     "stale": false,
-    "recentXp": 462427,
-    "longerXp": 250164,
+    "recentXp": 481070,
+    "longerXp": 268807,
     "recentTop": [
-     "25 Tempoross",
+     "26 Tempoross",
+     "17 Amoxliatl",
+     "2 Moons chests",
+     "1 Barrows chests",
+     "228k xp farming",
+     "172k xp fishing",
+     "45k xp defence"
+    ],
+    "longerTop": [
+     "26 Tempoross",
      "17 Amoxliatl",
      "1 Barrows chests",
      "1 Moons chests",
-     "228k xp farming",
-     "166k xp fishing",
-     "43k xp defence"
-    ],
-    "longerTop": [
-     "25 Tempoross",
-     "17 Amoxliatl",
-     "1 Barrows chests",
-     "166k xp fishing",
-     "43k xp defence",
-     "16k xp farming"
+     "172k xp fishing",
+     "45k xp defence",
+     "17k xp hitpoints"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -2403,7 +2404,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "strong",
-       "text": "5 General Graardor"
+       "text": "10 General Graardor"
       },
       {
        "player": "wetcarr0t",
@@ -2571,8 +2572,8 @@
     },
     "green": {
      "peopleNow": 10,
-     "peopleLonger": 8,
-     "score": 12.4,
+     "peopleLonger": 9,
+     "score": 12.7,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -2592,7 +2593,7 @@
        "player": "bestie grae",
        "window": "24h",
        "strength": "strong",
-       "text": "1 Moons chests"
+       "text": "2 Moons chests"
       },
       {
        "player": "hoilmion",
@@ -2813,7 +2814,7 @@
    "metric": "smithing",
    "totals": {
     "red": 1608911,
-    "green": 1568648
+    "green": 1568760
    }
   },
   {
@@ -3253,7 +3254,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "180k xp crafting"
+       "text": "326k xp crafting"
       },
       {
        "player": "VitamineMe",
@@ -3275,7 +3276,7 @@
    "metric": "crafting",
    "totals": {
     "red": 71640,
-    "green": 1475811
+    "green": 1621311
    }
   },
   {
@@ -3387,7 +3388,7 @@
        "player": "bestie grae",
        "window": "24h",
        "strength": "tracked",
-       "text": "25 Tempoross"
+       "text": "26 Tempoross"
       },
       {
        "player": "Darrow Sins",
@@ -3427,7 +3428,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 168
+    "green": 169
    }
   }
  ]
