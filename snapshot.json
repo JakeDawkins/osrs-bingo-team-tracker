@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T13:20:31.000Z",
+ "generatedAt": "2026-12-06T13:30:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T13:20:31.000Z",
-   "end": "2026-12-06T13:20:31.000Z"
+   "start": "2026-12-05T13:30:29.000Z",
+   "end": "2026-12-06T13:30:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T13:20:31.000Z"
+   "end": "2026-12-06T13:30:29.000Z"
   }
  },
  "players": {
@@ -68,20 +68,20 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T13:18:12.630Z",
-    "lastChangedAt": "2026-12-06T13:18:12.630Z",
+    "updatedAt": "2026-12-06T13:27:12.781Z",
+    "lastChangedAt": "2026-12-06T13:27:12.781Z",
     "stale": false,
-    "recentXp": 2113732,
-    "longerXp": 1406213,
+    "recentXp": 2121977,
+    "longerXp": 1414458,
     "recentTop": [
-     "17 GotR games",
+     "18 GotR games",
      "1 Barrows chests",
      "697k xp thieving",
      "378k xp agility",
      "248k xp smithing"
     ],
     "longerTop": [
-     "17 GotR games",
+     "18 GotR games",
      "1 Barrows chests",
      "248k xp smithing",
      "205k xp agility",
@@ -118,13 +118,13 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-06T13:16:45.375Z",
-    "lastChangedAt": "2026-12-06T13:16:45.375Z",
+    "updatedAt": "2026-12-06T13:27:09.824Z",
+    "lastChangedAt": "2026-12-06T13:27:09.824Z",
     "stale": false,
-    "recentXp": 1806661,
-    "longerXp": 1058581,
+    "recentXp": 1815267,
+    "longerXp": 1067187,
     "recentTop": [
-     "9 GotR games",
+     "10 GotR games",
      "1 Barrows chests",
      "1 Hespori",
      "1.28m xp farming",
@@ -132,7 +132,7 @@
      "190k xp agility"
     ],
     "longerTop": [
-     "9 GotR games",
+     "10 GotR games",
      "1 Barrows chests",
      "1 Hespori",
      "532k xp farming",
@@ -414,7 +414,7 @@
    },
    {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-06T13:16:43.233Z",
+    "updatedAt": "2026-12-06T13:27:16.225Z",
     "lastChangedAt": "2026-12-06T13:16:43.233Z",
     "stale": false,
     "recentXp": 295794,
@@ -1051,7 +1051,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "222k xp combat, no boss KC"
+       "text": "223k xp combat, no boss KC"
       }
      ]
     },
@@ -1129,7 +1129,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "222k xp combat, no boss KC"
+       "text": "223k xp combat, no boss KC"
       }
      ]
     },
@@ -1783,7 +1783,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "17 GotR games"
+       "text": "18 GotR games"
       },
       {
        "player": "liymxd",
@@ -1795,7 +1795,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "9 GotR games"
+       "text": "10 GotR games"
       },
       {
        "player": "prae rafras",
@@ -1837,7 +1837,7 @@
    "unit": "kc",
    "metric": "guardians_of_the_rift",
    "totals": {
-    "red": 94,
+    "red": 96,
     "green": 5
    }
   },
@@ -2482,7 +2482,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "222k xp combat, no boss KC"
+       "text": "223k xp combat, no boss KC"
       }
      ]
     },
@@ -2938,7 +2938,7 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 64055,
+    "red": 65370,
     "green": 190627
    }
   },
@@ -2979,7 +2979,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "222k xp combat, no boss KC"
+       "text": "223k xp combat, no boss KC"
       },
       {
        "player": "prae rafras",
