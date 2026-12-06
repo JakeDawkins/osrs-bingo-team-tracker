@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T15:10:30.000Z",
+ "generatedAt": "2026-12-06T15:20:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T15:10:30.000Z",
-   "end": "2026-12-06T15:10:30.000Z"
+   "start": "2026-12-05T15:20:32.000Z",
+   "end": "2026-12-06T15:20:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-06T15:10:30.000Z"
+   "end": "2026-12-06T15:20:32.000Z"
   }
  },
  "players": {
@@ -92,17 +92,17 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-06T15:06:50.859Z",
-    "lastChangedAt": "2026-12-06T15:06:50.859Z",
+    "updatedAt": "2026-12-06T15:14:04.942Z",
+    "lastChangedAt": "2026-12-06T15:14:04.942Z",
     "stale": false,
-    "recentXp": 2097775,
-    "longerXp": 1349695,
+    "recentXp": 2120367,
+    "longerXp": 1372287,
     "recentTop": [
      "11 GotR games",
      "1 Barrows chests",
      "1 Hespori",
      "1.28m xp farming",
-     "273k xp thieving",
+     "296k xp thieving",
      "244k xp smithing"
     ],
     "longerTop": [
@@ -110,7 +110,7 @@
      "1 Barrows chests",
      "1 Hespori",
      "532k xp farming",
-     "273k xp thieving",
+     "296k xp thieving",
      "244k xp smithing"
     ],
     "clogRecent": 0,
@@ -144,16 +144,16 @@
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-12-06T14:59:57.895Z",
-    "lastChangedAt": "2026-12-06T14:59:57.895Z",
+    "updatedAt": "2026-12-06T15:12:43.294Z",
+    "lastChangedAt": "2026-12-06T15:12:43.294Z",
     "stale": false,
-    "recentXp": 1638500,
-    "longerXp": 1289176,
+    "recentXp": 1665318,
+    "longerXp": 1315994,
     "recentTop": [
      "33 Royal Titans",
      "12 GotR games",
      "1 Barrows chests",
-     "614k xp thieving",
+     "640k xp thieving",
      "349k xp farming",
      "232k xp agility"
     ],
@@ -161,7 +161,7 @@
      "33 Royal Titans",
      "12 GotR games",
      "1 Barrows chests",
-     "614k xp thieving",
+     "640k xp thieving",
      "232k xp agility",
      "174k xp smithing"
     ],
@@ -306,7 +306,7 @@
    },
    {
     "name": "Girt",
-    "updatedAt": "2026-12-06T14:39:54.689Z",
+    "updatedAt": "2026-12-06T15:19:09.046Z",
     "lastChangedAt": "2026-12-06T08:42:18.341Z",
     "stale": false,
     "recentXp": 795465,
@@ -1593,7 +1593,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "tracked",
-       "text": "614k xp thieving"
+       "text": "640k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -1611,7 +1611,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "273k xp thieving"
+       "text": "296k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -1653,7 +1653,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 1918883,
+    "red": 1968293,
     "green": 93297
    }
   },
@@ -2057,7 +2057,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "614k xp thieving"
+       "text": "640k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -2075,7 +2075,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
-       "text": "273k xp thieving"
+       "text": "296k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -3015,7 +3015,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "614k xp thieving"
+       "text": "640k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -3039,7 +3039,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
-       "text": "273k xp thieving"
+       "text": "296k xp thieving"
       },
       {
        "player": "prae rafras",
