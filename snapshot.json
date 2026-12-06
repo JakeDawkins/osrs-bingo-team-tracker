@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-06T03:50:29.000Z",
+ "generatedAt": "2026-12-06T04:00:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,14 +27,14 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-05T03:50:29.000Z",
-   "end": "2026-12-06T03:50:29.000Z"
+   "start": "2026-12-05T04:00:29.000Z",
+   "end": "2026-12-06T04:00:29.000Z"
   },
   "longer": {
    "label": "Last 7 days (before bingo start)",
    "sliding": true,
-   "start": "2026-11-29T03:50:29.000Z",
-   "end": "2026-12-06T03:50:29.000Z"
+   "start": "2026-11-29T04:00:29.000Z",
+   "end": "2026-12-06T04:00:29.000Z"
   }
  },
  "players": {
@@ -115,31 +115,6 @@
     "clogLonger": 8
    },
    {
-    "name": "ImChill",
-    "updatedAt": "2026-12-06T02:33:48.985Z",
-    "lastChangedAt": "2026-12-06T02:33:48.985Z",
-    "stale": false,
-    "recentXp": 169902,
-    "longerXp": 427102,
-    "recentTop": [
-     "24 Amoxliatl",
-     "4 Corrupted Gauntlet",
-     "91k xp attack",
-     "40k xp hitpoints",
-     "18k xp ranged"
-    ],
-    "longerTop": [
-     "53 Amoxliatl",
-     "10 Corrupted Gauntlet",
-     "7 Royal Titans",
-     "163k xp attack",
-     "87k xp hitpoints",
-     "47k xp ranged"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 3
-   },
-   {
     "name": "liymxd",
     "updatedAt": "2026-12-06T03:40:32.099Z",
     "lastChangedAt": "2026-12-06T03:40:32.099Z",
@@ -160,6 +135,31 @@
      "70k xp mining"
     ],
     "clogRecent": 3,
+    "clogLonger": 3
+   },
+   {
+    "name": "ImChill",
+    "updatedAt": "2026-12-06T02:33:48.985Z",
+    "lastChangedAt": "2026-12-06T02:33:48.985Z",
+    "stale": false,
+    "recentXp": 115146,
+    "longerXp": 427102,
+    "recentTop": [
+     "11 Amoxliatl",
+     "3 Corrupted Gauntlet",
+     "56k xp attack",
+     "27k xp hitpoints",
+     "14k xp ranged"
+    ],
+    "longerTop": [
+     "53 Amoxliatl",
+     "10 Corrupted Gauntlet",
+     "7 Royal Titans",
+     "163k xp attack",
+     "87k xp hitpoints",
+     "47k xp ranged"
+    ],
+    "clogRecent": 0,
     "clogLonger": 3
    },
    {
@@ -1620,7 +1620,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "24 Amoxliatl"
+       "text": "11 Amoxliatl"
       },
       {
        "player": "dr loads",
@@ -2511,7 +2511,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "strong",
-       "text": "4 Corrupted Gauntlet"
+       "text": "3 Corrupted Gauntlet"
       }
      ]
     },
