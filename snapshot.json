@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T22:00:36.000Z",
+ "generatedAt": "2026-12-07T22:10:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T22:00:36.000Z",
-   "end": "2026-12-07T22:00:36.000Z"
+   "start": "2026-12-06T22:10:36.000Z",
+   "end": "2026-12-07T22:10:36.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T22:00:36.000Z"
+   "end": "2026-12-07T22:10:36.000Z"
   }
  },
  "players": {
@@ -141,31 +141,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
-   },
-   {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-07T16:32:56.369Z",
-    "lastChangedAt": "2026-12-07T16:32:56.369Z",
-    "stale": false,
-    "recentXp": 405752,
-    "longerXp": 2687500,
-    "recentTop": [
-     "6 Moons chests",
-     "335k xp woodcutting",
-     "21k xp attack",
-     "15k xp hitpoints"
-    ],
-    "longerTop": [
-     "24 Hueycoatl",
-     "22 Wintertodt",
-     "19 GotR games",
-     "6 Moons chests",
-     "469k xp firemaking",
-     "352k xp woodcutting",
-     "285k xp thieving"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 4
    },
    {
     "name": "matut0",
@@ -294,17 +269,40 @@
     "clogLonger": 1
    },
    {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-07T16:32:56.369Z",
+    "lastChangedAt": "2026-12-07T16:32:56.369Z",
+    "stale": false,
+    "recentXp": 142625,
+    "longerXp": 2687500,
+    "recentTop": [
+     "140k xp woodcutting",
+     "1.1k xp thieving",
+     "907 xp farming"
+    ],
+    "longerTop": [
+     "24 Hueycoatl",
+     "22 Wintertodt",
+     "19 GotR games",
+     "6 Moons chests",
+     "469k xp firemaking",
+     "352k xp woodcutting",
+     "285k xp thieving"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 4
+   },
+   {
     "name": "ImChill",
     "updatedAt": "2026-12-07T21:50:42.103Z",
     "lastChangedAt": "2026-12-07T21:50:42.103Z",
     "stale": false,
-    "recentXp": 109950,
+    "recentXp": 81758,
     "longerXp": 815282,
     "recentTop": [
-     "3 Corrupted Gauntlet",
      "74k xp woodcutting",
-     "11k xp ranged",
-     "7k xp hitpoints"
+     "3.4k xp firemaking",
+     "2.8k xp construction"
     ],
     "longerTop": [
      "51 Giant Mole",
@@ -692,14 +690,14 @@
     "updatedAt": "2026-12-07T21:06:33.627Z",
     "lastChangedAt": "2026-12-07T21:06:33.627Z",
     "stale": false,
-    "recentXp": 229035,
+    "recentXp": 207788,
     "longerXp": 1957894,
     "recentTop": [
-     "18 General Graardor",
+     "9 General Graardor",
      "1 CoX",
      "105k xp sailing",
      "52k xp crafting",
-     "34k xp magic"
+     "20k xp magic"
     ],
     "longerTop": [
      "49 Zulrah",
@@ -764,29 +762,6 @@
     "clogLonger": 3
    },
    {
-    "name": "wetcarr0t",
-    "updatedAt": "2026-12-07T13:24:39.415Z",
-    "lastChangedAt": "2026-12-07T13:24:39.415Z",
-    "stale": false,
-    "recentXp": 8292,
-    "longerXp": 929836,
-    "recentTop": [
-     "6.2k xp ranged",
-     "2.1k xp hitpoints"
-    ],
-    "longerTop": [
-     "44 Scurrius",
-     "20 Moons chests",
-     "5 General Graardor",
-     "3 Hueycoatl",
-     "489k xp crafting",
-     "218k xp strength",
-     "102k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "bestie grae",
     "updatedAt": "2026-12-07T13:24:57.758Z",
     "lastChangedAt": "2026-12-07T13:24:57.758Z",
@@ -805,6 +780,26 @@
      "173k xp fishing",
      "45k xp defence",
      "17k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
+    "name": "wetcarr0t",
+    "updatedAt": "2026-12-07T13:24:39.415Z",
+    "lastChangedAt": "2026-12-07T13:24:39.415Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 929836,
+    "recentTop": [],
+    "longerTop": [
+     "44 Scurrius",
+     "20 Moons chests",
+     "5 General Graardor",
+     "3 Hueycoatl",
+     "489k xp crafting",
+     "218k xp strength",
+     "102k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -2210,7 +2205,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "335k xp woodcutting"
+       "text": "140k xp woodcutting"
       },
       {
        "player": "liymxd",
@@ -2617,7 +2612,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "strong",
-       "text": "18 General Graardor"
+       "text": "9 General Graardor"
       },
       {
        "player": "wetcarr0t",
@@ -2757,15 +2752,15 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 4,
-     "score": 2.2,
+     "score": 1.2,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
       {
        "player": "kendarthe0rc",
-       "window": "24h",
+       "window": "longer",
        "strength": "strong",
        "text": "6 Moons chests"
       },
@@ -3094,23 +3089,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 1.6,
+     "score": 0.6,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "ImChill",
-       "window": "24h",
-       "strength": "strong",
-       "text": "3 Corrupted Gauntlet"
-      },
       {
        "player": "Bird Baff",
        "window": "longer",
        "strength": "strong",
        "text": "2 Corrupted Gauntlet"
+      },
+      {
+       "player": "ImChill",
+       "window": "longer",
+       "strength": "strong",
+       "text": "13 Corrupted Gauntlet"
       }
      ]
     },
