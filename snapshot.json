@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T19:33:30.000Z",
+ "generatedAt": "2026-12-07T19:40:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T19:33:30.000Z",
-   "end": "2026-12-07T19:33:30.000Z"
+   "start": "2026-12-06T19:40:32.000Z",
+   "end": "2026-12-07T19:40:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T19:33:30.000Z"
+   "end": "2026-12-07T19:40:32.000Z"
   }
  },
  "players": {
@@ -43,12 +43,12 @@
     "updatedAt": "2026-12-07T18:54:41.453Z",
     "lastChangedAt": "2026-12-07T18:54:41.453Z",
     "stale": false,
-    "recentXp": 941799,
+    "recentXp": 733669,
     "longerXp": 2694701,
     "recentTop": [
-     "279k xp ranged",
-     "276k xp defence",
-     "197k xp hitpoints"
+     "218k xp ranged",
+     "213k xp defence",
+     "154k xp hitpoints"
     ],
     "longerTop": [
      "43 Giant Mole",
@@ -59,36 +59,8 @@
      "297k xp ranged",
      "276k xp defence"
     ],
-    "clogRecent": 3,
+    "clogRecent": 0,
     "clogLonger": 10
-   },
-   {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-07T17:35:05.295Z",
-    "lastChangedAt": "2026-12-07T06:31:48.838Z",
-    "stale": false,
-    "recentXp": 931234,
-    "longerXp": 2492362,
-    "recentTop": [
-     "28 Hueycoatl",
-     "15 Scorpia",
-     "6 Zalcano",
-     "4 Crazy Archaeologist",
-     "289k xp attack",
-     "206k xp hitpoints",
-     "174k xp ranged"
-    ],
-    "longerTop": [
-     "55 Giant Mole",
-     "31 Scurrius",
-     "30 Royal Titans",
-     "28 Hueycoatl",
-     "416k xp firemaking",
-     "345k xp ranged",
-     "319k xp farming"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 2
    },
    {
     "name": "dr loads",
@@ -118,6 +90,33 @@
     "clogLonger": 4
    },
    {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-07T17:35:05.295Z",
+    "lastChangedAt": "2026-12-07T06:31:48.838Z",
+    "stale": false,
+    "recentXp": 475022,
+    "longerXp": 2492362,
+    "recentTop": [
+     "15 Scorpia",
+     "6 Zalcano",
+     "4 Crazy Archaeologist",
+     "132k xp ranged",
+     "100k xp hitpoints",
+     "68k xp slayer"
+    ],
+    "longerTop": [
+     "55 Giant Mole",
+     "31 Scurrius",
+     "30 Royal Titans",
+     "28 Hueycoatl",
+     "416k xp firemaking",
+     "345k xp ranged",
+     "319k xp farming"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 2
+   },
+   {
     "name": "kendarthe0rc",
     "updatedAt": "2026-12-07T16:32:56.369Z",
     "lastChangedAt": "2026-12-07T16:32:56.369Z",
@@ -140,33 +139,6 @@
      "285k xp thieving"
     ],
     "clogRecent": 2,
-    "clogLonger": 4
-   },
-   {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-07T13:26:24.112Z",
-    "lastChangedAt": "2026-12-07T06:39:36.293Z",
-    "stale": false,
-    "recentXp": 395228,
-    "longerXp": 1836580,
-    "recentTop": [
-     "85 Zalcano",
-     "75 Crazy Archaeologist",
-     "13 Moons chests",
-     "98k xp attack",
-     "96k xp mining",
-     "93k xp magic"
-    ],
-    "longerTop": [
-     "85 Zalcano",
-     "75 Crazy Archaeologist",
-     "17 Wintertodt",
-     "16 Amoxliatl",
-     "394k xp agility",
-     "340k xp firemaking",
-     "243k xp thieving"
-    ],
-    "clogRecent": 4,
     "clogLonger": 4
    },
    {
@@ -195,6 +167,33 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
+   },
+   {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-07T13:26:24.112Z",
+    "lastChangedAt": "2026-12-07T06:39:36.293Z",
+    "stale": false,
+    "recentXp": 337390,
+    "longerXp": 1836580,
+    "recentTop": [
+     "82 Zalcano",
+     "75 Crazy Archaeologist",
+     "8 Moons chests",
+     "96k xp mining",
+     "93k xp magic",
+     "58k xp attack"
+    ],
+    "longerTop": [
+     "85 Zalcano",
+     "75 Crazy Archaeologist",
+     "17 Wintertodt",
+     "16 Amoxliatl",
+     "394k xp agility",
+     "340k xp firemaking",
+     "243k xp thieving"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 4
    },
    {
     "name": "eileenie",
@@ -273,32 +272,6 @@
     "clogLonger": 2
    },
    {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-07T13:25:50.043Z",
-    "lastChangedAt": "2026-12-06T22:33:56.919Z",
-    "stale": false,
-    "recentXp": 149483,
-    "longerXp": 970643,
-    "recentTop": [
-     "8 Moons chests",
-     "6 Hueycoatl",
-     "105k xp strength",
-     "35k xp hitpoints",
-     "3.9k xp magic"
-    ],
-    "longerTop": [
-     "78 Giant Mole",
-     "25 Amoxliatl",
-     "12 Wintertodt",
-     "8 Moons chests",
-     "309k xp hunter",
-     "236k xp strength",
-     "216k xp firemaking"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "Girt",
     "updatedAt": "2026-12-07T13:26:08.954Z",
     "lastChangedAt": "2026-12-07T06:54:20.021Z",
@@ -349,31 +322,6 @@
     "clogLonger": 3
    },
    {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-07T19:07:25.383Z",
-    "lastChangedAt": "2026-12-07T13:26:01.403Z",
-    "stale": false,
-    "recentXp": 6907,
-    "longerXp": 1289429,
-    "recentTop": [
-     "1 Calvarion",
-     "4k xp strength",
-     "1.3k xp hitpoints",
-     "691 xp fletching"
-    ],
-    "longerTop": [
-     "35 Wintertodt",
-     "14 Scurrius",
-     "9 GotR games",
-     "1 Calvarion",
-     "764k xp firemaking",
-     "159k xp farming",
-     "76k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Bird Baff",
     "updatedAt": "2026-12-07T13:26:13.228Z",
     "lastChangedAt": "2026-12-07T13:26:13.228Z",
@@ -414,6 +362,26 @@
     "clogLonger": 17
    },
    {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-07T19:07:25.383Z",
+    "lastChangedAt": "2026-12-07T13:26:01.403Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 1289429,
+    "recentTop": [],
+    "longerTop": [
+     "35 Wintertodt",
+     "14 Scurrius",
+     "9 GotR games",
+     "1 Calvarion",
+     "764k xp firemaking",
+     "159k xp farming",
+     "76k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "bigswifty69",
     "updatedAt": "2026-12-07T13:25:39.132Z",
     "lastChangedAt": "2026-12-07T13:25:39.132Z",
@@ -429,6 +397,26 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-07T13:25:50.043Z",
+    "lastChangedAt": "2026-12-06T22:33:56.919Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 970643,
+    "recentTop": [],
+    "longerTop": [
+     "78 Giant Mole",
+     "25 Amoxliatl",
+     "12 Wintertodt",
+     "8 Moons chests",
+     "309k xp hunter",
+     "236k xp strength",
+     "216k xp firemaking"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
    },
    {
     "name": "Menasos",
@@ -575,6 +563,32 @@
     "clogLonger": 1
    },
    {
+    "name": "Siehre",
+    "updatedAt": "2026-12-07T19:36:07.056Z",
+    "lastChangedAt": "2026-12-07T19:36:07.056Z",
+    "stale": false,
+    "recentXp": 507809,
+    "longerXp": 1013806,
+    "recentTop": [
+     "14 Zalcano",
+     "5 Moons chests",
+     "386k xp woodcutting",
+     "54k xp mining",
+     "33k xp strength"
+    ],
+    "longerTop": [
+     "25 Amoxliatl",
+     "25 Moons chests",
+     "23 Tempoross",
+     "14 Zalcano",
+     "386k xp woodcutting",
+     "256k xp strength",
+     "184k xp fishing"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
     "name": "J usti",
     "updatedAt": "2026-12-07T18:18:23.389Z",
     "lastChangedAt": "2026-12-07T18:18:23.389Z",
@@ -677,32 +691,6 @@
     "clogLonger": 1
    },
    {
-    "name": "Siehre",
-    "updatedAt": "2026-12-07T13:25:04.865Z",
-    "lastChangedAt": "2026-12-07T04:56:41.579Z",
-    "stale": false,
-    "recentXp": 351451,
-    "longerXp": 654832,
-    "recentTop": [
-     "24 Moons chests",
-     "14 Zalcano",
-     "178k xp strength",
-     "59k xp hitpoints",
-     "54k xp mining"
-    ],
-    "longerTop": [
-     "25 Amoxliatl",
-     "25 Moons chests",
-     "23 Tempoross",
-     "14 Zalcano",
-     "256k xp strength",
-     "184k xp fishing",
-     "86k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "i like plant",
     "updatedAt": "2026-12-07T17:54:24.505Z",
     "lastChangedAt": "2026-12-07T06:53:23.668Z",
@@ -730,15 +718,15 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-07T13:52:00.972Z",
-    "lastChangedAt": "2026-12-07T13:52:00.972Z",
+    "updatedAt": "2026-12-07T19:34:25.206Z",
+    "lastChangedAt": "2026-12-07T19:34:25.206Z",
     "stale": false,
-    "recentXp": 176469,
-    "longerXp": 1852088,
+    "recentXp": 203237,
+    "longerXp": 1878856,
     "recentTop": [
      "41 General Graardor",
      "1 CoX",
-     "69k xp magic",
+     "70k xp magic",
      "52k xp crafting",
      "39k xp hitpoints"
     ],
@@ -1098,19 +1086,19 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "149k xp slayer"
+       "text": "116k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "792k xp combat, no boss KC"
+       "text": "618k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
        "window": "24h",
        "strength": "guess",
-       "text": "91k xp slayer"
+       "text": "68k xp slayer"
       },
       {
        "player": "Bubbasbeans",
@@ -1152,24 +1140,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 0,
      "peopleLonger": 4,
-     "score": 3.2,
+     "score": 1.2,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "Reinagayde",
-       "window": "24h",
-       "strength": "strong",
-       "text": "6 Hueycoatl"
-      },
-      {
-       "player": "surelythiskc",
-       "window": "24h",
-       "strength": "strong",
-       "text": "28 Hueycoatl"
-      },
       {
        "player": "Bubbasbeans",
        "window": "longer",
@@ -1181,6 +1157,18 @@
        "window": "longer",
        "strength": "strong",
        "text": "24 Hueycoatl"
+      },
+      {
+       "player": "Reinagayde",
+       "window": "longer",
+       "strength": "strong",
+       "text": "6 Hueycoatl"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "longer",
+       "strength": "strong",
+       "text": "28 Hueycoatl"
       }
      ]
     },
@@ -1232,19 +1220,19 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "149k xp slayer"
+       "text": "116k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "792k xp combat, no boss KC"
+       "text": "618k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
        "window": "24h",
        "strength": "guess",
-       "text": "91k xp slayer"
+       "text": "68k xp slayer"
       },
       {
        "player": "Bubbasbeans",
@@ -1567,7 +1555,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "strong",
-       "text": "85 Zalcano"
+       "text": "82 Zalcano"
       },
       {
        "player": "surelythiskc",
@@ -1857,7 +1845,7 @@
    "metric": "thieving",
    "totals": {
     "red": 2028140,
-    "green": 205844
+    "green": 212444
    }
   },
   {
@@ -2276,7 +2264,7 @@
        "player": "Siehre",
        "window": "24h",
        "strength": "guess",
-       "text": "43k xp woodcutting"
+       "text": "386k xp woodcutting"
       }
      ]
     }
@@ -2724,7 +2712,7 @@
    "metric": "farming",
    "totals": {
     "red": 3099221,
-    "green": 2326657
+    "green": 2333597
    }
   },
   {
@@ -2736,9 +2724,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
+     "peopleNow": 3,
      "peopleLonger": 4,
-     "score": 5.2,
+     "score": 4.2,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -2758,11 +2746,11 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "strong",
-       "text": "13 Moons chests"
+       "text": "8 Moons chests"
       },
       {
        "player": "Reinagayde",
-       "window": "24h",
+       "window": "longer",
        "strength": "strong",
        "text": "8 Moons chests"
       }
@@ -2803,7 +2791,7 @@
        "player": "Siehre",
        "window": "24h",
        "strength": "strong",
-       "text": "24 Moons chests"
+       "text": "5 Moons chests"
       },
       {
        "player": "wetcarr0t",
@@ -2870,19 +2858,19 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "149k xp slayer"
+       "text": "116k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "792k xp combat, no boss KC"
+       "text": "618k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
        "window": "24h",
        "strength": "guess",
-       "text": "91k xp slayer"
+       "text": "68k xp slayer"
       },
       {
        "player": "Bubbasbeans",
@@ -3164,12 +3152,18 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 1,
-     "score": 0.1,
-     "guessOnly": false,
-     "activity": "earlier",
+     "peopleNow": 1,
+     "peopleLonger": 2,
+     "score": 0.56,
+     "guessOnly": true,
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "guess",
+       "text": "26k xp sailing"
+      },
       {
        "player": "J usti",
        "window": "longer",
@@ -3323,18 +3317,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 3,
-     "score": 2.9,
+     "score": 1.9,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
-      {
-       "player": "IR0N RYAN",
-       "window": "24h",
-       "strength": "strong",
-       "text": "1 Calvarion"
-      },
       {
        "player": "Mobbiinn",
        "window": "24h",
@@ -3346,6 +3334,12 @@
        "window": "longer",
        "strength": "strong",
        "text": "113 Calvarion"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "longer",
+       "strength": "strong",
+       "text": "1 Calvarion"
       }
      ]
     },
@@ -3661,7 +3655,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "792k xp combat, no boss KC"
+       "text": "618k xp combat, no boss KC"
       },
       {
        "player": "Bubbasbeans",
