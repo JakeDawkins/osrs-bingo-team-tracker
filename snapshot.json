@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T21:50:33.000Z",
+ "generatedAt": "2026-12-07T22:00:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T21:50:33.000Z",
-   "end": "2026-12-07T21:50:33.000Z"
+   "start": "2026-12-06T22:00:36.000Z",
+   "end": "2026-12-07T22:00:36.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T21:50:33.000Z"
+   "end": "2026-12-07T22:00:36.000Z"
   }
  },
  "players": {
@@ -192,6 +192,31 @@
     "clogLonger": 1
    },
    {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-07T21:57:13.334Z",
+    "lastChangedAt": "2026-12-07T21:57:13.334Z",
+    "stale": false,
+    "recentXp": 230587,
+    "longerXp": 1520016,
+    "recentTop": [
+     "1 Skotizo",
+     "80k xp magic",
+     "53k xp hitpoints",
+     "42k xp attack"
+    ],
+    "longerTop": [
+     "35 Wintertodt",
+     "14 Scurrius",
+     "9 GotR games",
+     "1 Calvarion",
+     "764k xp firemaking",
+     "159k xp farming",
+     "82k xp attack"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "prae rafras",
     "updatedAt": "2026-12-07T13:26:24.112Z",
     "lastChangedAt": "2026-12-07T06:39:36.293Z",
@@ -269,41 +294,17 @@
     "clogLonger": 1
    },
    {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-07T20:19:46.068Z",
-    "lastChangedAt": "2026-12-07T20:19:46.068Z",
-    "stale": false,
-    "recentXp": 69003,
-    "longerXp": 1358432,
-    "recentTop": [
-     "26k xp attack",
-     "25k xp ranged",
-     "17k xp hitpoints"
-    ],
-    "longerTop": [
-     "35 Wintertodt",
-     "14 Scurrius",
-     "9 GotR games",
-     "1 Calvarion",
-     "764k xp firemaking",
-     "159k xp farming",
-     "76k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "ImChill",
-    "updatedAt": "2026-12-07T13:25:56.807Z",
-    "lastChangedAt": "2026-12-06T22:50:53.976Z",
+    "updatedAt": "2026-12-07T21:50:42.103Z",
+    "lastChangedAt": "2026-12-07T21:50:42.103Z",
     "stale": false,
-    "recentXp": 28192,
-    "longerXp": 733524,
+    "recentXp": 109950,
+    "longerXp": 815282,
     "recentTop": [
      "3 Corrupted Gauntlet",
+     "74k xp woodcutting",
      "11k xp ranged",
-     "7k xp hitpoints",
-     "4.8k xp magic"
+     "7k xp hitpoints"
     ],
     "longerTop": [
      "51 Giant Mole",
@@ -691,14 +692,14 @@
     "updatedAt": "2026-12-07T21:06:33.627Z",
     "lastChangedAt": "2026-12-07T21:06:33.627Z",
     "stale": false,
-    "recentXp": 239158,
+    "recentXp": 229035,
     "longerXp": 1957894,
     "recentTop": [
-     "22 General Graardor",
+     "18 General Graardor",
      "1 CoX",
      "105k xp sailing",
      "52k xp crafting",
-     "42k xp magic"
+     "34k xp magic"
     ],
     "longerTop": [
      "49 Zulrah",
@@ -767,12 +768,11 @@
     "updatedAt": "2026-12-07T13:24:39.415Z",
     "lastChangedAt": "2026-12-07T13:24:39.415Z",
     "stale": false,
-    "recentXp": 18503,
+    "recentXp": 8292,
     "longerXp": 929836,
     "recentTop": [
-     "1 General Graardor",
-     "14k xp ranged",
-     "4.6k xp hitpoints"
+     "6.2k xp ranged",
+     "2.1k xp hitpoints"
     ],
     "longerTop": [
      "44 Scurrius",
@@ -948,7 +948,7 @@
    "unit": "xp",
    "metric": "agility",
    "totals": {
-    "red": 1857663,
+    "red": 1857673,
     "green": 3607
    }
   },
@@ -1068,8 +1068,8 @@
    "teams": {
     "red": {
      "peopleNow": 3,
-     "peopleLonger": 4,
-     "score": 1.47,
+     "peopleLonger": 5,
+     "score": 1.57,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1089,7 +1089,13 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "68k xp combat, no boss KC"
+       "text": "30k xp slayer"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "guess",
+       "text": "200k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -1208,8 +1214,8 @@
    "teams": {
     "red": {
      "peopleNow": 3,
-     "peopleLonger": 4,
-     "score": 1.47,
+     "peopleLonger": 5,
+     "score": 1.57,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1229,7 +1235,13 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "68k xp combat, no boss KC"
+       "text": "30k xp slayer"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "guess",
+       "text": "200k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -1683,12 +1695,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 3,
-     "score": 0.45,
+     "peopleNow": 1,
+     "peopleLonger": 4,
+     "score": 1.1,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "partial",
+       "text": "1 Skotizo"
+      },
       {
        "player": "Bird Baff",
        "window": "longer",
@@ -2131,7 +2149,7 @@
    "unit": "xp",
    "metric": "construction",
    "totals": {
-    "red": 41190,
+    "red": 44012,
     "green": 2064559
    }
   },
@@ -2170,9 +2188,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
-     "peopleLonger": 8,
-     "score": 2.24,
+     "peopleNow": 5,
+     "peopleLonger": 9,
+     "score": 2.7,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2181,6 +2199,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "48k xp woodcutting"
+      },
+      {
+       "player": "ImChill",
+       "window": "24h",
+       "strength": "guess",
+       "text": "74k xp woodcutting"
       },
       {
        "player": "kendarthe0rc",
@@ -2480,12 +2504,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 2,
-     "score": 0.3,
+     "peopleNow": 1,
+     "peopleLonger": 3,
+     "score": 0.95,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "possible",
      "evidence": [
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "partial",
+       "text": "1 Skotizo"
+      },
       {
        "player": "Bubbasbeans",
        "window": "longer",
@@ -2571,11 +2601,11 @@
      ]
     },
     "green": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 3,
-     "score": 3.9,
+     "score": 2.9,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
       {
        "player": "Darrow Sins",
@@ -2587,13 +2617,13 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "strong",
-       "text": "22 General Graardor"
+       "text": "18 General Graardor"
       },
       {
        "player": "wetcarr0t",
-       "window": "24h",
+       "window": "longer",
        "strength": "strong",
-       "text": "1 General Graardor"
+       "text": "5 General Graardor"
       }
      ]
     }
@@ -2852,8 +2882,8 @@
    "teams": {
     "red": {
      "peopleNow": 3,
-     "peopleLonger": 4,
-     "score": 1.47,
+     "peopleLonger": 5,
+     "score": 1.57,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2873,7 +2903,13 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "68k xp combat, no boss KC"
+       "text": "30k xp slayer"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "24h",
+       "strength": "guess",
+       "text": "200k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -3045,7 +3081,7 @@
    "unit": "xp",
    "metric": "smithing",
    "totals": {
-    "red": 1642766,
+    "red": 1642791,
     "green": 1587375
    }
   },
@@ -3676,7 +3712,7 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "68k xp combat, no boss KC"
+       "text": "200k xp combat, no boss KC"
       },
       {
        "player": "Bubbasbeans",
