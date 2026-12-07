@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T22:50:31.000Z",
+ "generatedAt": "2026-12-07T23:00:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T22:50:31.000Z",
-   "end": "2026-12-07T22:50:31.000Z"
+   "start": "2026-12-06T23:00:35.000Z",
+   "end": "2026-12-07T23:00:35.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T22:50:31.000Z"
+   "end": "2026-12-07T23:00:35.000Z"
   }
  },
  "players": {
@@ -43,12 +43,12 @@
     "updatedAt": "2026-12-07T20:31:24.017Z",
     "lastChangedAt": "2026-12-07T20:31:24.017Z",
     "stale": false,
-    "recentXp": 671008,
+    "recentXp": 651176,
     "longerXp": 2843444,
     "recentTop": [
-     "205k xp ranged",
-     "152k xp defence",
-     "141k xp hitpoints"
+     "199k xp ranged",
+     "147k xp defence",
+     "137k xp hitpoints"
     ],
     "longerTop": [
      "43 Giant Mole",
@@ -663,50 +663,26 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-07T17:54:24.505Z",
-    "lastChangedAt": "2026-12-07T06:53:23.668Z",
+    "updatedAt": "2026-12-07T22:56:58.255Z",
+    "lastChangedAt": "2026-12-07T22:56:58.255Z",
     "stale": false,
-    "recentXp": 162984,
-    "longerXp": 1128528,
+    "recentXp": 184403,
+    "longerXp": 1149947,
     "recentTop": [
      "17 Corrupted Gauntlet",
-     "5 Duke Sucellus",
+     "10 Duke Sucellus",
+     "50k xp hitpoints",
      "49k xp ranged",
-     "44k xp hitpoints",
-     "36k xp magic"
+     "37k xp magic"
     ],
     "longerTop": [
      "54 Corrupted Gauntlet",
      "33 Amoxliatl",
-     "10 Duke Sucellus",
+     "15 Duke Sucellus",
      "9 Phantom Muspah",
      "233k xp ranged",
-     "187k xp hitpoints",
+     "192k xp hitpoints",
      "166k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
-    "name": "oDapperDano",
-    "updatedAt": "2026-12-07T20:38:39.351Z",
-    "lastChangedAt": "2026-12-07T20:38:39.351Z",
-    "stale": false,
-    "recentXp": 141553,
-    "longerXp": 1154911,
-    "recentTop": [
-     "8 Tempoross",
-     "77k xp fishing",
-     "60k xp woodcutting",
-     "3.2k xp cooking"
-    ],
-    "longerTop": [
-     "62 Tempoross",
-     "38 Scurrius",
-     "3 Amoxliatl",
-     "558k xp crafting",
-     "431k xp fishing",
-     "60k xp woodcutting"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -759,6 +735,30 @@
     ],
     "clogRecent": 1,
     "clogLonger": 3
+   },
+   {
+    "name": "oDapperDano",
+    "updatedAt": "2026-12-07T20:38:39.351Z",
+    "lastChangedAt": "2026-12-07T20:38:39.351Z",
+    "stale": false,
+    "recentXp": 106903,
+    "longerXp": 1154911,
+    "recentTop": [
+     "3 Tempoross",
+     "60k xp woodcutting",
+     "44k xp fishing",
+     "1.2k xp cooking"
+    ],
+    "longerTop": [
+     "62 Tempoross",
+     "38 Scurrius",
+     "3 Amoxliatl",
+     "558k xp crafting",
+     "431k xp fishing",
+     "60k xp woodcutting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "bestie grae",
@@ -1071,13 +1071,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "106k xp slayer"
+       "text": "103k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "565k xp combat, no boss KC"
+       "text": "548k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -1217,13 +1217,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "106k xp slayer"
+       "text": "103k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "565k xp combat, no boss KC"
+       "text": "548k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -1308,7 +1308,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "strong",
-       "text": "5 Duke Sucellus"
+       "text": "10 Duke Sucellus"
       },
       {
        "player": "bbycakes",
@@ -2739,7 +2739,7 @@
    "metric": "farming",
    "totals": {
     "red": 3102399,
-    "green": 2333659
+    "green": 2333683
    }
   },
   {
@@ -2885,13 +2885,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "106k xp slayer"
+       "text": "103k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "565k xp combat, no boss KC"
+       "text": "548k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -3700,7 +3700,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "565k xp combat, no boss KC"
+       "text": "548k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -3802,7 +3802,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "8 Tempoross"
+       "text": "3 Tempoross"
       },
       {
        "player": "PuruFS",
