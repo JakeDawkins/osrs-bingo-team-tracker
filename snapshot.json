@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T23:20:30.000Z",
+ "generatedAt": "2026-12-07T23:30:40.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T23:20:30.000Z",
-   "end": "2026-12-07T23:20:30.000Z"
+   "start": "2026-12-06T23:30:40.000Z",
+   "end": "2026-12-07T23:30:40.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T23:20:30.000Z"
+   "end": "2026-12-07T23:30:40.000Z"
   }
  },
  "players": {
@@ -218,6 +218,31 @@
     "clogLonger": 4
    },
    {
+    "name": "dr loads",
+    "updatedAt": "2026-12-07T23:28:08.041Z",
+    "lastChangedAt": "2026-12-07T23:28:08.041Z",
+    "stale": false,
+    "recentXp": 176190,
+    "longerXp": 1742720,
+    "recentTop": [
+     "3 Maggot King",
+     "69k xp strength",
+     "49k xp ranged",
+     "46k xp hitpoints"
+    ],
+    "longerTop": [
+     "113 Calvarion",
+     "26 General Graardor",
+     "22 Phantom Muspah",
+     "21 Royal Titans",
+     "594k xp strength",
+     "399k xp hitpoints",
+     "338k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 4
+   },
+   {
     "name": "Girt",
     "updatedAt": "2026-12-07T22:22:55.885Z",
     "lastChangedAt": "2026-12-07T06:54:20.021Z",
@@ -374,26 +399,6 @@
     "clogLonger": 0
    },
    {
-    "name": "dr loads",
-    "updatedAt": "2026-12-07T13:25:46.821Z",
-    "lastChangedAt": "2026-12-07T13:25:46.821Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 1566530,
-    "recentTop": [],
-    "longerTop": [
-     "113 Calvarion",
-     "26 General Graardor",
-     "22 Phantom Muspah",
-     "21 Royal Titans",
-     "525k xp strength",
-     "354k xp hitpoints",
-     "289k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 4
-   },
-   {
     "name": "Reinagayde",
     "updatedAt": "2026-12-07T13:25:50.043Z",
     "lastChangedAt": "2026-12-06T22:33:56.919Z",
@@ -536,16 +541,15 @@
     "updatedAt": "2026-12-07T23:05:45.602Z",
     "lastChangedAt": "2026-12-07T23:05:45.602Z",
     "stale": false,
-    "recentXp": 469389,
+    "recentXp": 436242,
     "longerXp": 534917,
     "recentTop": [
      "17 Spindel",
      "14 Moons chests",
-     "4 Tempoross",
      "1 Skotizo",
      "109k xp attack",
      "90k xp strength",
-     "86k xp cooking"
+     "85k xp cooking"
     ],
     "longerTop": [
      "17 Spindel",
@@ -942,7 +946,7 @@
    "unit": "xp",
    "metric": "agility",
    "totals": {
-    "red": 1857673,
+    "red": 1858227,
     "green": 3607
    }
   },
@@ -3786,18 +3790,12 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 7,
-     "score": 5.1,
+     "score": 4.1,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
-      {
-       "player": "air5wolf",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "4 Tempoross"
-      },
       {
        "player": "oDapperDano",
        "window": "24h",
@@ -3809,6 +3807,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "4 Tempoross"
+      },
+      {
+       "player": "air5wolf",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "12 Tempoross"
       },
       {
        "player": "bestie grae",
