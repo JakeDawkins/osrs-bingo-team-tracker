@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T00:50:30.000Z",
+ "generatedAt": "2026-12-07T01:00:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T00:50:30.000Z",
-   "end": "2026-12-07T00:50:30.000Z"
+   "start": "2026-12-06T01:00:35.000Z",
+   "end": "2026-12-07T01:00:35.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T00:50:30.000Z"
+   "end": "2026-12-07T01:00:35.000Z"
   }
  },
  "players": {
@@ -207,8 +207,36 @@
     "clogLonger": 2
    },
    {
+    "name": "Mobbiinn",
+    "updatedAt": "2026-12-07T00:58:02.323Z",
+    "lastChangedAt": "2026-12-07T00:58:02.323Z",
+    "stale": false,
+    "recentXp": 1483639,
+    "longerXp": 1483639,
+    "recentTop": [
+     "116 Calvarion",
+     "31 Scurrius",
+     "31 Royal Titans",
+     "1 Phantom Muspah",
+     "390k xp strength",
+     "313k xp farming",
+     "272k xp agility"
+    ],
+    "longerTop": [
+     "116 Calvarion",
+     "31 Scurrius",
+     "31 Royal Titans",
+     "1 Phantom Muspah",
+     "390k xp strength",
+     "313k xp farming",
+     "272k xp agility"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "Girt",
-    "updatedAt": "2026-12-06T20:24:18.948Z",
+    "updatedAt": "2026-12-07T01:00:31.209Z",
     "lastChangedAt": "2026-12-06T18:56:29.598Z",
     "stale": false,
     "recentXp": 1419171,
@@ -228,34 +256,6 @@
      "878k xp firemaking",
      "353k xp farming",
      "59k xp fletching"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
-    "name": "Mobbiinn",
-    "updatedAt": "2026-12-06T20:22:13.955Z",
-    "lastChangedAt": "2026-12-06T20:22:13.955Z",
-    "stale": false,
-    "recentXp": 1391707,
-    "longerXp": 1391707,
-    "recentTop": [
-     "79 Calvarion",
-     "31 Scurrius",
-     "31 Royal Titans",
-     "1 Phantom Muspah",
-     "321k xp strength",
-     "313k xp farming",
-     "272k xp agility"
-    ],
-    "longerTop": [
-     "79 Calvarion",
-     "31 Scurrius",
-     "31 Royal Titans",
-     "1 Phantom Muspah",
-     "321k xp strength",
-     "313k xp farming",
-     "272k xp agility"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -347,7 +347,7 @@
     "updatedAt": "2026-12-06T23:30:50.302Z",
     "lastChangedAt": "2026-12-06T23:30:50.302Z",
     "stale": false,
-    "recentXp": 913721,
+    "recentXp": 912769,
     "longerXp": 912389,
     "recentTop": [
      "25 Royal Titans",
@@ -480,19 +480,19 @@
   "green": [
    {
     "name": "PuruFS",
-    "updatedAt": "2026-12-07T00:21:49.917Z",
-    "lastChangedAt": "2026-12-07T00:21:49.917Z",
+    "updatedAt": "2026-12-07T00:56:39.559Z",
+    "lastChangedAt": "2026-12-07T00:56:39.559Z",
     "stale": false,
-    "recentXp": 2454685,
-    "longerXp": 2442465,
+    "recentXp": 2481944,
+    "longerXp": 2469724,
     "recentTop": [
-     "20 Tempoross",
+     "24 Tempoross",
      "1.44m xp farming",
      "456k xp smithing",
      "228k xp construction"
     ],
     "longerTop": [
-     "20 Tempoross",
+     "24 Tempoross",
      "1.43m xp farming",
      "456k xp smithing",
      "228k xp construction"
@@ -614,25 +614,25 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-07T00:28:37.991Z",
-    "lastChangedAt": "2026-12-07T00:28:37.991Z",
+    "updatedAt": "2026-12-07T00:57:36.005Z",
+    "lastChangedAt": "2026-12-07T00:57:36.005Z",
     "stale": false,
-    "recentXp": 1048043,
-    "longerXp": 1048008,
+    "recentXp": 1070145,
+    "longerXp": 1070110,
     "recentTop": [
-     "59 Tempoross",
+     "62 Tempoross",
      "38 Scurrius",
      "3 Amoxliatl",
      "558k xp crafting",
-     "386k xp fishing",
+     "407k xp fishing",
      "50k xp attack"
     ],
     "longerTop": [
-     "59 Tempoross",
+     "62 Tempoross",
      "38 Scurrius",
      "3 Amoxliatl",
      "558k xp crafting",
-     "386k xp fishing",
+     "407k xp fishing",
      "50k xp attack"
     ],
     "clogRecent": 0,
@@ -858,7 +858,7 @@
    },
    {
     "name": "air5wolf",
-    "updatedAt": "2026-12-07T00:19:58.556Z",
+    "updatedAt": "2026-12-07T00:57:46.784Z",
     "lastChangedAt": "2026-12-07T00:19:58.556Z",
     "stale": false,
     "recentXp": 176251,
@@ -3071,7 +3071,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "strong",
-       "text": "79 Calvarion"
+       "text": "116 Calvarion"
       }
      ]
     },
@@ -3477,13 +3477,13 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "59 Tempoross"
+       "text": "62 Tempoross"
       },
       {
        "player": "PuruFS",
        "window": "24h",
        "strength": "tracked",
-       "text": "20 Tempoross"
+       "text": "24 Tempoross"
       },
       {
        "player": "Siehre",
@@ -3499,7 +3499,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 193
+    "green": 200
    }
   }
  ]
