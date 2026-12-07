@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T02:00:31.000Z",
+ "generatedAt": "2026-12-07T02:10:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T02:00:31.000Z",
-   "end": "2026-12-07T02:00:31.000Z"
+   "start": "2026-12-06T02:10:31.000Z",
+   "end": "2026-12-07T02:10:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T02:00:31.000Z"
+   "end": "2026-12-07T02:10:31.000Z"
   }
  },
  "players": {
@@ -127,7 +127,7 @@
     "updatedAt": "2026-12-07T01:20:05.205Z",
     "lastChangedAt": "2026-12-06T23:27:58.185Z",
     "stale": false,
-    "recentXp": 2020405,
+    "recentXp": 2017340,
     "longerXp": 2017340,
     "recentTop": [
      "55 Giant Mole",
@@ -135,7 +135,7 @@
      "30 Royal Titans",
      "28 Hueycoatl",
      "416k xp firemaking",
-     "321k xp farming",
+     "319k xp farming",
      "273k xp attack"
     ],
     "longerTop": [
@@ -208,7 +208,7 @@
    },
    {
     "name": "Girt",
-    "updatedAt": "2026-12-07T01:19:25.947Z",
+    "updatedAt": "2026-12-07T02:05:35.333Z",
     "lastChangedAt": "2026-12-07T01:19:25.947Z",
     "stale": false,
     "recentXp": 1489820,
@@ -639,6 +639,32 @@
     "clogLonger": 0
    },
    {
+    "name": "Koala Juice",
+    "updatedAt": "2026-12-07T02:06:04.998Z",
+    "lastChangedAt": "2026-12-07T02:06:04.998Z",
+    "stale": false,
+    "recentXp": 1029140,
+    "longerXp": 927847,
+    "recentTop": [
+     "19 Amoxliatl",
+     "9 Moons chests",
+     "9 Corrupted Gauntlet",
+     "410k xp smithing",
+     "161k xp thieving",
+     "132k xp strength"
+    ],
+    "longerTop": [
+     "19 Amoxliatl",
+     "9 Moons chests",
+     "9 Corrupted Gauntlet",
+     "410k xp smithing",
+     "115k xp strength",
+     "110k xp construction"
+    ],
+    "clogRecent": 6,
+    "clogLonger": 6
+   },
+   {
     "name": "i like plant",
     "updatedAt": "2026-12-07T01:59:23.834Z",
     "lastChangedAt": "2026-12-06T22:02:31.295Z",
@@ -665,32 +691,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "Koala Juice",
-    "updatedAt": "2026-12-06T15:29:10.264Z",
-    "lastChangedAt": "2026-12-06T15:29:10.264Z",
-    "stale": false,
-    "recentXp": 991019,
-    "longerXp": 889726,
-    "recentTop": [
-     "19 Amoxliatl",
-     "9 Moons chests",
-     "9 Corrupted Gauntlet",
-     "410k xp smithing",
-     "130k xp thieving",
-     "126k xp strength"
-    ],
-    "longerTop": [
-     "19 Amoxliatl",
-     "9 Moons chests",
-     "9 Corrupted Gauntlet",
-     "410k xp smithing",
-     "110k xp construction",
-     "109k xp strength"
-    ],
-    "clogRecent": 6,
-    "clogLonger": 6
    },
    {
     "name": "wetcarr0t",
@@ -1776,7 +1776,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "tracked",
-       "text": "130k xp thieving"
+       "text": "161k xp thieving"
       },
       {
        "player": "VitamineMe",
@@ -1792,7 +1792,7 @@
    "metric": "thieving",
    "totals": {
     "red": 2016598,
-    "green": 165914
+    "green": 197254
    }
   },
   {
@@ -2271,7 +2271,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "guess",
-       "text": "130k xp thieving"
+       "text": "161k xp thieving"
       },
       {
        "player": "VitamineMe",
@@ -2530,7 +2530,7 @@
        "player": "surelythiskc",
        "window": "24h",
        "strength": "tracked",
-       "text": "321k xp farming"
+       "text": "319k xp farming"
       }
      ]
     },
@@ -3414,7 +3414,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "guess",
-       "text": "130k xp thieving"
+       "text": "161k xp thieving"
       },
       {
        "player": "VitamineMe",
