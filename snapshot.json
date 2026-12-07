@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T22:40:32.000Z",
+ "generatedAt": "2026-12-07T22:50:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T22:40:32.000Z",
-   "end": "2026-12-07T22:40:32.000Z"
+   "start": "2026-12-06T22:50:31.000Z",
+   "end": "2026-12-07T22:50:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T22:40:32.000Z"
+   "end": "2026-12-07T22:50:31.000Z"
   }
  },
  "players": {
@@ -218,32 +218,6 @@
     "clogLonger": 4
    },
    {
-    "name": "liymxd",
-    "updatedAt": "2026-12-07T13:25:52.716Z",
-    "lastChangedAt": "2026-12-07T13:25:52.716Z",
-    "stale": false,
-    "recentXp": 162043,
-    "longerXp": 1043174,
-    "recentTop": [
-     "57 Crazy Archaeologist",
-     "6 Zalcano",
-     "71k xp magic",
-     "35k xp woodcutting",
-     "22k xp hitpoints"
-    ],
-    "longerTop": [
-     "57 Crazy Archaeologist",
-     "25 Royal Titans",
-     "22 Giant Mole",
-     "15 Wintertodt",
-     "348k xp firemaking",
-     "134k xp smithing",
-     "107k xp magic"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 2
-   },
-   {
     "name": "Girt",
     "updatedAt": "2026-12-07T22:22:55.885Z",
     "lastChangedAt": "2026-12-07T06:54:20.021Z",
@@ -291,6 +265,32 @@
     ],
     "clogRecent": 0,
     "clogLonger": 4
+   },
+   {
+    "name": "liymxd",
+    "updatedAt": "2026-12-07T13:25:52.716Z",
+    "lastChangedAt": "2026-12-07T13:25:52.716Z",
+    "stale": false,
+    "recentXp": 130785,
+    "longerXp": 1043174,
+    "recentTop": [
+     "57 Crazy Archaeologist",
+     "6 Zalcano",
+     "71k xp magic",
+     "22k xp hitpoints",
+     "10k xp mining"
+    ],
+    "longerTop": [
+     "57 Crazy Archaeologist",
+     "25 Royal Titans",
+     "22 Giant Mole",
+     "15 Wintertodt",
+     "348k xp firemaking",
+     "134k xp smithing",
+     "107k xp magic"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 2
    },
    {
     "name": "ImChill",
@@ -692,13 +692,13 @@
     "updatedAt": "2026-12-07T20:38:39.351Z",
     "lastChangedAt": "2026-12-07T20:38:39.351Z",
     "stale": false,
-    "recentXp": 158053,
+    "recentXp": 141553,
     "longerXp": 1154911,
     "recentTop": [
      "8 Tempoross",
      "77k xp fishing",
      "60k xp woodcutting",
-     "17k xp crafting"
+     "3.2k xp cooking"
     ],
     "longerTop": [
      "62 Tempoross",
@@ -2182,9 +2182,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
+     "peopleNow": 4,
      "peopleLonger": 9,
-     "score": 2.7,
+     "score": 2.34,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2207,12 +2207,6 @@
        "text": "140k xp woodcutting"
       },
       {
-       "player": "liymxd",
-       "window": "24h",
-       "strength": "guess",
-       "text": "35k xp woodcutting"
-      },
-      {
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
@@ -2229,6 +2223,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "28k xp woodcutting"
+      },
+      {
+       "player": "liymxd",
+       "window": "longer",
+       "strength": "guess",
+       "text": "72k xp woodcutting"
       },
       {
        "player": "prae rafras",
@@ -3616,18 +3616,12 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 8,
-     "score": 3.4,
+     "score": 2.4,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "oDapperDano",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "17k xp crafting"
-      },
       {
        "player": "bbycakes",
        "window": "longer",
@@ -3651,6 +3645,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "54k xp crafting"
+      },
+      {
+       "player": "oDapperDano",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "558k xp crafting"
       },
       {
        "player": "PuruFS",
