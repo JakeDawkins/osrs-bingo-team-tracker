@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T09:20:35.000Z",
+ "generatedAt": "2026-12-07T09:30:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T09:20:35.000Z",
-   "end": "2026-12-07T09:20:35.000Z"
+   "start": "2026-12-06T09:30:30.000Z",
+   "end": "2026-12-07T09:30:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T09:20:35.000Z"
+   "end": "2026-12-07T09:30:30.000Z"
   }
  },
  "players": {
@@ -497,14 +497,14 @@
     "updatedAt": "2026-12-07T00:25:58.641Z",
     "lastChangedAt": "2026-12-07T00:25:58.641Z",
     "stale": false,
-    "recentXp": 1244523,
+    "recentXp": 1182525,
     "longerXp": 1721851,
     "recentTop": [
      "41 K'ril",
      "30 Scurrius",
      "1 Skotizo",
-     "510k xp construction",
      "453k xp crafting",
+     "449k xp construction",
      "87k xp ranged"
     ],
     "longerTop": [
@@ -657,33 +657,6 @@
     "clogLonger": 1
    },
    {
-    "name": "Koala Juice",
-    "updatedAt": "2026-12-07T07:39:13.636Z",
-    "lastChangedAt": "2026-12-07T07:39:13.636Z",
-    "stale": false,
-    "recentXp": 668854,
-    "longerXp": 1212067,
-    "recentTop": [
-     "52 Zulrah",
-     "8 Moons chests",
-     "2 ToA",
-     "174k xp ranged",
-     "110k xp construction",
-     "103k xp thieving"
-    ],
-    "longerTop": [
-     "52 Zulrah",
-     "19 Amoxliatl",
-     "9 Moons chests",
-     "9 Corrupted Gauntlet",
-     "410k xp smithing",
-     "199k xp ranged",
-     "129k xp hitpoints"
-    ],
-    "clogRecent": 4,
-    "clogLonger": 6
-   },
-   {
     "name": "hoilmion",
     "updatedAt": "2026-12-07T07:56:08.317Z",
     "lastChangedAt": "2026-12-07T07:56:08.317Z",
@@ -735,6 +708,33 @@
     "clogLonger": 0
    },
    {
+    "name": "Koala Juice",
+    "updatedAt": "2026-12-07T07:39:13.636Z",
+    "lastChangedAt": "2026-12-07T07:39:13.636Z",
+    "stale": false,
+    "recentXp": 557046,
+    "longerXp": 1212067,
+    "recentTop": [
+     "52 Zulrah",
+     "8 Moons chests",
+     "2 ToA",
+     "174k xp ranged",
+     "103k xp thieving",
+     "91k xp hitpoints"
+    ],
+    "longerTop": [
+     "52 Zulrah",
+     "19 Amoxliatl",
+     "9 Moons chests",
+     "9 Corrupted Gauntlet",
+     "410k xp smithing",
+     "199k xp ranged",
+     "129k xp hitpoints"
+    ],
+    "clogRecent": 4,
+    "clogLonger": 6
+   },
+   {
     "name": "Siehre",
     "updatedAt": "2026-12-07T04:56:41.579Z",
     "lastChangedAt": "2026-12-07T04:56:41.579Z",
@@ -767,12 +767,12 @@
     "updatedAt": "2026-12-07T00:56:39.559Z",
     "lastChangedAt": "2026-12-07T00:56:39.559Z",
     "stale": false,
-    "recentXp": 501147,
+    "recentXp": 442567,
     "longerXp": 2469724,
     "recentTop": [
      "10 Tempoross",
-     "227k xp construction",
      "193k xp crafting",
+     "169k xp construction",
      "57k xp fishing"
     ],
     "longerTop": [
@@ -2049,9 +2049,9 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 6,
+     "peopleNow": 5,
      "peopleLonger": 7,
-     "score": 8.1,
+     "score": 7.1,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -2059,19 +2059,13 @@
        "player": "Darrow Sins",
        "window": "24h",
        "strength": "tracked",
-       "text": "510k xp construction"
+       "text": "449k xp construction"
       },
       {
        "player": "i like plant",
        "window": "24h",
        "strength": "tracked",
        "text": "102k xp construction"
-      },
-      {
-       "player": "Koala Juice",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "110k xp construction"
       },
       {
        "player": "langilly",
@@ -2083,7 +2077,7 @@
        "player": "PuruFS",
        "window": "24h",
        "strength": "tracked",
-       "text": "227k xp construction"
+       "text": "169k xp construction"
       },
       {
        "player": "VitamineMe",
@@ -2096,6 +2090,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "232k xp construction"
+      },
+      {
+       "player": "Koala Juice",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "110k xp construction"
       }
      ]
     }
