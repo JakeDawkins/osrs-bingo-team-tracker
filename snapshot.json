@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T11:00:34.000Z",
+ "generatedAt": "2026-12-07T11:10:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T11:00:34.000Z",
-   "end": "2026-12-07T11:00:34.000Z"
+   "start": "2026-12-06T11:10:34.000Z",
+   "end": "2026-12-07T11:10:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T11:00:34.000Z"
+   "end": "2026-12-07T11:10:34.000Z"
   }
  },
  "players": {
@@ -43,7 +43,7 @@
     "updatedAt": "2026-12-07T06:31:48.838Z",
     "lastChangedAt": "2026-12-07T06:31:48.838Z",
     "stale": false,
-    "recentXp": 1653437,
+    "recentXp": 1637221,
     "longerXp": 2492362,
     "recentTop": [
      "31 Scurrius",
@@ -125,16 +125,16 @@
     "updatedAt": "2026-12-06T22:02:52.259Z",
     "lastChangedAt": "2026-12-06T22:02:52.259Z",
     "stale": false,
-    "recentXp": 988413,
+    "recentXp": 951814,
     "longerXp": 2281748,
     "recentTop": [
      "24 Hueycoatl",
      "22 Wintertodt",
-     "13 GotR games",
+     "8 GotR games",
      "2 Scurrius",
      "469k xp firemaking",
      "131k xp thieving",
-     "83k xp runecrafting"
+     "52k xp hitpoints"
     ],
     "longerTop": [
      "24 Hueycoatl",
@@ -264,7 +264,7 @@
     "updatedAt": "2026-12-07T10:45:29.747Z",
     "lastChangedAt": "2026-12-07T10:45:29.747Z",
     "stale": false,
-    "recentXp": 748126,
+    "recentXp": 747406,
     "longerXp": 2252279,
     "recentTop": [
      "11 Wintertodt",
@@ -289,12 +289,11 @@
     "updatedAt": "2026-12-07T07:28:57.026Z",
     "lastChangedAt": "2026-12-07T07:28:57.026Z",
     "stale": false,
-    "recentXp": 710724,
+    "recentXp": 700586,
     "longerXp": 1711983,
     "recentTop": [
      "97 Commander Zilyana",
-     "1 GotR games",
-     "302k xp ranged",
+     "299k xp ranged",
      "299k xp thieving",
      "100k xp hitpoints"
     ],
@@ -315,7 +314,7 @@
     "updatedAt": "2026-12-07T05:15:01.287Z",
     "lastChangedAt": "2026-12-07T05:15:01.287Z",
     "stale": false,
-    "recentXp": 598188,
+    "recentXp": 579283,
     "longerXp": 967588,
     "recentTop": [
      "24 Crazy Archaeologist",
@@ -335,7 +334,7 @@
      "132k xp smithing",
      "106k xp strength"
     ],
-    "clogRecent": 2,
+    "clogRecent": 1,
     "clogLonger": 2
    },
    {
@@ -366,33 +365,6 @@
     "clogLonger": 1
    },
    {
-    "name": "ImChill",
-    "updatedAt": "2026-12-06T22:50:53.976Z",
-    "lastChangedAt": "2026-12-06T22:50:53.976Z",
-    "stale": false,
-    "recentXp": 233574,
-    "longerXp": 733524,
-    "recentTop": [
-     "19 Scurrius",
-     "12 Corrupted Gauntlet",
-     "3 GotR games",
-     "54k xp ranged",
-     "53k xp attack",
-     "52k xp hitpoints"
-    ],
-    "longerTop": [
-     "51 Giant Mole",
-     "19 Scurrius",
-     "19 Royal Titans",
-     "13 Barrows chests",
-     "193k xp smithing",
-     "119k xp ranged",
-     "99k xp hitpoints"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 3
-   },
-   {
     "name": "dr loads",
     "updatedAt": "2026-12-06T20:55:35.334Z",
     "lastChangedAt": "2026-12-06T20:55:35.334Z",
@@ -417,6 +389,32 @@
     ],
     "clogRecent": 1,
     "clogLonger": 4
+   },
+   {
+    "name": "ImChill",
+    "updatedAt": "2026-12-06T22:50:53.976Z",
+    "lastChangedAt": "2026-12-06T22:50:53.976Z",
+    "stale": false,
+    "recentXp": 211178,
+    "longerXp": 733524,
+    "recentTop": [
+     "19 Scurrius",
+     "12 Corrupted Gauntlet",
+     "54k xp ranged",
+     "53k xp attack",
+     "52k xp hitpoints"
+    ],
+    "longerTop": [
+     "51 Giant Mole",
+     "19 Scurrius",
+     "19 Royal Titans",
+     "13 Barrows chests",
+     "193k xp smithing",
+     "119k xp ranged",
+     "99k xp hitpoints"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 3
    },
    {
     "name": "Bird Baff",
@@ -1937,24 +1935,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 7,
+     "peopleNow": 3,
      "peopleLonger": 10,
-     "score": 10.0,
+     "score": 6.0,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
-      {
-       "player": "eileenie",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "1 GotR games"
-      },
-      {
-       "player": "ImChill",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "3 GotR games"
-      },
       {
        "player": "IR0N RYAN",
        "window": "24h",
@@ -1965,13 +1951,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "13 GotR games"
-      },
-      {
-       "player": "liymxd",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "3 GotR games"
+       "text": "8 GotR games"
       },
       {
        "player": "matut0",
@@ -1980,16 +1960,28 @@
        "text": "11 GotR games"
       },
       {
-       "player": "surelythiskc",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "2 GotR games"
-      },
-      {
        "player": "DiscoSnail",
        "window": "longer",
        "strength": "tracked",
        "text": "8 GotR games"
+      },
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "12 GotR games"
+      },
+      {
+       "player": "ImChill",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "11 GotR games"
+      },
+      {
+       "player": "liymxd",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "12 GotR games"
       },
       {
        "player": "prae rafras",
@@ -2002,6 +1994,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "3 GotR games"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "12 GotR games"
       }
      ]
     },
