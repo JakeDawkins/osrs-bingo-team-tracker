@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T06:30:28.000Z",
+ "generatedAt": "2026-12-07T06:40:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,24 +27,24 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T06:30:28.000Z",
-   "end": "2026-12-07T06:30:28.000Z"
+   "start": "2026-12-06T06:40:29.000Z",
+   "end": "2026-12-07T06:40:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T06:30:28.000Z"
+   "end": "2026-12-07T06:40:29.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-07T04:16:58.686Z",
-    "lastChangedAt": "2026-12-07T04:16:58.686Z",
+    "updatedAt": "2026-12-07T06:31:48.838Z",
+    "lastChangedAt": "2026-12-07T06:31:48.838Z",
     "stale": false,
-    "recentXp": 1931449,
-    "longerXp": 2461401,
+    "recentXp": 1962410,
+    "longerXp": 2492362,
     "recentTop": [
      "55 Giant Mole",
      "31 Scurrius",
@@ -63,19 +63,19 @@
      "345k xp ranged",
      "319k xp farming"
     ],
-    "clogRecent": 1,
-    "clogLonger": 1
+    "clogRecent": 2,
+    "clogLonger": 2
    },
    {
     "name": "prae rafras",
-    "updatedAt": "2026-12-07T05:59:12.158Z",
-    "lastChangedAt": "2026-12-07T05:59:12.158Z",
+    "updatedAt": "2026-12-07T06:39:36.293Z",
+    "lastChangedAt": "2026-12-07T06:39:36.293Z",
     "stale": false,
-    "recentXp": 1389965,
-    "longerXp": 1792127,
+    "recentXp": 1434418,
+    "longerXp": 1836580,
     "recentTop": [
      "85 Zalcano",
-     "47 Crazy Archaeologist",
+     "75 Crazy Archaeologist",
      "17 Wintertodt",
      "13 Barrows chests",
      "340k xp firemaking",
@@ -84,7 +84,7 @@
     ],
     "longerTop": [
      "85 Zalcano",
-     "47 Crazy Archaeologist",
+     "75 Crazy Archaeologist",
      "17 Wintertodt",
      "16 Amoxliatl",
      "394k xp agility",
@@ -318,7 +318,7 @@
     "updatedAt": "2026-12-06T20:55:35.334Z",
     "lastChangedAt": "2026-12-06T20:55:35.334Z",
     "stale": false,
-    "recentXp": 644911,
+    "recentXp": 607457,
     "longerXp": 964168,
     "recentTop": [
      "113 Calvarion",
@@ -327,7 +327,7 @@
      "8 Wintertodt",
      "220k xp strength",
      "191k xp firemaking",
-     "114k xp hitpoints"
+     "104k xp hitpoints"
     ],
     "longerTop": [
      "113 Calvarion",
@@ -340,62 +340,6 @@
     ],
     "clogRecent": 3,
     "clogLonger": 4
-   },
-   {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-06T22:33:56.919Z",
-    "lastChangedAt": "2026-12-06T22:33:56.919Z",
-    "stale": false,
-    "recentXp": 603228,
-    "longerXp": 970643,
-    "recentTop": [
-     "78 Giant Mole",
-     "12 Wintertodt",
-     "8 Amoxliatl",
-     "8 Moons chests",
-     "216k xp firemaking",
-     "191k xp strength",
-     "80k xp hitpoints"
-    ],
-    "longerTop": [
-     "78 Giant Mole",
-     "25 Amoxliatl",
-     "12 Wintertodt",
-     "8 Moons chests",
-     "309k xp hunter",
-     "236k xp strength",
-     "216k xp firemaking"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
-    "name": "ImChill",
-    "updatedAt": "2026-12-06T22:50:53.976Z",
-    "lastChangedAt": "2026-12-06T22:50:53.976Z",
-    "stale": false,
-    "recentXp": 595510,
-    "longerXp": 733524,
-    "recentTop": [
-     "51 Giant Mole",
-     "19 Scurrius",
-     "12 Barrows chests",
-     "12 Corrupted Gauntlet",
-     "193k xp smithing",
-     "108k xp ranged",
-     "80k xp runecrafting"
-    ],
-    "longerTop": [
-     "51 Giant Mole",
-     "19 Scurrius",
-     "19 Royal Titans",
-     "13 Barrows chests",
-     "193k xp smithing",
-     "119k xp ranged",
-     "99k xp hitpoints"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 3
    },
    {
     "name": "Bubbasbeans",
@@ -423,6 +367,62 @@
     ],
     "clogRecent": 2,
     "clogLonger": 2
+   },
+   {
+    "name": "ImChill",
+    "updatedAt": "2026-12-06T22:50:53.976Z",
+    "lastChangedAt": "2026-12-06T22:50:53.976Z",
+    "stale": false,
+    "recentXp": 560238,
+    "longerXp": 733524,
+    "recentTop": [
+     "51 Giant Mole",
+     "19 Scurrius",
+     "12 Corrupted Gauntlet",
+     "11 GotR games",
+     "193k xp smithing",
+     "103k xp ranged",
+     "80k xp runecrafting"
+    ],
+    "longerTop": [
+     "51 Giant Mole",
+     "19 Scurrius",
+     "19 Royal Titans",
+     "13 Barrows chests",
+     "193k xp smithing",
+     "119k xp ranged",
+     "99k xp hitpoints"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 3
+   },
+   {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-06T22:33:56.919Z",
+    "lastChangedAt": "2026-12-06T22:33:56.919Z",
+    "stale": false,
+    "recentXp": 517111,
+    "longerXp": 970643,
+    "recentTop": [
+     "78 Giant Mole",
+     "12 Wintertodt",
+     "8 Moons chests",
+     "6 Hueycoatl",
+     "216k xp firemaking",
+     "172k xp strength",
+     "59k xp hitpoints"
+    ],
+    "longerTop": [
+     "78 Giant Mole",
+     "25 Amoxliatl",
+     "12 Wintertodt",
+     "8 Moons chests",
+     "309k xp hunter",
+     "236k xp strength",
+     "216k xp firemaking"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
    },
    {
     "name": "Bird Baff",
@@ -505,28 +505,28 @@
    },
    {
     "name": "J usti",
-    "updatedAt": "2026-12-07T04:04:07.648Z",
-    "lastChangedAt": "2026-12-07T04:04:07.648Z",
+    "updatedAt": "2026-12-07T06:36:53.836Z",
+    "lastChangedAt": "2026-12-07T06:36:53.836Z",
     "stale": false,
-    "recentXp": 1291486,
-    "longerXp": 1668876,
+    "recentXp": 1391210,
+    "longerXp": 1768600,
     "recentTop": [
-     "86 Zulrah",
+     "114 Zulrah",
      "35 Scurrius",
      "26 Callisto",
      "3 Hueycoatl",
-     "296k xp ranged",
+     "308k xp ranged",
      "232k xp construction",
-     "144k xp smithing"
+     "160k xp hitpoints"
     ],
     "longerTop": [
-     "86 Zulrah",
+     "114 Zulrah",
      "35 Scurrius",
      "31 Amoxliatl",
      "26 Callisto",
-     "381k xp ranged",
+     "394k xp ranged",
      "232k xp construction",
-     "194k xp hitpoints"
+     "222k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -773,15 +773,14 @@
     "updatedAt": "2026-12-07T05:50:38.863Z",
     "lastChangedAt": "2026-12-07T05:50:38.863Z",
     "stale": false,
-    "recentXp": 615531,
+    "recentXp": 560677,
     "longerXp": 637395,
     "recentTop": [
-     "18 Duke Sucellus",
+     "4 Duke Sucellus",
      "2 Moons chests",
-     "1 Barrows chests",
      "403k xp construction",
      "92k xp smithing",
-     "50k xp attack"
+     "26k xp ranged"
     ],
     "longerTop": [
      "18 Duke Sucellus",
@@ -876,22 +875,6 @@
     "clogLonger": 1
    },
    {
-    "name": "FatNuts",
-    "updatedAt": "2026-12-06T15:00:26.872Z",
-    "lastChangedAt": "2026-12-06T07:22:47.714Z",
-    "stale": false,
-    "recentXp": 24136,
-    "longerXp": 24136,
-    "recentTop": [
-     "24k xp fletching"
-    ],
-    "longerTop": [
-     "24k xp fletching"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Im Triicky",
     "updatedAt": "2026-12-06T15:00:40.203Z",
     "lastChangedAt": "2026-12-05T10:41:49.035Z",
@@ -900,6 +883,20 @@
     "longerXp": 0,
     "recentTop": [],
     "longerTop": [],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
+    "name": "FatNuts",
+    "updatedAt": "2026-12-06T15:00:26.872Z",
+    "lastChangedAt": "2026-12-06T07:22:47.714Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 24136,
+    "recentTop": [],
+    "longerTop": [
+     "24k xp fletching"
+    ],
     "clogRecent": 0,
     "clogLonger": 0
    }
@@ -1013,7 +1010,7 @@
    "metric": "agility",
    "totals": {
     "red": 1855558,
-    "green": 2459
+    "green": 3449
    }
   },
   {
@@ -1309,7 +1306,7 @@
        "player": "langilly",
        "window": "24h",
        "strength": "strong",
-       "text": "18 Duke Sucellus"
+       "text": "4 Duke Sucellus"
       }
      ]
     }
@@ -1406,9 +1403,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 7,
+     "peopleNow": 6,
      "peopleLonger": 11,
-     "score": 10.3,
+     "score": 9.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1429,12 +1426,6 @@
        "window": "24h",
        "strength": "strong",
        "text": "8 Barrows chests"
-      },
-      {
-       "player": "ImChill",
-       "window": "24h",
-       "strength": "strong",
-       "text": "12 Barrows chests"
       },
       {
        "player": "liymxd",
@@ -1467,6 +1458,12 @@
        "text": "7 Barrows chests"
       },
       {
+       "player": "ImChill",
+       "window": "longer",
+       "strength": "strong",
+       "text": "13 Barrows chests"
+      },
+      {
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "strong",
@@ -1481,20 +1478,20 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 2,
-     "score": 1.6,
+     "score": 0.6,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
       {
-       "player": "langilly",
-       "window": "24h",
+       "player": "bestie grae",
+       "window": "longer",
        "strength": "strong",
        "text": "1 Barrows chests"
       },
       {
-       "player": "bestie grae",
+       "player": "langilly",
        "window": "longer",
        "strength": "strong",
        "text": "1 Barrows chests"
@@ -1570,23 +1567,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 3,
-     "score": 2.9,
+     "score": 1.9,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
       {
-       "player": "dr loads",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "4 Phantom Muspah"
-      },
-      {
        "player": "Reinagayde",
        "window": "24h",
        "strength": "tracked",
-       "text": "5 Phantom Muspah"
+       "text": "1 Phantom Muspah"
+      },
+      {
+       "player": "dr loads",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "22 Phantom Muspah"
       },
       {
        "player": "Mobbiinn",
@@ -1690,7 +1687,7 @@
        "player": "J usti",
        "window": "24h",
        "strength": "partial",
-       "text": "86 Zulrah"
+       "text": "114 Zulrah"
       },
       {
        "player": "Koala Juice",
@@ -1812,18 +1809,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 3,
-     "score": 1.9,
+     "score": 0.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "Reinagayde",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "8 Amoxliatl"
-      },
       {
        "player": "Bird Baff",
        "window": "longer",
@@ -1835,6 +1826,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "16 Amoxliatl"
+      },
+      {
+       "player": "Reinagayde",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "25 Amoxliatl"
       }
      ]
     },
@@ -2618,7 +2615,7 @@
    "metric": "farming",
    "totals": {
     "red": 3045441,
-    "green": 2324822
+    "green": 2324831
    }
   },
   {
@@ -2918,7 +2915,7 @@
    "metric": "smithing",
    "totals": {
     "red": 1636776,
-    "green": 1576015
+    "green": 1576250
    }
   },
   {
@@ -2945,17 +2942,23 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 2.6,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 3.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "i like plant",
        "window": "24h",
        "strength": "strong",
        "text": "52 Corrupted Gauntlet"
+      },
+      {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "strong",
+       "text": "1 Corrupted Gauntlet"
       },
       {
        "player": "Koala Juice",
@@ -3053,7 +3056,7 @@
        "player": "J usti",
        "window": "24h",
        "strength": "strong",
-       "text": "86 Zulrah"
+       "text": "114 Zulrah"
       },
       {
        "player": "Koala Juice",
@@ -3080,9 +3083,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
-     "peopleLonger": 3,
-     "score": 3.9,
+     "peopleNow": 4,
+     "peopleLonger": 4,
+     "score": 5.2,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -3102,7 +3105,19 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "strong",
-       "text": "47 Crazy Archaeologist"
+       "text": "75 Crazy Archaeologist"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "strong",
+       "text": "4 Crazy Archaeologist"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "strong",
+       "text": "15 Scorpia"
       }
      ]
     },
@@ -3417,7 +3432,7 @@
    "metric": "crafting",
    "totals": {
     "red": 72860,
-    "green": 2107486
+    "green": 2107721
    }
   },
   {
