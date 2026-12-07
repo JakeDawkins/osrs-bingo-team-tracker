@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T01:40:30.000Z",
+ "generatedAt": "2026-12-07T01:50:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T01:40:30.000Z",
-   "end": "2026-12-07T01:40:30.000Z"
+   "start": "2026-12-06T01:50:29.000Z",
+   "end": "2026-12-07T01:50:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T01:40:30.000Z"
+   "end": "2026-12-07T01:50:29.000Z"
   }
  },
  "players": {
@@ -586,28 +586,28 @@
    },
    {
     "name": "alpheta314",
-    "updatedAt": "2026-12-06T23:35:52.755Z",
-    "lastChangedAt": "2026-12-06T23:35:52.755Z",
+    "updatedAt": "2026-12-07T01:45:56.650Z",
+    "lastChangedAt": "2026-12-07T01:45:56.650Z",
     "stale": false,
-    "recentXp": 1413936,
-    "longerXp": 1244350,
+    "recentXp": 1624872,
+    "longerXp": 1455286,
     "recentTop": [
      "45 Amoxliatl",
      "16 Phantom Muspah",
-     "8 ToA expert",
-     "1 Moons chests",
-     "315k xp hitpoints",
-     "308k xp ranged",
-     "304k xp strength"
+     "10 ToA expert",
+     "2 Moons chests",
+     "373k xp hitpoints",
+     "362k xp strength",
+     "359k xp ranged"
     ],
     "longerTop": [
      "45 Amoxliatl",
      "16 Phantom Muspah",
-     "6 ToA expert",
-     "1 Moons chests",
-     "270k xp farming",
-     "267k xp ranged",
-     "266k xp hitpoints"
+     "8 ToA expert",
+     "2 Moons chests",
+     "325k xp hitpoints",
+     "322k xp strength",
+     "318k xp ranged"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -722,7 +722,7 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-07T01:26:18.906Z",
+    "updatedAt": "2026-12-07T01:42:56.778Z",
     "lastChangedAt": "2026-12-07T01:26:18.906Z",
     "stale": false,
     "recentXp": 604661,
@@ -1036,7 +1036,7 @@
    "metric": "agility",
    "totals": {
     "red": 1855558,
-    "green": 2429
+    "green": 2439
    }
   },
   {
@@ -2082,7 +2082,7 @@
    "metric": "construction",
    "totals": {
     "red": 34767,
-    "green": 2057652
+    "green": 2057712
    }
   },
   {
@@ -2634,7 +2634,7 @@
        "player": "alpheta314",
        "window": "24h",
        "strength": "strong",
-       "text": "1 Moons chests"
+       "text": "2 Moons chests"
       },
       {
        "player": "bbycakes",
@@ -3131,7 +3131,7 @@
        "player": "alpheta314",
        "window": "24h",
        "strength": "strong",
-       "text": "8 ToA expert"
+       "text": "10 ToA expert"
       }
      ]
     }
