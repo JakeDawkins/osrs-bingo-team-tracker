@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T18:10:38.000Z",
+ "generatedAt": "2026-12-07T18:20:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T18:10:38.000Z",
-   "end": "2026-12-07T18:10:38.000Z"
+   "start": "2026-12-06T18:20:35.000Z",
+   "end": "2026-12-07T18:20:35.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T18:10:38.000Z"
+   "end": "2026-12-07T18:20:35.000Z"
   }
  },
  "players": {
@@ -617,6 +617,33 @@
     "clogLonger": 1
    },
    {
+    "name": "J usti",
+    "updatedAt": "2026-12-07T18:18:23.389Z",
+    "lastChangedAt": "2026-12-07T18:18:23.389Z",
+    "stale": false,
+    "recentXp": 448320,
+    "longerXp": 1986516,
+    "recentTop": [
+     "85 Zulrah",
+     "49 Crazy Archaeologist",
+     "1 Corrupted Gauntlet",
+     "127k xp hitpoints",
+     "124k xp strength",
+     "70k xp ranged"
+    ],
+    "longerTop": [
+     "114 Zulrah",
+     "49 Crazy Archaeologist",
+     "35 Scurrius",
+     "31 Amoxliatl",
+     "452k xp ranged",
+     "281k xp hitpoints",
+     "232k xp construction"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "PuruFS",
     "updatedAt": "2026-12-07T13:24:24.332Z",
     "lastChangedAt": "2026-12-07T13:24:24.332Z",
@@ -695,32 +722,6 @@
     "clogLonger": 1
    },
    {
-    "name": "i like plant",
-    "updatedAt": "2026-12-07T17:54:24.505Z",
-    "lastChangedAt": "2026-12-07T06:53:23.668Z",
-    "stale": false,
-    "recentXp": 347175,
-    "longerXp": 1128528,
-    "recentTop": [
-     "37 Corrupted Gauntlet",
-     "5 Duke Sucellus",
-     "113k xp ranged",
-     "94k xp hitpoints",
-     "82k xp magic"
-    ],
-    "longerTop": [
-     "54 Corrupted Gauntlet",
-     "33 Amoxliatl",
-     "10 Duke Sucellus",
-     "9 Phantom Muspah",
-     "233k xp ranged",
-     "187k xp hitpoints",
-     "166k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "VitamineMe",
     "updatedAt": "2026-12-07T13:52:00.972Z",
     "lastChangedAt": "2026-12-07T13:52:00.972Z",
@@ -748,27 +749,27 @@
     "clogLonger": 1
    },
    {
-    "name": "J usti",
-    "updatedAt": "2026-12-07T13:24:33.221Z",
-    "lastChangedAt": "2026-12-07T06:36:53.836Z",
+    "name": "i like plant",
+    "updatedAt": "2026-12-07T17:54:24.505Z",
+    "lastChangedAt": "2026-12-07T06:53:23.668Z",
     "stale": false,
-    "recentXp": 230404,
-    "longerXp": 1768600,
+    "recentXp": 247695,
+    "longerXp": 1128528,
     "recentTop": [
-     "85 Zulrah",
-     "1 Corrupted Gauntlet",
-     "99k xp strength",
-     "67k xp hitpoints",
-     "42k xp magic"
+     "25 Corrupted Gauntlet",
+     "5 Duke Sucellus",
+     "79k xp ranged",
+     "66k xp hitpoints",
+     "58k xp magic"
     ],
     "longerTop": [
-     "114 Zulrah",
-     "35 Scurrius",
-     "31 Amoxliatl",
-     "26 Callisto",
-     "394k xp ranged",
-     "232k xp construction",
-     "222k xp hitpoints"
+     "54 Corrupted Gauntlet",
+     "33 Amoxliatl",
+     "10 Duke Sucellus",
+     "9 Phantom Muspah",
+     "233k xp ranged",
+     "187k xp hitpoints",
+     "166k xp farming"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -3093,7 +3094,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "strong",
-       "text": "37 Corrupted Gauntlet"
+       "text": "25 Corrupted Gauntlet"
       },
       {
        "player": "J usti",
@@ -3293,12 +3294,19 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "active",
+     "evidence": [
+      {
+       "player": "J usti",
+       "window": "24h",
+       "strength": "strong",
+       "text": "49 Crazy Archaeologist"
+      }
+     ]
     }
    }
   },
