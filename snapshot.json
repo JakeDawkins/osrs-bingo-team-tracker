@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T20:10:34.000Z",
+ "generatedAt": "2026-12-07T20:20:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,28 +27,28 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T20:10:34.000Z",
-   "end": "2026-12-07T20:10:34.000Z"
+   "start": "2026-12-06T20:20:32.000Z",
+   "end": "2026-12-07T20:20:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T20:10:34.000Z"
+   "end": "2026-12-07T20:20:32.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-07T18:54:41.453Z",
-    "lastChangedAt": "2026-12-07T18:54:41.453Z",
+    "updatedAt": "2026-12-07T20:17:52.299Z",
+    "lastChangedAt": "2026-12-07T20:17:52.299Z",
     "stale": false,
-    "recentXp": 733669,
-    "longerXp": 2694701,
+    "recentXp": 862182,
+    "longerXp": 2823214,
     "recentTop": [
-     "218k xp ranged",
+     "257k xp ranged",
      "213k xp defence",
-     "154k xp hitpoints"
+     "181k xp hitpoints"
     ],
     "longerTop": [
      "43 Giant Mole",
@@ -56,8 +56,8 @@
      "11 Wintertodt",
      "8 Barrows chests",
      "845k xp farming",
-     "297k xp ranged",
-     "276k xp defence"
+     "336k xp ranged",
+     "276k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 10
@@ -91,27 +91,27 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-07T19:59:02.450Z",
-    "lastChangedAt": "2026-12-07T19:59:02.450Z",
+    "updatedAt": "2026-12-07T20:11:34.964Z",
+    "lastChangedAt": "2026-12-07T20:11:34.964Z",
     "stale": false,
-    "recentXp": 534094,
-    "longerXp": 1905304,
+    "recentXp": 531100,
+    "longerXp": 1922807,
     "recentTop": [
-     "72 Calvarion",
-     "14 Chaos Fanatic",
+     "64 Calvarion",
+     "19 Chaos Fanatic",
      "6 Zalcano",
-     "223k xp strength",
-     "131k xp hitpoints",
-     "128k xp ranged"
+     "209k xp strength",
+     "136k xp ranged",
+     "130k xp hitpoints"
     ],
     "longerTop": [
      "143 Calvarion",
      "31 Scurrius",
      "31 Royal Titans",
-     "14 Chaos Fanatic",
-     "529k xp strength",
-     "385k xp ranged",
-     "320k xp hitpoints"
+     "19 Chaos Fanatic",
+     "530k xp strength",
+     "394k xp ranged",
+     "325k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -221,6 +221,30 @@
     "clogLonger": 4
    },
    {
+    "name": "matut0",
+    "updatedAt": "2026-12-07T20:18:00.964Z",
+    "lastChangedAt": "2026-12-07T20:18:00.964Z",
+    "stale": false,
+    "recentXp": 312984,
+    "longerXp": 2206184,
+    "recentTop": [
+     "289k xp woodcutting",
+     "7.4k xp thieving",
+     "6.7k xp hunter"
+    ],
+    "longerTop": [
+     "17 Moons chests",
+     "11 GotR games",
+     "8 Wintertodt",
+     "5 Scurrius",
+     "540k xp farming",
+     "336k xp thieving",
+     "318k xp woodcutting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
     "name": "liymxd",
     "updatedAt": "2026-12-07T13:25:52.716Z",
     "lastChangedAt": "2026-12-07T13:25:52.716Z",
@@ -272,40 +296,16 @@
     "clogLonger": 1
    },
    {
-    "name": "matut0",
-    "updatedAt": "2026-12-07T16:08:15.991Z",
-    "lastChangedAt": "2026-12-07T16:08:15.991Z",
-    "stale": false,
-    "recentXp": 134049,
-    "longerXp": 2027249,
-    "recentTop": [
-     "125k xp woodcutting",
-     "3.1k xp farming",
-     "2.6k xp thieving"
-    ],
-    "longerTop": [
-     "17 Moons chests",
-     "11 GotR games",
-     "8 Wintertodt",
-     "5 Scurrius",
-     "537k xp farming",
-     "331k xp thieving",
-     "244k xp smithing"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "IR0N RYAN",
-    "updatedAt": "2026-12-07T19:47:22.142Z",
-    "lastChangedAt": "2026-12-07T19:47:22.142Z",
+    "updatedAt": "2026-12-07T20:19:46.068Z",
+    "lastChangedAt": "2026-12-07T20:19:46.068Z",
     "stale": false,
-    "recentXp": 46288,
-    "longerXp": 1335717,
+    "recentXp": 69003,
+    "longerXp": 1358432,
     "recentTop": [
-     "17k xp attack",
-     "17k xp ranged",
-     "11k xp hitpoints"
+     "26k xp attack",
+     "25k xp ranged",
+     "17k xp hitpoints"
     ],
     "longerTop": [
      "35 Wintertodt",
@@ -774,14 +774,13 @@
     "updatedAt": "2026-12-07T13:24:39.415Z",
     "lastChangedAt": "2026-12-07T13:24:39.415Z",
     "stale": false,
-    "recentXp": 113720,
+    "recentXp": 68562,
     "longerXp": 929836,
     "recentTop": [
      "5 General Graardor",
-     "4 Moons chests",
-     "51k xp strength",
-     "28k xp hitpoints",
-     "26k xp ranged"
+     "26k xp ranged",
+     "25k xp strength",
+     "17k xp hitpoints"
     ],
     "longerTop": [
      "44 Scurrius",
@@ -800,14 +799,14 @@
     "updatedAt": "2026-12-07T13:24:57.758Z",
     "lastChangedAt": "2026-12-07T13:24:57.758Z",
     "stale": false,
-    "recentXp": 70238,
+    "recentXp": 19887,
     "longerXp": 270051,
     "recentTop": [
-     "8 Tempoross",
      "1 Moons chests",
-     "55k xp fishing",
+     "1 Tempoross",
+     "7.2k xp fishing",
      "6.6k xp attack",
-     "3.5k xp cooking"
+     "2.9k xp hitpoints"
     ],
     "longerTop": [
      "26 Tempoross",
@@ -1089,19 +1088,19 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "116k xp slayer"
+       "text": "136k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "618k xp combat, no boss KC"
+       "text": "726k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "45k xp combat, no boss KC"
+       "text": "68k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -1229,19 +1228,19 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "116k xp slayer"
+       "text": "136k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "618k xp combat, no boss KC"
+       "text": "726k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "45k xp combat, no boss KC"
+       "text": "68k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -1817,7 +1816,7 @@
        "player": "matut0",
        "window": "longer",
        "strength": "tracked",
-       "text": "331k xp thieving"
+       "text": "336k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -1859,7 +1858,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 2028140,
+    "red": 2032991,
     "green": 212444
    }
   },
@@ -2143,7 +2142,7 @@
    "unit": "xp",
    "metric": "construction",
    "totals": {
-    "red": 40359,
+    "red": 41190,
     "green": 2064559
    }
   },
@@ -2210,7 +2209,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
-       "text": "125k xp woodcutting"
+       "text": "289k xp woodcutting"
       },
       {
        "player": "Bubbasbeans",
@@ -2380,7 +2379,7 @@
        "player": "matut0",
        "window": "longer",
        "strength": "guess",
-       "text": "331k xp thieving"
+       "text": "336k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -2660,7 +2659,7 @@
        "player": "matut0",
        "window": "longer",
        "strength": "tracked",
-       "text": "537k xp farming"
+       "text": "540k xp farming"
       },
       {
        "player": "Mobbiinn",
@@ -2726,7 +2725,7 @@
    "unit": "xp",
    "metric": "farming",
    "totals": {
-    "red": 3099221,
+    "red": 3102399,
     "green": 2333659
    }
   },
@@ -2772,9 +2771,9 @@
      ]
     },
     "green": {
-     "peopleNow": 6,
+     "peopleNow": 5,
      "peopleLonger": 12,
-     "score": 9.6,
+     "score": 8.6,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -2807,12 +2806,6 @@
        "window": "24h",
        "strength": "strong",
        "text": "5 Moons chests"
-      },
-      {
-       "player": "wetcarr0t",
-       "window": "24h",
-       "strength": "strong",
-       "text": "4 Moons chests"
       },
       {
        "player": "bbycakes",
@@ -2849,6 +2842,12 @@
        "window": "longer",
        "strength": "strong",
        "text": "1 Moons chests"
+      },
+      {
+       "player": "wetcarr0t",
+       "window": "longer",
+       "strength": "strong",
+       "text": "20 Moons chests"
       }
      ]
     }
@@ -2873,19 +2872,19 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "116k xp slayer"
+       "text": "136k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "618k xp combat, no boss KC"
+       "text": "726k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "45k xp combat, no boss KC"
+       "text": "68k xp combat, no boss KC"
       },
       {
        "player": "surelythiskc",
@@ -3278,7 +3277,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "strong",
-       "text": "14 Chaos Fanatic"
+       "text": "19 Chaos Fanatic"
       },
       {
        "player": "prae rafras",
@@ -3348,7 +3347,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "strong",
-       "text": "72 Calvarion"
+       "text": "64 Calvarion"
       },
       {
        "player": "dr loads",
@@ -3676,13 +3675,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "618k xp combat, no boss KC"
+       "text": "726k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "45k xp combat, no boss KC"
+       "text": "68k xp combat, no boss KC"
       },
       {
        "player": "Bubbasbeans",
@@ -3706,7 +3705,7 @@
        "player": "matut0",
        "window": "longer",
        "strength": "guess",
-       "text": "331k xp thieving"
+       "text": "336k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -3778,7 +3777,7 @@
        "player": "bestie grae",
        "window": "24h",
        "strength": "tracked",
-       "text": "8 Tempoross"
+       "text": "1 Tempoross"
       },
       {
        "player": "oDapperDano",
