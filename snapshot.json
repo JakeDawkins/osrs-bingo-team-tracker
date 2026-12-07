@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T00:10:35.000Z",
+ "generatedAt": "2026-12-07T00:20:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T00:10:35.000Z",
-   "end": "2026-12-07T00:10:35.000Z"
+   "start": "2026-12-06T00:20:31.000Z",
+   "end": "2026-12-07T00:20:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T00:10:35.000Z"
+   "end": "2026-12-07T00:20:31.000Z"
   }
  },
  "players": {
@@ -858,23 +858,23 @@
    },
    {
     "name": "air5wolf",
-    "updatedAt": "2026-12-06T23:28:13.354Z",
-    "lastChangedAt": "2026-12-06T23:28:13.354Z",
+    "updatedAt": "2026-12-07T00:19:58.556Z",
+    "lastChangedAt": "2026-12-07T00:19:58.556Z",
     "stale": false,
-    "recentXp": 143104,
-    "longerXp": 65528,
+    "recentXp": 176251,
+    "longerXp": 98675,
     "recentTop": [
-     "8 Tempoross",
+     "12 Tempoross",
      "1 Hespori",
+     "91k xp fishing",
      "75k xp farming",
-     "60k xp fishing",
-     "2.9k xp cooking"
+     "4.2k xp cooking"
     ],
     "longerTop": [
-     "8 Tempoross",
-     "60k xp fishing",
-     "2.9k xp cooking",
-     "2.3k xp construction"
+     "12 Tempoross",
+     "91k xp fishing",
+     "4.2k xp cooking",
+     "3k xp construction"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -2082,7 +2082,7 @@
    "metric": "construction",
    "totals": {
     "red": 34767,
-    "green": 2056838
+    "green": 2057502
    }
   },
   {
@@ -3446,7 +3446,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "tracked",
-       "text": "8 Tempoross"
+       "text": "12 Tempoross"
       },
       {
        "player": "bestie grae",
@@ -3492,7 +3492,7 @@
    "metric": "tempoross",
    "totals": {
     "red": 0,
-    "green": 178
+    "green": 182
    }
   }
  ]
