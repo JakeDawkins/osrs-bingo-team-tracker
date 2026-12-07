@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T17:30:35.000Z",
+ "generatedAt": "2026-12-07T17:40:37.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,20 +27,20 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T17:30:35.000Z",
-   "end": "2026-12-07T17:30:35.000Z"
+   "start": "2026-12-06T17:40:37.000Z",
+   "end": "2026-12-07T17:40:37.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T17:30:35.000Z"
+   "end": "2026-12-07T17:40:37.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-07T13:26:15.367Z",
+    "updatedAt": "2026-12-07T17:35:05.295Z",
     "lastChangedAt": "2026-12-07T06:31:48.838Z",
     "stale": false,
     "recentXp": 1431028,
@@ -65,6 +65,31 @@
     ],
     "clogRecent": 1,
     "clogLonger": 2
+   },
+   {
+    "name": "DiscoSnail",
+    "updatedAt": "2026-12-07T17:32:21.795Z",
+    "lastChangedAt": "2026-12-07T17:32:21.795Z",
+    "stale": false,
+    "recentXp": 981741,
+    "longerXp": 2486614,
+    "recentTop": [
+     "11 Wintertodt",
+     "223k xp firemaking",
+     "215k xp defence",
+     "215k xp ranged"
+    ],
+    "longerTop": [
+     "43 Giant Mole",
+     "33 Royal Titans",
+     "11 Wintertodt",
+     "8 Barrows chests",
+     "845k xp farming",
+     "254k xp smithing",
+     "233k xp ranged"
+    ],
+    "clogRecent": 3,
+    "clogLonger": 10
    },
    {
     "name": "kendarthe0rc",
@@ -93,31 +118,6 @@
     ],
     "clogRecent": 4,
     "clogLonger": 4
-   },
-   {
-    "name": "DiscoSnail",
-    "updatedAt": "2026-12-07T17:07:43.608Z",
-    "lastChangedAt": "2026-12-07T17:07:43.608Z",
-    "stale": false,
-    "recentXp": 921502,
-    "longerXp": 2426375,
-    "recentTop": [
-     "11 Wintertodt",
-     "223k xp firemaking",
-     "197k xp defence",
-     "196k xp ranged"
-    ],
-    "longerTop": [
-     "43 Giant Mole",
-     "33 Royal Titans",
-     "11 Wintertodt",
-     "8 Barrows chests",
-     "845k xp farming",
-     "254k xp smithing",
-     "223k xp firemaking"
-    ],
-    "clogRecent": 3,
-    "clogLonger": 10
    },
    {
     "name": "prae rafras",
@@ -315,11 +315,10 @@
     "updatedAt": "2026-12-07T13:26:08.954Z",
     "lastChangedAt": "2026-12-07T06:54:20.021Z",
     "stale": false,
-    "recentXp": 369638,
+    "recentXp": 352547,
     "longerXp": 1566697,
     "recentTop": [
      "9 Wintertodt",
-     "4 Scurrius",
      "1 Hespori",
      "184k xp firemaking",
      "97k xp farming",
@@ -334,7 +333,7 @@
      "450k xp farming",
      "88k xp woodcutting"
     ],
-    "clogRecent": 1,
+    "clogRecent": 0,
     "clogLonger": 1
    },
    {
@@ -1131,7 +1130,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "106k xp slayer"
+       "text": "116k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1259,7 +1258,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "106k xp slayer"
+       "text": "116k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2885,7 +2884,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "106k xp slayer"
+       "text": "116k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -3440,18 +3439,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 6,
+     "peopleNow": 5,
      "peopleLonger": 9,
-     "score": 8.7,
+     "score": 7.7,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
-      {
-       "player": "Girt",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "4 Scurrius"
-      },
       {
        "player": "ImChill",
        "window": "24h",
@@ -3487,6 +3480,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "32 Scurrius"
+      },
+      {
+       "player": "Girt",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "7 Scurrius"
       },
       {
        "player": "IR0N RYAN",
