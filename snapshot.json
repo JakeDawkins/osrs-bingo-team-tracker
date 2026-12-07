@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T07:00:39.000Z",
+ "generatedAt": "2026-12-07T07:10:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T07:00:39.000Z",
-   "end": "2026-12-07T07:00:39.000Z"
+   "start": "2026-12-06T07:10:34.000Z",
+   "end": "2026-12-07T07:10:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T07:00:39.000Z"
+   "end": "2026-12-07T07:10:34.000Z"
   }
  },
  "players": {
@@ -230,34 +230,6 @@
     "clogLonger": 0
    },
    {
-    "name": "matut0",
-    "updatedAt": "2026-12-07T03:39:38.898Z",
-    "lastChangedAt": "2026-12-07T03:39:38.898Z",
-    "stale": false,
-    "recentXp": 998928,
-    "longerXp": 1893200,
-    "recentTop": [
-     "17 Moons chests",
-     "11 GotR games",
-     "8 Wintertodt",
-     "5 Scurrius",
-     "329k xp thieving",
-     "169k xp firemaking",
-     "89k xp runecrafting"
-    ],
-    "longerTop": [
-     "17 Moons chests",
-     "11 GotR games",
-     "8 Wintertodt",
-     "5 Scurrius",
-     "534k xp farming",
-     "329k xp thieving",
-     "244k xp smithing"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-07T06:16:12.464Z",
     "lastChangedAt": "2026-12-07T06:16:12.464Z",
@@ -281,6 +253,34 @@
      "508k xp strength",
      "327k xp ranged",
      "313k xp farming"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
+    "name": "matut0",
+    "updatedAt": "2026-12-07T03:39:38.898Z",
+    "lastChangedAt": "2026-12-07T03:39:38.898Z",
+    "stale": false,
+    "recentXp": 921541,
+    "longerXp": 1893200,
+    "recentTop": [
+     "17 Moons chests",
+     "11 GotR games",
+     "8 Wintertodt",
+     "5 Scurrius",
+     "329k xp thieving",
+     "169k xp firemaking",
+     "89k xp runecrafting"
+    ],
+    "longerTop": [
+     "17 Moons chests",
+     "11 GotR games",
+     "8 Wintertodt",
+     "5 Scurrius",
+     "534k xp farming",
+     "329k xp thieving",
+     "244k xp smithing"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -429,14 +429,13 @@
     "updatedAt": "2026-12-06T19:32:22.281Z",
     "lastChangedAt": "2026-12-06T09:13:33.846Z",
     "stale": false,
-    "recentXp": 301172,
+    "recentXp": 264888,
     "longerXp": 814718,
     "recentTop": [
      "14 Wintertodt",
-     "7 Barrows chests",
      "218k xp firemaking",
-     "18k xp magic",
-     "17k xp fletching"
+     "17k xp fletching",
+     "13k xp woodcutting"
     ],
     "longerTop": [
      "14 Wintertodt",
@@ -446,7 +445,7 @@
      "218k xp firemaking",
      "86k xp agility"
     ],
-    "clogRecent": 1,
+    "clogRecent": 0,
     "clogLonger": 1
    },
    {
@@ -643,10 +642,10 @@
     "updatedAt": "2026-12-07T00:56:39.559Z",
     "lastChangedAt": "2026-12-07T00:56:39.559Z",
     "stale": false,
-    "recentXp": 988400,
+    "recentXp": 956846,
     "longerXp": 2469724,
     "recentTop": [
-     "15 Tempoross",
+     "10 Tempoross",
      "456k xp smithing",
      "227k xp construction",
      "193k xp crafting"
@@ -1403,18 +1402,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 6,
+     "peopleNow": 5,
      "peopleLonger": 11,
-     "score": 9.3,
+     "score": 8.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
-      {
-       "player": "Bird Baff",
-       "window": "24h",
-       "strength": "strong",
-       "text": "7 Barrows chests"
-      },
       {
        "player": "Bubbasbeans",
        "window": "24h",
@@ -1444,6 +1437,12 @@
        "window": "24h",
        "strength": "strong",
        "text": "6 Barrows chests"
+      },
+      {
+       "player": "Bird Baff",
+       "window": "longer",
+       "strength": "strong",
+       "text": "7 Barrows chests"
       },
       {
        "player": "eileenie",
@@ -2514,23 +2513,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 7,
-     "score": 4.1,
+     "score": 3.1,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
-      {
-       "player": "Bird Baff",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "17k xp farming"
-      },
       {
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
        "text": "97k xp farming"
+      },
+      {
+       "player": "Bird Baff",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "416k xp farming"
       },
       {
        "player": "DiscoSnail",
@@ -2790,9 +2789,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 9,
+     "peopleNow": 8,
      "peopleLonger": 9,
-     "score": 11.7,
+     "score": 10.7,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -2833,12 +2832,6 @@
        "text": "103k xp smithing"
       },
       {
-       "player": "matut0",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "77k xp smithing"
-      },
-      {
        "player": "prae rafras",
        "window": "24h",
        "strength": "tracked",
@@ -2849,6 +2842,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "126k xp smithing"
+      },
+      {
+       "player": "matut0",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "244k xp smithing"
       }
      ]
     },
@@ -3586,7 +3585,7 @@
        "player": "PuruFS",
        "window": "24h",
        "strength": "tracked",
-       "text": "15 Tempoross"
+       "text": "10 Tempoross"
       },
       {
        "player": "Siehre",
