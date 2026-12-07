@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T02:10:31.000Z",
+ "generatedAt": "2026-12-07T02:20:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T02:10:31.000Z",
-   "end": "2026-12-07T02:10:31.000Z"
+   "start": "2026-12-06T02:20:34.000Z",
+   "end": "2026-12-07T02:20:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T02:10:31.000Z"
+   "end": "2026-12-07T02:20:34.000Z"
   }
  },
  "players": {
@@ -614,11 +614,11 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-07T00:57:36.005Z",
-    "lastChangedAt": "2026-12-07T00:57:36.005Z",
+    "updatedAt": "2026-12-07T02:18:12.640Z",
+    "lastChangedAt": "2026-12-07T02:18:12.640Z",
     "stale": false,
-    "recentXp": 1070145,
-    "longerXp": 1070110,
+    "recentXp": 1107677,
+    "longerXp": 1107642,
     "recentTop": [
      "62 Tempoross",
      "38 Scurrius",
@@ -1792,7 +1792,7 @@
    "metric": "thieving",
    "totals": {
     "red": 2016598,
-    "green": 197254
+    "green": 198332
    }
   },
   {
@@ -2159,12 +2159,19 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
-     "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 0.45,
+     "guessOnly": true,
+     "activity": "possible",
+     "evidence": [
+      {
+       "player": "oDapperDano",
+       "window": "24h",
+       "strength": "guess",
+       "text": "36k xp woodcutting"
+      }
+     ]
     }
    }
   },
@@ -2591,7 +2598,7 @@
    "metric": "farming",
    "totals": {
     "red": 3017621,
-    "green": 2323209
+    "green": 2323500
    }
   },
   {
@@ -3341,7 +3348,7 @@
    "metric": "crafting",
    "totals": {
     "red": 72860,
-    "green": 2104899
+    "green": 2104931
    }
   },
   {
