@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T11:30:35.000Z",
+ "generatedAt": "2026-12-07T11:40:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T11:30:35.000Z",
-   "end": "2026-12-07T11:30:35.000Z"
+   "start": "2026-12-06T11:40:30.000Z",
+   "end": "2026-12-07T11:40:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T11:30:35.000Z"
+   "end": "2026-12-07T11:40:30.000Z"
   }
  },
  "players": {
@@ -43,7 +43,7 @@
     "updatedAt": "2026-12-07T06:31:48.838Z",
     "lastChangedAt": "2026-12-07T06:31:48.838Z",
     "stale": false,
-    "recentXp": 1637221,
+    "recentXp": 1637136,
     "longerXp": 2492362,
     "recentTop": [
      "31 Scurrius",
@@ -289,13 +289,13 @@
     "updatedAt": "2026-12-07T07:28:57.026Z",
     "lastChangedAt": "2026-12-07T07:28:57.026Z",
     "stale": false,
-    "recentXp": 700586,
+    "recentXp": 697627,
     "longerXp": 1711983,
     "recentTop": [
      "97 Commander Zilyana",
-     "299k xp ranged",
      "299k xp thieving",
-     "100k xp hitpoints"
+     "297k xp ranged",
+     "99k xp hitpoints"
     ],
     "longerTop": [
      "97 Commander Zilyana",
