@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T10:20:32.000Z",
+ "generatedAt": "2026-12-07T10:30:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T10:20:32.000Z",
-   "end": "2026-12-07T10:20:32.000Z"
+   "start": "2026-12-06T10:30:30.000Z",
+   "end": "2026-12-07T10:30:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T10:20:32.000Z"
+   "end": "2026-12-07T10:30:30.000Z"
   }
  },
  "players": {
@@ -494,13 +494,13 @@
     "updatedAt": "2026-12-07T03:17:42.770Z",
     "lastChangedAt": "2026-12-07T03:17:42.770Z",
     "stale": false,
-    "recentXp": 885704,
+    "recentXp": 878974,
     "longerXp": 1131291,
     "recentTop": [
      "38 Scurrius",
-     "28 Tempoross",
+     "27 Tempoross",
      "558k xp crafting",
-     "184k xp fishing",
+     "178k xp fishing",
      "60k xp woodcutting"
     ],
     "longerTop": [
@@ -683,14 +683,14 @@
     "updatedAt": "2026-12-07T06:53:23.668Z",
     "lastChangedAt": "2026-12-07T06:53:23.668Z",
     "stale": false,
-    "recentXp": 599572,
+    "recentXp": 535951,
     "longerXp": 1128528,
     "recentTop": [
      "37 Corrupted Gauntlet",
      "10 Duke Sucellus",
      "135k xp crafting",
      "113k xp ranged",
-     "102k xp construction"
+     "98k xp hitpoints"
     ],
     "longerTop": [
      "54 Corrupted Gauntlet",
@@ -703,33 +703,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "Koala Juice",
-    "updatedAt": "2026-12-07T07:39:13.636Z",
-    "lastChangedAt": "2026-12-07T07:39:13.636Z",
-    "stale": false,
-    "recentXp": 525400,
-    "longerXp": 1212067,
-    "recentTop": [
-     "52 Zulrah",
-     "8 Moons chests",
-     "2 ToA",
-     "174k xp ranged",
-     "103k xp thieving",
-     "91k xp hitpoints"
-    ],
-    "longerTop": [
-     "52 Zulrah",
-     "19 Amoxliatl",
-     "9 Moons chests",
-     "9 Corrupted Gauntlet",
-     "410k xp smithing",
-     "199k xp ranged",
-     "129k xp hitpoints"
-    ],
-    "clogRecent": 3,
-    "clogLonger": 6
    },
    {
     "name": "Siehre",
@@ -760,17 +733,44 @@
     "clogLonger": 1
    },
    {
+    "name": "Koala Juice",
+    "updatedAt": "2026-12-07T10:24:39.331Z",
+    "lastChangedAt": "2026-12-07T10:24:39.331Z",
+    "stale": false,
+    "recentXp": 493435,
+    "longerXp": 1278937,
+    "recentTop": [
+     "52 Zulrah",
+     "3 ToA",
+     "2 Moons chests",
+     "208k xp ranged",
+     "103k xp thieving",
+     "93k xp hitpoints"
+    ],
+    "longerTop": [
+     "52 Zulrah",
+     "19 Amoxliatl",
+     "9 Moons chests",
+     "9 Corrupted Gauntlet",
+     "410k xp smithing",
+     "234k xp ranged",
+     "146k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 6
+   },
+   {
     "name": "PuruFS",
     "updatedAt": "2026-12-07T00:56:39.559Z",
     "lastChangedAt": "2026-12-07T00:56:39.559Z",
     "stale": false,
-    "recentXp": 442567,
+    "recentXp": 269394,
     "longerXp": 2469724,
     "recentTop": [
      "10 Tempoross",
      "193k xp crafting",
-     "169k xp construction",
-     "57k xp fishing"
+     "57k xp fishing",
+     "5.9k xp mining"
     ],
     "longerTop": [
      "24 Tempoross",
@@ -995,7 +995,7 @@
    "metric": "agility",
    "totals": {
     "red": 1855629,
-    "green": 3474
+    "green": 3479
    }
   },
   {
@@ -2046,11 +2046,11 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 7,
-     "score": 5.1,
+     "score": 4.1,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
       {
        "player": "Darrow Sins",
@@ -2062,13 +2062,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "tracked",
-       "text": "102k xp construction"
-      },
-      {
-       "player": "PuruFS",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "169k xp construction"
+       "text": "40k xp construction"
       },
       {
        "player": "J usti",
@@ -2089,6 +2083,12 @@
        "text": "404k xp construction"
       },
       {
+       "player": "PuruFS",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "228k xp construction"
+      },
+      {
        "player": "VitamineMe",
        "window": "longer",
        "strength": "tracked",
@@ -2102,7 +2102,7 @@
    "metric": "construction",
    "totals": {
     "red": 38167,
-    "green": 2060543
+    "green": 2060593
    }
   },
   {
@@ -2715,7 +2715,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "strong",
-       "text": "8 Moons chests"
+       "text": "2 Moons chests"
       },
       {
        "player": "langilly",
@@ -3279,7 +3279,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "strong",
-       "text": "2 ToA"
+       "text": "3 ToA"
       }
      ]
     }
@@ -3433,9 +3433,9 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 8,
+     "peopleNow": 7,
      "peopleLonger": 8,
-     "score": 10.4,
+     "score": 9.4,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -3456,12 +3456,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "135k xp crafting"
-      },
-      {
-       "player": "Koala Juice",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "25k xp crafting"
       },
       {
        "player": "oDapperDano",
@@ -3486,6 +3480,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "489k xp crafting"
+      },
+      {
+       "player": "Koala Juice",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "54k xp crafting"
       }
      ]
     }
@@ -3625,7 +3625,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "28 Tempoross"
+       "text": "27 Tempoross"
       },
       {
        "player": "PuruFS",
