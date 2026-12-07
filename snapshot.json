@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T17:10:31.000Z",
+ "generatedAt": "2026-12-07T17:20:40.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T17:10:31.000Z",
-   "end": "2026-12-07T17:10:31.000Z"
+   "start": "2026-12-06T17:20:40.000Z",
+   "end": "2026-12-07T17:20:40.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T17:10:31.000Z"
+   "end": "2026-12-07T17:20:40.000Z"
   }
  },
  "players": {
@@ -204,34 +204,6 @@
     "clogLonger": 2
    },
    {
-    "name": "Mobbiinn",
-    "updatedAt": "2026-12-07T13:26:17.611Z",
-    "lastChangedAt": "2026-12-07T06:16:12.464Z",
-    "stale": false,
-    "recentXp": 567509,
-    "longerXp": 1740974,
-    "recentTop": [
-     "101 Calvarion",
-     "31 Scurrius",
-     "14 Chaos Fanatic",
-     "6 Zalcano",
-     "345k xp strength",
-     "138k xp hitpoints",
-     "69k xp ranged"
-    ],
-    "longerTop": [
-     "143 Calvarion",
-     "31 Scurrius",
-     "31 Royal Titans",
-     "14 Chaos Fanatic",
-     "508k xp strength",
-     "327k xp ranged",
-     "313k xp farming"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "matut0",
     "updatedAt": "2026-12-07T16:08:15.991Z",
     "lastChangedAt": "2026-12-07T16:08:15.991Z",
@@ -259,19 +231,45 @@
     "clogLonger": 1
    },
    {
+    "name": "Mobbiinn",
+    "updatedAt": "2026-12-07T13:26:17.611Z",
+    "lastChangedAt": "2026-12-07T06:16:12.464Z",
+    "stale": false,
+    "recentXp": 449211,
+    "longerXp": 1740974,
+    "recentTop": [
+     "101 Calvarion",
+     "14 Chaos Fanatic",
+     "6 Zalcano",
+     "257k xp strength",
+     "109k xp hitpoints",
+     "69k xp ranged"
+    ],
+    "longerTop": [
+     "143 Calvarion",
+     "31 Scurrius",
+     "31 Royal Titans",
+     "14 Chaos Fanatic",
+     "508k xp strength",
+     "327k xp ranged",
+     "313k xp farming"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "IR0N RYAN",
     "updatedAt": "2026-12-07T13:26:01.403Z",
     "lastChangedAt": "2026-12-07T13:26:01.403Z",
     "stale": false,
-    "recentXp": 467126,
+    "recentXp": 409782,
     "longerXp": 1289429,
     "recentTop": [
      "17 Wintertodt",
-     "14 Scurrius",
      "1 Calvarion",
      "366k xp firemaking",
-     "40k xp attack",
-     "22k xp fletching"
+     "22k xp fletching",
+     "13k xp woodcutting"
     ],
     "longerTop": [
      "35 Wintertodt",
@@ -682,34 +680,6 @@
     "clogLonger": 1
    },
    {
-    "name": "Siehre",
-    "updatedAt": "2026-12-07T13:25:04.865Z",
-    "lastChangedAt": "2026-12-07T04:56:41.579Z",
-    "stale": false,
-    "recentXp": 484279,
-    "longerXp": 654832,
-    "recentTop": [
-     "24 Moons chests",
-     "14 Tempoross",
-     "14 Zalcano",
-     "8 Scurrius",
-     "192k xp strength",
-     "113k xp fishing",
-     "64k xp hitpoints"
-    ],
-    "longerTop": [
-     "25 Amoxliatl",
-     "25 Moons chests",
-     "23 Tempoross",
-     "14 Zalcano",
-     "256k xp strength",
-     "184k xp fishing",
-     "86k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "VitamineMe",
     "updatedAt": "2026-12-07T13:52:00.972Z",
     "lastChangedAt": "2026-12-07T13:52:00.972Z",
@@ -733,6 +703,34 @@
      "452k xp construction",
      "305k xp farming",
      "247k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
+    "name": "Siehre",
+    "updatedAt": "2026-12-07T13:25:04.865Z",
+    "lastChangedAt": "2026-12-07T04:56:41.579Z",
+    "stale": false,
+    "recentXp": 458118,
+    "longerXp": 654832,
+    "recentTop": [
+     "24 Moons chests",
+     "14 Zalcano",
+     "11 Tempoross",
+     "8 Scurrius",
+     "192k xp strength",
+     "87k xp fishing",
+     "64k xp hitpoints"
+    ],
+    "longerTop": [
+     "25 Amoxliatl",
+     "25 Moons chests",
+     "23 Tempoross",
+     "14 Zalcano",
+     "256k xp strength",
+     "184k xp fishing",
+     "86k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -3442,9 +3440,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 8,
+     "peopleNow": 6,
      "peopleLonger": 9,
-     "score": 10.7,
+     "score": 8.7,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -3459,12 +3457,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "19 Scurrius"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "14 Scurrius"
       },
       {
        "player": "kendarthe0rc",
@@ -3485,12 +3477,6 @@
        "text": "2 Scurrius"
       },
       {
-       "player": "Mobbiinn",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "31 Scurrius"
-      },
-      {
        "player": "surelythiskc",
        "window": "24h",
        "strength": "tracked",
@@ -3501,6 +3487,18 @@
        "window": "longer",
        "strength": "tracked",
        "text": "32 Scurrius"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "14 Scurrius"
+      },
+      {
+       "player": "Mobbiinn",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "31 Scurrius"
       }
      ]
     },
@@ -3785,7 +3783,7 @@
        "player": "Siehre",
        "window": "24h",
        "strength": "tracked",
-       "text": "14 Tempoross"
+       "text": "11 Tempoross"
       },
       {
        "player": "Darrow Sins",
