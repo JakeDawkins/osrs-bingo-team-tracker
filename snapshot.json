@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T17:00:40.000Z",
+ "generatedAt": "2026-12-07T17:10:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T17:00:40.000Z",
-   "end": "2026-12-07T17:00:40.000Z"
+   "start": "2026-12-06T17:10:31.000Z",
+   "end": "2026-12-07T17:10:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T17:00:40.000Z"
+   "end": "2026-12-07T17:10:31.000Z"
   }
  },
  "players": {
@@ -71,15 +71,15 @@
     "updatedAt": "2026-12-07T16:32:56.369Z",
     "lastChangedAt": "2026-12-07T16:32:56.369Z",
     "stale": false,
-    "recentXp": 1088250,
+    "recentXp": 953217,
     "longerXp": 2687500,
     "recentTop": [
      "24 Hueycoatl",
-     "22 Wintertodt",
+     "16 Wintertodt",
      "6 Moons chests",
      "2 Scurrius",
-     "469k xp firemaking",
-     "352k xp woodcutting",
+     "351k xp firemaking",
+     "348k xp woodcutting",
      "57k xp attack"
     ],
     "longerTop": [
@@ -96,16 +96,16 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-07T16:59:42.995Z",
-    "lastChangedAt": "2026-12-07T16:59:42.995Z",
+    "updatedAt": "2026-12-07T17:07:43.608Z",
+    "lastChangedAt": "2026-12-07T17:07:43.608Z",
     "stale": false,
-    "recentXp": 901272,
-    "longerXp": 2406145,
+    "recentXp": 921502,
+    "longerXp": 2426375,
     "recentTop": [
      "11 Wintertodt",
      "223k xp firemaking",
-     "191k xp defence",
-     "190k xp ranged"
+     "197k xp defence",
+     "196k xp ranged"
     ],
     "longerTop": [
      "43 Giant Mole",
@@ -574,34 +574,6 @@
     "clogLonger": 4
    },
    {
-    "name": "wetcarr0t",
-    "updatedAt": "2026-12-07T13:24:39.415Z",
-    "lastChangedAt": "2026-12-07T13:24:39.415Z",
-    "stale": false,
-    "recentXp": 636555,
-    "longerXp": 929836,
-    "recentTop": [
-     "44 Scurrius",
-     "5 General Graardor",
-     "4 Moons chests",
-     "3 Hueycoatl",
-     "375k xp crafting",
-     "153k xp strength",
-     "64k xp hitpoints"
-    ],
-    "longerTop": [
-     "44 Scurrius",
-     "20 Moons chests",
-     "5 General Graardor",
-     "3 Hueycoatl",
-     "489k xp crafting",
-     "218k xp strength",
-     "102k xp hitpoints"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "hoilmion",
     "updatedAt": "2026-12-07T13:24:59.985Z",
     "lastChangedAt": "2026-12-07T07:56:08.317Z",
@@ -622,6 +594,34 @@
      "225k xp fishing",
      "209k xp strength",
      "188k xp woodcutting"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
+    "name": "wetcarr0t",
+    "updatedAt": "2026-12-07T13:24:39.415Z",
+    "lastChangedAt": "2026-12-07T13:24:39.415Z",
+    "stale": false,
+    "recentXp": 600077,
+    "longerXp": 929836,
+    "recentTop": [
+     "35 Scurrius",
+     "5 General Graardor",
+     "4 Moons chests",
+     "3 Hueycoatl",
+     "375k xp crafting",
+     "131k xp strength",
+     "55k xp hitpoints"
+    ],
+    "longerTop": [
+     "44 Scurrius",
+     "20 Moons chests",
+     "5 General Graardor",
+     "3 Hueycoatl",
+     "489k xp crafting",
+     "218k xp strength",
+     "102k xp hitpoints"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -816,32 +816,6 @@
     "clogLonger": 0
    },
    {
-    "name": "bestie grae",
-    "updatedAt": "2026-12-07T13:24:57.758Z",
-    "lastChangedAt": "2026-12-07T13:24:57.758Z",
-    "stale": false,
-    "recentXp": 150318,
-    "longerXp": 270051,
-    "recentTop": [
-     "19 Tempoross",
-     "1 Moons chests",
-     "130k xp fishing",
-     "8k xp cooking",
-     "6.6k xp attack"
-    ],
-    "longerTop": [
-     "26 Tempoross",
-     "17 Amoxliatl",
-     "1 Barrows chests",
-     "1 Moons chests",
-     "173k xp fishing",
-     "45k xp defence",
-     "17k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "langilly",
     "updatedAt": "2026-12-07T13:24:41.894Z",
     "lastChangedAt": "2026-12-07T13:24:41.894Z",
@@ -864,6 +838,32 @@
     ],
     "clogRecent": 1,
     "clogLonger": 3
+   },
+   {
+    "name": "bestie grae",
+    "updatedAt": "2026-12-07T13:24:57.758Z",
+    "lastChangedAt": "2026-12-07T13:24:57.758Z",
+    "stale": false,
+    "recentXp": 70238,
+    "longerXp": 270051,
+    "recentTop": [
+     "8 Tempoross",
+     "1 Moons chests",
+     "55k xp fishing",
+     "6.6k xp attack",
+     "3.5k xp cooking"
+    ],
+    "longerTop": [
+     "26 Tempoross",
+     "17 Amoxliatl",
+     "1 Barrows chests",
+     "1 Moons chests",
+     "173k xp fishing",
+     "45k xp defence",
+     "17k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
    },
    {
     "name": "FatNuts",
@@ -1051,7 +1051,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "22 Wintertodt"
+       "text": "16 Wintertodt"
       },
       {
        "player": "liymxd",
@@ -1133,7 +1133,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "103k xp slayer"
+       "text": "106k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1261,7 +1261,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "103k xp slayer"
+       "text": "106k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2218,7 +2218,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "352k xp woodcutting"
+       "text": "348k xp woodcutting"
       },
       {
        "player": "liymxd",
@@ -2887,7 +2887,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "103k xp slayer"
+       "text": "106k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -3551,7 +3551,7 @@
        "player": "wetcarr0t",
        "window": "24h",
        "strength": "tracked",
-       "text": "44 Scurrius"
+       "text": "35 Scurrius"
       }
      ]
     }
@@ -3761,7 +3761,7 @@
        "player": "bestie grae",
        "window": "24h",
        "strength": "tracked",
-       "text": "19 Tempoross"
+       "text": "8 Tempoross"
       },
       {
        "player": "hoilmion",
