@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T17:20:40.000Z",
+ "generatedAt": "2026-12-07T17:30:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T17:20:40.000Z",
-   "end": "2026-12-07T17:20:40.000Z"
+   "start": "2026-12-06T17:30:35.000Z",
+   "end": "2026-12-07T17:30:35.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T17:20:40.000Z"
+   "end": "2026-12-07T17:30:35.000Z"
   }
  },
  "players": {
@@ -394,14 +394,14 @@
     "updatedAt": "2026-12-07T13:25:56.807Z",
     "lastChangedAt": "2026-12-06T22:50:53.976Z",
     "stale": false,
-    "recentXp": 135426,
+    "recentXp": 86930,
     "longerXp": 733524,
     "recentTop": [
-     "19 Scurrius",
+     "8 Scurrius",
      "5 Corrupted Gauntlet",
-     "52k xp attack",
-     "33k xp hitpoints",
-     "22k xp ranged"
+     "21k xp hitpoints",
+     "21k xp ranged",
+     "18k xp attack"
     ],
     "longerTop": [
      "51 Giant Mole",
@@ -519,31 +519,6 @@
     "clogLonger": 2
    },
    {
-    "name": "oDapperDano",
-    "updatedAt": "2026-12-07T13:24:37.165Z",
-    "lastChangedAt": "2026-12-07T13:24:37.165Z",
-    "stale": false,
-    "recentXp": 670606,
-    "longerXp": 1135349,
-    "recentTop": [
-     "35 Scurrius",
-     "24 Tempoross",
-     "382k xp crafting",
-     "163k xp fishing",
-     "60k xp woodcutting"
-    ],
-    "longerTop": [
-     "62 Tempoross",
-     "38 Scurrius",
-     "3 Amoxliatl",
-     "558k xp crafting",
-     "411k xp fishing",
-     "60k xp woodcutting"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "bbycakes",
     "updatedAt": "2026-12-07T13:24:53.534Z",
     "lastChangedAt": "2026-12-07T06:59:40.831Z",
@@ -597,32 +572,29 @@
     "clogLonger": 1
    },
    {
-    "name": "wetcarr0t",
-    "updatedAt": "2026-12-07T13:24:39.415Z",
-    "lastChangedAt": "2026-12-07T13:24:39.415Z",
+    "name": "oDapperDano",
+    "updatedAt": "2026-12-07T13:24:37.165Z",
+    "lastChangedAt": "2026-12-07T13:24:37.165Z",
     "stale": false,
-    "recentXp": 600077,
-    "longerXp": 929836,
+    "recentXp": 626516,
+    "longerXp": 1135349,
     "recentTop": [
-     "35 Scurrius",
-     "5 General Graardor",
-     "4 Moons chests",
-     "3 Hueycoatl",
-     "375k xp crafting",
-     "131k xp strength",
-     "55k xp hitpoints"
+     "24 Tempoross",
+     "4 Scurrius",
+     "382k xp crafting",
+     "163k xp fishing",
+     "60k xp woodcutting"
     ],
     "longerTop": [
-     "44 Scurrius",
-     "20 Moons chests",
-     "5 General Graardor",
-     "3 Hueycoatl",
-     "489k xp crafting",
-     "218k xp strength",
-     "102k xp hitpoints"
+     "62 Tempoross",
+     "38 Scurrius",
+     "3 Amoxliatl",
+     "558k xp crafting",
+     "411k xp fishing",
+     "60k xp woodcutting"
     ],
-    "clogRecent": 1,
-    "clogLonger": 1
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "Koala Juice",
@@ -652,6 +624,34 @@
     "clogLonger": 6
    },
    {
+    "name": "wetcarr0t",
+    "updatedAt": "2026-12-07T13:24:39.415Z",
+    "lastChangedAt": "2026-12-07T13:24:39.415Z",
+    "stale": false,
+    "recentXp": 519875,
+    "longerXp": 929836,
+    "recentTop": [
+     "5 General Graardor",
+     "4 Moons chests",
+     "4 Scurrius",
+     "3 Hueycoatl",
+     "375k xp crafting",
+     "74k xp strength",
+     "35k xp hitpoints"
+    ],
+    "longerTop": [
+     "44 Scurrius",
+     "20 Moons chests",
+     "5 General Graardor",
+     "3 Hueycoatl",
+     "489k xp crafting",
+     "218k xp strength",
+     "102k xp hitpoints"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "air5wolf",
     "updatedAt": "2026-12-07T15:05:15.479Z",
     "lastChangedAt": "2026-12-07T15:05:15.479Z",
@@ -677,34 +677,6 @@
      "89k xp cooking"
     ],
     "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-07T13:52:00.972Z",
-    "lastChangedAt": "2026-12-07T13:52:00.972Z",
-    "stale": false,
-    "recentXp": 482219,
-    "longerXp": 1852088,
-    "recentTop": [
-     "49 Zulrah",
-     "41 General Graardor",
-     "34 Scurrius",
-     "26 Callisto",
-     "122k xp hitpoints",
-     "110k xp magic",
-     "82k xp ranged"
-    ],
-    "longerTop": [
-     "49 Zulrah",
-     "41 General Graardor",
-     "35 Scurrius",
-     "29 Amoxliatl",
-     "452k xp construction",
-     "305k xp farming",
-     "247k xp ranged"
-    ],
-    "clogRecent": 0,
     "clogLonger": 1
    },
    {
@@ -785,6 +757,34 @@
      "232k xp construction"
     ],
     "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-07T13:52:00.972Z",
+    "lastChangedAt": "2026-12-07T13:52:00.972Z",
+    "stale": false,
+    "recentXp": 385180,
+    "longerXp": 1852088,
+    "recentTop": [
+     "49 Zulrah",
+     "41 General Graardor",
+     "26 Callisto",
+     "4 Scurrius",
+     "108k xp magic",
+     "99k xp hitpoints",
+     "82k xp ranged"
+    ],
+    "longerTop": [
+     "49 Zulrah",
+     "41 General Graardor",
+     "35 Scurrius",
+     "29 Amoxliatl",
+     "452k xp construction",
+     "305k xp farming",
+     "247k xp ranged"
+    ],
+    "clogRecent": 0,
     "clogLonger": 1
    },
    {
@@ -3456,7 +3456,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "19 Scurrius"
+       "text": "8 Scurrius"
       },
       {
        "player": "kendarthe0rc",
@@ -3531,7 +3531,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "35 Scurrius"
+       "text": "4 Scurrius"
       },
       {
        "player": "Siehre",
@@ -3543,13 +3543,13 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "tracked",
-       "text": "34 Scurrius"
+       "text": "4 Scurrius"
       },
       {
        "player": "wetcarr0t",
        "window": "24h",
        "strength": "tracked",
-       "text": "35 Scurrius"
+       "text": "4 Scurrius"
       }
      ]
     }
