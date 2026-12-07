@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T10:10:32.000Z",
+ "generatedAt": "2026-12-07T10:20:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T10:10:32.000Z",
-   "end": "2026-12-07T10:10:32.000Z"
+   "start": "2026-12-06T10:20:32.000Z",
+   "end": "2026-12-07T10:20:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T10:10:32.000Z"
+   "end": "2026-12-07T10:20:32.000Z"
   }
  },
  "players": {
@@ -71,16 +71,16 @@
     "updatedAt": "2026-12-07T07:30:15.150Z",
     "lastChangedAt": "2026-12-07T07:30:15.150Z",
     "stale": false,
-    "recentXp": 1575996,
+    "recentXp": 1509931,
     "longerXp": 2225859,
     "recentTop": [
      "77 Chaos Fanatic",
-     "49 Commander Zilyana",
+     "35 Commander Zilyana",
      "32 Scurrius",
      "28 Hueycoatl",
      "417k xp firemaking",
-     "379k xp ranged",
-     "338k xp attack"
+     "338k xp attack",
+     "330k xp ranged"
     ],
     "longerTop": [
      "77 Chaos Fanatic",
@@ -99,15 +99,15 @@
     "updatedAt": "2026-12-06T19:34:28.332Z",
     "lastChangedAt": "2026-12-06T19:34:28.332Z",
     "stale": false,
-    "recentXp": 1047450,
+    "recentXp": 1003355,
     "longerXp": 1282522,
     "recentTop": [
      "35 Wintertodt",
      "14 Scurrius",
-     "9 GotR games",
+     "4 GotR games",
      "764k xp firemaking",
      "70k xp thieving",
-     "68k xp runecrafting"
+     "44k xp fletching"
     ],
     "longerTop": [
      "35 Wintertodt",
@@ -125,16 +125,16 @@
     "updatedAt": "2026-12-06T22:02:52.259Z",
     "lastChangedAt": "2026-12-06T22:02:52.259Z",
     "stale": false,
-    "recentXp": 1025313,
+    "recentXp": 988413,
     "longerXp": 2281748,
     "recentTop": [
      "24 Hueycoatl",
      "22 Wintertodt",
-     "17 GotR games",
+     "13 GotR games",
      "2 Scurrius",
      "469k xp firemaking",
      "131k xp thieving",
-     "114k xp runecrafting"
+     "83k xp runecrafting"
     ],
     "longerTop": [
      "24 Hueycoatl",
@@ -311,34 +311,6 @@
     "clogLonger": 10
    },
    {
-    "name": "dr loads",
-    "updatedAt": "2026-12-06T20:55:35.334Z",
-    "lastChangedAt": "2026-12-06T20:55:35.334Z",
-    "stale": false,
-    "recentXp": 607457,
-    "longerXp": 964168,
-    "recentTop": [
-     "113 Calvarion",
-     "26 General Graardor",
-     "8 Kree'arra",
-     "8 Wintertodt",
-     "220k xp strength",
-     "191k xp firemaking",
-     "104k xp hitpoints"
-    ],
-    "longerTop": [
-     "113 Calvarion",
-     "26 General Graardor",
-     "22 Phantom Muspah",
-     "21 Royal Titans",
-     "299k xp strength",
-     "199k xp hitpoints",
-     "191k xp firemaking"
-    ],
-    "clogRecent": 3,
-    "clogLonger": 4
-   },
-   {
     "name": "liymxd",
     "updatedAt": "2026-12-07T05:15:01.287Z",
     "lastChangedAt": "2026-12-07T05:15:01.287Z",
@@ -419,6 +391,32 @@
     ],
     "clogRecent": 1,
     "clogLonger": 3
+   },
+   {
+    "name": "dr loads",
+    "updatedAt": "2026-12-06T20:55:35.334Z",
+    "lastChangedAt": "2026-12-06T20:55:35.334Z",
+    "stale": false,
+    "recentXp": 232698,
+    "longerXp": 964168,
+    "recentTop": [
+     "8 Wintertodt",
+     "4 General Graardor",
+     "191k xp firemaking",
+     "15k xp fletching",
+     "14k xp strength"
+    ],
+    "longerTop": [
+     "113 Calvarion",
+     "26 General Graardor",
+     "22 Phantom Muspah",
+     "21 Royal Titans",
+     "299k xp strength",
+     "199k xp hitpoints",
+     "191k xp firemaking"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 4
    },
    {
     "name": "Bird Baff",
@@ -517,34 +515,6 @@
     "clogLonger": 0
    },
    {
-    "name": "bbycakes",
-    "updatedAt": "2026-12-07T06:59:40.831Z",
-    "lastChangedAt": "2026-12-07T06:59:40.831Z",
-    "stale": false,
-    "recentXp": 868678,
-    "longerXp": 868678,
-    "recentTop": [
-     "52 Duke Sucellus",
-     "26 Callisto",
-     "12 Scurrius",
-     "4 CoX",
-     "159k xp defence",
-     "152k xp hitpoints",
-     "151k xp prayer"
-    ],
-    "longerTop": [
-     "52 Duke Sucellus",
-     "26 Callisto",
-     "12 Scurrius",
-     "4 CoX",
-     "159k xp defence",
-     "152k xp hitpoints",
-     "151k xp prayer"
-    ],
-    "clogRecent": 4,
-    "clogLonger": 4
-   },
-   {
     "name": "J usti",
     "updatedAt": "2026-12-07T06:36:53.836Z",
     "lastChangedAt": "2026-12-07T06:36:53.836Z",
@@ -628,15 +598,43 @@
     "clogLonger": 1
    },
    {
+    "name": "bbycakes",
+    "updatedAt": "2026-12-07T06:59:40.831Z",
+    "lastChangedAt": "2026-12-07T06:59:40.831Z",
+    "stale": false,
+    "recentXp": 660700,
+    "longerXp": 868678,
+    "recentTop": [
+     "26 Callisto",
+     "12 Scurrius",
+     "4 CoX",
+     "2 Corrupted Gauntlet",
+     "151k xp prayer",
+     "111k xp ranged",
+     "103k xp hitpoints"
+    ],
+    "longerTop": [
+     "52 Duke Sucellus",
+     "26 Callisto",
+     "12 Scurrius",
+     "4 CoX",
+     "159k xp defence",
+     "152k xp hitpoints",
+     "151k xp prayer"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 4
+   },
+   {
     "name": "hoilmion",
     "updatedAt": "2026-12-07T07:56:08.317Z",
     "lastChangedAt": "2026-12-07T07:56:08.317Z",
     "stale": false,
-    "recentXp": 640159,
+    "recentXp": 630251,
     "longerXp": 857432,
     "recentTop": [
      "37 Moons chests",
-     "8 Tempoross",
+     "7 Tempoross",
      "209k xp strength",
      "188k xp woodcutting",
      "91k xp hitpoints"
@@ -711,7 +709,7 @@
     "updatedAt": "2026-12-07T07:39:13.636Z",
     "lastChangedAt": "2026-12-07T07:39:13.636Z",
     "stale": false,
-    "recentXp": 557046,
+    "recentXp": 525400,
     "longerXp": 1212067,
     "recentTop": [
      "52 Zulrah",
@@ -730,7 +728,7 @@
      "199k xp ranged",
      "129k xp hitpoints"
     ],
-    "clogRecent": 4,
+    "clogRecent": 3,
     "clogLonger": 6
    },
    {
@@ -1295,18 +1293,12 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 3,
-     "score": 3.9,
+     "score": 2.9,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
-      {
-       "player": "bbycakes",
-       "window": "24h",
-       "strength": "strong",
-       "text": "52 Duke Sucellus"
-      },
       {
        "player": "i like plant",
        "window": "24h",
@@ -1318,6 +1310,12 @@
        "window": "24h",
        "strength": "strong",
        "text": "4 Duke Sucellus"
+      },
+      {
+       "player": "bbycakes",
+       "window": "longer",
+       "strength": "strong",
+       "text": "52 Duke Sucellus"
       }
      ]
     }
@@ -1961,13 +1959,13 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
-       "text": "9 GotR games"
+       "text": "4 GotR games"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "17 GotR games"
+       "text": "13 GotR games"
       },
       {
        "player": "liymxd",
@@ -2489,19 +2487,13 @@
        "player": "Bubbasbeans",
        "window": "24h",
        "strength": "strong",
-       "text": "49 Commander Zilyana"
+       "text": "35 Commander Zilyana"
       },
       {
        "player": "dr loads",
        "window": "24h",
        "strength": "strong",
-       "text": "26 General Graardor"
-      },
-      {
-       "player": "dr loads",
-       "window": "24h",
-       "strength": "strong",
-       "text": "8 Kree'arra"
+       "text": "4 General Graardor"
       },
       {
        "player": "eileenie",
@@ -2689,9 +2681,9 @@
      ]
     },
     "green": {
-     "peopleNow": 9,
+     "peopleNow": 8,
      "peopleLonger": 12,
-     "score": 12.6,
+     "score": 11.6,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -2706,12 +2698,6 @@
        "window": "24h",
        "strength": "strong",
        "text": "15 Moons chests"
-      },
-      {
-       "player": "bbycakes",
-       "window": "24h",
-       "strength": "strong",
-       "text": "1 Moons chests"
       },
       {
        "player": "bestie grae",
@@ -2748,6 +2734,12 @@
        "window": "24h",
        "strength": "strong",
        "text": "4 Moons chests"
+      },
+      {
+       "player": "bbycakes",
+       "window": "longer",
+       "strength": "strong",
+       "text": "1 Moons chests"
       },
       {
        "player": "i like plant",
@@ -3036,7 +3028,7 @@
        "player": "Bubbasbeans",
        "window": "24h",
        "strength": "guess",
-       "text": "26k xp sailing"
+       "text": "22k xp sailing"
       },
       {
        "player": "kendarthe0rc",
@@ -3199,23 +3191,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 2,
-     "score": 2.6,
+     "score": 1.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
-      {
-       "player": "dr loads",
-       "window": "24h",
-       "strength": "strong",
-       "text": "113 Calvarion"
-      },
       {
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "strong",
        "text": "101 Calvarion"
+      },
+      {
+       "player": "dr loads",
+       "window": "longer",
+       "strength": "strong",
+       "text": "113 Calvarion"
       }
      ]
     },
@@ -3469,7 +3461,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "tracked",
-       "text": "51k xp crafting"
+       "text": "25k xp crafting"
       },
       {
        "player": "oDapperDano",
@@ -3627,7 +3619,7 @@
        "player": "hoilmion",
        "window": "24h",
        "strength": "tracked",
-       "text": "8 Tempoross"
+       "text": "7 Tempoross"
       },
       {
        "player": "oDapperDano",
