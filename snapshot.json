@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T23:40:32.000Z",
+ "generatedAt": "2026-12-07T23:50:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T23:40:32.000Z",
-   "end": "2026-12-07T23:40:32.000Z"
+   "start": "2026-12-06T23:50:34.000Z",
+   "end": "2026-12-07T23:50:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T23:40:32.000Z"
+   "end": "2026-12-07T23:50:34.000Z"
   }
  },
  "players": {
@@ -64,8 +64,8 @@
    },
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-07T20:37:15.968Z",
-    "lastChangedAt": "2026-12-07T20:37:15.968Z",
+    "updatedAt": "2026-12-07T23:42:54.410Z",
+    "lastChangedAt": "2026-12-07T23:42:54.410Z",
     "stale": false,
     "recentXp": 581363,
     "longerXp": 2598703,
@@ -87,8 +87,8 @@
      "384k xp ranged",
      "321k xp hitpoints"
     ],
-    "clogRecent": 3,
-    "clogLonger": 4
+    "clogRecent": 4,
+    "clogLonger": 5
    },
    {
     "name": "Mobbiinn",
@@ -144,15 +144,15 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-07T20:18:00.964Z",
-    "lastChangedAt": "2026-12-07T20:18:00.964Z",
+    "updatedAt": "2026-12-07T23:40:38.588Z",
+    "lastChangedAt": "2026-12-07T23:40:38.588Z",
     "stale": false,
-    "recentXp": 312984,
-    "longerXp": 2206184,
+    "recentXp": 373437,
+    "longerXp": 2266637,
     "recentTop": [
-     "289k xp woodcutting",
-     "7.4k xp thieving",
-     "6.7k xp hunter"
+     "341k xp woodcutting",
+     "12k xp hunter",
+     "7.4k xp thieving"
     ],
     "longerTop": [
      "17 Moons chests",
@@ -160,11 +160,36 @@
      "8 Wintertodt",
      "5 Scurrius",
      "540k xp farming",
-     "336k xp thieving",
-     "318k xp woodcutting"
+     "371k xp woodcutting",
+     "336k xp thieving"
     ],
     "clogRecent": 0,
     "clogLonger": 1
+   },
+   {
+    "name": "dr loads",
+    "updatedAt": "2026-12-07T23:46:12.257Z",
+    "lastChangedAt": "2026-12-07T23:46:12.257Z",
+    "stale": false,
+    "recentXp": 257458,
+    "longerXp": 1823988,
+    "recentTop": [
+     "8 Maggot King",
+     "103k xp strength",
+     "70k xp hitpoints",
+     "52k xp ranged"
+    ],
+    "longerTop": [
+     "113 Calvarion",
+     "26 General Graardor",
+     "22 Phantom Muspah",
+     "21 Royal Titans",
+     "628k xp strength",
+     "424k xp hitpoints",
+     "341k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 4
    },
    {
     "name": "IR0N RYAN",
@@ -218,41 +243,16 @@
     "clogLonger": 4
    },
    {
-    "name": "dr loads",
-    "updatedAt": "2026-12-07T23:28:08.041Z",
-    "lastChangedAt": "2026-12-07T23:28:08.041Z",
-    "stale": false,
-    "recentXp": 176190,
-    "longerXp": 1742720,
-    "recentTop": [
-     "3 Maggot King",
-     "69k xp strength",
-     "49k xp ranged",
-     "46k xp hitpoints"
-    ],
-    "longerTop": [
-     "113 Calvarion",
-     "26 General Graardor",
-     "22 Phantom Muspah",
-     "21 Royal Titans",
-     "594k xp strength",
-     "399k xp hitpoints",
-     "338k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 4
-   },
-   {
     "name": "Girt",
-    "updatedAt": "2026-12-07T22:22:55.885Z",
-    "lastChangedAt": "2026-12-07T06:54:20.021Z",
+    "updatedAt": "2026-12-07T23:42:45.705Z",
+    "lastChangedAt": "2026-12-07T23:42:45.705Z",
     "stale": false,
-    "recentXp": 147526,
-    "longerXp": 1566697,
+    "recentXp": 163565,
+    "longerXp": 1582736,
     "recentTop": [
      "1 Hespori",
      "97k xp farming",
-     "48k xp woodcutting",
+     "64k xp woodcutting",
      "876 xp defence"
     ],
     "longerTop": [
@@ -262,10 +262,10 @@
      "1 Hespori",
      "878k xp firemaking",
      "450k xp farming",
-     "88k xp woodcutting"
+     "104k xp woodcutting"
     ],
-    "clogRecent": 0,
-    "clogLonger": 1
+    "clogRecent": 1,
+    "clogLonger": 2
    },
    {
     "name": "kendarthe0rc",
@@ -590,30 +590,6 @@
     "clogLonger": 0
    },
    {
-    "name": "hoilmion",
-    "updatedAt": "2026-12-07T13:24:59.985Z",
-    "lastChangedAt": "2026-12-07T07:56:08.317Z",
-    "stale": false,
-    "recentXp": 358103,
-    "longerXp": 857432,
-    "recentTop": [
-     "16 Moons chests",
-     "188k xp woodcutting",
-     "88k xp strength",
-     "38k xp hitpoints"
-    ],
-    "longerTop": [
-     "37 Moons chests",
-     "35 Tempoross",
-     "5 GotR games",
-     "225k xp fishing",
-     "209k xp strength",
-     "188k xp woodcutting"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "PuruFS",
     "updatedAt": "2026-12-07T13:24:24.332Z",
     "lastChangedAt": "2026-12-07T13:24:24.332Z",
@@ -663,6 +639,30 @@
     ],
     "clogRecent": 0,
     "clogLonger": 4
+   },
+   {
+    "name": "hoilmion",
+    "updatedAt": "2026-12-07T13:24:59.985Z",
+    "lastChangedAt": "2026-12-07T07:56:08.317Z",
+    "stale": false,
+    "recentXp": 265052,
+    "longerXp": 857432,
+    "recentTop": [
+     "7 Moons chests",
+     "188k xp woodcutting",
+     "34k xp strength",
+     "17k xp hitpoints"
+    ],
+    "longerTop": [
+     "37 Moons chests",
+     "35 Tempoross",
+     "5 GotR games",
+     "225k xp fishing",
+     "209k xp strength",
+     "188k xp woodcutting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
    },
    {
     "name": "i like plant",
@@ -2146,7 +2146,7 @@
    "unit": "xp",
    "metric": "construction",
    "totals": {
-    "red": 44012,
+    "red": 46388,
     "green": 2064559
    }
   },
@@ -2195,7 +2195,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "guess",
-       "text": "48k xp woodcutting"
+       "text": "64k xp woodcutting"
       },
       {
        "player": "ImChill",
@@ -2213,7 +2213,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
-       "text": "289k xp woodcutting"
+       "text": "341k xp woodcutting"
       },
       {
        "player": "Bubbasbeans",
@@ -2741,7 +2741,7 @@
    "unit": "xp",
    "metric": "farming",
    "totals": {
-    "red": 3102399,
+    "red": 3102574,
     "green": 2333683
    }
   },
@@ -2809,7 +2809,7 @@
        "player": "hoilmion",
        "window": "24h",
        "strength": "strong",
-       "text": "16 Moons chests"
+       "text": "7 Moons chests"
       },
       {
        "player": "Siehre",
@@ -3680,7 +3680,7 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 79928,
+    "red": 80418,
     "green": 2112971
    }
   },
