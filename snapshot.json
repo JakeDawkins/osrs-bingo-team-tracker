@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T02:30:31.000Z",
+ "generatedAt": "2026-12-07T02:40:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T02:30:31.000Z",
-   "end": "2026-12-07T02:30:31.000Z"
+   "start": "2026-12-06T02:40:31.000Z",
+   "end": "2026-12-07T02:40:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T02:30:31.000Z"
+   "end": "2026-12-07T02:40:31.000Z"
   }
  },
  "players": {
@@ -371,34 +371,6 @@
     "clogLonger": 1
    },
    {
-    "name": "ImChill",
-    "updatedAt": "2026-12-06T22:50:53.976Z",
-    "lastChangedAt": "2026-12-06T22:50:53.976Z",
-    "stale": false,
-    "recentXp": 825755,
-    "longerXp": 733524,
-    "recentTop": [
-     "51 Giant Mole",
-     "26 Amoxliatl",
-     "19 Scurrius",
-     "19 Royal Titans",
-     "193k xp smithing",
-     "164k xp attack",
-     "122k xp hitpoints"
-    ],
-    "longerTop": [
-     "51 Giant Mole",
-     "19 Scurrius",
-     "19 Royal Titans",
-     "13 Barrows chests",
-     "193k xp smithing",
-     "119k xp ranged",
-     "99k xp hitpoints"
-    ],
-    "clogRecent": 3,
-    "clogLonger": 3
-   },
-   {
     "name": "Bird Baff",
     "updatedAt": "2026-12-06T19:32:22.281Z",
     "lastChangedAt": "2026-12-06T09:13:33.846Z",
@@ -423,6 +395,34 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
+   },
+   {
+    "name": "ImChill",
+    "updatedAt": "2026-12-06T22:50:53.976Z",
+    "lastChangedAt": "2026-12-06T22:50:53.976Z",
+    "stale": false,
+    "recentXp": 733524,
+    "longerXp": 733524,
+    "recentTop": [
+     "51 Giant Mole",
+     "19 Scurrius",
+     "19 Royal Titans",
+     "13 Barrows chests",
+     "193k xp smithing",
+     "119k xp ranged",
+     "99k xp hitpoints"
+    ],
+    "longerTop": [
+     "51 Giant Mole",
+     "19 Scurrius",
+     "19 Royal Titans",
+     "13 Barrows chests",
+     "193k xp smithing",
+     "119k xp ranged",
+     "99k xp hitpoints"
+    ],
+    "clogRecent": 3,
+    "clogLonger": 3
    },
    {
     "name": "Bubbasbeans",
@@ -617,7 +617,7 @@
     "updatedAt": "2026-12-07T02:18:12.640Z",
     "lastChangedAt": "2026-12-07T02:18:12.640Z",
     "stale": false,
-    "recentXp": 1107677,
+    "recentXp": 1107642,
     "longerXp": 1107642,
     "recentTop": [
      "62 Tempoross",
@@ -1798,9 +1798,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
+     "peopleNow": 3,
      "peopleLonger": 3,
-     "score": 4.9,
+     "score": 3.9,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1809,12 +1809,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "8 Amoxliatl"
-      },
-      {
-       "player": "ImChill",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "26 Amoxliatl"
       },
       {
        "player": "prae rafras",
