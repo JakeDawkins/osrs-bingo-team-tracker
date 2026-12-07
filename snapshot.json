@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T03:50:28.000Z",
+ "generatedAt": "2026-12-07T04:00:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T03:50:28.000Z",
-   "end": "2026-12-07T03:50:28.000Z"
+   "start": "2026-12-06T04:00:36.000Z",
+   "end": "2026-12-07T04:00:36.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T03:50:28.000Z"
+   "end": "2026-12-07T04:00:36.000Z"
   }
  },
  "players": {
@@ -180,13 +180,13 @@
    },
    {
     "name": "prae rafras",
-    "updatedAt": "2026-12-07T00:36:38.890Z",
-    "lastChangedAt": "2026-12-07T00:36:38.890Z",
+    "updatedAt": "2026-12-07T03:53:59.512Z",
+    "lastChangedAt": "2026-12-07T03:53:59.512Z",
     "stale": false,
-    "recentXp": 1639328,
-    "longerXp": 1639328,
+    "recentXp": 1707938,
+    "longerXp": 1707938,
     "recentTop": [
-     "38 Zalcano",
+     "84 Zalcano",
      "17 Wintertodt",
      "16 Amoxliatl",
      "14 Barrows chests",
@@ -195,7 +195,7 @@
      "243k xp thieving"
     ],
     "longerTop": [
-     "38 Zalcano",
+     "84 Zalcano",
      "17 Wintertodt",
      "16 Amoxliatl",
      "14 Barrows chests",
@@ -668,28 +668,28 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-07T01:59:23.834Z",
-    "lastChangedAt": "2026-12-06T22:02:31.295Z",
+    "updatedAt": "2026-12-07T03:50:53.791Z",
+    "lastChangedAt": "2026-12-07T03:50:53.791Z",
     "stale": false,
-    "recentXp": 997553,
-    "longerXp": 965544,
+    "recentXp": 1083497,
+    "longerXp": 1051488,
     "recentTop": [
-     "37 Corrupted Gauntlet",
+     "47 Corrupted Gauntlet",
      "33 Amoxliatl",
      "9 Phantom Muspah",
      "5 Duke Sucellus",
-     "184k xp ranged",
-     "166k xp farming",
-     "143k xp hitpoints"
+     "214k xp ranged",
+     "167k xp hitpoints",
+     "166k xp farming"
     ],
     "longerTop": [
-     "37 Corrupted Gauntlet",
+     "47 Corrupted Gauntlet",
      "33 Amoxliatl",
      "9 Phantom Muspah",
      "5 Duke Sucellus",
-     "184k xp ranged",
-     "166k xp farming",
-     "143k xp hitpoints"
+     "214k xp ranged",
+     "167k xp hitpoints",
+     "166k xp farming"
     ],
     "clogRecent": 0,
     "clogLonger": 0
@@ -1545,7 +1545,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "strong",
-       "text": "38 Zalcano"
+       "text": "84 Zalcano"
       }
      ]
     },
@@ -2616,7 +2616,7 @@
    "metric": "farming",
    "totals": {
     "red": 3019343,
-    "green": 2324391
+    "green": 2324448
    }
   },
   {
@@ -2837,7 +2837,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "tracked",
-       "text": "231k xp smithing"
+       "text": "243k xp smithing"
       },
       {
        "player": "surelythiskc",
@@ -2864,7 +2864,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "tracked",
-       "text": "24k xp smithing"
+       "text": "26k xp smithing"
       },
       {
        "player": "J usti",
@@ -2909,8 +2909,8 @@
    "unit": "xp",
    "metric": "smithing",
    "totals": {
-    "red": 1620906,
-    "green": 1570260
+    "red": 1632616,
+    "green": 1571760
    }
   },
   {
@@ -2947,7 +2947,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "strong",
-       "text": "37 Corrupted Gauntlet"
+       "text": "47 Corrupted Gauntlet"
       },
       {
        "player": "Koala Juice",
@@ -3350,7 +3350,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "tracked",
-       "text": "135k xp crafting"
+       "text": "137k xp crafting"
       },
       {
        "player": "Koala Juice",
@@ -3390,7 +3390,7 @@
    "metric": "crafting",
    "totals": {
     "red": 72860,
-    "green": 2104931
+    "green": 2106431
    }
   },
   {
