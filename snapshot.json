@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T06:50:32.000Z",
+ "generatedAt": "2026-12-07T07:00:39.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T06:50:32.000Z",
-   "end": "2026-12-07T06:50:32.000Z"
+   "start": "2026-12-06T07:00:39.000Z",
+   "end": "2026-12-07T07:00:39.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T06:50:32.000Z"
+   "end": "2026-12-07T07:00:39.000Z"
   }
  },
  "players": {
@@ -123,6 +123,33 @@
     "clogLonger": 2
    },
    {
+    "name": "Girt",
+    "updatedAt": "2026-12-07T06:54:20.021Z",
+    "lastChangedAt": "2026-12-07T06:54:20.021Z",
+    "stale": false,
+    "recentXp": 1157588,
+    "longerXp": 1566697,
+    "recentTop": [
+     "45 Wintertodt",
+     "7 Scurrius",
+     "1 Hespori",
+     "878k xp firemaking",
+     "97k xp farming",
+     "88k xp woodcutting"
+    ],
+    "longerTop": [
+     "45 Wintertodt",
+     "7 Barrows chests",
+     "7 Scurrius",
+     "1 Hespori",
+     "878k xp firemaking",
+     "450k xp farming",
+     "88k xp woodcutting"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "eileenie",
     "updatedAt": "2026-12-07T03:37:22.465Z",
     "lastChangedAt": "2026-12-07T03:37:22.465Z",
@@ -144,33 +171,6 @@
      "640k xp thieving",
      "232k xp agility",
      "198k xp ranged"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
-    "name": "Girt",
-    "updatedAt": "2026-12-07T05:48:51.587Z",
-    "lastChangedAt": "2026-12-07T05:48:51.587Z",
-    "stale": false,
-    "recentXp": 1121795,
-    "longerXp": 1530904,
-    "recentTop": [
-     "45 Wintertodt",
-     "7 Scurrius",
-     "1 Hespori",
-     "878k xp firemaking",
-     "95k xp farming",
-     "59k xp fletching"
-    ],
-    "longerTop": [
-     "45 Wintertodt",
-     "7 Barrows chests",
-     "7 Scurrius",
-     "1 Hespori",
-     "878k xp firemaking",
-     "448k xp farming",
-     "59k xp fletching"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -586,6 +586,34 @@
     "clogLonger": 2
    },
    {
+    "name": "Koala Juice",
+    "updatedAt": "2026-12-07T06:54:41.246Z",
+    "lastChangedAt": "2026-12-07T06:54:41.246Z",
+    "stale": false,
+    "recentXp": 1133751,
+    "longerXp": 1194398,
+    "recentTop": [
+     "52 Zulrah",
+     "9 Corrupted Gauntlet",
+     "8 Moons chests",
+     "2 ToA",
+     "410k xp smithing",
+     "188k xp ranged",
+     "110k xp construction"
+    ],
+    "longerTop": [
+     "52 Zulrah",
+     "19 Amoxliatl",
+     "9 Moons chests",
+     "9 Corrupted Gauntlet",
+     "410k xp smithing",
+     "188k xp ranged",
+     "125k xp hitpoints"
+    ],
+    "clogRecent": 4,
+    "clogLonger": 6
+   },
+   {
     "name": "oDapperDano",
     "updatedAt": "2026-12-07T03:17:42.770Z",
     "lastChangedAt": "2026-12-07T03:17:42.770Z",
@@ -633,34 +661,6 @@
     "clogLonger": 0
    },
    {
-    "name": "Koala Juice",
-    "updatedAt": "2026-12-07T04:16:34.243Z",
-    "lastChangedAt": "2026-12-07T04:16:34.243Z",
-    "stale": false,
-    "recentXp": 980811,
-    "longerXp": 1041458,
-    "recentTop": [
-     "18 Zulrah",
-     "9 Corrupted Gauntlet",
-     "8 Moons chests",
-     "1 ToA",
-     "410k xp smithing",
-     "110k xp construction",
-     "103k xp thieving"
-    ],
-    "longerTop": [
-     "19 Amoxliatl",
-     "18 Zulrah",
-     "9 Moons chests",
-     "9 Corrupted Gauntlet",
-     "410k xp smithing",
-     "119k xp strength",
-     "110k xp construction"
-    ],
-    "clogRecent": 4,
-    "clogLonger": 6
-   },
-   {
     "name": "wetcarr0t",
     "updatedAt": "2026-12-06T22:06:58.877Z",
     "lastChangedAt": "2026-12-06T22:06:58.877Z",
@@ -689,6 +689,60 @@
     "clogLonger": 1
    },
    {
+    "name": "bbycakes",
+    "updatedAt": "2026-12-07T06:59:40.831Z",
+    "lastChangedAt": "2026-12-07T06:59:40.831Z",
+    "stale": false,
+    "recentXp": 868678,
+    "longerXp": 868678,
+    "recentTop": [
+     "52 Duke Sucellus",
+     "26 Callisto",
+     "12 Scurrius",
+     "4 CoX",
+     "159k xp defence",
+     "152k xp hitpoints",
+     "151k xp prayer"
+    ],
+    "longerTop": [
+     "52 Duke Sucellus",
+     "26 Callisto",
+     "12 Scurrius",
+     "4 CoX",
+     "159k xp defence",
+     "152k xp hitpoints",
+     "151k xp prayer"
+    ],
+    "clogRecent": 4,
+    "clogLonger": 4
+   },
+   {
+    "name": "i like plant",
+    "updatedAt": "2026-12-07T06:53:23.668Z",
+    "lastChangedAt": "2026-12-07T06:53:23.668Z",
+    "stale": false,
+    "recentXp": 756504,
+    "longerXp": 1128528,
+    "recentTop": [
+     "52 Corrupted Gauntlet",
+     "10 Duke Sucellus",
+     "162k xp ranged",
+     "137k xp crafting",
+     "136k xp hitpoints"
+    ],
+    "longerTop": [
+     "54 Corrupted Gauntlet",
+     "33 Amoxliatl",
+     "10 Duke Sucellus",
+     "9 Phantom Muspah",
+     "233k xp ranged",
+     "187k xp hitpoints",
+     "166k xp farming"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "hoilmion",
     "updatedAt": "2026-12-07T05:13:16.384Z",
     "lastChangedAt": "2026-12-07T05:13:16.384Z",
@@ -713,60 +767,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
-   },
-   {
-    "name": "i like plant",
-    "updatedAt": "2026-12-07T06:21:05.665Z",
-    "lastChangedAt": "2026-12-07T06:21:05.665Z",
-    "stale": false,
-    "recentXp": 738000,
-    "longerXp": 1110024,
-    "recentTop": [
-     "52 Corrupted Gauntlet",
-     "5 Duke Sucellus",
-     "162k xp ranged",
-     "137k xp crafting",
-     "132k xp hitpoints"
-    ],
-    "longerTop": [
-     "54 Corrupted Gauntlet",
-     "33 Amoxliatl",
-     "9 Phantom Muspah",
-     "5 Duke Sucellus",
-     "233k xp ranged",
-     "183k xp hitpoints",
-     "166k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
-    "name": "bbycakes",
-    "updatedAt": "2026-12-07T03:10:24.929Z",
-    "lastChangedAt": "2026-12-07T03:10:24.929Z",
-    "stale": false,
-    "recentXp": 681102,
-    "longerXp": 681102,
-    "recentTop": [
-     "52 Duke Sucellus",
-     "26 Callisto",
-     "12 Scurrius",
-     "4 CoX",
-     "157k xp defence",
-     "151k xp prayer",
-     "105k xp hitpoints"
-    ],
-    "longerTop": [
-     "52 Duke Sucellus",
-     "26 Callisto",
-     "12 Scurrius",
-     "4 CoX",
-     "157k xp defence",
-     "151k xp prayer",
-     "105k xp hitpoints"
-    ],
-    "clogRecent": 4,
-    "clogLonger": 4
    },
    {
     "name": "langilly",
@@ -1009,8 +1009,8 @@
    "unit": "xp",
    "metric": "agility",
    "totals": {
-    "red": 1855558,
-    "green": 3449
+    "red": 1855629,
+    "green": 3454
    }
   },
   {
@@ -1300,7 +1300,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "strong",
-       "text": "5 Duke Sucellus"
+       "text": "10 Duke Sucellus"
       },
       {
        "player": "langilly",
@@ -1693,7 +1693,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "partial",
-       "text": "18 Zulrah"
+       "text": "52 Zulrah"
       },
       {
        "player": "VitamineMe",
@@ -2081,7 +2081,7 @@
    "metric": "construction",
    "totals": {
     "red": 34767,
-    "green": 2058415
+    "green": 2058455
    }
   },
   {
@@ -2129,7 +2129,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "guess",
-       "text": "55k xp woodcutting"
+       "text": "88k xp woodcutting"
       },
       {
        "player": "IR0N RYAN",
@@ -2530,7 +2530,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "95k xp farming"
+       "text": "97k xp farming"
       },
       {
        "player": "DiscoSnail",
@@ -2614,8 +2614,8 @@
    "unit": "xp",
    "metric": "farming",
    "totals": {
-    "red": 3045441,
-    "green": 2324831
+    "red": 3048044,
+    "green": 2324877
    }
   },
   {
@@ -2915,7 +2915,7 @@
    "metric": "smithing",
    "totals": {
     "red": 1636776,
-    "green": 1576250
+    "green": 1576955
    }
   },
   {
@@ -2942,12 +2942,18 @@
      ]
     },
     "green": {
-     "peopleNow": 3,
-     "peopleLonger": 3,
-     "score": 3.9,
+     "peopleNow": 4,
+     "peopleLonger": 4,
+     "score": 5.2,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
+      {
+       "player": "bbycakes",
+       "window": "24h",
+       "strength": "strong",
+       "text": "2 Corrupted Gauntlet"
+      },
       {
        "player": "i like plant",
        "window": "24h",
@@ -3062,7 +3068,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "strong",
-       "text": "18 Zulrah"
+       "text": "52 Zulrah"
       },
       {
        "player": "VitamineMe",
@@ -3206,11 +3212,11 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 2.6,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 3.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "alpheta314",
@@ -3219,10 +3225,16 @@
        "text": "10 ToA expert"
       },
       {
+       "player": "bbycakes",
+       "window": "24h",
+       "strength": "strong",
+       "text": "2 ToA expert"
+      },
+      {
        "player": "Koala Juice",
        "window": "24h",
        "strength": "strong",
-       "text": "1 ToA"
+       "text": "2 ToA"
       }
      ]
     }
@@ -3380,7 +3392,7 @@
        "player": "bbycakes",
        "window": "24h",
        "strength": "tracked",
-       "text": "61k xp crafting"
+       "text": "62k xp crafting"
       },
       {
        "player": "Darrow Sins",
@@ -3432,7 +3444,7 @@
    "metric": "crafting",
    "totals": {
     "red": 72860,
-    "green": 2107721
+    "green": 2108426
    }
   },
   {
