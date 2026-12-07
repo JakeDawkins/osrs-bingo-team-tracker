@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T13:10:33.000Z",
+ "generatedAt": "2026-12-07T13:20:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T13:10:33.000Z",
-   "end": "2026-12-07T13:10:33.000Z"
+   "start": "2026-12-06T13:20:36.000Z",
+   "end": "2026-12-07T13:20:36.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T13:10:33.000Z"
+   "end": "2026-12-07T13:20:36.000Z"
   }
  },
  "players": {
@@ -121,34 +121,6 @@
     "clogLonger": 0
    },
    {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T22:02:52.259Z",
-    "lastChangedAt": "2026-12-06T22:02:52.259Z",
-    "stale": false,
-    "recentXp": 875535,
-    "longerXp": 2281748,
-    "recentTop": [
-     "24 Hueycoatl",
-     "22 Wintertodt",
-     "2 Scurrius",
-     "2 GotR games",
-     "469k xp firemaking",
-     "99k xp thieving",
-     "52k xp hitpoints"
-    ],
-    "longerTop": [
-     "24 Hueycoatl",
-     "22 Wintertodt",
-     "19 GotR games",
-     "2 Scurrius",
-     "469k xp firemaking",
-     "281k xp thieving",
-     "248k xp smithing"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 2
-   },
-   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-07T06:16:12.464Z",
     "lastChangedAt": "2026-12-07T06:16:12.464Z",
@@ -177,32 +149,32 @@
     "clogLonger": 1
    },
    {
-    "name": "matut0",
-    "updatedAt": "2026-12-07T03:39:38.898Z",
-    "lastChangedAt": "2026-12-07T03:39:38.898Z",
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-06T22:02:52.259Z",
+    "lastChangedAt": "2026-12-06T22:02:52.259Z",
     "stale": false,
-    "recentXp": 834619,
-    "longerXp": 1893200,
+    "recentXp": 867290,
+    "longerXp": 2281748,
     "recentTop": [
-     "17 Moons chests",
-     "8 Wintertodt",
-     "5 Scurrius",
-     "2 GotR games",
-     "329k xp thieving",
-     "169k xp firemaking",
-     "82k xp strength"
+     "24 Hueycoatl",
+     "22 Wintertodt",
+     "2 Scurrius",
+     "1 GotR games",
+     "469k xp firemaking",
+     "99k xp thieving",
+     "52k xp hitpoints"
     ],
     "longerTop": [
-     "17 Moons chests",
-     "11 GotR games",
-     "8 Wintertodt",
-     "5 Scurrius",
-     "534k xp farming",
-     "329k xp thieving",
-     "244k xp smithing"
+     "24 Hueycoatl",
+     "22 Wintertodt",
+     "19 GotR games",
+     "2 Scurrius",
+     "469k xp firemaking",
+     "281k xp thieving",
+     "248k xp smithing"
     ],
-    "clogRecent": 1,
-    "clogLonger": 1
+    "clogRecent": 2,
+    "clogLonger": 2
    },
    {
     "name": "DiscoSnail",
@@ -228,6 +200,34 @@
     ],
     "clogRecent": 3,
     "clogLonger": 10
+   },
+   {
+    "name": "matut0",
+    "updatedAt": "2026-12-07T03:39:38.898Z",
+    "lastChangedAt": "2026-12-07T03:39:38.898Z",
+    "stale": false,
+    "recentXp": 826013,
+    "longerXp": 1893200,
+    "recentTop": [
+     "17 Moons chests",
+     "8 Wintertodt",
+     "5 Scurrius",
+     "1 GotR games",
+     "329k xp thieving",
+     "169k xp firemaking",
+     "82k xp strength"
+    ],
+    "longerTop": [
+     "17 Moons chests",
+     "11 GotR games",
+     "8 Wintertodt",
+     "5 Scurrius",
+     "534k xp farming",
+     "329k xp thieving",
+     "244k xp smithing"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "Girt",
@@ -1959,13 +1959,13 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "2 GotR games"
+       "text": "1 GotR games"
       },
       {
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "2 GotR games"
+       "text": "1 GotR games"
       },
       {
        "player": "DiscoSnail",
