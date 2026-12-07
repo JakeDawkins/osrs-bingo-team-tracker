@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T16:30:39.000Z",
+ "generatedAt": "2026-12-07T16:40:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T16:30:39.000Z",
-   "end": "2026-12-07T16:30:39.000Z"
+   "start": "2026-12-06T16:40:33.000Z",
+   "end": "2026-12-07T16:40:33.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T16:30:39.000Z"
+   "end": "2026-12-07T16:40:33.000Z"
   }
  },
  "players": {
@@ -68,18 +68,18 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-07T16:03:30.047Z",
-    "lastChangedAt": "2026-12-07T16:03:30.047Z",
+    "updatedAt": "2026-12-07T16:32:56.369Z",
+    "lastChangedAt": "2026-12-07T16:32:56.369Z",
     "stale": false,
-    "recentXp": 1068438,
-    "longerXp": 2667688,
+    "recentXp": 1088250,
+    "longerXp": 2687500,
     "recentTop": [
      "24 Hueycoatl",
      "22 Wintertodt",
      "6 Moons chests",
      "2 Scurrius",
      "469k xp firemaking",
-     "333k xp woodcutting",
+     "352k xp woodcutting",
      "57k xp attack"
     ],
     "longerTop": [
@@ -88,24 +88,24 @@
      "19 GotR games",
      "6 Moons chests",
      "469k xp firemaking",
-     "333k xp woodcutting",
-     "284k xp thieving"
+     "352k xp woodcutting",
+     "285k xp thieving"
     ],
     "clogRecent": 4,
     "clogLonger": 4
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-07T13:26:30.054Z",
-    "lastChangedAt": "2026-12-07T13:03:35.757Z",
+    "updatedAt": "2026-12-07T16:40:27.071Z",
+    "lastChangedAt": "2026-12-07T16:40:27.071Z",
     "stale": false,
-    "recentXp": 834392,
-    "longerXp": 2339265,
+    "recentXp": 854290,
+    "longerXp": 2359163,
     "recentTop": [
      "11 Wintertodt",
      "223k xp firemaking",
-     "171k xp defence",
-     "171k xp ranged"
+     "176k xp ranged",
+     "176k xp defence"
     ],
     "longerTop": [
      "43 Giant Mole",
@@ -259,33 +259,6 @@
     "clogLonger": 0
    },
    {
-    "name": "Girt",
-    "updatedAt": "2026-12-07T13:26:08.954Z",
-    "lastChangedAt": "2026-12-07T06:54:20.021Z",
-    "stale": false,
-    "recentXp": 536100,
-    "longerXp": 1566697,
-    "recentTop": [
-     "16 Wintertodt",
-     "7 Scurrius",
-     "1 Hespori",
-     "322k xp firemaking",
-     "97k xp farming",
-     "63k xp woodcutting"
-    ],
-    "longerTop": [
-     "45 Wintertodt",
-     "7 Barrows chests",
-     "7 Scurrius",
-     "1 Hespori",
-     "878k xp firemaking",
-     "450k xp farming",
-     "88k xp woodcutting"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "matut0",
     "updatedAt": "2026-12-07T16:08:15.991Z",
     "lastChangedAt": "2026-12-07T16:08:15.991Z",
@@ -308,6 +281,33 @@
      "537k xp farming",
      "331k xp thieving",
      "244k xp smithing"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
+    "name": "Girt",
+    "updatedAt": "2026-12-07T13:26:08.954Z",
+    "lastChangedAt": "2026-12-07T06:54:20.021Z",
+    "stale": false,
+    "recentXp": 448090,
+    "longerXp": 1566697,
+    "recentTop": [
+     "12 Wintertodt",
+     "7 Scurrius",
+     "1 Hespori",
+     "244k xp firemaking",
+     "97k xp farming",
+     "59k xp woodcutting"
+    ],
+    "longerTop": [
+     "45 Wintertodt",
+     "7 Barrows chests",
+     "7 Scurrius",
+     "1 Hespori",
+     "878k xp firemaking",
+     "450k xp farming",
+     "88k xp woodcutting"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -341,24 +341,24 @@
    },
    {
     "name": "eileenie",
-    "updatedAt": "2026-12-07T13:26:27.324Z",
-    "lastChangedAt": "2026-12-07T07:28:57.026Z",
+    "updatedAt": "2026-12-07T16:32:38.235Z",
+    "lastChangedAt": "2026-12-07T16:32:38.235Z",
     "stale": false,
-    "recentXp": 249559,
-    "longerXp": 1711983,
+    "recentXp": 321866,
+    "longerXp": 1784290,
     "recentTop": [
-     "59 Commander Zilyana",
-     "187k xp ranged",
-     "62k xp hitpoints",
-     "715 xp magic"
+     "77 Commander Zilyana",
+     "241k xp ranged",
+     "80k xp hitpoints",
+     "845 xp magic"
     ],
     "longerTop": [
-     "97 Commander Zilyana",
+     "115 Commander Zilyana",
      "33 Royal Titans",
      "12 GotR games",
      "1 Barrows chests",
      "640k xp thieving",
-     "338k xp ranged",
+     "392k xp ranged",
      "232k xp agility"
     ],
     "clogRecent": 1,
@@ -1039,7 +1039,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "16 Wintertodt"
+       "text": "12 Wintertodt"
       },
       {
        "player": "IR0N RYAN",
@@ -1133,7 +1133,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "93k xp slayer"
+       "text": "96k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1261,7 +1261,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "93k xp slayer"
+       "text": "96k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1831,7 +1831,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "tracked",
-       "text": "284k xp thieving"
+       "text": "285k xp thieving"
       },
       {
        "player": "matut0",
@@ -1879,7 +1879,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 2027048,
+    "red": 2028140,
     "green": 205844
    }
   },
@@ -2212,7 +2212,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "guess",
-       "text": "63k xp woodcutting"
+       "text": "59k xp woodcutting"
       },
       {
        "player": "IR0N RYAN",
@@ -2224,7 +2224,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "333k xp woodcutting"
+       "text": "352k xp woodcutting"
       },
       {
        "player": "liymxd",
@@ -2394,7 +2394,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "284k xp thieving"
+       "text": "285k xp thieving"
       },
       {
        "player": "matut0",
@@ -2586,7 +2586,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "strong",
-       "text": "59 Commander Zilyana"
+       "text": "77 Commander Zilyana"
       },
       {
        "player": "Bubbasbeans",
@@ -2887,7 +2887,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "93k xp slayer"
+       "text": "96k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -3683,7 +3683,7 @@
        "player": "kendarthe0rc",
        "window": "longer",
        "strength": "guess",
-       "text": "284k xp thieving"
+       "text": "285k xp thieving"
       },
       {
        "player": "matut0",
