@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T13:00:42.000Z",
+ "generatedAt": "2026-12-07T13:10:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T13:00:42.000Z",
-   "end": "2026-12-07T13:00:42.000Z"
+   "start": "2026-12-06T13:10:33.000Z",
+   "end": "2026-12-07T13:10:33.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T13:00:42.000Z"
+   "end": "2026-12-07T13:10:33.000Z"
   }
  },
  "players": {
@@ -99,12 +99,12 @@
     "updatedAt": "2026-12-06T19:34:28.332Z",
     "lastChangedAt": "2026-12-06T19:34:28.332Z",
     "stale": false,
-    "recentXp": 1003355,
+    "recentXp": 986728,
     "longerXp": 1282522,
     "recentTop": [
      "35 Wintertodt",
      "14 Scurrius",
-     "4 GotR games",
+     "2 GotR games",
      "764k xp firemaking",
      "70k xp thieving",
      "44k xp fletching"
@@ -125,13 +125,13 @@
     "updatedAt": "2026-12-06T22:02:52.259Z",
     "lastChangedAt": "2026-12-06T22:02:52.259Z",
     "stale": false,
-    "recentXp": 898764,
+    "recentXp": 875535,
     "longerXp": 2281748,
     "recentTop": [
      "24 Hueycoatl",
      "22 Wintertodt",
-     "5 GotR games",
      "2 Scurrius",
+     "2 GotR games",
      "469k xp firemaking",
      "99k xp thieving",
      "52k xp hitpoints"
@@ -181,13 +181,13 @@
     "updatedAt": "2026-12-07T03:39:38.898Z",
     "lastChangedAt": "2026-12-07T03:39:38.898Z",
     "stale": false,
-    "recentXp": 853067,
+    "recentXp": 834619,
     "longerXp": 1893200,
     "recentTop": [
      "17 Moons chests",
      "8 Wintertodt",
      "5 Scurrius",
-     "4 GotR games",
+     "2 GotR games",
      "329k xp thieving",
      "169k xp firemaking",
      "82k xp strength"
@@ -206,16 +206,16 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-07T12:46:26.595Z",
-    "lastChangedAt": "2026-12-07T11:10:49.982Z",
+    "updatedAt": "2026-12-07T13:03:35.757Z",
+    "lastChangedAt": "2026-12-07T13:03:35.757Z",
     "stale": false,
-    "recentXp": 800788,
-    "longerXp": 2305661,
+    "recentXp": 834392,
+    "longerXp": 2339265,
     "recentTop": [
      "11 Wintertodt",
      "223k xp firemaking",
-     "163k xp defence",
-     "160k xp ranged"
+     "171k xp defence",
+     "171k xp ranged"
     ],
     "longerTop": [
      "43 Giant Mole",
@@ -289,12 +289,12 @@
     "updatedAt": "2026-12-07T07:28:57.026Z",
     "lastChangedAt": "2026-12-07T07:28:57.026Z",
     "stale": false,
-    "recentXp": 694806,
+    "recentXp": 614098,
     "longerXp": 1711983,
     "recentTop": [
      "97 Commander Zilyana",
-     "299k xp thieving",
      "295k xp ranged",
+     "218k xp thieving",
      "98k xp hitpoints"
     ],
     "longerTop": [
@@ -1128,7 +1128,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "87k xp slayer"
+       "text": "93k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1249,7 +1249,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "87k xp slayer"
+       "text": "93k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1757,7 +1757,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "tracked",
-       "text": "299k xp thieving"
+       "text": "218k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -1953,19 +1953,19 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
-       "text": "4 GotR games"
+       "text": "2 GotR games"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "5 GotR games"
+       "text": "2 GotR games"
       },
       {
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "4 GotR games"
+       "text": "2 GotR games"
       },
       {
        "player": "DiscoSnail",
@@ -2289,7 +2289,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "299k xp thieving"
+       "text": "218k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -2794,7 +2794,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "87k xp slayer"
+       "text": "93k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -3523,7 +3523,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "299k xp thieving"
+       "text": "218k xp thieving"
       },
       {
        "player": "IR0N RYAN",
