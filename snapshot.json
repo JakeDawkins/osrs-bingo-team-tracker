@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T06:20:32.000Z",
+ "generatedAt": "2026-12-07T06:30:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T06:20:32.000Z",
-   "end": "2026-12-07T06:20:32.000Z"
+   "start": "2026-12-06T06:30:28.000Z",
+   "end": "2026-12-07T06:30:28.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T06:20:32.000Z"
+   "end": "2026-12-07T06:30:28.000Z"
   }
  },
  "players": {
@@ -123,62 +123,6 @@
     "clogLonger": 2
    },
    {
-    "name": "matut0",
-    "updatedAt": "2026-12-07T03:39:38.898Z",
-    "lastChangedAt": "2026-12-07T03:39:38.898Z",
-    "stale": false,
-    "recentXp": 1165842,
-    "longerXp": 1893200,
-    "recentTop": [
-     "17 Moons chests",
-     "11 GotR games",
-     "8 Wintertodt",
-     "5 Scurrius",
-     "329k xp thieving",
-     "244k xp smithing",
-     "169k xp firemaking"
-    ],
-    "longerTop": [
-     "17 Moons chests",
-     "11 GotR games",
-     "8 Wintertodt",
-     "5 Scurrius",
-     "534k xp farming",
-     "329k xp thieving",
-     "244k xp smithing"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
-    "name": "Girt",
-    "updatedAt": "2026-12-07T05:48:51.587Z",
-    "lastChangedAt": "2026-12-07T05:48:51.587Z",
-    "stale": false,
-    "recentXp": 1149135,
-    "longerXp": 1530904,
-    "recentTop": [
-     "45 Wintertodt",
-     "7 Barrows chests",
-     "7 Scurrius",
-     "1 Hespori",
-     "878k xp firemaking",
-     "95k xp farming",
-     "59k xp fletching"
-    ],
-    "longerTop": [
-     "45 Wintertodt",
-     "7 Barrows chests",
-     "7 Scurrius",
-     "1 Hespori",
-     "878k xp firemaking",
-     "448k xp farming",
-     "59k xp fletching"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "eileenie",
     "updatedAt": "2026-12-07T03:37:22.465Z",
     "lastChangedAt": "2026-12-07T03:37:22.465Z",
@@ -200,6 +144,33 @@
      "640k xp thieving",
      "232k xp agility",
      "198k xp ranged"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
+    "name": "Girt",
+    "updatedAt": "2026-12-07T05:48:51.587Z",
+    "lastChangedAt": "2026-12-07T05:48:51.587Z",
+    "stale": false,
+    "recentXp": 1121795,
+    "longerXp": 1530904,
+    "recentTop": [
+     "45 Wintertodt",
+     "7 Scurrius",
+     "1 Hespori",
+     "878k xp firemaking",
+     "95k xp farming",
+     "59k xp fletching"
+    ],
+    "longerTop": [
+     "45 Wintertodt",
+     "7 Barrows chests",
+     "7 Scurrius",
+     "1 Hespori",
+     "878k xp firemaking",
+     "448k xp farming",
+     "59k xp fletching"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -257,6 +228,34 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "matut0",
+    "updatedAt": "2026-12-07T03:39:38.898Z",
+    "lastChangedAt": "2026-12-07T03:39:38.898Z",
+    "stale": false,
+    "recentXp": 998928,
+    "longerXp": 1893200,
+    "recentTop": [
+     "17 Moons chests",
+     "11 GotR games",
+     "8 Wintertodt",
+     "5 Scurrius",
+     "329k xp thieving",
+     "169k xp firemaking",
+     "89k xp runecrafting"
+    ],
+    "longerTop": [
+     "17 Moons chests",
+     "11 GotR games",
+     "8 Wintertodt",
+     "5 Scurrius",
+     "534k xp farming",
+     "329k xp thieving",
+     "244k xp smithing"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "Mobbiinn",
@@ -505,34 +504,6 @@
     "clogLonger": 4
    },
    {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-06T22:50:37.541Z",
-    "lastChangedAt": "2026-12-06T22:50:37.541Z",
-    "stale": false,
-    "recentXp": 1424182,
-    "longerXp": 1822085,
-    "recentTop": [
-     "49 Zulrah",
-     "41 General Graardor",
-     "35 Scurrius",
-     "26 Callisto",
-     "452k xp construction",
-     "239k xp ranged",
-     "185k xp hitpoints"
-    ],
-    "longerTop": [
-     "49 Zulrah",
-     "41 General Graardor",
-     "35 Scurrius",
-     "29 Amoxliatl",
-     "452k xp construction",
-     "305k xp farming",
-     "239k xp ranged"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "J usti",
     "updatedAt": "2026-12-07T04:04:07.648Z",
     "lastChangedAt": "2026-12-07T04:04:07.648Z",
@@ -559,6 +530,34 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-06T22:50:37.541Z",
+    "lastChangedAt": "2026-12-06T22:50:37.541Z",
+    "stale": false,
+    "recentXp": 1233056,
+    "longerXp": 1822085,
+    "recentTop": [
+     "49 Zulrah",
+     "41 General Graardor",
+     "35 Scurrius",
+     "26 Callisto",
+     "452k xp construction",
+     "157k xp crafting",
+     "140k xp magic"
+    ],
+    "longerTop": [
+     "49 Zulrah",
+     "41 General Graardor",
+     "35 Scurrius",
+     "29 Amoxliatl",
+     "452k xp construction",
+     "305k xp farming",
+     "239k xp ranged"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "alpheta314",
@@ -690,33 +689,6 @@
     "clogLonger": 1
    },
    {
-    "name": "i like plant",
-    "updatedAt": "2026-12-07T05:02:31.843Z",
-    "lastChangedAt": "2026-12-07T03:50:53.791Z",
-    "stale": false,
-    "recentXp": 785469,
-    "longerXp": 1051488,
-    "recentTop": [
-     "47 Corrupted Gauntlet",
-     "9 Phantom Muspah",
-     "5 Duke Sucellus",
-     "214k xp ranged",
-     "142k xp hitpoints",
-     "137k xp crafting"
-    ],
-    "longerTop": [
-     "47 Corrupted Gauntlet",
-     "33 Amoxliatl",
-     "9 Phantom Muspah",
-     "5 Duke Sucellus",
-     "214k xp ranged",
-     "167k xp hitpoints",
-     "166k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "hoilmion",
     "updatedAt": "2026-12-07T05:13:16.384Z",
     "lastChangedAt": "2026-12-07T05:13:16.384Z",
@@ -741,6 +713,32 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
+   },
+   {
+    "name": "i like plant",
+    "updatedAt": "2026-12-07T06:21:05.665Z",
+    "lastChangedAt": "2026-12-07T06:21:05.665Z",
+    "stale": false,
+    "recentXp": 738000,
+    "longerXp": 1110024,
+    "recentTop": [
+     "52 Corrupted Gauntlet",
+     "5 Duke Sucellus",
+     "162k xp ranged",
+     "137k xp crafting",
+     "132k xp hitpoints"
+    ],
+    "longerTop": [
+     "54 Corrupted Gauntlet",
+     "33 Amoxliatl",
+     "9 Phantom Muspah",
+     "5 Duke Sucellus",
+     "233k xp ranged",
+     "183k xp hitpoints",
+     "166k xp farming"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "bbycakes",
@@ -1408,9 +1406,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 8,
+     "peopleNow": 7,
      "peopleLonger": 11,
-     "score": 11.3,
+     "score": 10.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1431,12 +1429,6 @@
        "window": "24h",
        "strength": "strong",
        "text": "8 Barrows chests"
-      },
-      {
-       "player": "Girt",
-       "window": "24h",
-       "strength": "strong",
-       "text": "7 Barrows chests"
       },
       {
        "player": "ImChill",
@@ -1467,6 +1459,12 @@
        "window": "longer",
        "strength": "strong",
        "text": "1 Barrows chests"
+      },
+      {
+       "player": "Girt",
+       "window": "longer",
+       "strength": "strong",
+       "text": "7 Barrows chests"
       },
       {
        "player": "kendarthe0rc",
@@ -1599,29 +1597,29 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 4,
-     "score": 3.2,
+     "score": 2.2,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
       {
-       "player": "i like plant",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "9 Phantom Muspah"
-      },
-      {
        "player": "VitamineMe",
        "window": "24h",
        "strength": "tracked",
-       "text": "19 Phantom Muspah"
+       "text": "1 Phantom Muspah"
       },
       {
        "player": "alpheta314",
        "window": "longer",
        "strength": "tracked",
        "text": "16 Phantom Muspah"
+      },
+      {
+       "player": "i like plant",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "9 Phantom Muspah"
       },
       {
        "player": "J usti",
@@ -2620,7 +2618,7 @@
    "metric": "farming",
    "totals": {
     "red": 3045441,
-    "green": 2324781
+    "green": 2324822
    }
   },
   {
@@ -2841,7 +2839,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "244k xp smithing"
+       "text": "77k xp smithing"
       },
       {
        "player": "prae rafras",
@@ -2874,7 +2872,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "tracked",
-       "text": "26k xp smithing"
+       "text": "27k xp smithing"
       },
       {
        "player": "J usti",
@@ -2920,7 +2918,7 @@
    "metric": "smithing",
    "totals": {
     "red": 1636776,
-    "green": 1574960
+    "green": 1576015
    }
   },
   {
@@ -2957,7 +2955,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "strong",
-       "text": "47 Corrupted Gauntlet"
+       "text": "52 Corrupted Gauntlet"
       },
       {
        "player": "Koala Juice",
@@ -3419,7 +3417,7 @@
    "metric": "crafting",
    "totals": {
     "red": 72860,
-    "green": 2106431
+    "green": 2107486
    }
   },
   {
