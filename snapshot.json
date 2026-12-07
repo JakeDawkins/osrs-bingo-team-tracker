@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T23:00:35.000Z",
+ "generatedAt": "2026-12-07T23:10:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,28 +27,28 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T23:00:35.000Z",
-   "end": "2026-12-07T23:00:35.000Z"
+   "start": "2026-12-06T23:10:34.000Z",
+   "end": "2026-12-07T23:10:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T23:00:35.000Z"
+   "end": "2026-12-07T23:10:34.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-07T20:31:24.017Z",
-    "lastChangedAt": "2026-12-07T20:31:24.017Z",
+    "updatedAt": "2026-12-07T23:09:57.621Z",
+    "lastChangedAt": "2026-12-07T23:09:57.621Z",
     "stale": false,
-    "recentXp": 651176,
-    "longerXp": 2843444,
+    "recentXp": 752216,
+    "longerXp": 2944484,
     "recentTop": [
-     "199k xp ranged",
-     "147k xp defence",
-     "137k xp hitpoints"
+     "230k xp ranged",
+     "158k xp hitpoints",
+     "147k xp defence"
     ],
     "longerTop": [
      "43 Giant Mole",
@@ -56,8 +56,8 @@
      "11 Wintertodt",
      "8 Barrows chests",
      "845k xp farming",
-     "343k xp ranged",
-     "280k xp hitpoints"
+     "373k xp ranged",
+     "302k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 10
@@ -196,13 +196,13 @@
     "updatedAt": "2026-12-07T13:26:24.112Z",
     "lastChangedAt": "2026-12-07T06:39:36.293Z",
     "stale": false,
-    "recentXp": 225822,
+    "recentXp": 197252,
     "longerXp": 1836580,
     "recentTop": [
      "75 Crazy Archaeologist",
-     "65 Zalcano",
+     "47 Zalcano",
      "93k xp magic",
-     "74k xp mining",
+     "53k xp mining",
      "28k xp hitpoints"
     ],
     "longerTop": [
@@ -533,28 +533,28 @@
    },
    {
     "name": "air5wolf",
-    "updatedAt": "2026-12-07T15:05:15.479Z",
-    "lastChangedAt": "2026-12-07T15:05:15.479Z",
+    "updatedAt": "2026-12-07T23:05:45.602Z",
+    "lastChangedAt": "2026-12-07T23:05:45.602Z",
     "stale": false,
-    "recentXp": 443828,
-    "longerXp": 509356,
+    "recentXp": 469389,
+    "longerXp": 534917,
     "recentTop": [
+     "17 Spindel",
      "14 Moons chests",
-     "11 Spindel",
      "4 Tempoross",
      "1 Skotizo",
      "109k xp attack",
-     "86k xp cooking",
-     "74k xp strength"
+     "90k xp strength",
+     "86k xp cooking"
     ],
     "longerTop": [
+     "17 Spindel",
      "14 Moons chests",
      "12 Tempoross",
-     "11 Spindel",
      "1 Skotizo",
      "109k xp attack",
      "93k xp fishing",
-     "89k xp cooking"
+     "90k xp strength"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -611,33 +611,6 @@
     "clogLonger": 1
    },
    {
-    "name": "bbycakes",
-    "updatedAt": "2026-12-07T13:24:53.534Z",
-    "lastChangedAt": "2026-12-07T06:59:40.831Z",
-    "stale": false,
-    "recentXp": 321714,
-    "longerXp": 868678,
-    "recentTop": [
-     "4 CoX",
-     "2 Corrupted Gauntlet",
-     "2 ToA expert",
-     "111k xp ranged",
-     "82k xp hitpoints",
-     "49k xp attack"
-    ],
-    "longerTop": [
-     "52 Duke Sucellus",
-     "26 Callisto",
-     "12 Scurrius",
-     "4 CoX",
-     "159k xp defence",
-     "152k xp hitpoints",
-     "151k xp prayer"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 4
-   },
-   {
     "name": "PuruFS",
     "updatedAt": "2026-12-07T13:24:24.332Z",
     "lastChangedAt": "2026-12-07T13:24:24.332Z",
@@ -660,6 +633,33 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
+   },
+   {
+    "name": "bbycakes",
+    "updatedAt": "2026-12-07T13:24:53.534Z",
+    "lastChangedAt": "2026-12-07T06:59:40.831Z",
+    "stale": false,
+    "recentXp": 289318,
+    "longerXp": 868678,
+    "recentTop": [
+     "3 CoX",
+     "2 Corrupted Gauntlet",
+     "2 ToA expert",
+     "105k xp ranged",
+     "73k xp hitpoints",
+     "46k xp attack"
+    ],
+    "longerTop": [
+     "52 Duke Sucellus",
+     "26 Callisto",
+     "12 Scurrius",
+     "4 CoX",
+     "159k xp defence",
+     "152k xp hitpoints",
+     "151k xp prayer"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 4
    },
    {
     "name": "i like plant",
@@ -1071,13 +1071,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "103k xp slayer"
+       "text": "119k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "548k xp combat, no boss KC"
+       "text": "633k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -1122,7 +1122,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "28k xp slayer"
+       "text": "31k xp slayer"
       }
      ]
     }
@@ -1217,13 +1217,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "103k xp slayer"
+       "text": "119k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "548k xp combat, no boss KC"
+       "text": "633k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -1268,7 +1268,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "28k xp slayer"
+       "text": "31k xp slayer"
       }
      ]
     }
@@ -1564,7 +1564,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "strong",
-       "text": "65 Zalcano"
+       "text": "47 Zalcano"
       },
       {
        "player": "surelythiskc",
@@ -2331,7 +2331,7 @@
        "player": "bbycakes",
        "window": "24h",
        "strength": "strong",
-       "text": "4 CoX"
+       "text": "3 CoX"
       },
       {
        "player": "VitamineMe",
@@ -2885,13 +2885,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "103k xp slayer"
+       "text": "119k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "548k xp combat, no boss KC"
+       "text": "633k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -2936,7 +2936,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "28k xp slayer"
+       "text": "31k xp slayer"
       }
      ]
     }
@@ -2951,18 +2951,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 9,
-     "score": 3.7,
+     "score": 2.7,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "prae rafras",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "17k xp smithing"
-      },
       {
        "player": "Bubbasbeans",
        "window": "longer",
@@ -3004,6 +2998,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "244k xp smithing"
+      },
+      {
+       "player": "prae rafras",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "243k xp smithing"
       },
       {
        "player": "surelythiskc",
@@ -3399,7 +3399,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "strong",
-       "text": "11 Spindel"
+       "text": "17 Spindel"
       },
       {
        "player": "bbycakes",
@@ -3700,7 +3700,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "548k xp combat, no boss KC"
+       "text": "633k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
