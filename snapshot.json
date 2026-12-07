@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T05:00:31.000Z",
+ "generatedAt": "2026-12-07T05:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,45 +27,17 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T05:00:31.000Z",
-   "end": "2026-12-07T05:00:31.000Z"
+   "start": "2026-12-06T05:10:30.000Z",
+   "end": "2026-12-07T05:10:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T05:00:31.000Z"
+   "end": "2026-12-07T05:10:30.000Z"
   }
  },
  "players": {
   "red": [
-   {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-06T22:02:52.259Z",
-    "lastChangedAt": "2026-12-06T22:02:52.259Z",
-    "stale": false,
-    "recentXp": 2281748,
-    "longerXp": 2281748,
-    "recentTop": [
-     "24 Hueycoatl",
-     "22 Wintertodt",
-     "19 GotR games",
-     "2 Scurrius",
-     "469k xp firemaking",
-     "281k xp thieving",
-     "248k xp smithing"
-    ],
-    "longerTop": [
-     "24 Hueycoatl",
-     "22 Wintertodt",
-     "19 GotR games",
-     "2 Scurrius",
-     "469k xp firemaking",
-     "281k xp thieving",
-     "248k xp smithing"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 2
-   },
    {
     "name": "surelythiskc",
     "updatedAt": "2026-12-07T04:16:58.686Z",
@@ -95,20 +67,48 @@
     "clogLonger": 1
    },
    {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-06T22:02:52.259Z",
+    "lastChangedAt": "2026-12-06T22:02:52.259Z",
+    "stale": false,
+    "recentXp": 1406527,
+    "longerXp": 2281748,
+    "recentTop": [
+     "24 Hueycoatl",
+     "22 Wintertodt",
+     "19 GotR games",
+     "2 Scurrius",
+     "469k xp firemaking",
+     "227k xp magic",
+     "168k xp smithing"
+    ],
+    "longerTop": [
+     "24 Hueycoatl",
+     "22 Wintertodt",
+     "19 GotR games",
+     "2 Scurrius",
+     "469k xp firemaking",
+     "281k xp thieving",
+     "248k xp smithing"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 2
+   },
+   {
     "name": "matut0",
     "updatedAt": "2026-12-07T03:39:38.898Z",
     "lastChangedAt": "2026-12-07T03:39:38.898Z",
     "stale": false,
-    "recentXp": 1893200,
+    "recentXp": 1402405,
     "longerXp": 1893200,
     "recentTop": [
      "17 Moons chests",
      "11 GotR games",
      "8 Wintertodt",
      "5 Scurrius",
-     "534k xp farming",
      "329k xp thieving",
-     "244k xp smithing"
+     "244k xp smithing",
+     "233k xp farming"
     ],
     "longerTop": [
      "17 Moons chests",
@@ -127,16 +127,16 @@
     "updatedAt": "2026-12-07T04:25:39.976Z",
     "lastChangedAt": "2026-12-07T04:25:39.976Z",
     "stale": false,
-    "recentXp": 1730238,
+    "recentXp": 1386411,
     "longerXp": 1730238,
     "recentTop": [
      "85 Zalcano",
      "17 Wintertodt",
      "16 Amoxliatl",
      "14 Barrows chests",
-     "394k xp agility",
      "340k xp firemaking",
-     "243k xp thieving"
+     "243k xp thieving",
+     "243k xp smithing"
     ],
     "longerTop": [
      "85 Zalcano",
@@ -155,7 +155,7 @@
     "updatedAt": "2026-12-07T03:37:22.465Z",
     "lastChangedAt": "2026-12-07T03:37:22.465Z",
     "stale": false,
-    "recentXp": 1524718,
+    "recentXp": 1292464,
     "longerXp": 1524718,
     "recentTop": [
      "48 Commander Zilyana",
@@ -163,8 +163,8 @@
      "12 GotR games",
      "1 Barrows chests",
      "640k xp thieving",
-     "232k xp agility",
-     "198k xp ranged"
+     "198k xp ranged",
+     "174k xp smithing"
     ],
     "longerTop": [
      "48 Commander Zilyana",
@@ -347,16 +347,16 @@
     "updatedAt": "2026-12-07T04:23:29.853Z",
     "lastChangedAt": "2026-12-07T04:23:29.853Z",
     "stale": false,
-    "recentXp": 846281,
+    "recentXp": 826562,
     "longerXp": 937738,
     "recentTop": [
-     "25 Royal Titans",
      "22 Giant Mole",
+     "18 Royal Titans",
      "15 Wintertodt",
      "14 Scurrius",
      "345k xp firemaking",
-     "106k xp strength",
-     "103k xp smithing"
+     "103k xp smithing",
+     "95k xp strength"
     ],
     "longerTop": [
      "25 Royal Titans",
@@ -369,32 +369,6 @@
     ],
     "clogRecent": 2,
     "clogLonger": 2
-   },
-   {
-    "name": "Bird Baff",
-    "updatedAt": "2026-12-06T19:32:22.281Z",
-    "lastChangedAt": "2026-12-06T09:13:33.846Z",
-    "stale": false,
-    "recentXp": 814718,
-    "longerXp": 814718,
-    "recentTop": [
-     "14 Wintertodt",
-     "8 Amoxliatl",
-     "7 Barrows chests",
-     "416k xp farming",
-     "218k xp firemaking",
-     "86k xp agility"
-    ],
-    "longerTop": [
-     "14 Wintertodt",
-     "8 Amoxliatl",
-     "7 Barrows chests",
-     "416k xp farming",
-     "218k xp firemaking",
-     "86k xp agility"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
    },
    {
     "name": "Bubbasbeans",
@@ -429,16 +403,16 @@
     "updatedAt": "2026-12-06T22:50:53.976Z",
     "lastChangedAt": "2026-12-06T22:50:53.976Z",
     "stale": false,
-    "recentXp": 650246,
+    "recentXp": 627951,
     "longerXp": 733524,
     "recentTop": [
      "51 Giant Mole",
      "19 Scurrius",
-     "19 Royal Titans",
      "13 Barrows chests",
+     "12 Corrupted Gauntlet",
      "193k xp smithing",
-     "115k xp ranged",
-     "94k xp hitpoints"
+     "111k xp ranged",
+     "88k xp hitpoints"
     ],
     "longerTop": [
      "51 Giant Mole",
@@ -451,6 +425,32 @@
     ],
     "clogRecent": 3,
     "clogLonger": 3
+   },
+   {
+    "name": "Bird Baff",
+    "updatedAt": "2026-12-06T19:32:22.281Z",
+    "lastChangedAt": "2026-12-06T09:13:33.846Z",
+    "stale": false,
+    "recentXp": 317998,
+    "longerXp": 814718,
+    "recentTop": [
+     "14 Wintertodt",
+     "7 Barrows chests",
+     "5 Amoxliatl",
+     "218k xp firemaking",
+     "18k xp magic",
+     "17k xp fletching"
+    ],
+    "longerTop": [
+     "14 Wintertodt",
+     "8 Amoxliatl",
+     "7 Barrows chests",
+     "416k xp farming",
+     "218k xp firemaking",
+     "86k xp agility"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "Menasos",
@@ -478,34 +478,6 @@
    }
   ],
   "green": [
-   {
-    "name": "alpheta314",
-    "updatedAt": "2026-12-07T04:38:01.098Z",
-    "lastChangedAt": "2026-12-07T04:38:01.098Z",
-    "stale": false,
-    "recentXp": 1757848,
-    "longerXp": 1787419,
-    "recentTop": [
-     "45 Amoxliatl",
-     "16 Phantom Muspah",
-     "15 Moons chests",
-     "10 ToA expert",
-     "476k xp strength",
-     "412k xp hitpoints",
-     "363k xp ranged"
-    ],
-    "longerTop": [
-     "45 Amoxliatl",
-     "16 Moons chests",
-     "16 Phantom Muspah",
-     "10 ToA expert",
-     "476k xp strength",
-     "412k xp hitpoints",
-     "363k xp ranged"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 2
-   },
    {
     "name": "Darrow Sins",
     "updatedAt": "2026-12-07T00:25:58.641Z",
@@ -539,7 +511,7 @@
     "updatedAt": "2026-12-06T22:50:37.541Z",
     "lastChangedAt": "2026-12-06T22:50:37.541Z",
     "stale": false,
-    "recentXp": 1663118,
+    "recentXp": 1562282,
     "longerXp": 1822085,
     "recentTop": [
      "49 Zulrah",
@@ -563,11 +535,39 @@
     "clogLonger": 1
    },
    {
+    "name": "alpheta314",
+    "updatedAt": "2026-12-07T04:38:01.098Z",
+    "lastChangedAt": "2026-12-07T04:38:01.098Z",
+    "stale": false,
+    "recentXp": 1548622,
+    "longerXp": 1787419,
+    "recentTop": [
+     "45 Amoxliatl",
+     "16 Phantom Muspah",
+     "15 Moons chests",
+     "10 ToA expert",
+     "476k xp strength",
+     "412k xp hitpoints",
+     "363k xp ranged"
+    ],
+    "longerTop": [
+     "45 Amoxliatl",
+     "16 Moons chests",
+     "16 Phantom Muspah",
+     "10 ToA expert",
+     "476k xp strength",
+     "412k xp hitpoints",
+     "363k xp ranged"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 2
+   },
+   {
     "name": "J usti",
     "updatedAt": "2026-12-07T04:04:07.648Z",
     "lastChangedAt": "2026-12-07T04:04:07.648Z",
     "stale": false,
-    "recentXp": 1610243,
+    "recentXp": 1528459,
     "longerXp": 1668876,
     "recentTop": [
      "86 Zulrah",
@@ -695,7 +695,7 @@
    },
    {
     "name": "i like plant",
-    "updatedAt": "2026-12-07T03:50:53.791Z",
+    "updatedAt": "2026-12-07T05:02:31.843Z",
     "lastChangedAt": "2026-12-07T03:50:53.791Z",
     "stale": false,
     "recentXp": 886144,
@@ -927,47 +927,35 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
+     "peopleNow": 1,
      "peopleLonger": 12,
-     "score": 8.6,
+     "score": 4.6,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
-      {
-       "player": "Bird Baff",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "86k xp agility"
-      },
-      {
-       "player": "eileenie",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "232k xp agility"
-      },
-      {
-       "player": "kendarthe0rc",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "207k xp agility"
-      },
-      {
-       "player": "matut0",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "190k xp agility"
-      },
       {
        "player": "prae rafras",
        "window": "24h",
        "strength": "tracked",
-       "text": "394k xp agility"
+       "text": "50k xp agility"
+      },
+      {
+       "player": "Bird Baff",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "86k xp agility"
       },
       {
        "player": "DiscoSnail",
        "window": "longer",
        "strength": "tracked",
        "text": "143k xp agility"
+      },
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "232k xp agility"
       },
       {
        "player": "Girt",
@@ -988,10 +976,22 @@
        "text": "76k xp agility"
       },
       {
+       "player": "kendarthe0rc",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "207k xp agility"
+      },
+      {
        "player": "liymxd",
        "window": "longer",
        "strength": "tracked",
        "text": "62k xp agility"
+      },
+      {
+       "player": "matut0",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "190k xp agility"
       },
       {
        "player": "Mobbiinn",
@@ -1133,9 +1133,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 3,
-     "score": 1.36,
+     "score": 1.01,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1146,16 +1146,16 @@
        "text": "66k xp slayer"
       },
       {
-       "player": "kendarthe0rc",
-       "window": "24h",
-       "strength": "guess",
-       "text": "80k xp slayer"
-      },
-      {
        "player": "surelythiskc",
        "window": "24h",
        "strength": "guess",
        "text": "91k xp slayer"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "longer",
+       "strength": "guess",
+       "text": "80k xp slayer"
       }
      ]
     },
@@ -1242,9 +1242,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 3,
-     "score": 1.36,
+     "score": 1.01,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1255,16 +1255,16 @@
        "text": "66k xp slayer"
       },
       {
-       "player": "kendarthe0rc",
-       "window": "24h",
-       "strength": "guess",
-       "text": "80k xp slayer"
-      },
-      {
        "player": "surelythiskc",
        "window": "24h",
        "strength": "guess",
        "text": "91k xp slayer"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "longer",
+       "strength": "guess",
+       "text": "80k xp slayer"
       }
      ]
     },
@@ -1366,13 +1366,13 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "19 Royal Titans"
+       "text": "11 Royal Titans"
       },
       {
        "player": "liymxd",
        "window": "24h",
        "strength": "tracked",
-       "text": "25 Royal Titans"
+       "text": "18 Royal Titans"
       },
       {
        "player": "Mobbiinn",
@@ -1753,7 +1753,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "281k xp thieving"
+       "text": "131k xp thieving"
       },
       {
        "player": "matut0",
@@ -1824,7 +1824,7 @@
        "player": "Bird Baff",
        "window": "24h",
        "strength": "tracked",
-       "text": "8 Amoxliatl"
+       "text": "5 Amoxliatl"
       },
       {
        "player": "prae rafras",
@@ -2261,7 +2261,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "281k xp thieving"
+       "text": "131k xp thieving"
       },
       {
        "player": "matut0",
@@ -2517,7 +2517,7 @@
        "player": "Bird Baff",
        "window": "24h",
        "strength": "tracked",
-       "text": "416k xp farming"
+       "text": "17k xp farming"
       },
       {
        "player": "Girt",
@@ -2529,7 +2529,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "534k xp farming"
+       "text": "233k xp farming"
       },
       {
        "player": "DiscoSnail",
@@ -2558,9 +2558,9 @@
      ]
     },
     "green": {
-     "peopleNow": 4,
+     "peopleNow": 3,
      "peopleLonger": 6,
-     "score": 5.8,
+     "score": 4.8,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -2568,7 +2568,7 @@
        "player": "alpheta314",
        "window": "24h",
        "strength": "tracked",
-       "text": "240k xp farming"
+       "text": "31k xp farming"
       },
       {
        "player": "bestie grae",
@@ -2577,22 +2577,22 @@
        "text": "16k xp farming"
       },
       {
-       "player": "J usti",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "82k xp farming"
-      },
-      {
        "player": "VitamineMe",
        "window": "24h",
        "strength": "tracked",
-       "text": "146k xp farming"
+       "text": "45k xp farming"
       },
       {
        "player": "i like plant",
        "window": "longer",
        "strength": "tracked",
        "text": "166k xp farming"
+      },
+      {
+       "player": "J usti",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "140k xp farming"
       },
       {
        "player": "PuruFS",
@@ -2732,9 +2732,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 3,
-     "score": 1.36,
+     "score": 1.01,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2745,16 +2745,16 @@
        "text": "66k xp slayer"
       },
       {
-       "player": "kendarthe0rc",
-       "window": "24h",
-       "strength": "guess",
-       "text": "80k xp slayer"
-      },
-      {
        "player": "surelythiskc",
        "window": "24h",
        "strength": "guess",
        "text": "91k xp slayer"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "longer",
+       "strength": "guess",
+       "text": "80k xp slayer"
       }
      ]
     },
@@ -2811,7 +2811,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "248k xp smithing"
+       "text": "168k xp smithing"
       },
       {
        "player": "liymxd",
@@ -2970,7 +2970,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "52k xp sailing"
+       "text": "17k xp sailing"
       },
       {
        "player": "matut0",
@@ -3435,7 +3435,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "281k xp thieving"
+       "text": "131k xp thieving"
       },
       {
        "player": "matut0",
