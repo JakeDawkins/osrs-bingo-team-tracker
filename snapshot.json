@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T20:30:32.000Z",
+ "generatedAt": "2026-12-07T20:40:42.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,28 +27,28 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T20:30:32.000Z",
-   "end": "2026-12-07T20:30:32.000Z"
+   "start": "2026-12-06T20:40:42.000Z",
+   "end": "2026-12-07T20:40:42.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T20:30:32.000Z"
+   "end": "2026-12-07T20:40:42.000Z"
   }
  },
  "players": {
   "red": [
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-07T20:17:52.299Z",
-    "lastChangedAt": "2026-12-07T20:17:52.299Z",
+    "updatedAt": "2026-12-07T20:31:24.017Z",
+    "lastChangedAt": "2026-12-07T20:31:24.017Z",
     "stale": false,
-    "recentXp": 862182,
-    "longerXp": 2823214,
+    "recentXp": 882412,
+    "longerXp": 2843444,
     "recentTop": [
-     "257k xp ranged",
+     "263k xp ranged",
      "213k xp defence",
-     "181k xp hitpoints"
+     "185k xp hitpoints"
     ],
     "longerTop": [
      "43 Giant Mole",
@@ -56,8 +56,8 @@
      "11 Wintertodt",
      "8 Barrows chests",
      "845k xp farming",
-     "336k xp ranged",
-     "276k xp hitpoints"
+     "343k xp ranged",
+     "280k xp hitpoints"
     ],
     "clogRecent": 0,
     "clogLonger": 10
@@ -91,30 +91,31 @@
    },
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-07T17:35:05.295Z",
-    "lastChangedAt": "2026-12-07T06:31:48.838Z",
+    "updatedAt": "2026-12-07T20:37:15.968Z",
+    "lastChangedAt": "2026-12-07T20:37:15.968Z",
     "stale": false,
-    "recentXp": 475022,
-    "longerXp": 2492362,
+    "recentXp": 581363,
+    "longerXp": 2598703,
     "recentTop": [
+     "60 Crazy Archaeologist",
+     "38 Chaos Fanatic",
      "15 Scorpia",
      "6 Zalcano",
-     "4 Crazy Archaeologist",
-     "132k xp ranged",
-     "100k xp hitpoints",
+     "170k xp ranged",
+     "133k xp hitpoints",
      "68k xp slayer"
     ],
     "longerTop": [
+     "60 Crazy Archaeologist",
      "55 Giant Mole",
+     "38 Chaos Fanatic",
      "31 Scurrius",
-     "30 Royal Titans",
-     "28 Hueycoatl",
      "416k xp firemaking",
-     "345k xp ranged",
-     "319k xp farming"
+     "384k xp ranged",
+     "321k xp hitpoints"
     ],
-    "clogRecent": 1,
-    "clogLonger": 2
+    "clogRecent": 3,
+    "clogLonger": 4
    },
    {
     "name": "eileenie",
@@ -194,33 +195,6 @@
     "clogLonger": 4
    },
    {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-07T13:26:24.112Z",
-    "lastChangedAt": "2026-12-07T06:39:36.293Z",
-    "stale": false,
-    "recentXp": 337390,
-    "longerXp": 1836580,
-    "recentTop": [
-     "82 Zalcano",
-     "75 Crazy Archaeologist",
-     "8 Moons chests",
-     "96k xp mining",
-     "93k xp magic",
-     "58k xp attack"
-    ],
-    "longerTop": [
-     "85 Zalcano",
-     "75 Crazy Archaeologist",
-     "17 Wintertodt",
-     "16 Amoxliatl",
-     "394k xp agility",
-     "340k xp firemaking",
-     "243k xp thieving"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 4
-   },
-   {
     "name": "matut0",
     "updatedAt": "2026-12-07T20:18:00.964Z",
     "lastChangedAt": "2026-12-07T20:18:00.964Z",
@@ -243,6 +217,32 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
+   },
+   {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-07T13:26:24.112Z",
+    "lastChangedAt": "2026-12-07T06:39:36.293Z",
+    "stale": false,
+    "recentXp": 225822,
+    "longerXp": 1836580,
+    "recentTop": [
+     "75 Crazy Archaeologist",
+     "65 Zalcano",
+     "93k xp magic",
+     "74k xp mining",
+     "28k xp hitpoints"
+    ],
+    "longerTop": [
+     "85 Zalcano",
+     "75 Crazy Archaeologist",
+     "17 Wintertodt",
+     "16 Amoxliatl",
+     "394k xp agility",
+     "340k xp firemaking",
+     "243k xp thieving"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 4
    },
    {
     "name": "liymxd",
@@ -515,15 +515,15 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-07T13:24:37.165Z",
-    "lastChangedAt": "2026-12-07T13:24:37.165Z",
+    "updatedAt": "2026-12-07T20:38:39.351Z",
+    "lastChangedAt": "2026-12-07T20:38:39.351Z",
     "stale": false,
-    "recentXp": 520873,
-    "longerXp": 1135349,
+    "recentXp": 525455,
+    "longerXp": 1154911,
     "recentTop": [
-     "10 Tempoross",
+     "8 Tempoross",
      "382k xp crafting",
-     "72k xp fishing",
+     "77k xp fishing",
      "60k xp woodcutting"
     ],
     "longerTop": [
@@ -531,7 +531,7 @@
      "38 Scurrius",
      "3 Amoxliatl",
      "558k xp crafting",
-     "411k xp fishing",
+     "431k xp fishing",
      "60k xp woodcutting"
     ],
     "clogRecent": 0,
@@ -1088,13 +1088,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "136k xp slayer"
+       "text": "140k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "726k xp combat, no boss KC"
+       "text": "743k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -1228,13 +1228,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "136k xp slayer"
+       "text": "140k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "726k xp combat, no boss KC"
+       "text": "743k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -1569,7 +1569,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "strong",
-       "text": "82 Zalcano"
+       "text": "65 Zalcano"
       },
       {
        "player": "surelythiskc",
@@ -2738,9 +2738,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 4,
-     "score": 3.2,
+     "score": 2.2,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2751,16 +2751,16 @@
        "text": "6 Moons chests"
       },
       {
-       "player": "prae rafras",
-       "window": "24h",
-       "strength": "strong",
-       "text": "8 Moons chests"
-      },
-      {
        "player": "matut0",
        "window": "longer",
        "strength": "strong",
        "text": "17 Moons chests"
+      },
+      {
+       "player": "prae rafras",
+       "window": "longer",
+       "strength": "strong",
+       "text": "13 Moons chests"
       },
       {
        "player": "Reinagayde",
@@ -2872,13 +2872,13 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "136k xp slayer"
+       "text": "140k xp slayer"
       },
       {
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "726k xp combat, no boss KC"
+       "text": "743k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -2942,7 +2942,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "tracked",
-       "text": "23k xp smithing"
+       "text": "17k xp smithing"
       },
       {
        "player": "Bubbasbeans",
@@ -3289,7 +3289,13 @@
        "player": "surelythiskc",
        "window": "24h",
        "strength": "strong",
-       "text": "4 Crazy Archaeologist"
+       "text": "38 Chaos Fanatic"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "strong",
+       "text": "60 Crazy Archaeologist"
       },
       {
        "player": "surelythiskc",
@@ -3675,7 +3681,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "726k xp combat, no boss KC"
+       "text": "743k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -3783,7 +3789,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "10 Tempoross"
+       "text": "8 Tempoross"
       },
       {
        "player": "PuruFS",
