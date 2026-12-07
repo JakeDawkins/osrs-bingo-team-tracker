@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T16:20:32.000Z",
+ "generatedAt": "2026-12-07T16:30:39.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T16:20:32.000Z",
-   "end": "2026-12-07T16:20:32.000Z"
+   "start": "2026-12-06T16:30:39.000Z",
+   "end": "2026-12-07T16:30:39.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T16:20:32.000Z"
+   "end": "2026-12-07T16:30:39.000Z"
   }
  },
  "players": {
@@ -148,33 +148,6 @@
     "clogLonger": 4
    },
    {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-07T13:26:01.403Z",
-    "lastChangedAt": "2026-12-07T13:26:01.403Z",
-    "stale": false,
-    "recentXp": 708509,
-    "longerXp": 1289429,
-    "recentTop": [
-     "27 Wintertodt",
-     "14 Scurrius",
-     "1 Calvarion",
-     "585k xp firemaking",
-     "40k xp attack",
-     "35k xp fletching"
-    ],
-    "longerTop": [
-     "35 Wintertodt",
-     "14 Scurrius",
-     "9 GotR games",
-     "1 Calvarion",
-     "764k xp firemaking",
-     "159k xp farming",
-     "76k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "dr loads",
     "updatedAt": "2026-12-07T13:25:46.821Z",
     "lastChangedAt": "2026-12-07T13:25:46.821Z",
@@ -257,6 +230,33 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
+   },
+   {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-07T13:26:01.403Z",
+    "lastChangedAt": "2026-12-07T13:26:01.403Z",
+    "stale": false,
+    "recentXp": 537308,
+    "longerXp": 1289429,
+    "recentTop": [
+     "20 Wintertodt",
+     "14 Scurrius",
+     "1 Calvarion",
+     "429k xp firemaking",
+     "40k xp attack",
+     "26k xp fletching"
+    ],
+    "longerTop": [
+     "35 Wintertodt",
+     "14 Scurrius",
+     "9 GotR games",
+     "1 Calvarion",
+     "764k xp firemaking",
+     "159k xp farming",
+     "76k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "Girt",
@@ -1045,7 +1045,7 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
-       "text": "27 Wintertodt"
+       "text": "20 Wintertodt"
       },
       {
        "player": "kendarthe0rc",
@@ -2218,7 +2218,7 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "21k xp woodcutting"
+       "text": "16k xp woodcutting"
       },
       {
        "player": "kendarthe0rc",
