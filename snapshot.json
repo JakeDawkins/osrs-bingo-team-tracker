@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T22:30:34.000Z",
+ "generatedAt": "2026-12-07T22:40:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T22:30:34.000Z",
-   "end": "2026-12-07T22:30:34.000Z"
+   "start": "2026-12-06T22:40:32.000Z",
+   "end": "2026-12-07T22:40:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T22:30:34.000Z"
+   "end": "2026-12-07T22:40:32.000Z"
   }
  },
  "players": {
@@ -91,31 +91,6 @@
     "clogLonger": 4
    },
    {
-    "name": "eileenie",
-    "updatedAt": "2026-12-07T19:52:37.287Z",
-    "lastChangedAt": "2026-12-07T19:52:37.287Z",
-    "stale": false,
-    "recentXp": 466283,
-    "longerXp": 1928707,
-    "recentTop": [
-     "116 Commander Zilyana",
-     "349k xp ranged",
-     "116k xp hitpoints",
-     "1.3k xp magic"
-    ],
-    "longerTop": [
-     "154 Commander Zilyana",
-     "33 Royal Titans",
-     "12 GotR games",
-     "1 Barrows chests",
-     "640k xp thieving",
-     "500k xp ranged",
-     "232k xp agility"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 2
-   },
-   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-07T20:11:34.964Z",
     "lastChangedAt": "2026-12-07T20:11:34.964Z",
@@ -141,6 +116,31 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
+   },
+   {
+    "name": "eileenie",
+    "updatedAt": "2026-12-07T19:52:37.287Z",
+    "lastChangedAt": "2026-12-07T19:52:37.287Z",
+    "stale": false,
+    "recentXp": 403989,
+    "longerXp": 1928707,
+    "recentTop": [
+     "106 Commander Zilyana",
+     "302k xp ranged",
+     "101k xp hitpoints",
+     "1.1k xp magic"
+    ],
+    "longerTop": [
+     "154 Commander Zilyana",
+     "33 Royal Titans",
+     "12 GotR games",
+     "1 Barrows chests",
+     "640k xp thieving",
+     "500k xp ranged",
+     "232k xp agility"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 2
    },
    {
     "name": "matut0",
@@ -662,56 +662,6 @@
     "clogLonger": 1
    },
    {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-07T21:06:33.627Z",
-    "lastChangedAt": "2026-12-07T21:06:33.627Z",
-    "stale": false,
-    "recentXp": 196129,
-    "longerXp": 1957894,
-    "recentTop": [
-     "3 General Graardor",
-     "1 CoX",
-     "105k xp sailing",
-     "52k xp crafting",
-     "12k xp magic"
-    ],
-    "longerTop": [
-     "49 Zulrah",
-     "41 General Graardor",
-     "35 Scurrius",
-     "29 Amoxliatl",
-     "452k xp construction",
-     "305k xp farming",
-     "247k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
-    "name": "oDapperDano",
-    "updatedAt": "2026-12-07T20:38:39.351Z",
-    "lastChangedAt": "2026-12-07T20:38:39.351Z",
-    "stale": false,
-    "recentXp": 182253,
-    "longerXp": 1154911,
-    "recentTop": [
-     "8 Tempoross",
-     "77k xp fishing",
-     "60k xp woodcutting",
-     "41k xp crafting"
-    ],
-    "longerTop": [
-     "62 Tempoross",
-     "38 Scurrius",
-     "3 Amoxliatl",
-     "558k xp crafting",
-     "431k xp fishing",
-     "60k xp woodcutting"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "i like plant",
     "updatedAt": "2026-12-07T17:54:24.505Z",
     "lastChangedAt": "2026-12-07T06:53:23.668Z",
@@ -736,6 +686,55 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "oDapperDano",
+    "updatedAt": "2026-12-07T20:38:39.351Z",
+    "lastChangedAt": "2026-12-07T20:38:39.351Z",
+    "stale": false,
+    "recentXp": 158053,
+    "longerXp": 1154911,
+    "recentTop": [
+     "8 Tempoross",
+     "77k xp fishing",
+     "60k xp woodcutting",
+     "17k xp crafting"
+    ],
+    "longerTop": [
+     "62 Tempoross",
+     "38 Scurrius",
+     "3 Amoxliatl",
+     "558k xp crafting",
+     "431k xp fishing",
+     "60k xp woodcutting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-07T21:06:33.627Z",
+    "lastChangedAt": "2026-12-07T21:06:33.627Z",
+    "stale": false,
+    "recentXp": 135809,
+    "longerXp": 1957894,
+    "recentTop": [
+     "1 CoX",
+     "105k xp sailing",
+     "8.5k xp hitpoints",
+     "7.8k xp ranged"
+    ],
+    "longerTop": [
+     "49 Zulrah",
+     "41 General Graardor",
+     "35 Scurrius",
+     "29 Amoxliatl",
+     "452k xp construction",
+     "305k xp farming",
+     "247k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
    },
    {
     "name": "langilly",
@@ -2573,7 +2572,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "strong",
-       "text": "116 Commander Zilyana"
+       "text": "106 Commander Zilyana"
       },
       {
        "player": "Bubbasbeans",
@@ -2596,9 +2595,9 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 3,
-     "score": 2.9,
+     "score": 1.9,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2610,9 +2609,9 @@
       },
       {
        "player": "VitamineMe",
-       "window": "24h",
+       "window": "longer",
        "strength": "strong",
-       "text": "3 General Graardor"
+       "text": "41 General Graardor"
       },
       {
        "player": "wetcarr0t",
@@ -3617,9 +3616,9 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 8,
-     "score": 4.4,
+     "score": 3.4,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -3627,13 +3626,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "41k xp crafting"
-      },
-      {
-       "player": "VitamineMe",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "52k xp crafting"
+       "text": "17k xp crafting"
       },
       {
        "player": "bbycakes",
@@ -3664,6 +3657,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "193k xp crafting"
+      },
+      {
+       "player": "VitamineMe",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "157k xp crafting"
       },
       {
        "player": "wetcarr0t",
