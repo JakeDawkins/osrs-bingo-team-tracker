@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T03:20:33.000Z",
+ "generatedAt": "2026-12-07T03:30:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T03:20:33.000Z",
-   "end": "2026-12-07T03:20:33.000Z"
+   "start": "2026-12-06T03:30:33.000Z",
+   "end": "2026-12-07T03:30:33.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T03:20:33.000Z"
+   "end": "2026-12-07T03:30:33.000Z"
   }
  },
  "players": {
@@ -640,25 +640,27 @@
    },
    {
     "name": "Koala Juice",
-    "updatedAt": "2026-12-07T02:06:04.998Z",
-    "lastChangedAt": "2026-12-07T02:06:04.998Z",
+    "updatedAt": "2026-12-07T03:30:23.244Z",
+    "lastChangedAt": "2026-12-07T03:30:23.244Z",
     "stale": false,
-    "recentXp": 1029140,
-    "longerXp": 927847,
+    "recentXp": 1103110,
+    "longerXp": 1001817,
     "recentTop": [
      "19 Amoxliatl",
      "9 Moons chests",
      "9 Corrupted Gauntlet",
+     "4 Zulrah",
      "410k xp smithing",
      "161k xp thieving",
-     "132k xp strength"
+     "136k xp strength"
     ],
     "longerTop": [
      "19 Amoxliatl",
      "9 Moons chests",
      "9 Corrupted Gauntlet",
+     "4 Zulrah",
      "410k xp smithing",
-     "115k xp strength",
+     "119k xp strength",
      "110k xp construction"
     ],
     "clogRecent": 6,
@@ -1030,7 +1032,7 @@
    "metric": "agility",
    "totals": {
     "red": 1855558,
-    "green": 2439
+    "green": 2444
    }
   },
   {
@@ -1666,11 +1668,11 @@
      ]
     },
     "green": {
-     "peopleNow": 4,
-     "peopleLonger": 4,
-     "score": 2.6,
+     "peopleNow": 5,
+     "peopleLonger": 5,
+     "score": 3.25,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "Darrow Sins",
@@ -1683,6 +1685,12 @@
        "window": "24h",
        "strength": "partial",
        "text": "29 Zulrah"
+      },
+      {
+       "player": "Koala Juice",
+       "window": "24h",
+       "strength": "partial",
+       "text": "4 Zulrah"
       },
       {
        "player": "Siehre",
@@ -2070,7 +2078,7 @@
    "metric": "construction",
    "totals": {
     "red": 34767,
-    "green": 2057722
+    "green": 2057752
    }
   },
   {
@@ -2993,17 +3001,23 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 2.6,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 3.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "J usti",
        "window": "24h",
        "strength": "strong",
        "text": "29 Zulrah"
+      },
+      {
+       "player": "Koala Juice",
+       "window": "24h",
+       "strength": "strong",
+       "text": "4 Zulrah"
       },
       {
        "player": "VitamineMe",
@@ -3116,9 +3130,9 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 1.3,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 2.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -3127,6 +3141,12 @@
        "window": "24h",
        "strength": "strong",
        "text": "10 ToA expert"
+      },
+      {
+       "player": "Koala Juice",
+       "window": "24h",
+       "strength": "strong",
+       "text": "1 ToA"
       }
      ]
     }
