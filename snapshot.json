@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T11:10:34.000Z",
+ "generatedAt": "2026-12-07T11:20:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T11:10:34.000Z",
-   "end": "2026-12-07T11:10:34.000Z"
+   "start": "2026-12-06T11:20:30.000Z",
+   "end": "2026-12-07T11:20:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T11:10:34.000Z"
+   "end": "2026-12-07T11:20:30.000Z"
   }
  },
  "players": {
@@ -205,6 +205,31 @@
     "clogLonger": 1
    },
    {
+    "name": "DiscoSnail",
+    "updatedAt": "2026-12-07T11:10:49.982Z",
+    "lastChangedAt": "2026-12-07T11:10:49.982Z",
+    "stale": false,
+    "recentXp": 800788,
+    "longerXp": 2305661,
+    "recentTop": [
+     "11 Wintertodt",
+     "223k xp firemaking",
+     "163k xp defence",
+     "160k xp ranged"
+    ],
+    "longerTop": [
+     "43 Giant Mole",
+     "33 Royal Titans",
+     "11 Wintertodt",
+     "8 Barrows chests",
+     "845k xp farming",
+     "254k xp smithing",
+     "223k xp firemaking"
+    ],
+    "clogRecent": 3,
+    "clogLonger": 10
+   },
+   {
     "name": "Girt",
     "updatedAt": "2026-12-07T06:54:20.021Z",
     "lastChangedAt": "2026-12-07T06:54:20.021Z",
@@ -258,31 +283,6 @@
     ],
     "clogRecent": 4,
     "clogLonger": 4
-   },
-   {
-    "name": "DiscoSnail",
-    "updatedAt": "2026-12-07T10:45:29.747Z",
-    "lastChangedAt": "2026-12-07T10:45:29.747Z",
-    "stale": false,
-    "recentXp": 747406,
-    "longerXp": 2252279,
-    "recentTop": [
-     "11 Wintertodt",
-     "223k xp firemaking",
-     "147k xp defence",
-     "143k xp ranged"
-    ],
-    "longerTop": [
-     "43 Giant Mole",
-     "33 Royal Titans",
-     "11 Wintertodt",
-     "8 Barrows chests",
-     "845k xp farming",
-     "254k xp smithing",
-     "223k xp firemaking"
-    ],
-    "clogRecent": 3,
-    "clogLonger": 10
    },
    {
     "name": "eileenie",
@@ -1127,7 +1127,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "79k xp slayer"
+       "text": "87k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1248,7 +1248,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "79k xp slayer"
+       "text": "87k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2786,7 +2786,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "79k xp slayer"
+       "text": "87k xp slayer"
       },
       {
        "player": "surelythiskc",
