@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T05:30:32.000Z",
+ "generatedAt": "2026-12-07T05:40:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T05:30:32.000Z",
-   "end": "2026-12-07T05:30:32.000Z"
+   "start": "2026-12-06T05:40:33.000Z",
+   "end": "2026-12-07T05:40:33.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T05:30:32.000Z"
+   "end": "2026-12-07T05:40:33.000Z"
   }
  },
  "players": {
@@ -264,16 +264,16 @@
     "updatedAt": "2026-12-07T03:31:47.346Z",
     "lastChangedAt": "2026-12-07T03:31:47.346Z",
     "stale": false,
-    "recentXp": 965723,
+    "recentXp": 868810,
     "longerXp": 1550774,
     "recentTop": [
      "143 Calvarion",
      "31 Scurrius",
-     "31 Royal Titans",
+     "12 Royal Titans",
      "1 Phantom Muspah",
-     "441k xp strength",
-     "258k xp ranged",
-     "235k xp hitpoints"
+     "387k xp strength",
+     "242k xp ranged",
+     "210k xp hitpoints"
     ],
     "longerTop": [
      "143 Calvarion",
@@ -344,34 +344,6 @@
     "clogLonger": 2
    },
    {
-    "name": "ImChill",
-    "updatedAt": "2026-12-06T22:50:53.976Z",
-    "lastChangedAt": "2026-12-06T22:50:53.976Z",
-    "stale": false,
-    "recentXp": 620368,
-    "longerXp": 733524,
-    "recentTop": [
-     "51 Giant Mole",
-     "19 Scurrius",
-     "13 Barrows chests",
-     "12 Corrupted Gauntlet",
-     "193k xp smithing",
-     "111k xp ranged",
-     "86k xp hitpoints"
-    ],
-    "longerTop": [
-     "51 Giant Mole",
-     "19 Scurrius",
-     "19 Royal Titans",
-     "13 Barrows chests",
-     "193k xp smithing",
-     "119k xp ranged",
-     "99k xp hitpoints"
-    ],
-    "clogRecent": 3,
-    "clogLonger": 3
-   },
-   {
     "name": "Reinagayde",
     "updatedAt": "2026-12-06T22:33:56.919Z",
     "lastChangedAt": "2026-12-06T22:33:56.919Z",
@@ -398,6 +370,34 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
+   },
+   {
+    "name": "ImChill",
+    "updatedAt": "2026-12-06T22:50:53.976Z",
+    "lastChangedAt": "2026-12-06T22:50:53.976Z",
+    "stale": false,
+    "recentXp": 595510,
+    "longerXp": 733524,
+    "recentTop": [
+     "51 Giant Mole",
+     "19 Scurrius",
+     "12 Barrows chests",
+     "12 Corrupted Gauntlet",
+     "193k xp smithing",
+     "108k xp ranged",
+     "80k xp runecrafting"
+    ],
+    "longerTop": [
+     "51 Giant Mole",
+     "19 Scurrius",
+     "19 Royal Titans",
+     "13 Barrows chests",
+     "193k xp smithing",
+     "119k xp ranged",
+     "99k xp hitpoints"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 3
    },
    {
     "name": "Bubbasbeans",
@@ -510,16 +510,16 @@
     "updatedAt": "2026-12-07T04:04:07.648Z",
     "lastChangedAt": "2026-12-07T04:04:07.648Z",
     "stale": false,
-    "recentXp": 1528459,
+    "recentXp": 1454021,
     "longerXp": 1668876,
     "recentTop": [
      "86 Zulrah",
      "35 Scurrius",
-     "31 Amoxliatl",
      "26 Callisto",
+     "10 Phantom Muspah",
      "381k xp ranged",
      "232k xp construction",
-     "194k xp hitpoints"
+     "175k xp hitpoints"
     ],
     "longerTop": [
      "86 Zulrah",
@@ -696,15 +696,14 @@
     "updatedAt": "2026-12-07T05:02:31.843Z",
     "lastChangedAt": "2026-12-07T03:50:53.791Z",
     "stale": false,
-    "recentXp": 804141,
+    "recentXp": 785469,
     "longerXp": 1051488,
     "recentTop": [
      "47 Corrupted Gauntlet",
      "9 Phantom Muspah",
-     "6 Amoxliatl",
      "5 Duke Sucellus",
      "214k xp ranged",
-     "147k xp hitpoints",
+     "142k xp hitpoints",
      "137k xp crafting"
     ],
     "longerTop": [
@@ -858,11 +857,10 @@
     "updatedAt": "2026-12-07T00:25:53.876Z",
     "lastChangedAt": "2026-12-06T21:39:48.155Z",
     "stale": false,
-    "recentXp": 194976,
+    "recentXp": 194804,
     "longerXp": 268807,
     "recentTop": [
      "26 Tempoross",
-     "1 Barrows chests",
      "1 Moons chests",
      "172k xp fishing",
      "11k xp cooking",
@@ -1329,9 +1327,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 8,
+     "peopleNow": 7,
      "peopleLonger": 8,
-     "score": 10.4,
+     "score": 9.4,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1360,12 +1358,6 @@
        "text": "13 Royal Titans"
       },
       {
-       "player": "ImChill",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "8 Royal Titans"
-      },
-      {
        "player": "liymxd",
        "window": "24h",
        "strength": "tracked",
@@ -1375,13 +1367,19 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "tracked",
-       "text": "31 Royal Titans"
+       "text": "12 Royal Titans"
       },
       {
        "player": "surelythiskc",
        "window": "24h",
        "strength": "tracked",
        "text": "12 Royal Titans"
+      },
+      {
+       "player": "ImChill",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "19 Royal Titans"
       }
      ]
     },
@@ -1445,7 +1443,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "strong",
-       "text": "13 Barrows chests"
+       "text": "12 Barrows chests"
       },
       {
        "player": "liymxd",
@@ -1486,21 +1484,21 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 2,
-     "score": 2.6,
+     "score": 1.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
       {
-       "player": "bestie grae",
+       "player": "langilly",
        "window": "24h",
        "strength": "strong",
        "text": "1 Barrows chests"
       },
       {
-       "player": "langilly",
-       "window": "24h",
+       "player": "bestie grae",
+       "window": "longer",
        "strength": "strong",
        "text": "1 Barrows chests"
       }
@@ -1838,23 +1836,17 @@
      ]
     },
     "green": {
-     "peopleNow": 5,
+     "peopleNow": 4,
      "peopleLonger": 9,
-     "score": 7.7,
+     "score": 6.7,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
       {
-       "player": "i like plant",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "6 Amoxliatl"
-      },
-      {
        "player": "J usti",
        "window": "24h",
        "strength": "tracked",
-       "text": "31 Amoxliatl"
+       "text": "8 Amoxliatl"
       },
       {
        "player": "Koala Juice",
@@ -1885,6 +1877,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "17 Amoxliatl"
+      },
+      {
+       "player": "i like plant",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "33 Amoxliatl"
       },
       {
        "player": "oDapperDano",
