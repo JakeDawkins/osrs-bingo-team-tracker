@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T18:50:32.000Z",
+ "generatedAt": "2026-12-07T19:00:40.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T18:50:32.000Z",
-   "end": "2026-12-07T18:50:32.000Z"
+   "start": "2026-12-06T19:00:40.000Z",
+   "end": "2026-12-07T19:00:40.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T18:50:32.000Z"
+   "end": "2026-12-07T19:00:40.000Z"
   }
  },
  "players": {
@@ -68,16 +68,16 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-07T18:49:19.571Z",
-    "lastChangedAt": "2026-12-07T18:49:19.571Z",
+    "updatedAt": "2026-12-07T18:54:41.453Z",
+    "lastChangedAt": "2026-12-07T18:54:41.453Z",
     "stale": false,
-    "recentXp": 1063902,
-    "longerXp": 2681214,
+    "recentXp": 1077389,
+    "longerXp": 2694701,
     "recentTop": [
      "6 Wintertodt",
+     "279k xp ranged",
      "276k xp defence",
-     "274k xp ranged",
-     "195k xp hitpoints"
+     "197k xp hitpoints"
     ],
     "longerTop": [
      "43 Giant Mole",
@@ -85,24 +85,51 @@
      "11 Wintertodt",
      "8 Barrows chests",
      "845k xp farming",
-     "293k xp ranged",
+     "297k xp ranged",
      "276k xp defence"
     ],
     "clogRecent": 3,
     "clogLonger": 10
    },
    {
+    "name": "kendarthe0rc",
+    "updatedAt": "2026-12-07T16:32:56.369Z",
+    "lastChangedAt": "2026-12-07T16:32:56.369Z",
+    "stale": false,
+    "recentXp": 672890,
+    "longerXp": 2687500,
+    "recentTop": [
+     "24 Hueycoatl",
+     "6 Moons chests",
+     "5 Wintertodt",
+     "339k xp woodcutting",
+     "108k xp firemaking",
+     "55k xp attack"
+    ],
+    "longerTop": [
+     "24 Hueycoatl",
+     "22 Wintertodt",
+     "19 GotR games",
+     "6 Moons chests",
+     "469k xp firemaking",
+     "352k xp woodcutting",
+     "285k xp thieving"
+    ],
+    "clogRecent": 4,
+    "clogLonger": 4
+   },
+   {
     "name": "dr loads",
     "updatedAt": "2026-12-07T13:25:46.821Z",
     "lastChangedAt": "2026-12-07T13:25:46.821Z",
     "stale": false,
-    "recentXp": 699426,
+    "recentXp": 621358,
     "longerXp": 1566530,
     "recentTop": [
      "10 Vardorvis",
      "4 General Graardor",
-     "3 Wintertodt",
      "2 CoX",
+     "2 CoX CM",
      "240k xp strength",
      "160k xp hitpoints",
      "153k xp ranged"
@@ -116,34 +143,7 @@
      "354k xp hitpoints",
      "289k xp ranged"
     ],
-    "clogRecent": 1,
-    "clogLonger": 4
-   },
-   {
-    "name": "kendarthe0rc",
-    "updatedAt": "2026-12-07T16:32:56.369Z",
-    "lastChangedAt": "2026-12-07T16:32:56.369Z",
-    "stale": false,
-    "recentXp": 697307,
-    "longerXp": 2687500,
-    "recentTop": [
-     "24 Hueycoatl",
-     "6 Moons chests",
-     "6 Wintertodt",
-     "339k xp woodcutting",
-     "130k xp firemaking",
-     "55k xp attack"
-    ],
-    "longerTop": [
-     "24 Hueycoatl",
-     "22 Wintertodt",
-     "19 GotR games",
-     "6 Moons chests",
-     "469k xp firemaking",
-     "352k xp woodcutting",
-     "285k xp thieving"
-    ],
-    "clogRecent": 4,
+    "clogRecent": 0,
     "clogLonger": 4
    },
    {
@@ -1001,9 +1001,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 9,
+     "peopleNow": 8,
      "peopleLonger": 12,
-     "score": 12.6,
+     "score": 11.6,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1012,12 +1012,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "6 Wintertodt"
-      },
-      {
-       "player": "dr loads",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "3 Wintertodt"
       },
       {
        "player": "IR0N RYAN",
@@ -1029,7 +1023,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "6 Wintertodt"
+       "text": "5 Wintertodt"
       },
       {
        "player": "liymxd",
@@ -1072,6 +1066,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "17 Wintertodt"
+      },
+      {
+       "player": "dr loads",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "8 Wintertodt"
       },
       {
        "player": "Girt",
@@ -1117,7 +1117,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "147k xp slayer"
+       "text": "149k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1245,7 +1245,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "147k xp slayer"
+       "text": "149k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2871,7 +2871,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "147k xp slayer"
+       "text": "149k xp slayer"
       },
       {
        "player": "surelythiskc",
