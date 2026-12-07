@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T16:50:32.000Z",
+ "generatedAt": "2026-12-07T17:00:40.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T16:50:32.000Z",
-   "end": "2026-12-07T16:50:32.000Z"
+   "start": "2026-12-06T17:00:40.000Z",
+   "end": "2026-12-07T17:00:40.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T16:50:32.000Z"
+   "end": "2026-12-07T17:00:40.000Z"
   }
  },
  "players": {
@@ -96,16 +96,16 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-07T16:40:27.071Z",
-    "lastChangedAt": "2026-12-07T16:40:27.071Z",
+    "updatedAt": "2026-12-07T16:59:42.995Z",
+    "lastChangedAt": "2026-12-07T16:59:42.995Z",
     "stale": false,
-    "recentXp": 854290,
-    "longerXp": 2359163,
+    "recentXp": 901272,
+    "longerXp": 2406145,
     "recentTop": [
      "11 Wintertodt",
      "223k xp firemaking",
-     "176k xp ranged",
-     "176k xp defence"
+     "191k xp defence",
+     "190k xp ranged"
     ],
     "longerTop": [
      "43 Giant Mole",
@@ -232,33 +232,6 @@
     "clogLonger": 1
    },
    {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-07T13:26:01.403Z",
-    "lastChangedAt": "2026-12-07T13:26:01.403Z",
-    "stale": false,
-    "recentXp": 537308,
-    "longerXp": 1289429,
-    "recentTop": [
-     "20 Wintertodt",
-     "14 Scurrius",
-     "1 Calvarion",
-     "429k xp firemaking",
-     "40k xp attack",
-     "26k xp fletching"
-    ],
-    "longerTop": [
-     "35 Wintertodt",
-     "14 Scurrius",
-     "9 GotR games",
-     "1 Calvarion",
-     "764k xp firemaking",
-     "159k xp farming",
-     "76k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "matut0",
     "updatedAt": "2026-12-07T16:08:15.991Z",
     "lastChangedAt": "2026-12-07T16:08:15.991Z",
@@ -286,31 +259,31 @@
     "clogLonger": 1
    },
    {
-    "name": "Girt",
-    "updatedAt": "2026-12-07T13:26:08.954Z",
-    "lastChangedAt": "2026-12-07T06:54:20.021Z",
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-07T13:26:01.403Z",
+    "lastChangedAt": "2026-12-07T13:26:01.403Z",
     "stale": false,
-    "recentXp": 448090,
-    "longerXp": 1566697,
+    "recentXp": 467126,
+    "longerXp": 1289429,
     "recentTop": [
-     "12 Wintertodt",
-     "7 Scurrius",
-     "1 Hespori",
-     "244k xp firemaking",
-     "97k xp farming",
-     "59k xp woodcutting"
+     "17 Wintertodt",
+     "14 Scurrius",
+     "1 Calvarion",
+     "366k xp firemaking",
+     "40k xp attack",
+     "22k xp fletching"
     ],
     "longerTop": [
-     "45 Wintertodt",
-     "7 Barrows chests",
-     "7 Scurrius",
-     "1 Hespori",
-     "878k xp firemaking",
-     "450k xp farming",
-     "88k xp woodcutting"
+     "35 Wintertodt",
+     "14 Scurrius",
+     "9 GotR games",
+     "1 Calvarion",
+     "764k xp firemaking",
+     "159k xp farming",
+     "76k xp agility"
     ],
-    "clogRecent": 1,
-    "clogLonger": 1
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "Reinagayde",
@@ -337,6 +310,33 @@
      "216k xp firemaking"
     ],
     "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
+    "name": "Girt",
+    "updatedAt": "2026-12-07T13:26:08.954Z",
+    "lastChangedAt": "2026-12-07T06:54:20.021Z",
+    "stale": false,
+    "recentXp": 369638,
+    "longerXp": 1566697,
+    "recentTop": [
+     "9 Wintertodt",
+     "4 Scurrius",
+     "1 Hespori",
+     "184k xp firemaking",
+     "97k xp farming",
+     "56k xp woodcutting"
+    ],
+    "longerTop": [
+     "45 Wintertodt",
+     "7 Barrows chests",
+     "7 Scurrius",
+     "1 Hespori",
+     "878k xp firemaking",
+     "450k xp farming",
+     "88k xp woodcutting"
+    ],
+    "clogRecent": 1,
     "clogLonger": 1
    },
    {
@@ -525,10 +525,10 @@
     "updatedAt": "2026-12-07T13:24:37.165Z",
     "lastChangedAt": "2026-12-07T13:24:37.165Z",
     "stale": false,
-    "recentXp": 687004,
+    "recentXp": 670606,
     "longerXp": 1135349,
     "recentTop": [
-     "38 Scurrius",
+     "35 Scurrius",
      "24 Tempoross",
      "382k xp crafting",
      "163k xp fishing",
@@ -1039,13 +1039,13 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "12 Wintertodt"
+       "text": "9 Wintertodt"
       },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
-       "text": "20 Wintertodt"
+       "text": "17 Wintertodt"
       },
       {
        "player": "kendarthe0rc",
@@ -1133,7 +1133,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "96k xp slayer"
+       "text": "103k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1261,7 +1261,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "96k xp slayer"
+       "text": "103k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2202,9 +2202,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 7,
+     "peopleNow": 6,
      "peopleLonger": 8,
-     "score": 3.29,
+     "score": 2.94,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2212,13 +2212,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "guess",
-       "text": "59k xp woodcutting"
-      },
-      {
-       "player": "IR0N RYAN",
-       "window": "24h",
-       "strength": "guess",
-       "text": "16k xp woodcutting"
+       "text": "56k xp woodcutting"
       },
       {
        "player": "kendarthe0rc",
@@ -2255,6 +2249,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "25k xp woodcutting"
+      },
+      {
+       "player": "IR0N RYAN",
+       "window": "longer",
+       "strength": "guess",
+       "text": "28k xp woodcutting"
       }
      ]
     },
@@ -2887,7 +2887,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "96k xp slayer"
+       "text": "103k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -3452,7 +3452,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "7 Scurrius"
+       "text": "4 Scurrius"
       },
       {
        "player": "ImChill",
@@ -3533,7 +3533,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "38 Scurrius"
+       "text": "35 Scurrius"
       },
       {
        "player": "Siehre",
