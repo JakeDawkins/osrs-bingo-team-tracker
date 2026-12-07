@@ -2,9 +2,11 @@
 
 Scouts which tiles each team is working on in the RNG Rejects bingo
 ([WOM competition 168538](https://wiseoldman.net/competitions/168538)), using each
-player's Wise Old Man gains. The page toggles between Red Team and Green
-Team, shows which tiles each team has claimed, flags open tiles both teams are
-working on, and copies a Discord-ready update for the team in view.
+player's Wise Old Man gains. The page is one overview of the competition for
+both teams (Team Pspspsps is WOM's "Red Team", Awooo is "Green Team"). The
+board shows claimed tiles, with switches to add each team's recent activity and
+XP guesses. It also flags open tiles both teams are working on and copies a
+Discord-ready update.
 
 ## How it works
 
@@ -25,10 +27,11 @@ working on, and copies a Discord-ready update for the team in view.
   target; list one with `"team": "none"` to undo that. The page reads this file
   from GitHub, and `netlify.toml` skips the Netlify deploy when a push changes
   only this file.
-- `site/links.json` lists the docs linked under the page title (rules, plans
-  and so on). It works like `claims.json`: edit it on GitHub, and the page picks
-  it up without a deploy. A link with `"team": "red"` shows only in the Red
-  view, but it is still public in the file and the page source.
+- `site/links.json` lists the links under the page title. It works like
+  `claims.json`: edit it on GitHub, and the page picks it up without a deploy.
+  The page ignores links with a `"team"` field.
+- Team display names live in `TEAM_INFO` in `site/index.html`. The scout keeps
+  matching players by their WOM team names in `TEAMS`.
 - `.github/workflows/refresh.yml` runs the scout every 10 minutes on GitHub Actions and
   commits `snapshot.json` (plus run history in `state/`) to the `data` branch.
   Run it on demand from the Actions tab. `scripts/refresh.sh` does the same
