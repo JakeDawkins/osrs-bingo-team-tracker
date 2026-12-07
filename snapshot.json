@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T06:10:27.000Z",
+ "generatedAt": "2026-12-07T06:20:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T06:10:27.000Z",
-   "end": "2026-12-07T06:10:27.000Z"
+   "start": "2026-12-06T06:20:32.000Z",
+   "end": "2026-12-07T06:20:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T06:10:27.000Z"
+   "end": "2026-12-07T06:20:32.000Z"
   }
  },
  "players": {
@@ -260,27 +260,27 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-07T06:04:49.988Z",
-    "lastChangedAt": "2026-12-07T06:04:49.988Z",
+    "updatedAt": "2026-12-07T06:16:12.464Z",
+    "lastChangedAt": "2026-12-07T06:16:12.464Z",
     "stale": false,
-    "recentXp": 993952,
-    "longerXp": 1722044,
+    "recentXp": 976341,
+    "longerXp": 1740974,
     "recentTop": [
      "143 Calvarion",
      "31 Scurrius",
+     "14 Chaos Fanatic",
      "6 Zalcano",
-     "3 Royal Titans",
-     "429k xp strength",
-     "287k xp ranged",
-     "239k xp hitpoints"
+     "420k xp strength",
+     "283k xp ranged",
+     "235k xp hitpoints"
     ],
     "longerTop": [
      "143 Calvarion",
      "31 Scurrius",
      "31 Royal Titans",
-     "6 Zalcano",
+     "14 Chaos Fanatic",
      "508k xp strength",
-     "313k xp ranged",
+     "327k xp ranged",
      "313k xp farming"
     ],
     "clogRecent": 1,
@@ -537,16 +537,16 @@
     "updatedAt": "2026-12-07T04:04:07.648Z",
     "lastChangedAt": "2026-12-07T04:04:07.648Z",
     "stale": false,
-    "recentXp": 1387950,
+    "recentXp": 1291486,
     "longerXp": 1668876,
     "recentTop": [
      "86 Zulrah",
      "35 Scurrius",
      "26 Callisto",
-     "10 Phantom Muspah",
-     "351k xp ranged",
+     "3 Hueycoatl",
+     "296k xp ranged",
      "232k xp construction",
-     "158k xp hitpoints"
+     "144k xp smithing"
     ],
     "longerTop": [
      "86 Zulrah",
@@ -565,15 +565,14 @@
     "updatedAt": "2026-12-07T04:38:01.098Z",
     "lastChangedAt": "2026-12-07T04:38:01.098Z",
     "stale": false,
-    "recentXp": 1380181,
+    "recentXp": 1212684,
     "longerXp": 1787419,
     "recentTop": [
-     "16 Phantom Muspah",
      "15 Moons chests",
      "10 ToA expert",
-     "379k xp hitpoints",
      "377k xp strength",
-     "363k xp ranged"
+     "333k xp hitpoints",
+     "273k xp ranged"
     ],
     "longerTop": [
      "45 Amoxliatl",
@@ -803,15 +802,15 @@
     "updatedAt": "2026-12-07T04:56:41.579Z",
     "lastChangedAt": "2026-12-07T04:56:41.579Z",
     "stale": false,
-    "recentXp": 565999,
+    "recentXp": 502378,
     "longerXp": 654832,
     "recentTop": [
      "24 Moons chests",
-     "23 Tempoross",
+     "15 Tempoross",
      "14 Zalcano",
      "8 Scurrius",
      "192k xp strength",
-     "184k xp fishing",
+     "121k xp fishing",
      "64k xp hitpoints"
     ],
     "longerTop": [
@@ -1327,9 +1326,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
+     "peopleNow": 3,
      "peopleLonger": 8,
-     "score": 6.4,
+     "score": 5.4,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -1344,12 +1343,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "2 Royal Titans"
-      },
-      {
-       "player": "Mobbiinn",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "3 Royal Titans"
       },
       {
        "player": "surelythiskc",
@@ -1380,6 +1373,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "19 Royal Titans"
+      },
+      {
+       "player": "Mobbiinn",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "31 Royal Titans"
       }
      ]
     },
@@ -1573,11 +1572,11 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 3,
-     "score": 3.9,
+     "score": 2.9,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
       {
        "player": "dr loads",
@@ -1586,32 +1585,26 @@
        "text": "4 Phantom Muspah"
       },
       {
-       "player": "Mobbiinn",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "1 Phantom Muspah"
-      },
-      {
        "player": "Reinagayde",
        "window": "24h",
        "strength": "tracked",
        "text": "5 Phantom Muspah"
+      },
+      {
+       "player": "Mobbiinn",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "1 Phantom Muspah"
       }
      ]
     },
     "green": {
-     "peopleNow": 4,
+     "peopleNow": 2,
      "peopleLonger": 4,
-     "score": 5.2,
+     "score": 3.2,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
-      {
-       "player": "alpheta314",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "16 Phantom Muspah"
-      },
       {
        "player": "i like plant",
        "window": "24h",
@@ -1619,16 +1612,22 @@
        "text": "9 Phantom Muspah"
       },
       {
-       "player": "J usti",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "10 Phantom Muspah"
-      },
-      {
        "player": "VitamineMe",
        "window": "24h",
        "strength": "tracked",
        "text": "19 Phantom Muspah"
+      },
+      {
+       "player": "alpheta314",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "16 Phantom Muspah"
+      },
+      {
+       "player": "J usti",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "10 Phantom Muspah"
       }
      ]
     }
@@ -3083,17 +3082,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 2.6,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 3.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "hot",
      "evidence": [
       {
        "player": "liymxd",
        "window": "24h",
        "strength": "strong",
        "text": "24 Crazy Archaeologist"
+      },
+      {
+       "player": "Mobbiinn",
+       "window": "24h",
+       "strength": "strong",
+       "text": "14 Chaos Fanatic"
       },
       {
        "player": "prae rafras",
@@ -3562,7 +3567,7 @@
        "player": "Siehre",
        "window": "24h",
        "strength": "tracked",
-       "text": "23 Tempoross"
+       "text": "15 Tempoross"
       }
      ]
     }
