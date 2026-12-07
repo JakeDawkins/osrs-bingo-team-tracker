@@ -78,6 +78,15 @@
     },
     "gauntlet": {
       "team": "green"
+    },
+    "forestry": {
+      "team": "red"
+    },
+    "ward": {
+      "team": "red"
+    },
+    "tds": {
+      "team": "red"
     }
   }
 }
