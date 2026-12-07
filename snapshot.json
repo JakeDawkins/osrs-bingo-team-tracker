@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T03:40:27.000Z",
+ "generatedAt": "2026-12-07T03:50:28.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T03:40:27.000Z",
-   "end": "2026-12-07T03:40:27.000Z"
+   "start": "2026-12-06T03:50:28.000Z",
+   "end": "2026-12-07T03:50:28.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T03:40:27.000Z"
+   "end": "2026-12-07T03:50:28.000Z"
   }
  },
  "players": {
@@ -640,25 +640,25 @@
    },
    {
     "name": "Koala Juice",
-    "updatedAt": "2026-12-07T03:30:23.244Z",
-    "lastChangedAt": "2026-12-07T03:30:23.244Z",
+    "updatedAt": "2026-12-07T03:49:02.511Z",
+    "lastChangedAt": "2026-12-07T03:49:02.511Z",
     "stale": false,
-    "recentXp": 1103110,
-    "longerXp": 1001817,
+    "recentXp": 1120102,
+    "longerXp": 1018809,
     "recentTop": [
      "19 Amoxliatl",
+     "10 Zulrah",
      "9 Moons chests",
      "9 Corrupted Gauntlet",
-     "4 Zulrah",
      "410k xp smithing",
      "161k xp thieving",
      "136k xp strength"
     ],
     "longerTop": [
      "19 Amoxliatl",
+     "10 Zulrah",
      "9 Moons chests",
      "9 Corrupted Gauntlet",
-     "4 Zulrah",
      "410k xp smithing",
      "119k xp strength",
      "110k xp construction"
@@ -860,26 +860,30 @@
    },
    {
     "name": "air5wolf",
-    "updatedAt": "2026-12-07T00:57:46.784Z",
-    "lastChangedAt": "2026-12-07T00:19:58.556Z",
+    "updatedAt": "2026-12-07T03:47:34.148Z",
+    "lastChangedAt": "2026-12-07T03:47:34.148Z",
     "stale": false,
-    "recentXp": 176251,
-    "longerXp": 98675,
+    "recentXp": 330865,
+    "longerXp": 253289,
     "recentTop": [
+     "14 Moons chests",
      "12 Tempoross",
      "1 Hespori",
-     "91k xp fishing",
+     "1 Skotizo",
+     "93k xp fishing",
      "75k xp farming",
-     "4.2k xp cooking"
+     "50k xp strength"
     ],
     "longerTop": [
+     "14 Moons chests",
      "12 Tempoross",
-     "91k xp fishing",
-     "4.2k xp cooking",
-     "3k xp construction"
+     "1 Skotizo",
+     "93k xp fishing",
+     "50k xp strength",
+     "45k xp attack"
     ],
-    "clogRecent": 0,
-    "clogLonger": 0
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "FatNuts",
@@ -1668,12 +1672,18 @@
      ]
     },
     "green": {
-     "peopleNow": 5,
-     "peopleLonger": 5,
-     "score": 3.25,
+     "peopleNow": 6,
+     "peopleLonger": 6,
+     "score": 3.9,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
+      {
+       "player": "air5wolf",
+       "window": "24h",
+       "strength": "partial",
+       "text": "1 Skotizo"
+      },
       {
        "player": "Darrow Sins",
        "window": "24h",
@@ -1690,7 +1700,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "partial",
-       "text": "4 Zulrah"
+       "text": "10 Zulrah"
       },
       {
        "player": "Siehre",
@@ -2386,12 +2396,18 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
-     "peopleLonger": 2,
-     "score": 1.3,
+     "peopleNow": 3,
+     "peopleLonger": 3,
+     "score": 1.95,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
+      {
+       "player": "air5wolf",
+       "window": "24h",
+       "strength": "partial",
+       "text": "1 Skotizo"
+      },
       {
        "player": "Darrow Sins",
        "window": "24h",
@@ -2639,12 +2655,18 @@
      ]
     },
     "green": {
-     "peopleNow": 10,
-     "peopleLonger": 10,
-     "score": 13.0,
+     "peopleNow": 11,
+     "peopleLonger": 11,
+     "score": 14.3,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
+      {
+       "player": "air5wolf",
+       "window": "24h",
+       "strength": "strong",
+       "text": "14 Moons chests"
+      },
       {
        "player": "alpheta314",
        "window": "24h",
@@ -3029,7 +3051,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "strong",
-       "text": "4 Zulrah"
+       "text": "10 Zulrah"
       },
       {
        "player": "VitamineMe",
