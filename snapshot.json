@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T13:50:34.000Z",
+ "generatedAt": "2026-12-07T14:00:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T13:50:34.000Z",
-   "end": "2026-12-07T13:50:34.000Z"
+   "start": "2026-12-06T14:00:35.000Z",
+   "end": "2026-12-07T14:00:35.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T13:50:34.000Z"
+   "end": "2026-12-07T14:00:35.000Z"
   }
  },
  "players": {
@@ -644,6 +644,34 @@
     "clogLonger": 4
    },
    {
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-07T13:52:00.972Z",
+    "lastChangedAt": "2026-12-07T13:52:00.972Z",
+    "stale": false,
+    "recentXp": 650707,
+    "longerXp": 1852088,
+    "recentTop": [
+     "49 Zulrah",
+     "41 General Graardor",
+     "35 Scurrius",
+     "26 Callisto",
+     "157k xp crafting",
+     "144k xp magic",
+     "137k xp hitpoints"
+    ],
+    "longerTop": [
+     "49 Zulrah",
+     "41 General Graardor",
+     "35 Scurrius",
+     "29 Amoxliatl",
+     "452k xp construction",
+     "305k xp farming",
+     "247k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
     "name": "hoilmion",
     "updatedAt": "2026-12-07T13:24:59.985Z",
     "lastChangedAt": "2026-12-07T07:56:08.317Z",
@@ -666,34 +694,6 @@
      "188k xp woodcutting"
     ],
     "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-07T13:24:28.221Z",
-    "lastChangedAt": "2026-12-06T22:50:37.541Z",
-    "stale": false,
-    "recentXp": 620704,
-    "longerXp": 1822085,
-    "recentTop": [
-     "49 Zulrah",
-     "41 General Graardor",
-     "35 Scurrius",
-     "26 Callisto",
-     "157k xp crafting",
-     "139k xp magic",
-     "129k xp hitpoints"
-    ],
-    "longerTop": [
-     "49 Zulrah",
-     "41 General Graardor",
-     "35 Scurrius",
-     "29 Amoxliatl",
-     "452k xp construction",
-     "305k xp farming",
-     "239k xp ranged"
-    ],
-    "clogRecent": 0,
     "clogLonger": 1
    },
    {
@@ -2350,9 +2350,9 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 1.3,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 2.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2361,6 +2361,12 @@
        "window": "24h",
        "strength": "strong",
        "text": "4 CoX"
+      },
+      {
+       "player": "VitamineMe",
+       "window": "24h",
+       "strength": "strong",
+       "text": "1 CoX"
       }
      ]
     }
@@ -2750,7 +2756,7 @@
    "metric": "farming",
    "totals": {
     "red": 3095255,
-    "green": 2326252
+    "green": 2326657
    }
   },
   {
