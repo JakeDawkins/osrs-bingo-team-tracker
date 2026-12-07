@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T22:20:31.000Z",
+ "generatedAt": "2026-12-07T22:30:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T22:20:31.000Z",
-   "end": "2026-12-07T22:20:31.000Z"
+   "start": "2026-12-06T22:30:34.000Z",
+   "end": "2026-12-07T22:30:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T22:20:31.000Z"
+   "end": "2026-12-07T22:30:34.000Z"
   }
  },
  "players": {
@@ -245,7 +245,7 @@
    },
    {
     "name": "Girt",
-    "updatedAt": "2026-12-07T13:26:08.954Z",
+    "updatedAt": "2026-12-07T22:22:55.885Z",
     "lastChangedAt": "2026-12-07T06:54:20.021Z",
     "stale": false,
     "recentXp": 147526,
@@ -506,34 +506,6 @@
     "clogLonger": 6
    },
    {
-    "name": "air5wolf",
-    "updatedAt": "2026-12-07T15:05:15.479Z",
-    "lastChangedAt": "2026-12-07T15:05:15.479Z",
-    "stale": false,
-    "recentXp": 509326,
-    "longerXp": 509356,
-    "recentTop": [
-     "14 Moons chests",
-     "12 Tempoross",
-     "11 Spindel",
-     "1 Skotizo",
-     "109k xp attack",
-     "93k xp fishing",
-     "89k xp cooking"
-    ],
-    "longerTop": [
-     "14 Moons chests",
-     "12 Tempoross",
-     "11 Spindel",
-     "1 Skotizo",
-     "109k xp attack",
-     "93k xp fishing",
-     "89k xp cooking"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "Siehre",
     "updatedAt": "2026-12-07T19:36:07.056Z",
     "lastChangedAt": "2026-12-07T19:36:07.056Z",
@@ -557,6 +529,34 @@
      "184k xp fishing"
     ],
     "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
+    "name": "air5wolf",
+    "updatedAt": "2026-12-07T15:05:15.479Z",
+    "lastChangedAt": "2026-12-07T15:05:15.479Z",
+    "stale": false,
+    "recentXp": 443828,
+    "longerXp": 509356,
+    "recentTop": [
+     "14 Moons chests",
+     "11 Spindel",
+     "4 Tempoross",
+     "1 Skotizo",
+     "109k xp attack",
+     "86k xp cooking",
+     "74k xp strength"
+    ],
+    "longerTop": [
+     "14 Moons chests",
+     "12 Tempoross",
+     "11 Spindel",
+     "1 Skotizo",
+     "109k xp attack",
+     "93k xp fishing",
+     "89k xp cooking"
+    ],
+    "clogRecent": 1,
     "clogLonger": 1
    },
    {
@@ -662,42 +662,18 @@
     "clogLonger": 1
    },
    {
-    "name": "oDapperDano",
-    "updatedAt": "2026-12-07T20:38:39.351Z",
-    "lastChangedAt": "2026-12-07T20:38:39.351Z",
-    "stale": false,
-    "recentXp": 242616,
-    "longerXp": 1154911,
-    "recentTop": [
-     "8 Tempoross",
-     "101k xp crafting",
-     "77k xp fishing",
-     "60k xp woodcutting"
-    ],
-    "longerTop": [
-     "62 Tempoross",
-     "38 Scurrius",
-     "3 Amoxliatl",
-     "558k xp crafting",
-     "431k xp fishing",
-     "60k xp woodcutting"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "VitamineMe",
     "updatedAt": "2026-12-07T21:06:33.627Z",
     "lastChangedAt": "2026-12-07T21:06:33.627Z",
     "stale": false,
-    "recentXp": 207788,
+    "recentXp": 196129,
     "longerXp": 1957894,
     "recentTop": [
-     "9 General Graardor",
+     "3 General Graardor",
      "1 CoX",
      "105k xp sailing",
      "52k xp crafting",
-     "20k xp magic"
+     "12k xp magic"
     ],
     "longerTop": [
      "49 Zulrah",
@@ -710,6 +686,30 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
+   },
+   {
+    "name": "oDapperDano",
+    "updatedAt": "2026-12-07T20:38:39.351Z",
+    "lastChangedAt": "2026-12-07T20:38:39.351Z",
+    "stale": false,
+    "recentXp": 182253,
+    "longerXp": 1154911,
+    "recentTop": [
+     "8 Tempoross",
+     "77k xp fishing",
+     "60k xp woodcutting",
+     "41k xp crafting"
+    ],
+    "longerTop": [
+     "62 Tempoross",
+     "38 Scurrius",
+     "3 Amoxliatl",
+     "558k xp crafting",
+     "431k xp fishing",
+     "60k xp woodcutting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "i like plant",
@@ -2612,7 +2612,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "strong",
-       "text": "9 General Graardor"
+       "text": "3 General Graardor"
       },
       {
        "player": "wetcarr0t",
@@ -3627,7 +3627,7 @@
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "101k xp crafting"
+       "text": "41k xp crafting"
       },
       {
        "player": "VitamineMe",
@@ -3797,7 +3797,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "tracked",
-       "text": "12 Tempoross"
+       "text": "4 Tempoross"
       },
       {
        "player": "oDapperDano",
