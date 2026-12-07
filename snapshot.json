@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T23:30:40.000Z",
+ "generatedAt": "2026-12-07T23:40:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T23:30:40.000Z",
-   "end": "2026-12-07T23:30:40.000Z"
+   "start": "2026-12-06T23:40:32.000Z",
+   "end": "2026-12-07T23:40:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T23:30:40.000Z"
+   "end": "2026-12-07T23:40:32.000Z"
   }
  },
  "players": {
@@ -296,14 +296,13 @@
     "updatedAt": "2026-12-07T13:25:52.716Z",
     "lastChangedAt": "2026-12-07T13:25:52.716Z",
     "stale": false,
-    "recentXp": 130785,
+    "recentXp": 105436,
     "longerXp": 1043174,
     "recentTop": [
-     "57 Crazy Archaeologist",
-     "6 Zalcano",
-     "71k xp magic",
-     "22k xp hitpoints",
-     "10k xp mining"
+     "52 Crazy Archaeologist",
+     "64k xp magic",
+     "19k xp hitpoints",
+     "4.2k xp mining"
     ],
     "longerTop": [
      "57 Crazy Archaeologist",
@@ -314,7 +313,7 @@
      "134k xp smithing",
      "107k xp magic"
     ],
-    "clogRecent": 1,
+    "clogRecent": 0,
     "clogLonger": 2
    },
    {
@@ -462,14 +461,14 @@
     "updatedAt": "2026-12-07T13:24:50.514Z",
     "lastChangedAt": "2026-12-07T08:55:24.172Z",
     "stale": false,
-    "recentXp": 881909,
+    "recentXp": 670973,
     "longerXp": 2126259,
     "recentTop": [
-     "15 Moons chests",
-     "8 ToA expert",
-     "293k xp strength",
-     "242k xp hitpoints",
-     "178k xp ranged"
+     "14 Moons chests",
+     "6 ToA expert",
+     "235k xp strength",
+     "184k xp hitpoints",
+     "128k xp ranged"
     ],
     "longerTop": [
      "45 Amoxliatl",
@@ -1546,18 +1545,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 4,
+     "peopleNow": 3,
      "peopleLonger": 5,
-     "score": 5.5,
+     "score": 4.5,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
-      {
-       "player": "liymxd",
-       "window": "24h",
-       "strength": "strong",
-       "text": "6 Zalcano"
-      },
       {
        "player": "Mobbiinn",
        "window": "24h",
@@ -1578,6 +1571,12 @@
       },
       {
        "player": "Bubbasbeans",
+       "window": "longer",
+       "strength": "strong",
+       "text": "6 Zalcano"
+      },
+      {
+       "player": "liymxd",
        "window": "longer",
        "strength": "strong",
        "text": "6 Zalcano"
@@ -2804,7 +2803,7 @@
        "player": "alpheta314",
        "window": "24h",
        "strength": "strong",
-       "text": "15 Moons chests"
+       "text": "14 Moons chests"
       },
       {
        "player": "hoilmion",
@@ -3294,7 +3293,7 @@
        "player": "liymxd",
        "window": "24h",
        "strength": "strong",
-       "text": "57 Crazy Archaeologist"
+       "text": "52 Crazy Archaeologist"
       },
       {
        "player": "Mobbiinn",
@@ -3454,7 +3453,7 @@
        "player": "alpheta314",
        "window": "24h",
        "strength": "strong",
-       "text": "8 ToA expert"
+       "text": "6 ToA expert"
       },
       {
        "player": "bbycakes",
