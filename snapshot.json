@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T13:40:32.000Z",
+ "generatedAt": "2026-12-07T13:50:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T13:40:32.000Z",
-   "end": "2026-12-07T13:40:32.000Z"
+   "start": "2026-12-06T13:50:34.000Z",
+   "end": "2026-12-07T13:50:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T13:40:32.000Z"
+   "end": "2026-12-07T13:50:34.000Z"
   }
  },
  "players": {
@@ -345,12 +345,12 @@
     "updatedAt": "2026-12-07T13:26:27.324Z",
     "lastChangedAt": "2026-12-07T07:28:57.026Z",
     "stale": false,
-    "recentXp": 614098,
+    "recentXp": 565813,
     "longerXp": 1711983,
     "recentTop": [
      "97 Commander Zilyana",
      "295k xp ranged",
-     "218k xp thieving",
+     "170k xp thieving",
      "98k xp hitpoints"
     ],
     "longerTop": [
@@ -1834,7 +1834,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "tracked",
-       "text": "218k xp thieving"
+       "text": "170k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -2385,7 +2385,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "218k xp thieving"
+       "text": "170k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -3668,7 +3668,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "218k xp thieving"
+       "text": "170k xp thieving"
       },
       {
        "player": "IR0N RYAN",
