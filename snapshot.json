@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T19:50:35.000Z",
+ "generatedAt": "2026-12-07T20:00:37.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T19:50:35.000Z",
-   "end": "2026-12-07T19:50:35.000Z"
+   "start": "2026-12-06T20:00:37.000Z",
+   "end": "2026-12-07T20:00:37.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T19:50:35.000Z"
+   "end": "2026-12-07T20:00:37.000Z"
   }
  },
  "players": {
@@ -90,6 +90,33 @@
     "clogLonger": 4
    },
    {
+    "name": "Mobbiinn",
+    "updatedAt": "2026-12-07T19:59:02.450Z",
+    "lastChangedAt": "2026-12-07T19:59:02.450Z",
+    "stale": false,
+    "recentXp": 534094,
+    "longerXp": 1905304,
+    "recentTop": [
+     "72 Calvarion",
+     "14 Chaos Fanatic",
+     "6 Zalcano",
+     "223k xp strength",
+     "131k xp hitpoints",
+     "128k xp ranged"
+    ],
+    "longerTop": [
+     "143 Calvarion",
+     "31 Scurrius",
+     "31 Royal Titans",
+     "14 Chaos Fanatic",
+     "529k xp strength",
+     "385k xp ranged",
+     "320k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
     "name": "surelythiskc",
     "updatedAt": "2026-12-07T17:35:05.295Z",
     "lastChangedAt": "2026-12-07T06:31:48.838Z",
@@ -112,6 +139,31 @@
      "416k xp firemaking",
      "345k xp ranged",
      "319k xp farming"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 2
+   },
+   {
+    "name": "eileenie",
+    "updatedAt": "2026-12-07T19:52:37.287Z",
+    "lastChangedAt": "2026-12-07T19:52:37.287Z",
+    "stale": false,
+    "recentXp": 466283,
+    "longerXp": 1928707,
+    "recentTop": [
+     "116 Commander Zilyana",
+     "349k xp ranged",
+     "116k xp hitpoints",
+     "1.3k xp magic"
+    ],
+    "longerTop": [
+     "154 Commander Zilyana",
+     "33 Royal Titans",
+     "12 GotR games",
+     "1 Barrows chests",
+     "640k xp thieving",
+     "500k xp ranged",
+     "232k xp agility"
     ],
     "clogRecent": 1,
     "clogLonger": 2
@@ -142,33 +194,6 @@
     "clogLonger": 4
    },
    {
-    "name": "Mobbiinn",
-    "updatedAt": "2026-12-07T13:26:17.611Z",
-    "lastChangedAt": "2026-12-07T06:16:12.464Z",
-    "stale": false,
-    "recentXp": 369764,
-    "longerXp": 1740974,
-    "recentTop": [
-     "72 Calvarion",
-     "14 Chaos Fanatic",
-     "6 Zalcano",
-     "202k xp strength",
-     "90k xp hitpoints",
-     "69k xp ranged"
-    ],
-    "longerTop": [
-     "143 Calvarion",
-     "31 Scurrius",
-     "31 Royal Titans",
-     "14 Chaos Fanatic",
-     "508k xp strength",
-     "327k xp ranged",
-     "313k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "prae rafras",
     "updatedAt": "2026-12-07T13:26:24.112Z",
     "lastChangedAt": "2026-12-07T06:39:36.293Z",
@@ -196,42 +221,17 @@
     "clogLonger": 4
    },
    {
-    "name": "eileenie",
-    "updatedAt": "2026-12-07T16:32:38.235Z",
-    "lastChangedAt": "2026-12-07T16:32:38.235Z",
-    "stale": false,
-    "recentXp": 321866,
-    "longerXp": 1784290,
-    "recentTop": [
-     "77 Commander Zilyana",
-     "241k xp ranged",
-     "80k xp hitpoints",
-     "845 xp magic"
-    ],
-    "longerTop": [
-     "115 Commander Zilyana",
-     "33 Royal Titans",
-     "12 GotR games",
-     "1 Barrows chests",
-     "640k xp thieving",
-     "392k xp ranged",
-     "232k xp agility"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 2
-   },
-   {
     "name": "liymxd",
     "updatedAt": "2026-12-07T13:25:52.716Z",
     "lastChangedAt": "2026-12-07T13:25:52.716Z",
     "stale": false,
-    "recentXp": 167705,
+    "recentXp": 162043,
     "longerXp": 1043174,
     "recentTop": [
      "57 Crazy Archaeologist",
      "6 Zalcano",
      "71k xp magic",
-     "41k xp woodcutting",
+     "35k xp woodcutting",
      "22k xp hitpoints"
     ],
     "longerTop": [
@@ -2204,7 +2204,7 @@
        "player": "liymxd",
        "window": "24h",
        "strength": "guess",
-       "text": "41k xp woodcutting"
+       "text": "35k xp woodcutting"
       },
       {
        "player": "matut0",
@@ -2560,7 +2560,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "strong",
-       "text": "77 Commander Zilyana"
+       "text": "116 Commander Zilyana"
       },
       {
        "player": "Bubbasbeans",
