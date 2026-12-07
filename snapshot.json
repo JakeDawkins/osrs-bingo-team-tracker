@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T17:40:37.000Z",
+ "generatedAt": "2026-12-07T17:50:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T17:40:37.000Z",
-   "end": "2026-12-07T17:40:37.000Z"
+   "start": "2026-12-06T17:50:34.000Z",
+   "end": "2026-12-07T17:50:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T17:40:37.000Z"
+   "end": "2026-12-07T17:50:34.000Z"
   }
  },
  "players": {
@@ -43,16 +43,16 @@
     "updatedAt": "2026-12-07T17:35:05.295Z",
     "lastChangedAt": "2026-12-07T06:31:48.838Z",
     "stale": false,
-    "recentXp": 1431028,
+    "recentXp": 1386284,
     "longerXp": 2492362,
     "recentTop": [
      "28 Hueycoatl",
      "17 Wintertodt",
      "15 Scorpia",
-     "11 Scurrius",
+     "6 Zalcano",
      "416k xp firemaking",
-     "313k xp attack",
-     "217k xp hitpoints"
+     "289k xp attack",
+     "206k xp hitpoints"
     ],
     "longerTop": [
      "55 Giant Mole",
@@ -180,13 +180,12 @@
     "updatedAt": "2026-12-07T13:25:52.716Z",
     "lastChangedAt": "2026-12-07T13:25:52.716Z",
     "stale": false,
-    "recentXp": 593189,
+    "recentXp": 562580,
     "longerXp": 1043174,
     "recentTop": [
      "57 Crazy Archaeologist",
      "15 Wintertodt",
      "6 Zalcano",
-     "5 Scurrius",
      "348k xp firemaking",
      "72k xp woodcutting",
      "71k xp magic"
@@ -202,33 +201,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 2
-   },
-   {
-    "name": "matut0",
-    "updatedAt": "2026-12-07T16:08:15.991Z",
-    "lastChangedAt": "2026-12-07T16:08:15.991Z",
-    "stale": false,
-    "recentXp": 467719,
-    "longerXp": 2027249,
-    "recentTop": [
-     "17 Moons chests",
-     "8 Wintertodt",
-     "2 Scurrius",
-     "169k xp firemaking",
-     "154k xp woodcutting",
-     "73k xp strength"
-    ],
-    "longerTop": [
-     "17 Moons chests",
-     "11 GotR games",
-     "8 Wintertodt",
-     "5 Scurrius",
-     "537k xp farming",
-     "331k xp thieving",
-     "244k xp smithing"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
    },
    {
     "name": "Mobbiinn",
@@ -337,6 +309,32 @@
     "clogLonger": 1
    },
    {
+    "name": "matut0",
+    "updatedAt": "2026-12-07T16:08:15.991Z",
+    "lastChangedAt": "2026-12-07T16:08:15.991Z",
+    "stale": false,
+    "recentXp": 335634,
+    "longerXp": 2027249,
+    "recentTop": [
+     "17 Moons chests",
+     "3 Wintertodt",
+     "149k xp woodcutting",
+     "67k xp strength",
+     "58k xp firemaking"
+    ],
+    "longerTop": [
+     "17 Moons chests",
+     "11 GotR games",
+     "8 Wintertodt",
+     "5 Scurrius",
+     "537k xp farming",
+     "331k xp thieving",
+     "244k xp smithing"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "eileenie",
     "updatedAt": "2026-12-07T16:32:38.235Z",
     "lastChangedAt": "2026-12-07T16:32:38.235Z",
@@ -393,14 +391,14 @@
     "updatedAt": "2026-12-07T13:25:56.807Z",
     "lastChangedAt": "2026-12-06T22:50:53.976Z",
     "stale": false,
-    "recentXp": 86930,
+    "recentXp": 55749,
     "longerXp": 733524,
     "recentTop": [
-     "8 Scurrius",
      "5 Corrupted Gauntlet",
-     "21k xp hitpoints",
+     "1 Scurrius",
      "21k xp ranged",
-     "18k xp attack"
+     "13k xp hitpoints",
+     "8k xp magic"
     ],
     "longerTop": [
      "51 Giant Mole",
@@ -683,16 +681,15 @@
     "updatedAt": "2026-12-07T13:25:04.865Z",
     "lastChangedAt": "2026-12-07T04:56:41.579Z",
     "stale": false,
-    "recentXp": 458118,
+    "recentXp": 439298,
     "longerXp": 654832,
     "recentTop": [
      "24 Moons chests",
      "14 Zalcano",
      "11 Tempoross",
-     "8 Scurrius",
-     "192k xp strength",
+     "178k xp strength",
      "87k xp fishing",
-     "64k xp hitpoints"
+     "59k xp hitpoints"
     ],
     "longerTop": [
      "25 Amoxliatl",
@@ -1060,7 +1057,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "8 Wintertodt"
+       "text": "3 Wintertodt"
       },
       {
        "player": "prae rafras",
@@ -2227,7 +2224,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
-       "text": "154k xp woodcutting"
+       "text": "149k xp woodcutting"
       },
       {
        "player": "prae rafras",
@@ -3439,41 +3436,23 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
+     "peopleNow": 2,
      "peopleLonger": 9,
-     "score": 7.7,
+     "score": 4.7,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
       {
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "8 Scurrius"
+       "text": "1 Scurrius"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
        "text": "2 Scurrius"
-      },
-      {
-       "player": "liymxd",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "5 Scurrius"
-      },
-      {
-       "player": "matut0",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "2 Scurrius"
-      },
-      {
-       "player": "surelythiskc",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "11 Scurrius"
       },
       {
        "player": "Bubbasbeans",
@@ -3494,7 +3473,25 @@
        "text": "14 Scurrius"
       },
       {
+       "player": "liymxd",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "14 Scurrius"
+      },
+      {
+       "player": "matut0",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "5 Scurrius"
+      },
+      {
        "player": "Mobbiinn",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "31 Scurrius"
+      },
+      {
+       "player": "surelythiskc",
        "window": "longer",
        "strength": "tracked",
        "text": "31 Scurrius"
@@ -3502,9 +3499,9 @@
      ]
     },
     "green": {
-     "peopleNow": 7,
+     "peopleNow": 6,
      "peopleLonger": 7,
-     "score": 9.1,
+     "score": 8.1,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -3533,12 +3530,6 @@
        "text": "4 Scurrius"
       },
       {
-       "player": "Siehre",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "8 Scurrius"
-      },
-      {
        "player": "VitamineMe",
        "window": "24h",
        "strength": "tracked",
@@ -3549,6 +3540,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "4 Scurrius"
+      },
+      {
+       "player": "Siehre",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "8 Scurrius"
       }
      ]
     }
