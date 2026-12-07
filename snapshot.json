@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T16:00:37.000Z",
+ "generatedAt": "2026-12-07T16:10:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T16:00:37.000Z",
-   "end": "2026-12-07T16:00:37.000Z"
+   "start": "2026-12-06T16:10:33.000Z",
+   "end": "2026-12-07T16:10:33.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T16:00:37.000Z"
+   "end": "2026-12-07T16:10:33.000Z"
   }
  },
  "players": {
@@ -68,18 +68,18 @@
    },
    {
     "name": "kendarthe0rc",
-    "updatedAt": "2026-12-07T13:26:20.708Z",
-    "lastChangedAt": "2026-12-07T13:26:20.708Z",
+    "updatedAt": "2026-12-07T16:03:30.047Z",
+    "lastChangedAt": "2026-12-07T16:03:30.047Z",
     "stale": false,
-    "recentXp": 945625,
-    "longerXp": 2544875,
+    "recentXp": 1068438,
+    "longerXp": 2667688,
     "recentTop": [
      "24 Hueycoatl",
      "22 Wintertodt",
      "6 Moons chests",
      "2 Scurrius",
      "469k xp firemaking",
-     "212k xp woodcutting",
+     "333k xp woodcutting",
      "57k xp attack"
     ],
     "longerTop": [
@@ -88,8 +88,8 @@
      "19 GotR games",
      "6 Moons chests",
      "469k xp firemaking",
-     "284k xp thieving",
-     "248k xp smithing"
+     "333k xp woodcutting",
+     "284k xp thieving"
     ],
     "clogRecent": 4,
     "clogLonger": 4
@@ -287,17 +287,17 @@
    },
    {
     "name": "matut0",
-    "updatedAt": "2026-12-07T15:02:57.217Z",
-    "lastChangedAt": "2026-12-07T15:02:57.217Z",
+    "updatedAt": "2026-12-07T16:08:15.991Z",
+    "lastChangedAt": "2026-12-07T16:08:15.991Z",
     "stale": false,
-    "recentXp": 441267,
-    "longerXp": 2000797,
+    "recentXp": 467719,
+    "longerXp": 2027249,
     "recentTop": [
      "17 Moons chests",
      "8 Wintertodt",
      "2 Scurrius",
      "169k xp firemaking",
-     "129k xp woodcutting",
+     "154k xp woodcutting",
      "73k xp strength"
     ],
     "longerTop": [
@@ -306,7 +306,7 @@
      "8 Wintertodt",
      "5 Scurrius",
      "537k xp farming",
-     "330k xp thieving",
+     "331k xp thieving",
      "244k xp smithing"
     ],
     "clogRecent": 1,
@@ -1837,7 +1837,7 @@
        "player": "matut0",
        "window": "longer",
        "strength": "tracked",
-       "text": "330k xp thieving"
+       "text": "331k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -1879,7 +1879,7 @@
    "unit": "xp",
    "metric": "thieving",
    "totals": {
-    "red": 2025959,
+    "red": 2027048,
     "green": 205844
    }
   },
@@ -2224,7 +2224,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "212k xp woodcutting"
+       "text": "333k xp woodcutting"
       },
       {
        "player": "liymxd",
@@ -2236,7 +2236,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
-       "text": "129k xp woodcutting"
+       "text": "154k xp woodcutting"
       },
       {
        "player": "prae rafras",
@@ -2400,7 +2400,7 @@
        "player": "matut0",
        "window": "longer",
        "strength": "guess",
-       "text": "330k xp thieving"
+       "text": "331k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -2740,7 +2740,7 @@
    "unit": "xp",
    "metric": "farming",
    "totals": {
-    "red": 3098314,
+    "red": 3099221,
     "green": 2326657
    }
   },
@@ -3689,7 +3689,7 @@
        "player": "matut0",
        "window": "longer",
        "strength": "guess",
-       "text": "330k xp thieving"
+       "text": "331k xp thieving"
       },
       {
        "player": "prae rafras",
