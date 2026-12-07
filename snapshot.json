@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T10:40:28.000Z",
+ "generatedAt": "2026-12-07T10:50:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T10:40:28.000Z",
-   "end": "2026-12-07T10:40:28.000Z"
+   "start": "2026-12-06T10:50:30.000Z",
+   "end": "2026-12-07T10:50:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T10:40:28.000Z"
+   "end": "2026-12-07T10:50:30.000Z"
   }
  },
  "players": {
@@ -260,6 +260,31 @@
     "clogLonger": 4
    },
    {
+    "name": "DiscoSnail",
+    "updatedAt": "2026-12-07T10:45:29.747Z",
+    "lastChangedAt": "2026-12-07T10:45:29.747Z",
+    "stale": false,
+    "recentXp": 748126,
+    "longerXp": 2252279,
+    "recentTop": [
+     "11 Wintertodt",
+     "223k xp firemaking",
+     "147k xp defence",
+     "143k xp ranged"
+    ],
+    "longerTop": [
+     "43 Giant Mole",
+     "33 Royal Titans",
+     "11 Wintertodt",
+     "8 Barrows chests",
+     "845k xp farming",
+     "254k xp smithing",
+     "223k xp firemaking"
+    ],
+    "clogRecent": 3,
+    "clogLonger": 10
+   },
+   {
     "name": "eileenie",
     "updatedAt": "2026-12-07T07:28:57.026Z",
     "lastChangedAt": "2026-12-07T07:28:57.026Z",
@@ -284,31 +309,6 @@
     ],
     "clogRecent": 2,
     "clogLonger": 2
-   },
-   {
-    "name": "DiscoSnail",
-    "updatedAt": "2026-12-07T09:59:09.871Z",
-    "lastChangedAt": "2026-12-07T09:59:09.871Z",
-    "stale": false,
-    "recentXp": 708119,
-    "longerXp": 2212272,
-    "recentTop": [
-     "11 Wintertodt",
-     "223k xp firemaking",
-     "134k xp defence",
-     "132k xp ranged"
-    ],
-    "longerTop": [
-     "43 Giant Mole",
-     "33 Royal Titans",
-     "11 Wintertodt",
-     "8 Barrows chests",
-     "845k xp farming",
-     "254k xp smithing",
-     "223k xp firemaking"
-    ],
-    "clogRecent": 3,
-    "clogLonger": 10
    },
    {
     "name": "liymxd",
@@ -679,32 +679,6 @@
     "clogLonger": 1
    },
    {
-    "name": "i like plant",
-    "updatedAt": "2026-12-07T06:53:23.668Z",
-    "lastChangedAt": "2026-12-07T06:53:23.668Z",
-    "stale": false,
-    "recentXp": 535951,
-    "longerXp": 1128528,
-    "recentTop": [
-     "37 Corrupted Gauntlet",
-     "10 Duke Sucellus",
-     "135k xp crafting",
-     "113k xp ranged",
-     "98k xp hitpoints"
-    ],
-    "longerTop": [
-     "54 Corrupted Gauntlet",
-     "33 Amoxliatl",
-     "10 Duke Sucellus",
-     "9 Phantom Muspah",
-     "233k xp ranged",
-     "187k xp hitpoints",
-     "166k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Siehre",
     "updatedAt": "2026-12-07T04:56:41.579Z",
     "lastChangedAt": "2026-12-07T04:56:41.579Z",
@@ -731,6 +705,32 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
+   },
+   {
+    "name": "i like plant",
+    "updatedAt": "2026-12-07T06:53:23.668Z",
+    "lastChangedAt": "2026-12-07T06:53:23.668Z",
+    "stale": false,
+    "recentXp": 495414,
+    "longerXp": 1128528,
+    "recentTop": [
+     "37 Corrupted Gauntlet",
+     "10 Duke Sucellus",
+     "135k xp crafting",
+     "113k xp ranged",
+     "98k xp hitpoints"
+    ],
+    "longerTop": [
+     "54 Corrupted Gauntlet",
+     "33 Amoxliatl",
+     "10 Duke Sucellus",
+     "9 Phantom Muspah",
+     "233k xp ranged",
+     "187k xp hitpoints",
+     "166k xp farming"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "Koala Juice",
@@ -1129,7 +1129,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "72k xp slayer"
+       "text": "79k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1250,7 +1250,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "72k xp slayer"
+       "text": "79k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2046,9 +2046,9 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 7,
-     "score": 4.1,
+     "score": 3.1,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2060,9 +2060,9 @@
       },
       {
        "player": "i like plant",
-       "window": "24h",
+       "window": "longer",
        "strength": "tracked",
-       "text": "40k xp construction"
+       "text": "102k xp construction"
       },
       {
        "player": "J usti",
@@ -2788,7 +2788,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "72k xp slayer"
+       "text": "79k xp slayer"
       },
       {
        "player": "surelythiskc",
