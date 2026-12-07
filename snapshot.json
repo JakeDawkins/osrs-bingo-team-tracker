@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T15:20:40.000Z",
+ "generatedAt": "2026-12-07T15:30:38.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T15:20:40.000Z",
-   "end": "2026-12-07T15:20:40.000Z"
+   "start": "2026-12-06T15:30:38.000Z",
+   "end": "2026-12-07T15:30:38.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T15:20:40.000Z"
+   "end": "2026-12-07T15:30:38.000Z"
   }
  },
  "players": {
@@ -43,16 +43,16 @@
     "updatedAt": "2026-12-07T13:26:15.367Z",
     "lastChangedAt": "2026-12-07T06:31:48.838Z",
     "stale": false,
-    "recentXp": 1637136,
+    "recentXp": 1431028,
     "longerXp": 2492362,
     "recentTop": [
-     "31 Scurrius",
      "28 Hueycoatl",
      "17 Wintertodt",
      "15 Scorpia",
+     "11 Scurrius",
      "416k xp firemaking",
      "313k xp attack",
-     "268k xp ranged"
+     "217k xp hitpoints"
     ],
     "longerTop": [
      "55 Giant Mole",
@@ -63,7 +63,7 @@
      "345k xp ranged",
      "319k xp farming"
     ],
-    "clogRecent": 2,
+    "clogRecent": 1,
     "clogLonger": 2
    },
    {
@@ -93,33 +93,6 @@
     ],
     "clogRecent": 4,
     "clogLonger": 4
-   },
-   {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-07T13:26:01.403Z",
-    "lastChangedAt": "2026-12-07T13:26:01.403Z",
-    "stale": false,
-    "recentXp": 905608,
-    "longerXp": 1289429,
-    "recentTop": [
-     "35 Wintertodt",
-     "14 Scurrius",
-     "1 Calvarion",
-     "764k xp firemaking",
-     "45k xp fletching",
-     "40k xp attack"
-    ],
-    "longerTop": [
-     "35 Wintertodt",
-     "14 Scurrius",
-     "9 GotR games",
-     "1 Calvarion",
-     "764k xp firemaking",
-     "159k xp farming",
-     "76k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "DiscoSnail",
@@ -175,6 +148,33 @@
     "clogLonger": 4
    },
    {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-07T13:26:01.403Z",
+    "lastChangedAt": "2026-12-07T13:26:01.403Z",
+    "stale": false,
+    "recentXp": 708509,
+    "longerXp": 1289429,
+    "recentTop": [
+     "27 Wintertodt",
+     "14 Scurrius",
+     "1 Calvarion",
+     "585k xp firemaking",
+     "40k xp attack",
+     "35k xp fletching"
+    ],
+    "longerTop": [
+     "35 Wintertodt",
+     "14 Scurrius",
+     "9 GotR games",
+     "1 Calvarion",
+     "764k xp firemaking",
+     "159k xp farming",
+     "76k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "dr loads",
     "updatedAt": "2026-12-07T13:25:46.821Z",
     "lastChangedAt": "2026-12-07T13:25:46.821Z",
@@ -201,33 +201,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 4
-   },
-   {
-    "name": "matut0",
-    "updatedAt": "2026-12-07T15:02:57.217Z",
-    "lastChangedAt": "2026-12-07T15:02:57.217Z",
-    "stale": false,
-    "recentXp": 595380,
-    "longerXp": 2000797,
-    "recentTop": [
-     "17 Moons chests",
-     "8 Wintertodt",
-     "5 Scurrius",
-     "169k xp firemaking",
-     "129k xp woodcutting",
-     "82k xp strength"
-    ],
-    "longerTop": [
-     "17 Moons chests",
-     "11 GotR games",
-     "8 Wintertodt",
-     "5 Scurrius",
-     "537k xp farming",
-     "330k xp thieving",
-     "244k xp smithing"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
    },
    {
     "name": "liymxd",
@@ -308,6 +281,33 @@
      "878k xp firemaking",
      "450k xp farming",
      "88k xp woodcutting"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
+    "name": "matut0",
+    "updatedAt": "2026-12-07T15:02:57.217Z",
+    "lastChangedAt": "2026-12-07T15:02:57.217Z",
+    "stale": false,
+    "recentXp": 441267,
+    "longerXp": 2000797,
+    "recentTop": [
+     "17 Moons chests",
+     "8 Wintertodt",
+     "2 Scurrius",
+     "169k xp firemaking",
+     "129k xp woodcutting",
+     "73k xp strength"
+    ],
+    "longerTop": [
+     "17 Moons chests",
+     "11 GotR games",
+     "8 Wintertodt",
+     "5 Scurrius",
+     "537k xp farming",
+     "330k xp thieving",
+     "244k xp smithing"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -628,6 +628,33 @@
     "clogLonger": 1
    },
    {
+    "name": "Koala Juice",
+    "updatedAt": "2026-12-07T15:23:53.808Z",
+    "lastChangedAt": "2026-12-07T15:23:53.808Z",
+    "stale": false,
+    "recentXp": 559328,
+    "longerXp": 1487175,
+    "recentTop": [
+     "52 Zulrah",
+     "9 Royal Titans",
+     "3 ToA",
+     "231k xp ranged",
+     "111k xp hitpoints",
+     "78k xp woodcutting"
+    ],
+    "longerTop": [
+     "52 Zulrah",
+     "19 Amoxliatl",
+     "9 Moons chests",
+     "9 Corrupted Gauntlet",
+     "410k xp smithing",
+     "257k xp ranged",
+     "169k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 6
+   },
+   {
     "name": "VitamineMe",
     "updatedAt": "2026-12-07T13:52:00.972Z",
     "lastChangedAt": "2026-12-07T13:52:00.972Z",
@@ -710,33 +737,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
-   },
-   {
-    "name": "Koala Juice",
-    "updatedAt": "2026-12-07T13:35:17.492Z",
-    "lastChangedAt": "2026-12-07T13:35:17.492Z",
-    "stale": false,
-    "recentXp": 479379,
-    "longerXp": 1369105,
-    "recentTop": [
-     "52 Zulrah",
-     "9 Royal Titans",
-     "3 ToA",
-     "232k xp ranged",
-     "111k xp hitpoints",
-     "41k xp strength"
-    ],
-    "longerTop": [
-     "52 Zulrah",
-     "19 Amoxliatl",
-     "9 Moons chests",
-     "9 Corrupted Gauntlet",
-     "410k xp smithing",
-     "257k xp ranged",
-     "169k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 6
    },
    {
     "name": "J usti",
@@ -1046,7 +1046,7 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
-       "text": "35 Wintertodt"
+       "text": "27 Wintertodt"
       },
       {
        "player": "kendarthe0rc",
@@ -1849,23 +1849,23 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 3,
-     "score": 1.9,
+     "score": 0.9,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "Koala Juice",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "31k xp thieving"
-      },
       {
        "player": "J usti",
        "window": "longer",
        "strength": "tracked",
        "text": "73k xp thieving"
+      },
+      {
+       "player": "Koala Juice",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "103k xp thieving"
       },
       {
        "player": "VitamineMe",
@@ -2219,7 +2219,7 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "28k xp woodcutting"
+       "text": "21k xp woodcutting"
       },
       {
        "player": "kendarthe0rc",
@@ -2260,9 +2260,9 @@
      ]
     },
     "green": {
-     "peopleNow": 5,
-     "peopleLonger": 5,
-     "score": 2.27,
+     "peopleNow": 6,
+     "peopleLonger": 6,
+     "score": 2.73,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2271,6 +2271,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "188k xp woodcutting"
+      },
+      {
+       "player": "Koala Juice",
+       "window": "24h",
+       "strength": "guess",
+       "text": "78k xp woodcutting"
       },
       {
        "player": "langilly",
@@ -2406,23 +2412,23 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 3,
-     "score": 0.66,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.31,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "Koala Juice",
-       "window": "24h",
-       "strength": "guess",
-       "text": "31k xp thieving"
-      },
       {
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
        "text": "73k xp thieving"
+      },
+      {
+       "player": "Koala Juice",
+       "window": "longer",
+       "strength": "guess",
+       "text": "103k xp thieving"
       },
       {
        "player": "VitamineMe",
@@ -3131,24 +3137,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 0,
      "peopleLonger": 5,
-     "score": 1.23,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.53,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "matut0",
-       "window": "24h",
-       "strength": "guess",
-       "text": "57k xp sailing"
-      },
-      {
-       "player": "surelythiskc",
-       "window": "24h",
-       "strength": "guess",
-       "text": "27k xp sailing"
-      },
       {
        "player": "bigswifty69",
        "window": "longer",
@@ -3166,6 +3160,18 @@
        "window": "longer",
        "strength": "guess",
        "text": "52k xp sailing"
+      },
+      {
+       "player": "matut0",
+       "window": "longer",
+       "strength": "guess",
+       "text": "57k xp sailing"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "longer",
+       "strength": "guess",
+       "text": "27k xp sailing"
       }
      ]
     },
@@ -3477,7 +3483,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "5 Scurrius"
+       "text": "2 Scurrius"
       },
       {
        "player": "Mobbiinn",
@@ -3489,7 +3495,7 @@
        "player": "surelythiskc",
        "window": "24h",
        "strength": "tracked",
-       "text": "31 Scurrius"
+       "text": "11 Scurrius"
       },
       {
        "player": "Bubbasbeans",
@@ -3695,23 +3701,23 @@
      ]
     },
     "green": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 3,
-     "score": 0.66,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.31,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "Koala Juice",
-       "window": "24h",
-       "strength": "guess",
-       "text": "31k xp thieving"
-      },
       {
        "player": "J usti",
        "window": "longer",
        "strength": "guess",
        "text": "73k xp thieving"
+      },
+      {
+       "player": "Koala Juice",
+       "window": "longer",
+       "strength": "guess",
+       "text": "103k xp thieving"
       },
       {
        "player": "VitamineMe",
