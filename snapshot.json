@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T07:50:32.000Z",
+ "generatedAt": "2026-12-07T07:57:21.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T07:50:32.000Z",
-   "end": "2026-12-07T07:50:32.000Z"
+   "start": "2026-12-06T07:57:21.000Z",
+   "end": "2026-12-07T07:57:21.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T07:50:32.000Z"
+   "end": "2026-12-07T07:57:21.000Z"
   }
  },
  "players": {
@@ -478,16 +478,15 @@
     "updatedAt": "2026-12-07T00:25:58.641Z",
     "lastChangedAt": "2026-12-07T00:25:58.641Z",
     "stale": false,
-    "recentXp": 1617402,
+    "recentXp": 1492604,
     "longerXp": 1721851,
     "recentTop": [
      "41 K'ril",
      "30 Scurrius",
-     "3 Tempoross",
      "1 Skotizo",
      "510k xp construction",
      "453k xp crafting",
-     "337k xp smithing"
+     "250k xp smithing"
     ],
     "longerTop": [
      "41 K'ril",
@@ -741,18 +740,18 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-07T05:13:16.384Z",
-    "lastChangedAt": "2026-12-07T05:13:16.384Z",
+    "updatedAt": "2026-12-07T07:56:08.317Z",
+    "lastChangedAt": "2026-12-07T07:56:08.317Z",
     "stale": false,
-    "recentXp": 743024,
-    "longerXp": 743024,
+    "recentXp": 729996,
+    "longerXp": 857432,
     "recentTop": [
      "37 Moons chests",
-     "35 Tempoross",
+     "15 Tempoross",
      "5 GotR games",
-     "225k xp fishing",
      "209k xp strength",
-     "91k xp hitpoints"
+     "188k xp woodcutting",
+     "107k xp fishing"
     ],
     "longerTop": [
      "37 Moons chests",
@@ -760,7 +759,7 @@
      "5 GotR games",
      "225k xp fishing",
      "209k xp strength",
-     "91k xp hitpoints"
+     "188k xp woodcutting"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -1824,7 +1823,7 @@
    "metric": "thieving",
    "totals": {
     "red": 2016598,
-    "green": 200632
+    "green": 201856
    }
   },
   {
@@ -2108,7 +2107,7 @@
    "metric": "construction",
    "totals": {
     "red": 38167,
-    "green": 2058485
+    "green": 2059583
    }
   },
   {
@@ -2213,7 +2212,7 @@
        "player": "hoilmion",
        "window": "24h",
        "strength": "guess",
-       "text": "78k xp woodcutting"
+       "text": "188k xp woodcutting"
       },
       {
        "player": "oDapperDano",
@@ -2648,7 +2647,7 @@
    "metric": "farming",
    "totals": {
     "red": 3048044,
-    "green": 2324877
+    "green": 2325397
    }
   },
   {
@@ -2902,7 +2901,7 @@
        "player": "Darrow Sins",
        "window": "24h",
        "strength": "tracked",
-       "text": "337k xp smithing"
+       "text": "250k xp smithing"
       },
       {
        "player": "i like plant",
@@ -3603,9 +3602,9 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 7,
+     "peopleNow": 6,
      "peopleLonger": 7,
-     "score": 9.1,
+     "score": 8.1,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -3622,16 +3621,10 @@
        "text": "26 Tempoross"
       },
       {
-       "player": "Darrow Sins",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "3 Tempoross"
-      },
-      {
        "player": "hoilmion",
        "window": "24h",
        "strength": "tracked",
-       "text": "35 Tempoross"
+       "text": "15 Tempoross"
       },
       {
        "player": "oDapperDano",
@@ -3650,6 +3643,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "15 Tempoross"
+      },
+      {
+       "player": "Darrow Sins",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "18 Tempoross"
       }
      ]
     }
