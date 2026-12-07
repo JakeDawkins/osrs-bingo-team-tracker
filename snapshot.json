@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T21:20:33.000Z",
+ "generatedAt": "2026-12-07T21:30:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T21:20:33.000Z",
-   "end": "2026-12-07T21:20:33.000Z"
+   "start": "2026-12-06T21:30:35.000Z",
+   "end": "2026-12-07T21:30:35.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T21:20:33.000Z"
+   "end": "2026-12-07T21:30:35.000Z"
   }
  },
  "players": {
@@ -691,13 +691,13 @@
     "updatedAt": "2026-12-07T21:06:33.627Z",
     "lastChangedAt": "2026-12-07T21:06:33.627Z",
     "stale": false,
-    "recentXp": 271715,
+    "recentXp": 260794,
     "longerXp": 1957894,
     "recentTop": [
-     "36 General Graardor",
+     "31 General Graardor",
      "1 CoX",
      "105k xp sailing",
-     "64k xp magic",
+     "56k xp magic",
      "52k xp crafting"
     ],
     "longerTop": [
@@ -2588,7 +2588,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "strong",
-       "text": "36 General Graardor"
+       "text": "31 General Graardor"
       },
       {
        "player": "wetcarr0t",
