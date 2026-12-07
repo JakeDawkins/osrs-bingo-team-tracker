@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T01:10:29.000Z",
+ "generatedAt": "2026-12-07T01:20:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T01:10:29.000Z",
-   "end": "2026-12-07T01:10:29.000Z"
+   "start": "2026-12-06T01:20:31.000Z",
+   "end": "2026-12-07T01:20:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T01:10:29.000Z"
+   "end": "2026-12-07T01:20:31.000Z"
   }
  },
  "players": {
@@ -124,7 +124,7 @@
    },
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-06T23:27:58.185Z",
+    "updatedAt": "2026-12-07T01:20:05.205Z",
     "lastChangedAt": "2026-12-06T23:27:58.185Z",
     "stale": false,
     "recentXp": 2020405,
@@ -207,6 +207,32 @@
     "clogLonger": 2
    },
    {
+    "name": "Girt",
+    "updatedAt": "2026-12-07T01:19:25.947Z",
+    "lastChangedAt": "2026-12-07T01:19:25.947Z",
+    "stale": false,
+    "recentXp": 1489820,
+    "longerXp": 1489820,
+    "recentTop": [
+     "45 Wintertodt",
+     "7 Barrows chests",
+     "7 Scurrius",
+     "878k xp firemaking",
+     "422k xp farming",
+     "59k xp fletching"
+    ],
+    "longerTop": [
+     "45 Wintertodt",
+     "7 Barrows chests",
+     "7 Scurrius",
+     "878k xp firemaking",
+     "422k xp farming",
+     "59k xp fletching"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "Mobbiinn",
     "updatedAt": "2026-12-07T00:58:02.323Z",
     "lastChangedAt": "2026-12-07T00:58:02.323Z",
@@ -230,32 +256,6 @@
      "390k xp strength",
      "313k xp farming",
      "272k xp agility"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
-    "name": "Girt",
-    "updatedAt": "2026-12-07T01:00:31.209Z",
-    "lastChangedAt": "2026-12-06T18:56:29.598Z",
-    "stale": false,
-    "recentXp": 1419171,
-    "longerXp": 1419171,
-    "recentTop": [
-     "45 Wintertodt",
-     "7 Barrows chests",
-     "7 Scurrius",
-     "878k xp firemaking",
-     "353k xp farming",
-     "59k xp fletching"
-    ],
-    "longerTop": [
-     "45 Wintertodt",
-     "7 Barrows chests",
-     "7 Scurrius",
-     "878k xp firemaking",
-     "353k xp farming",
-     "59k xp fletching"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -2130,7 +2130,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "guess",
-       "text": "40k xp woodcutting"
+       "text": "42k xp woodcutting"
       },
       {
        "player": "IR0N RYAN",
@@ -2506,7 +2506,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "353k xp farming"
+       "text": "422k xp farming"
       },
       {
        "player": "IR0N RYAN",
@@ -2590,7 +2590,7 @@
    "unit": "xp",
    "metric": "farming",
    "totals": {
-    "red": 2949133,
+    "red": 3017621,
     "green": 2323209
    }
   },
