@@ -72,6 +72,9 @@
     },
     "moons": {
       "team": "green"
+    },
+    "zulrah": {
+      "team": "green"
     }
   }
 }
