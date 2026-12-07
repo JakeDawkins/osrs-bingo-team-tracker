@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T08:40:29.000Z",
+ "generatedAt": "2026-12-07T08:50:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T08:40:29.000Z",
-   "end": "2026-12-07T08:40:29.000Z"
+   "start": "2026-12-06T08:50:33.000Z",
+   "end": "2026-12-07T08:50:33.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T08:40:29.000Z"
+   "end": "2026-12-07T08:50:33.000Z"
   }
  },
  "players": {
@@ -149,34 +149,6 @@
     "clogLonger": 0
    },
    {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-07T06:39:36.293Z",
-    "lastChangedAt": "2026-12-07T06:39:36.293Z",
-    "stale": false,
-    "recentXp": 927734,
-    "longerXp": 1836580,
-    "recentTop": [
-     "85 Zalcano",
-     "75 Crazy Archaeologist",
-     "17 Wintertodt",
-     "13 Moons chests",
-     "340k xp firemaking",
-     "148k xp smithing",
-     "98k xp attack"
-    ],
-    "longerTop": [
-     "85 Zalcano",
-     "75 Crazy Archaeologist",
-     "17 Wintertodt",
-     "16 Amoxliatl",
-     "394k xp agility",
-     "340k xp firemaking",
-     "243k xp thieving"
-    ],
-    "clogRecent": 4,
-    "clogLonger": 4
-   },
-   {
     "name": "matut0",
     "updatedAt": "2026-12-07T03:39:38.898Z",
     "lastChangedAt": "2026-12-07T03:39:38.898Z",
@@ -229,6 +201,34 @@
     ],
     "clogRecent": 2,
     "clogLonger": 2
+   },
+   {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-07T06:39:36.293Z",
+    "lastChangedAt": "2026-12-07T06:39:36.293Z",
+    "stale": false,
+    "recentXp": 878265,
+    "longerXp": 1836580,
+    "recentTop": [
+     "85 Zalcano",
+     "75 Crazy Archaeologist",
+     "17 Wintertodt",
+     "13 Moons chests",
+     "340k xp firemaking",
+     "98k xp smithing",
+     "98k xp attack"
+    ],
+    "longerTop": [
+     "85 Zalcano",
+     "75 Crazy Archaeologist",
+     "17 Wintertodt",
+     "16 Amoxliatl",
+     "394k xp agility",
+     "340k xp firemaking",
+     "243k xp thieving"
+    ],
+    "clogRecent": 4,
+    "clogLonger": 4
    },
    {
     "name": "Mobbiinn",
@@ -372,13 +372,13 @@
     "updatedAt": "2026-12-06T22:50:53.976Z",
     "lastChangedAt": "2026-12-06T22:50:53.976Z",
     "stale": false,
-    "recentXp": 439310,
+    "recentXp": 398407,
     "longerXp": 733524,
     "recentTop": [
      "19 Scurrius",
      "12 Corrupted Gauntlet",
      "11 GotR games",
-     "139k xp smithing",
+     "98k xp smithing",
      "80k xp runecrafting",
      "54k xp ranged"
     ],
@@ -520,34 +520,6 @@
     "clogLonger": 2
    },
    {
-    "name": "J usti",
-    "updatedAt": "2026-12-07T06:36:53.836Z",
-    "lastChangedAt": "2026-12-07T06:36:53.836Z",
-    "stale": false,
-    "recentXp": 989891,
-    "longerXp": 1768600,
-    "recentTop": [
-     "114 Zulrah",
-     "35 Scurrius",
-     "26 Callisto",
-     "3 Hueycoatl",
-     "224k xp ranged",
-     "153k xp strength",
-     "151k xp hitpoints"
-    ],
-    "longerTop": [
-     "114 Zulrah",
-     "35 Scurrius",
-     "31 Amoxliatl",
-     "26 Callisto",
-     "394k xp ranged",
-     "232k xp construction",
-     "222k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "oDapperDano",
     "updatedAt": "2026-12-07T03:17:42.770Z",
     "lastChangedAt": "2026-12-07T03:17:42.770Z",
@@ -627,6 +599,34 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
+   },
+   {
+    "name": "J usti",
+    "updatedAt": "2026-12-07T06:36:53.836Z",
+    "lastChangedAt": "2026-12-07T06:36:53.836Z",
+    "stale": false,
+    "recentXp": 875805,
+    "longerXp": 1768600,
+    "recentTop": [
+     "114 Zulrah",
+     "35 Scurrius",
+     "26 Callisto",
+     "3 Hueycoatl",
+     "224k xp ranged",
+     "153k xp strength",
+     "151k xp hitpoints"
+    ],
+    "longerTop": [
+     "114 Zulrah",
+     "35 Scurrius",
+     "31 Amoxliatl",
+     "26 Callisto",
+     "394k xp ranged",
+     "232k xp construction",
+     "222k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "bbycakes",
@@ -736,32 +736,6 @@
     "clogLonger": 0
    },
    {
-    "name": "langilly",
-    "updatedAt": "2026-12-07T08:07:55.689Z",
-    "lastChangedAt": "2026-12-07T08:07:55.689Z",
-    "stale": false,
-    "recentXp": 629681,
-    "longerXp": 733123,
-    "recentTop": [
-     "4 Duke Sucellus",
-     "2 Moons chests",
-     "404k xp construction",
-     "95k xp woodcutting",
-     "92k xp smithing"
-    ],
-    "longerTop": [
-     "18 Duke Sucellus",
-     "7 Amoxliatl",
-     "2 Moons chests",
-     "1 Barrows chests",
-     "404k xp construction",
-     "95k xp woodcutting",
-     "92k xp smithing"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 3
-   },
-   {
     "name": "PuruFS",
     "updatedAt": "2026-12-07T00:56:39.559Z",
     "lastChangedAt": "2026-12-07T00:56:39.559Z",
@@ -810,6 +784,32 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
+   },
+   {
+    "name": "langilly",
+    "updatedAt": "2026-12-07T08:07:55.689Z",
+    "lastChangedAt": "2026-12-07T08:07:55.689Z",
+    "stale": false,
+    "recentXp": 343374,
+    "longerXp": 733123,
+    "recentTop": [
+     "4 Duke Sucellus",
+     "2 Moons chests",
+     "179k xp construction",
+     "95k xp woodcutting",
+     "31k xp smithing"
+    ],
+    "longerTop": [
+     "18 Duke Sucellus",
+     "7 Amoxliatl",
+     "2 Moons chests",
+     "1 Barrows chests",
+     "404k xp construction",
+     "95k xp woodcutting",
+     "92k xp smithing"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 3
    },
    {
     "name": "air5wolf",
@@ -2078,7 +2078,7 @@
        "player": "langilly",
        "window": "24h",
        "strength": "tracked",
-       "text": "404k xp construction"
+       "text": "179k xp construction"
       },
       {
        "player": "PuruFS",
@@ -2861,7 +2861,7 @@
        "player": "ImChill",
        "window": "24h",
        "strength": "tracked",
-       "text": "139k xp smithing"
+       "text": "98k xp smithing"
       },
       {
        "player": "kendarthe0rc",
@@ -2879,7 +2879,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "tracked",
-       "text": "148k xp smithing"
+       "text": "98k xp smithing"
       },
       {
        "player": "surelythiskc",
@@ -2918,7 +2918,7 @@
        "player": "J usti",
        "window": "24h",
        "strength": "tracked",
-       "text": "144k xp smithing"
+       "text": "30k xp smithing"
       },
       {
        "player": "Koala Juice",
@@ -2930,7 +2930,7 @@
        "player": "langilly",
        "window": "24h",
        "strength": "tracked",
-       "text": "92k xp smithing"
+       "text": "31k xp smithing"
       },
       {
        "player": "PuruFS",
