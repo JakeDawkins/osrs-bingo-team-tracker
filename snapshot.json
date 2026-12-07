@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T09:40:31.000Z",
+ "generatedAt": "2026-12-07T09:50:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T09:40:31.000Z",
-   "end": "2026-12-07T09:40:31.000Z"
+   "start": "2026-12-06T09:50:29.000Z",
+   "end": "2026-12-07T09:50:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T09:40:31.000Z"
+   "end": "2026-12-07T09:50:29.000Z"
   }
  },
  "players": {
@@ -71,7 +71,7 @@
     "updatedAt": "2026-12-07T07:30:15.150Z",
     "lastChangedAt": "2026-12-07T07:30:15.150Z",
     "stale": false,
-    "recentXp": 1596826,
+    "recentXp": 1575996,
     "longerXp": 2225859,
     "recentTop": [
      "77 Chaos Fanatic",
@@ -125,16 +125,16 @@
     "updatedAt": "2026-12-06T22:02:52.259Z",
     "lastChangedAt": "2026-12-06T22:02:52.259Z",
     "stale": false,
-    "recentXp": 1038562,
+    "recentXp": 1025313,
     "longerXp": 2281748,
     "recentTop": [
      "24 Hueycoatl",
      "22 Wintertodt",
-     "19 GotR games",
+     "17 GotR games",
      "2 Scurrius",
      "469k xp firemaking",
      "131k xp thieving",
-     "125k xp runecrafting"
+     "114k xp runecrafting"
     ],
     "longerTop": [
      "24 Hueycoatl",
@@ -467,32 +467,6 @@
   ],
   "green": [
    {
-    "name": "alpheta314",
-    "updatedAt": "2026-12-07T08:55:24.172Z",
-    "lastChangedAt": "2026-12-07T08:55:24.172Z",
-    "stale": false,
-    "recentXp": 1551524,
-    "longerXp": 2126259,
-    "recentTop": [
-     "15 Moons chests",
-     "14 ToA expert",
-     "457k xp strength",
-     "429k xp hitpoints",
-     "356k xp ranged"
-    ],
-    "longerTop": [
-     "45 Amoxliatl",
-     "16 Moons chests",
-     "16 Phantom Muspah",
-     "14 ToA expert",
-     "556k xp strength",
-     "509k xp hitpoints",
-     "445k xp ranged"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 2
-   },
-   {
     "name": "Darrow Sins",
     "updatedAt": "2026-12-07T00:25:58.641Z",
     "lastChangedAt": "2026-12-07T00:25:58.641Z",
@@ -520,29 +494,30 @@
     "clogLonger": 4
    },
    {
-    "name": "oDapperDano",
-    "updatedAt": "2026-12-07T03:17:42.770Z",
-    "lastChangedAt": "2026-12-07T03:17:42.770Z",
+    "name": "alpheta314",
+    "updatedAt": "2026-12-07T08:55:24.172Z",
+    "lastChangedAt": "2026-12-07T08:55:24.172Z",
     "stale": false,
-    "recentXp": 928964,
-    "longerXp": 1131291,
+    "recentXp": 1142792,
+    "longerXp": 2126259,
     "recentTop": [
-     "38 Scurrius",
-     "34 Tempoross",
-     "558k xp crafting",
-     "225k xp fishing",
-     "60k xp woodcutting"
+     "15 Moons chests",
+     "11 ToA expert",
+     "355k xp strength",
+     "316k xp hitpoints",
+     "245k xp ranged"
     ],
     "longerTop": [
-     "62 Tempoross",
-     "38 Scurrius",
-     "3 Amoxliatl",
-     "558k xp crafting",
-     "407k xp fishing",
-     "60k xp woodcutting"
+     "45 Amoxliatl",
+     "16 Moons chests",
+     "16 Phantom Muspah",
+     "14 ToA expert",
+     "556k xp strength",
+     "509k xp hitpoints",
+     "445k xp ranged"
     ],
-    "clogRecent": 0,
-    "clogLonger": 0
+    "clogRecent": 1,
+    "clogLonger": 2
    },
    {
     "name": "wetcarr0t",
@@ -571,6 +546,31 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
+   },
+   {
+    "name": "oDapperDano",
+    "updatedAt": "2026-12-07T03:17:42.770Z",
+    "lastChangedAt": "2026-12-07T03:17:42.770Z",
+    "stale": false,
+    "recentXp": 885704,
+    "longerXp": 1131291,
+    "recentTop": [
+     "38 Scurrius",
+     "28 Tempoross",
+     "558k xp crafting",
+     "184k xp fishing",
+     "60k xp woodcutting"
+    ],
+    "longerTop": [
+     "62 Tempoross",
+     "38 Scurrius",
+     "3 Amoxliatl",
+     "558k xp crafting",
+     "407k xp fishing",
+     "60k xp woodcutting"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "bbycakes",
@@ -657,31 +657,6 @@
     "clogLonger": 1
    },
    {
-    "name": "hoilmion",
-    "updatedAt": "2026-12-07T07:56:08.317Z",
-    "lastChangedAt": "2026-12-07T07:56:08.317Z",
-    "stale": false,
-    "recentXp": 654949,
-    "longerXp": 857432,
-    "recentTop": [
-     "37 Moons chests",
-     "10 Tempoross",
-     "209k xp strength",
-     "188k xp woodcutting",
-     "91k xp hitpoints"
-    ],
-    "longerTop": [
-     "37 Moons chests",
-     "35 Tempoross",
-     "5 GotR games",
-     "225k xp fishing",
-     "209k xp strength",
-     "188k xp woodcutting"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "i like plant",
     "updatedAt": "2026-12-07T06:53:23.668Z",
     "lastChangedAt": "2026-12-07T06:53:23.668Z",
@@ -706,6 +681,31 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "hoilmion",
+    "updatedAt": "2026-12-07T07:56:08.317Z",
+    "lastChangedAt": "2026-12-07T07:56:08.317Z",
+    "stale": false,
+    "recentXp": 640159,
+    "longerXp": 857432,
+    "recentTop": [
+     "37 Moons chests",
+     "8 Tempoross",
+     "209k xp strength",
+     "188k xp woodcutting",
+     "91k xp hitpoints"
+    ],
+    "longerTop": [
+     "37 Moons chests",
+     "35 Tempoross",
+     "5 GotR games",
+     "225k xp fishing",
+     "209k xp strength",
+     "188k xp woodcutting"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "Koala Juice",
@@ -1744,18 +1744,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
+     "peopleNow": 4,
      "peopleLonger": 6,
-     "score": 6.8,
+     "score": 5.8,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
-      {
-       "player": "Bubbasbeans",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "21k xp thieving"
-      },
       {
        "player": "eileenie",
        "window": "24h",
@@ -1779,6 +1773,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "329k xp thieving"
+      },
+      {
+       "player": "Bubbasbeans",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "452k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -1974,7 +1974,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "19 GotR games"
+       "text": "17 GotR games"
       },
       {
        "player": "liymxd",
@@ -2276,18 +2276,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
+     "peopleNow": 4,
      "peopleLonger": 6,
-     "score": 2.38,
+     "score": 2.03,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "Bubbasbeans",
-       "window": "24h",
-       "strength": "guess",
-       "text": "21k xp thieving"
-      },
       {
        "player": "eileenie",
        "window": "24h",
@@ -2311,6 +2305,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "329k xp thieving"
+      },
+      {
+       "player": "Bubbasbeans",
+       "window": "longer",
+       "strength": "guess",
+       "text": "452k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -3276,7 +3276,7 @@
        "player": "alpheta314",
        "window": "24h",
        "strength": "strong",
-       "text": "14 ToA expert"
+       "text": "11 ToA expert"
       },
       {
        "player": "bbycakes",
@@ -3516,18 +3516,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
+     "peopleNow": 4,
      "peopleLonger": 6,
-     "score": 2.38,
+     "score": 2.03,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "Bubbasbeans",
-       "window": "24h",
-       "strength": "guess",
-       "text": "21k xp thieving"
-      },
       {
        "player": "eileenie",
        "window": "24h",
@@ -3551,6 +3545,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "329k xp thieving"
+      },
+      {
+       "player": "Bubbasbeans",
+       "window": "longer",
+       "strength": "guess",
+       "text": "452k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -3628,13 +3628,13 @@
        "player": "hoilmion",
        "window": "24h",
        "strength": "tracked",
-       "text": "10 Tempoross"
+       "text": "8 Tempoross"
       },
       {
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
-       "text": "34 Tempoross"
+       "text": "28 Tempoross"
       },
       {
        "player": "PuruFS",
