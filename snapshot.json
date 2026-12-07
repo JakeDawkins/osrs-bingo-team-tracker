@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T03:00:33.000Z",
+ "generatedAt": "2026-12-07T03:10:27.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T03:00:33.000Z",
-   "end": "2026-12-07T03:00:33.000Z"
+   "start": "2026-12-06T03:10:27.000Z",
+   "end": "2026-12-07T03:10:27.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T03:00:33.000Z"
+   "end": "2026-12-07T03:10:27.000Z"
   }
  },
  "players": {
@@ -721,6 +721,34 @@
     "clogLonger": 1
    },
    {
+    "name": "bbycakes",
+    "updatedAt": "2026-12-07T03:10:24.929Z",
+    "lastChangedAt": "2026-12-07T03:10:24.929Z",
+    "stale": false,
+    "recentXp": 681102,
+    "longerXp": 681102,
+    "recentTop": [
+     "52 Duke Sucellus",
+     "26 Callisto",
+     "12 Scurrius",
+     "4 CoX",
+     "157k xp defence",
+     "151k xp prayer",
+     "105k xp hitpoints"
+    ],
+    "longerTop": [
+     "52 Duke Sucellus",
+     "26 Callisto",
+     "12 Scurrius",
+     "4 CoX",
+     "157k xp defence",
+     "151k xp prayer",
+     "105k xp hitpoints"
+    ],
+    "clogRecent": 4,
+    "clogLonger": 4
+   },
+   {
     "name": "hoilmion",
     "updatedAt": "2026-12-07T01:42:56.778Z",
     "lastChangedAt": "2026-12-07T01:26:18.906Z",
@@ -771,34 +799,6 @@
     ],
     "clogRecent": 2,
     "clogLonger": 2
-   },
-   {
-    "name": "bbycakes",
-    "updatedAt": "2026-12-07T00:24:18.086Z",
-    "lastChangedAt": "2026-12-07T00:24:18.086Z",
-    "stale": false,
-    "recentXp": 579360,
-    "longerXp": 579360,
-    "recentTop": [
-     "52 Duke Sucellus",
-     "26 Callisto",
-     "12 Scurrius",
-     "1 CoX",
-     "151k xp prayer",
-     "150k xp defence",
-     "79k xp hitpoints"
-    ],
-    "longerTop": [
-     "52 Duke Sucellus",
-     "26 Callisto",
-     "12 Scurrius",
-     "1 CoX",
-     "151k xp prayer",
-     "150k xp defence",
-     "79k xp hitpoints"
-    ],
-    "clogRecent": 4,
-    "clogLonger": 4
    },
    {
     "name": "Siehre",
@@ -1786,7 +1786,7 @@
    "metric": "thieving",
    "totals": {
     "red": 2016598,
-    "green": 198332
+    "green": 199912
    }
   },
   {
@@ -2070,7 +2070,7 @@
    "metric": "construction",
    "totals": {
     "red": 34767,
-    "green": 2057712
+    "green": 2057722
    }
   },
   {
@@ -2190,7 +2190,7 @@
        "player": "bbycakes",
        "window": "24h",
        "strength": "strong",
-       "text": "1 CoX"
+       "text": "4 CoX"
       }
      ]
     }
@@ -2586,7 +2586,7 @@
    "metric": "farming",
    "totals": {
     "red": 3017621,
-    "green": 2323500
+    "green": 2324391
    }
   },
   {
