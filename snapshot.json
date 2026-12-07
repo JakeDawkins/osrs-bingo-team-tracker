@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T18:20:35.000Z",
+ "generatedAt": "2026-12-07T18:30:40.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T18:20:35.000Z",
-   "end": "2026-12-07T18:20:35.000Z"
+   "start": "2026-12-06T18:30:40.000Z",
+   "end": "2026-12-07T18:30:40.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T18:20:35.000Z"
+   "end": "2026-12-07T18:30:40.000Z"
   }
  },
  "players": {
@@ -43,15 +43,15 @@
     "updatedAt": "2026-12-07T17:35:05.295Z",
     "lastChangedAt": "2026-12-07T06:31:48.838Z",
     "stale": false,
-    "recentXp": 1292584,
+    "recentXp": 1183575,
     "longerXp": 2492362,
     "recentTop": [
      "28 Hueycoatl",
      "15 Scorpia",
-     "14 Wintertodt",
+     "10 Wintertodt",
      "6 Zalcano",
-     "330k xp firemaking",
      "289k xp attack",
+     "229k xp firemaking",
      "206k xp hitpoints"
     ],
     "longerTop": [
@@ -68,16 +68,16 @@
    },
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-07T17:32:21.795Z",
-    "lastChangedAt": "2026-12-07T17:32:21.795Z",
+    "updatedAt": "2026-12-07T18:22:25.474Z",
+    "lastChangedAt": "2026-12-07T18:22:25.474Z",
     "stale": false,
-    "recentXp": 981741,
-    "longerXp": 2486614,
+    "recentXp": 1115931,
+    "longerXp": 2620804,
     "recentTop": [
      "11 Wintertodt",
-     "223k xp firemaking",
-     "215k xp defence",
-     "215k xp ranged"
+     "257k xp defence",
+     "256k xp ranged",
+     "223k xp firemaking"
     ],
     "longerTop": [
      "43 Giant Mole",
@@ -85,8 +85,8 @@
      "11 Wintertodt",
      "8 Barrows chests",
      "845k xp farming",
-     "254k xp smithing",
-     "233k xp ranged"
+     "274k xp ranged",
+     "257k xp defence"
     ],
     "clogRecent": 3,
     "clogLonger": 10
@@ -96,14 +96,14 @@
     "updatedAt": "2026-12-07T16:32:56.369Z",
     "lastChangedAt": "2026-12-07T16:32:56.369Z",
     "stale": false,
-    "recentXp": 848482,
+    "recentXp": 797402,
     "longerXp": 2687500,
     "recentTop": [
      "24 Hueycoatl",
-     "12 Wintertodt",
+     "10 Wintertodt",
      "6 Moons chests",
-     "345k xp woodcutting",
-     "263k xp firemaking",
+     "343k xp woodcutting",
+     "218k xp firemaking",
      "55k xp attack"
     ],
     "longerTop": [
@@ -114,34 +114,6 @@
      "469k xp firemaking",
      "352k xp woodcutting",
      "285k xp thieving"
-    ],
-    "clogRecent": 4,
-    "clogLonger": 4
-   },
-   {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-07T13:26:24.112Z",
-    "lastChangedAt": "2026-12-07T06:39:36.293Z",
-    "stale": false,
-    "recentXp": 709894,
-    "longerXp": 1836580,
-    "recentTop": [
-     "85 Zalcano",
-     "75 Crazy Archaeologist",
-     "14 Wintertodt",
-     "13 Moons chests",
-     "280k xp firemaking",
-     "98k xp attack",
-     "96k xp mining"
-    ],
-    "longerTop": [
-     "85 Zalcano",
-     "75 Crazy Archaeologist",
-     "17 Wintertodt",
-     "16 Amoxliatl",
-     "394k xp agility",
-     "340k xp firemaking",
-     "243k xp thieving"
     ],
     "clogRecent": 4,
     "clogLonger": 4
@@ -175,31 +147,32 @@
     "clogLonger": 4
    },
    {
-    "name": "liymxd",
-    "updatedAt": "2026-12-07T13:25:52.716Z",
-    "lastChangedAt": "2026-12-07T13:25:52.716Z",
+    "name": "prae rafras",
+    "updatedAt": "2026-12-07T13:26:24.112Z",
+    "lastChangedAt": "2026-12-07T06:39:36.293Z",
     "stale": false,
-    "recentXp": 486374,
-    "longerXp": 1043174,
+    "recentXp": 619309,
+    "longerXp": 1836580,
     "recentTop": [
-     "57 Crazy Archaeologist",
-     "12 Wintertodt",
-     "6 Zalcano",
-     "277k xp firemaking",
-     "71k xp magic",
-     "70k xp woodcutting"
+     "85 Zalcano",
+     "75 Crazy Archaeologist",
+     "13 Moons chests",
+     "10 Wintertodt",
+     "199k xp firemaking",
+     "98k xp attack",
+     "96k xp mining"
     ],
     "longerTop": [
-     "57 Crazy Archaeologist",
-     "25 Royal Titans",
-     "22 Giant Mole",
-     "15 Wintertodt",
-     "348k xp firemaking",
-     "134k xp smithing",
-     "107k xp magic"
+     "85 Zalcano",
+     "75 Crazy Archaeologist",
+     "17 Wintertodt",
+     "16 Amoxliatl",
+     "394k xp agility",
+     "340k xp firemaking",
+     "243k xp thieving"
     ],
-    "clogRecent": 1,
-    "clogLonger": 2
+    "clogRecent": 4,
+    "clogLonger": 4
    },
    {
     "name": "Mobbiinn",
@@ -256,6 +229,33 @@
     "clogLonger": 1
    },
    {
+    "name": "liymxd",
+    "updatedAt": "2026-12-07T13:25:52.716Z",
+    "lastChangedAt": "2026-12-07T13:25:52.716Z",
+    "stale": false,
+    "recentXp": 387708,
+    "longerXp": 1043174,
+    "recentTop": [
+     "57 Crazy Archaeologist",
+     "8 Wintertodt",
+     "6 Zalcano",
+     "187k xp firemaking",
+     "71k xp magic",
+     "66k xp woodcutting"
+    ],
+    "longerTop": [
+     "57 Crazy Archaeologist",
+     "25 Royal Titans",
+     "22 Giant Mole",
+     "15 Wintertodt",
+     "348k xp firemaking",
+     "134k xp smithing",
+     "107k xp magic"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 2
+   },
+   {
     "name": "matut0",
     "updatedAt": "2026-12-07T16:08:15.991Z",
     "lastChangedAt": "2026-12-07T16:08:15.991Z",
@@ -280,32 +280,6 @@
     ],
     "clogRecent": 1,
     "clogLonger": 1
-   },
-   {
-    "name": "IR0N RYAN",
-    "updatedAt": "2026-12-07T13:26:01.403Z",
-    "lastChangedAt": "2026-12-07T13:26:01.403Z",
-    "stale": false,
-    "recentXp": 334603,
-    "longerXp": 1289429,
-    "recentTop": [
-     "14 Wintertodt",
-     "1 Calvarion",
-     "297k xp firemaking",
-     "18k xp fletching",
-     "11k xp woodcutting"
-    ],
-    "longerTop": [
-     "35 Wintertodt",
-     "14 Scurrius",
-     "9 GotR games",
-     "1 Calvarion",
-     "764k xp firemaking",
-     "159k xp farming",
-     "76k xp agility"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
    },
    {
     "name": "eileenie",
@@ -333,18 +307,44 @@
     "clogLonger": 2
    },
    {
+    "name": "IR0N RYAN",
+    "updatedAt": "2026-12-07T13:26:01.403Z",
+    "lastChangedAt": "2026-12-07T13:26:01.403Z",
+    "stale": false,
+    "recentXp": 260022,
+    "longerXp": 1289429,
+    "recentTop": [
+     "11 Wintertodt",
+     "1 Calvarion",
+     "230k xp firemaking",
+     "15k xp fletching",
+     "8.5k xp woodcutting"
+    ],
+    "longerTop": [
+     "35 Wintertodt",
+     "14 Scurrius",
+     "9 GotR games",
+     "1 Calvarion",
+     "764k xp firemaking",
+     "159k xp farming",
+     "76k xp agility"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "Girt",
     "updatedAt": "2026-12-07T13:26:08.954Z",
     "lastChangedAt": "2026-12-07T06:54:20.021Z",
     "stale": false,
-    "recentXp": 280939,
+    "recentXp": 192013,
     "longerXp": 1566697,
     "recentTop": [
-     "6 Wintertodt",
+     "2 Wintertodt",
      "1 Hespori",
-     "121k xp firemaking",
      "97k xp farming",
-     "53k xp woodcutting"
+     "50k xp woodcutting",
+     "40k xp firemaking"
     ],
     "longerTop": [
      "45 Wintertodt",
@@ -1024,25 +1024,25 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "6 Wintertodt"
+       "text": "2 Wintertodt"
       },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
-       "text": "14 Wintertodt"
+       "text": "11 Wintertodt"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "12 Wintertodt"
+       "text": "10 Wintertodt"
       },
       {
        "player": "liymxd",
        "window": "24h",
        "strength": "tracked",
-       "text": "12 Wintertodt"
+       "text": "8 Wintertodt"
       },
       {
        "player": "matut0",
@@ -1054,7 +1054,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "tracked",
-       "text": "14 Wintertodt"
+       "text": "10 Wintertodt"
       },
       {
        "player": "Reinagayde",
@@ -1066,7 +1066,7 @@
        "player": "surelythiskc",
        "window": "24h",
        "strength": "tracked",
-       "text": "14 Wintertodt"
+       "text": "10 Wintertodt"
       },
       {
        "player": "Bird Baff",
@@ -1118,7 +1118,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "116k xp slayer"
+       "text": "137k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -1246,7 +1246,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "116k xp slayer"
+       "text": "137k xp slayer"
       },
       {
        "player": "surelythiskc",
@@ -2187,9 +2187,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 6,
+     "peopleNow": 4,
      "peopleLonger": 8,
-     "score": 2.94,
+     "score": 2.24,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2197,37 +2197,25 @@
        "player": "Girt",
        "window": "24h",
        "strength": "guess",
-       "text": "53k xp woodcutting"
+       "text": "50k xp woodcutting"
       },
       {
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "345k xp woodcutting"
+       "text": "343k xp woodcutting"
       },
       {
        "player": "liymxd",
        "window": "24h",
        "strength": "guess",
-       "text": "70k xp woodcutting"
+       "text": "66k xp woodcutting"
       },
       {
        "player": "matut0",
        "window": "24h",
        "strength": "guess",
        "text": "149k xp woodcutting"
-      },
-      {
-       "player": "prae rafras",
-       "window": "24h",
-       "strength": "guess",
-       "text": "18k xp woodcutting"
-      },
-      {
-       "player": "surelythiskc",
-       "window": "24h",
-       "strength": "guess",
-       "text": "17k xp woodcutting"
       },
       {
        "player": "Bubbasbeans",
@@ -2240,6 +2228,18 @@
        "window": "longer",
        "strength": "guess",
        "text": "28k xp woodcutting"
+      },
+      {
+       "player": "prae rafras",
+       "window": "longer",
+       "strength": "guess",
+       "text": "20k xp woodcutting"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "longer",
+       "strength": "guess",
+       "text": "22k xp woodcutting"
       }
      ]
     },
@@ -2872,7 +2872,7 @@
        "player": "DiscoSnail",
        "window": "24h",
        "strength": "guess",
-       "text": "116k xp slayer"
+       "text": "137k xp slayer"
       },
       {
        "player": "surelythiskc",
