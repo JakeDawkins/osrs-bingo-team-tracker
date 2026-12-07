@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T01:20:31.000Z",
+ "generatedAt": "2026-12-07T01:30:38.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T01:20:31.000Z",
-   "end": "2026-12-07T01:20:31.000Z"
+   "start": "2026-12-06T01:30:38.000Z",
+   "end": "2026-12-07T01:30:38.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T01:20:31.000Z"
+   "end": "2026-12-07T01:30:38.000Z"
   }
  },
  "players": {
@@ -721,6 +721,32 @@
     "clogLonger": 1
    },
    {
+    "name": "hoilmion",
+    "updatedAt": "2026-12-07T01:26:18.906Z",
+    "lastChangedAt": "2026-12-07T01:26:18.906Z",
+    "stale": false,
+    "recentXp": 604661,
+    "longerXp": 592380,
+    "recentTop": [
+     "35 Tempoross",
+     "31 Moons chests",
+     "5 GotR games",
+     "224k xp fishing",
+     "182k xp strength",
+     "77k xp hitpoints"
+    ],
+    "longerTop": [
+     "35 Tempoross",
+     "30 Moons chests",
+     "5 GotR games",
+     "224k xp fishing",
+     "176k xp strength",
+     "74k xp hitpoints"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
     "name": "langilly",
     "updatedAt": "2026-12-06T15:01:42.096Z",
     "lastChangedAt": "2026-12-06T10:15:18.358Z",
@@ -800,32 +826,6 @@
      "75k xp hitpoints"
     ],
     "clogRecent": 2,
-    "clogLonger": 1
-   },
-   {
-    "name": "hoilmion",
-    "updatedAt": "2026-12-06T23:40:46.681Z",
-    "lastChangedAt": "2026-12-06T23:40:46.681Z",
-    "stale": false,
-    "recentXp": 511610,
-    "longerXp": 499329,
-    "recentTop": [
-     "35 Tempoross",
-     "22 Moons chests",
-     "5 GotR games",
-     "223k xp fishing",
-     "128k xp strength",
-     "55k xp hitpoints"
-    ],
-    "longerTop": [
-     "35 Tempoross",
-     "21 Moons chests",
-     "5 GotR games",
-     "223k xp fishing",
-     "122k xp strength",
-     "52k xp hitpoints"
-    ],
-    "clogRecent": 1,
     "clogLonger": 1
    },
    {
@@ -2652,7 +2652,7 @@
        "player": "hoilmion",
        "window": "24h",
        "strength": "strong",
-       "text": "22 Moons chests"
+       "text": "31 Moons chests"
       },
       {
        "player": "i like plant",
