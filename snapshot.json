@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T20:20:32.000Z",
+ "generatedAt": "2026-12-07T20:30:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T20:20:32.000Z",
-   "end": "2026-12-07T20:20:32.000Z"
+   "start": "2026-12-06T20:30:32.000Z",
+   "end": "2026-12-07T20:30:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T20:20:32.000Z"
+   "end": "2026-12-07T20:30:32.000Z"
   }
  },
  "players": {
@@ -90,33 +90,6 @@
     "clogLonger": 4
    },
    {
-    "name": "Mobbiinn",
-    "updatedAt": "2026-12-07T20:11:34.964Z",
-    "lastChangedAt": "2026-12-07T20:11:34.964Z",
-    "stale": false,
-    "recentXp": 531100,
-    "longerXp": 1922807,
-    "recentTop": [
-     "64 Calvarion",
-     "19 Chaos Fanatic",
-     "6 Zalcano",
-     "209k xp strength",
-     "136k xp ranged",
-     "130k xp hitpoints"
-    ],
-    "longerTop": [
-     "143 Calvarion",
-     "31 Scurrius",
-     "31 Royal Titans",
-     "19 Chaos Fanatic",
-     "530k xp strength",
-     "394k xp ranged",
-     "325k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "surelythiskc",
     "updatedAt": "2026-12-07T17:35:05.295Z",
     "lastChangedAt": "2026-12-07T06:31:48.838Z",
@@ -167,6 +140,33 @@
     ],
     "clogRecent": 1,
     "clogLonger": 2
+   },
+   {
+    "name": "Mobbiinn",
+    "updatedAt": "2026-12-07T20:11:34.964Z",
+    "lastChangedAt": "2026-12-07T20:11:34.964Z",
+    "stale": false,
+    "recentXp": 439168,
+    "longerXp": 1922807,
+    "recentTop": [
+     "27 Calvarion",
+     "19 Chaos Fanatic",
+     "6 Zalcano",
+     "140k xp strength",
+     "136k xp ranged",
+     "107k xp hitpoints"
+    ],
+    "longerTop": [
+     "143 Calvarion",
+     "31 Scurrius",
+     "31 Royal Titans",
+     "19 Chaos Fanatic",
+     "530k xp strength",
+     "394k xp ranged",
+     "325k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
    },
    {
     "name": "kendarthe0rc",
@@ -566,33 +566,6 @@
     "clogLonger": 1
    },
    {
-    "name": "J usti",
-    "updatedAt": "2026-12-07T19:44:06.491Z",
-    "lastChangedAt": "2026-12-07T19:44:06.491Z",
-    "stale": false,
-    "recentXp": 508748,
-    "longerXp": 2046944,
-    "recentTop": [
-     "85 Zulrah",
-     "49 Crazy Archaeologist",
-     "7 Corrupted Gauntlet",
-     "143k xp strength",
-     "142k xp hitpoints",
-     "77k xp ranged"
-    ],
-    "longerTop": [
-     "114 Zulrah",
-     "49 Crazy Archaeologist",
-     "35 Scurrius",
-     "31 Amoxliatl",
-     "458k xp ranged",
-     "296k xp hitpoints",
-     "232k xp construction"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Siehre",
     "updatedAt": "2026-12-07T19:36:07.056Z",
     "lastChangedAt": "2026-12-07T19:36:07.056Z",
@@ -670,6 +643,33 @@
     "clogLonger": 4
    },
    {
+    "name": "J usti",
+    "updatedAt": "2026-12-07T19:44:06.491Z",
+    "lastChangedAt": "2026-12-07T19:44:06.491Z",
+    "stale": false,
+    "recentXp": 378068,
+    "longerXp": 2046944,
+    "recentTop": [
+     "49 Crazy Archaeologist",
+     "28 Zulrah",
+     "7 Corrupted Gauntlet",
+     "103k xp hitpoints",
+     "78k xp strength",
+     "77k xp ranged"
+    ],
+    "longerTop": [
+     "114 Zulrah",
+     "49 Crazy Archaeologist",
+     "35 Scurrius",
+     "31 Amoxliatl",
+     "458k xp ranged",
+     "296k xp hitpoints",
+     "232k xp construction"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "hoilmion",
     "updatedAt": "2026-12-07T13:24:59.985Z",
     "lastChangedAt": "2026-12-07T07:56:08.317Z",
@@ -721,17 +721,17 @@
    },
    {
     "name": "VitamineMe",
-    "updatedAt": "2026-12-07T19:34:25.206Z",
-    "lastChangedAt": "2026-12-07T19:34:25.206Z",
+    "updatedAt": "2026-12-07T20:21:51.198Z",
+    "lastChangedAt": "2026-12-07T20:21:51.198Z",
     "stale": false,
-    "recentXp": 203237,
-    "longerXp": 1878856,
+    "recentXp": 236717,
+    "longerXp": 1912336,
     "recentTop": [
      "41 General Graardor",
      "1 CoX",
      "70k xp magic",
-     "52k xp crafting",
-     "39k xp hitpoints"
+     "59k xp sailing",
+     "52k xp crafting"
     ],
     "longerTop": [
      "49 Zulrah",
@@ -1743,7 +1743,7 @@
        "player": "J usti",
        "window": "24h",
        "strength": "partial",
-       "text": "85 Zulrah"
+       "text": "28 Zulrah"
       },
       {
        "player": "Koala Juice",
@@ -3182,7 +3182,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "guess",
-       "text": "26k xp sailing"
+       "text": "59k xp sailing"
       },
       {
        "player": "J usti",
@@ -3234,7 +3234,7 @@
        "player": "J usti",
        "window": "24h",
        "strength": "strong",
-       "text": "85 Zulrah"
+       "text": "28 Zulrah"
       },
       {
        "player": "Koala Juice",
@@ -3347,7 +3347,7 @@
        "player": "Mobbiinn",
        "window": "24h",
        "strength": "strong",
-       "text": "64 Calvarion"
+       "text": "27 Calvarion"
       },
       {
        "player": "dr loads",
