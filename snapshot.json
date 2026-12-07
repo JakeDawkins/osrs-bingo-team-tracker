@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T14:00:35.000Z",
+ "generatedAt": "2026-12-07T14:10:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T14:00:35.000Z",
-   "end": "2026-12-07T14:00:35.000Z"
+   "start": "2026-12-06T14:10:33.000Z",
+   "end": "2026-12-07T14:10:33.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T14:00:35.000Z"
+   "end": "2026-12-07T14:10:33.000Z"
   }
  },
  "players": {
@@ -99,7 +99,7 @@
     "updatedAt": "2026-12-07T13:26:20.708Z",
     "lastChangedAt": "2026-12-07T13:26:20.708Z",
     "stale": false,
-    "recentXp": 1089401,
+    "recentXp": 1055214,
     "longerXp": 2544875,
     "recentTop": [
      "24 Hueycoatl",
@@ -108,7 +108,7 @@
      "2 Scurrius",
      "469k xp firemaking",
      "212k xp woodcutting",
-     "69k xp thieving"
+     "67k xp hitpoints"
     ],
     "longerTop": [
      "24 Hueycoatl",
@@ -345,12 +345,12 @@
     "updatedAt": "2026-12-07T13:26:27.324Z",
     "lastChangedAt": "2026-12-07T07:28:57.026Z",
     "stale": false,
-    "recentXp": 565813,
+    "recentXp": 496890,
     "longerXp": 1711983,
     "recentTop": [
      "97 Commander Zilyana",
      "295k xp ranged",
-     "170k xp thieving",
+     "101k xp thieving",
      "98k xp hitpoints"
     ],
     "longerTop": [
@@ -778,16 +778,16 @@
    },
    {
     "name": "air5wolf",
-    "updatedAt": "2026-12-07T13:25:11.513Z",
-    "lastChangedAt": "2026-12-07T13:25:11.513Z",
+    "updatedAt": "2026-12-07T14:08:54.933Z",
+    "lastChangedAt": "2026-12-07T14:08:54.933Z",
     "stale": false,
-    "recentXp": 453791,
-    "longerXp": 453791,
+    "recentXp": 467190,
+    "longerXp": 467190,
     "recentTop": [
      "14 Moons chests",
      "12 Tempoross",
      "1 Skotizo",
-     "100k xp attack",
+     "108k xp attack",
      "93k xp fishing",
      "89k xp cooking"
     ],
@@ -795,7 +795,7 @@
      "14 Moons chests",
      "12 Tempoross",
      "1 Skotizo",
-     "100k xp attack",
+     "108k xp attack",
      "93k xp fishing",
      "89k xp cooking"
     ],
@@ -1187,7 +1187,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "20k xp slayer"
+       "text": "21k xp slayer"
       }
      ]
     }
@@ -1315,7 +1315,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "20k xp slayer"
+       "text": "21k xp slayer"
       }
      ]
     }
@@ -1834,7 +1834,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "tracked",
-       "text": "170k xp thieving"
+       "text": "101k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -1846,7 +1846,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "tracked",
-       "text": "69k xp thieving"
+       "text": "35k xp thieving"
       },
       {
        "player": "matut0",
@@ -2391,7 +2391,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "170k xp thieving"
+       "text": "101k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -2403,7 +2403,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "69k xp thieving"
+       "text": "35k xp thieving"
       },
       {
        "player": "matut0",
@@ -2935,7 +2935,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "20k xp slayer"
+       "text": "21k xp slayer"
       }
      ]
     }
@@ -3674,7 +3674,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "guess",
-       "text": "170k xp thieving"
+       "text": "101k xp thieving"
       },
       {
        "player": "IR0N RYAN",
@@ -3686,7 +3686,7 @@
        "player": "kendarthe0rc",
        "window": "24h",
        "strength": "guess",
-       "text": "69k xp thieving"
+       "text": "35k xp thieving"
       },
       {
        "player": "matut0",
