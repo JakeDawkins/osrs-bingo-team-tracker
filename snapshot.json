@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T15:10:39.000Z",
+ "generatedAt": "2026-12-07T15:20:40.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T15:10:39.000Z",
-   "end": "2026-12-07T15:10:39.000Z"
+   "start": "2026-12-06T15:20:40.000Z",
+   "end": "2026-12-07T15:20:40.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T15:10:39.000Z"
+   "end": "2026-12-07T15:20:40.000Z"
   }
  },
  "players": {
@@ -147,33 +147,6 @@
     "clogLonger": 10
    },
    {
-    "name": "Girt",
-    "updatedAt": "2026-12-07T13:26:08.954Z",
-    "lastChangedAt": "2026-12-07T06:54:20.021Z",
-    "stale": false,
-    "recentXp": 778592,
-    "longerXp": 1566697,
-    "recentTop": [
-     "27 Wintertodt",
-     "7 Scurrius",
-     "1 Hespori",
-     "538k xp firemaking",
-     "97k xp farming",
-     "73k xp woodcutting"
-    ],
-    "longerTop": [
-     "45 Wintertodt",
-     "7 Barrows chests",
-     "7 Scurrius",
-     "1 Hespori",
-     "878k xp firemaking",
-     "450k xp farming",
-     "88k xp woodcutting"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "prae rafras",
     "updatedAt": "2026-12-07T13:26:24.112Z",
     "lastChangedAt": "2026-12-07T06:39:36.293Z",
@@ -234,7 +207,7 @@
     "updatedAt": "2026-12-07T15:02:57.217Z",
     "lastChangedAt": "2026-12-07T15:02:57.217Z",
     "stale": false,
-    "recentXp": 628510,
+    "recentXp": 595380,
     "longerXp": 2000797,
     "recentTop": [
      "17 Moons chests",
@@ -313,29 +286,31 @@
     "clogLonger": 1
    },
    {
-    "name": "eileenie",
-    "updatedAt": "2026-12-07T13:26:27.324Z",
-    "lastChangedAt": "2026-12-07T07:28:57.026Z",
+    "name": "Girt",
+    "updatedAt": "2026-12-07T13:26:08.954Z",
+    "lastChangedAt": "2026-12-07T06:54:20.021Z",
     "stale": false,
-    "recentXp": 395989,
-    "longerXp": 1711983,
+    "recentXp": 536100,
+    "longerXp": 1566697,
     "recentTop": [
-     "97 Commander Zilyana",
-     "295k xp ranged",
-     "98k xp hitpoints",
-     "1.1k xp magic"
+     "16 Wintertodt",
+     "7 Scurrius",
+     "1 Hespori",
+     "322k xp firemaking",
+     "97k xp farming",
+     "63k xp woodcutting"
     ],
     "longerTop": [
-     "97 Commander Zilyana",
-     "33 Royal Titans",
-     "12 GotR games",
-     "1 Barrows chests",
-     "640k xp thieving",
-     "338k xp ranged",
-     "232k xp agility"
+     "45 Wintertodt",
+     "7 Barrows chests",
+     "7 Scurrius",
+     "1 Hespori",
+     "878k xp firemaking",
+     "450k xp farming",
+     "88k xp woodcutting"
     ],
-    "clogRecent": 2,
-    "clogLonger": 2
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "Reinagayde",
@@ -363,6 +338,31 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
+   },
+   {
+    "name": "eileenie",
+    "updatedAt": "2026-12-07T13:26:27.324Z",
+    "lastChangedAt": "2026-12-07T07:28:57.026Z",
+    "stale": false,
+    "recentXp": 249559,
+    "longerXp": 1711983,
+    "recentTop": [
+     "59 Commander Zilyana",
+     "187k xp ranged",
+     "62k xp hitpoints",
+     "715 xp magic"
+    ],
+    "longerTop": [
+     "97 Commander Zilyana",
+     "33 Royal Titans",
+     "12 GotR games",
+     "1 Barrows chests",
+     "640k xp thieving",
+     "338k xp ranged",
+     "232k xp agility"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 2
    },
    {
     "name": "ImChill",
@@ -1040,7 +1040,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "tracked",
-       "text": "27 Wintertodt"
+       "text": "16 Wintertodt"
       },
       {
        "player": "IR0N RYAN",
@@ -1804,18 +1804,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 6,
-     "score": 2.8,
+     "score": 1.8,
      "guessOnly": false,
-     "activity": "active",
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "matut0",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "35k xp thieving"
-      },
       {
        "player": "Bubbasbeans",
        "window": "longer",
@@ -1839,6 +1833,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "284k xp thieving"
+      },
+      {
+       "player": "matut0",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "330k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -2213,7 +2213,7 @@
        "player": "Girt",
        "window": "24h",
        "strength": "guess",
-       "text": "73k xp woodcutting"
+       "text": "63k xp woodcutting"
       },
       {
        "player": "IR0N RYAN",
@@ -2361,18 +2361,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 6,
-     "score": 0.98,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.63,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "matut0",
-       "window": "24h",
-       "strength": "guess",
-       "text": "35k xp thieving"
-      },
       {
        "player": "Bubbasbeans",
        "window": "longer",
@@ -2396,6 +2390,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "284k xp thieving"
+      },
+      {
+       "player": "matut0",
+       "window": "longer",
+       "strength": "guess",
+       "text": "330k xp thieving"
       },
       {
        "player": "prae rafras",
@@ -2581,7 +2581,7 @@
        "player": "eileenie",
        "window": "24h",
        "strength": "strong",
-       "text": "97 Commander Zilyana"
+       "text": "59 Commander Zilyana"
       },
       {
        "player": "Bubbasbeans",
@@ -3650,18 +3650,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 0,
      "peopleLonger": 6,
-     "score": 0.98,
-     "guessOnly": true,
-     "activity": "possible",
+     "score": 0.63,
+     "guessOnly": false,
+     "activity": "earlier",
      "evidence": [
-      {
-       "player": "matut0",
-       "window": "24h",
-       "strength": "guess",
-       "text": "35k xp thieving"
-      },
       {
        "player": "Bubbasbeans",
        "window": "longer",
@@ -3685,6 +3679,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "284k xp thieving"
+      },
+      {
+       "player": "matut0",
+       "window": "longer",
+       "strength": "guess",
+       "text": "330k xp thieving"
       },
       {
        "player": "prae rafras",
