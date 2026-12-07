@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T09:00:37.000Z",
+ "generatedAt": "2026-12-07T09:10:29.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T09:00:37.000Z",
-   "end": "2026-12-07T09:00:37.000Z"
+   "start": "2026-12-06T09:10:29.000Z",
+   "end": "2026-12-07T09:10:29.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T09:00:37.000Z"
+   "end": "2026-12-07T09:10:29.000Z"
   }
  },
  "players": {
@@ -545,34 +545,6 @@
     "clogLonger": 0
    },
    {
-    "name": "VitamineMe",
-    "updatedAt": "2026-12-06T22:50:37.541Z",
-    "lastChangedAt": "2026-12-06T22:50:37.541Z",
-    "stale": false,
-    "recentXp": 927214,
-    "longerXp": 1822085,
-    "recentTop": [
-     "49 Zulrah",
-     "41 General Graardor",
-     "35 Scurrius",
-     "26 Callisto",
-     "220k xp construction",
-     "157k xp crafting",
-     "139k xp magic"
-    ],
-    "longerTop": [
-     "49 Zulrah",
-     "41 General Graardor",
-     "35 Scurrius",
-     "29 Amoxliatl",
-     "452k xp construction",
-     "305k xp farming",
-     "239k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "wetcarr0t",
     "updatedAt": "2026-12-06T22:06:58.877Z",
     "lastChangedAt": "2026-12-06T22:06:58.877Z",
@@ -627,6 +599,34 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
+   },
+   {
+    "name": "VitamineMe",
+    "updatedAt": "2026-12-06T22:50:37.541Z",
+    "lastChangedAt": "2026-12-06T22:50:37.541Z",
+    "stale": false,
+    "recentXp": 875622,
+    "longerXp": 1822085,
+    "recentTop": [
+     "49 Zulrah",
+     "41 General Graardor",
+     "35 Scurrius",
+     "26 Callisto",
+     "220k xp construction",
+     "157k xp crafting",
+     "139k xp magic"
+    ],
+    "longerTop": [
+     "49 Zulrah",
+     "41 General Graardor",
+     "35 Scurrius",
+     "29 Amoxliatl",
+     "452k xp construction",
+     "305k xp farming",
+     "239k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
    },
    {
     "name": "bbycakes",
@@ -787,16 +787,16 @@
    },
    {
     "name": "langilly",
-    "updatedAt": "2026-12-07T08:07:55.689Z",
-    "lastChangedAt": "2026-12-07T08:07:55.689Z",
+    "updatedAt": "2026-12-07T09:03:02.881Z",
+    "lastChangedAt": "2026-12-07T09:03:02.881Z",
     "stale": false,
-    "recentXp": 343374,
-    "longerXp": 733123,
+    "recentXp": 371983,
+    "longerXp": 761732,
     "recentTop": [
      "4 Duke Sucellus",
      "2 Moons chests",
      "179k xp construction",
-     "95k xp woodcutting",
+     "123k xp woodcutting",
      "31k xp smithing"
     ],
     "longerTop": [
@@ -805,7 +805,7 @@
      "2 Moons chests",
      "1 Barrows chests",
      "404k xp construction",
-     "95k xp woodcutting",
+     "123k xp woodcutting",
      "92k xp smithing"
     ],
     "clogRecent": 1,
@@ -2217,7 +2217,7 @@
        "player": "langilly",
        "window": "24h",
        "strength": "guess",
-       "text": "95k xp woodcutting"
+       "text": "123k xp woodcutting"
       },
       {
        "player": "oDapperDano",
@@ -2942,7 +2942,7 @@
        "player": "VitamineMe",
        "window": "24h",
        "strength": "tracked",
-       "text": "86k xp smithing"
+       "text": "35k xp smithing"
       },
       {
        "player": "wetcarr0t",
