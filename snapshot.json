@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T04:10:27.000Z",
+ "generatedAt": "2026-12-07T04:20:27.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T04:10:27.000Z",
-   "end": "2026-12-07T04:10:27.000Z"
+   "start": "2026-12-06T04:20:27.000Z",
+   "end": "2026-12-07T04:20:27.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T04:10:27.000Z"
+   "end": "2026-12-07T04:20:27.000Z"
   }
  },
  "players": {
@@ -62,6 +62,34 @@
      "534k xp farming",
      "329k xp thieving",
      "244k xp smithing"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
+   },
+   {
+    "name": "surelythiskc",
+    "updatedAt": "2026-12-07T04:16:58.686Z",
+    "lastChangedAt": "2026-12-07T04:16:58.686Z",
+    "stale": false,
+    "recentXp": 2461401,
+    "longerXp": 2461401,
+    "recentTop": [
+     "55 Giant Mole",
+     "31 Scurrius",
+     "30 Royal Titans",
+     "28 Hueycoatl",
+     "416k xp firemaking",
+     "345k xp ranged",
+     "319k xp farming"
+    ],
+    "longerTop": [
+     "55 Giant Mole",
+     "31 Scurrius",
+     "30 Royal Titans",
+     "28 Hueycoatl",
+     "416k xp firemaking",
+     "345k xp ranged",
+     "319k xp farming"
     ],
     "clogRecent": 1,
     "clogLonger": 1
@@ -121,34 +149,6 @@
     ],
     "clogRecent": 10,
     "clogLonger": 10
-   },
-   {
-    "name": "surelythiskc",
-    "updatedAt": "2026-12-07T01:20:05.205Z",
-    "lastChangedAt": "2026-12-06T23:27:58.185Z",
-    "stale": false,
-    "recentXp": 2017340,
-    "longerXp": 2017340,
-    "recentTop": [
-     "55 Giant Mole",
-     "31 Scurrius",
-     "30 Royal Titans",
-     "28 Hueycoatl",
-     "416k xp firemaking",
-     "319k xp farming",
-     "273k xp attack"
-    ],
-    "longerTop": [
-     "55 Giant Mole",
-     "31 Scurrius",
-     "30 Royal Titans",
-     "28 Hueycoatl",
-     "416k xp firemaking",
-     "319k xp farming",
-     "273k xp attack"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
    },
    {
     "name": "eileenie",
@@ -613,6 +613,34 @@
     "clogLonger": 1
    },
    {
+    "name": "Koala Juice",
+    "updatedAt": "2026-12-07T04:16:34.243Z",
+    "lastChangedAt": "2026-12-07T04:16:34.243Z",
+    "stale": false,
+    "recentXp": 1142751,
+    "longerXp": 1041458,
+    "recentTop": [
+     "19 Amoxliatl",
+     "18 Zulrah",
+     "9 Moons chests",
+     "9 Corrupted Gauntlet",
+     "410k xp smithing",
+     "161k xp thieving",
+     "136k xp strength"
+    ],
+    "longerTop": [
+     "19 Amoxliatl",
+     "18 Zulrah",
+     "9 Moons chests",
+     "9 Corrupted Gauntlet",
+     "410k xp smithing",
+     "119k xp strength",
+     "110k xp construction"
+    ],
+    "clogRecent": 6,
+    "clogLonger": 6
+   },
+   {
     "name": "oDapperDano",
     "updatedAt": "2026-12-07T03:17:42.770Z",
     "lastChangedAt": "2026-12-07T03:17:42.770Z",
@@ -637,34 +665,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "Koala Juice",
-    "updatedAt": "2026-12-07T03:49:02.511Z",
-    "lastChangedAt": "2026-12-07T03:49:02.511Z",
-    "stale": false,
-    "recentXp": 1120102,
-    "longerXp": 1018809,
-    "recentTop": [
-     "19 Amoxliatl",
-     "10 Zulrah",
-     "9 Moons chests",
-     "9 Corrupted Gauntlet",
-     "410k xp smithing",
-     "161k xp thieving",
-     "136k xp strength"
-    ],
-    "longerTop": [
-     "19 Amoxliatl",
-     "10 Zulrah",
-     "9 Moons chests",
-     "9 Corrupted Gauntlet",
-     "410k xp smithing",
-     "119k xp strength",
-     "110k xp construction"
-    ],
-    "clogRecent": 6,
-    "clogLonger": 6
    },
    {
     "name": "i like plant",
@@ -1170,7 +1170,7 @@
        "player": "surelythiskc",
        "window": "24h",
        "strength": "guess",
-       "text": "22k xp slayer"
+       "text": "91k xp slayer"
       }
      ]
     },
@@ -1279,7 +1279,7 @@
        "player": "surelythiskc",
        "window": "24h",
        "strength": "guess",
-       "text": "22k xp slayer"
+       "text": "91k xp slayer"
       }
      ]
     },
@@ -1535,9 +1535,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
-     "peopleLonger": 1,
-     "score": 1.3,
+     "peopleNow": 2,
+     "peopleLonger": 2,
+     "score": 2.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -1546,6 +1546,12 @@
        "window": "24h",
        "strength": "strong",
        "text": "84 Zalcano"
+      },
+      {
+       "player": "surelythiskc",
+       "window": "24h",
+       "strength": "strong",
+       "text": "6 Zalcano"
       }
      ]
     },
@@ -1707,7 +1713,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "partial",
-       "text": "10 Zulrah"
+       "text": "18 Zulrah"
       },
       {
        "player": "Siehre",
@@ -2769,7 +2775,7 @@
        "player": "surelythiskc",
        "window": "24h",
        "strength": "guess",
-       "text": "22k xp slayer"
+       "text": "91k xp slayer"
       }
      ]
     },
@@ -2850,7 +2856,7 @@
        "player": "surelythiskc",
        "window": "24h",
        "strength": "tracked",
-       "text": "125k xp smithing"
+       "text": "126k xp smithing"
       }
      ]
     },
@@ -2916,7 +2922,7 @@
    "unit": "xp",
    "metric": "smithing",
    "totals": {
-    "red": 1632616,
+    "red": 1633886,
     "green": 1574960
    }
   },
@@ -3058,7 +3064,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "strong",
-       "text": "10 Zulrah"
+       "text": "18 Zulrah"
       },
       {
        "player": "VitamineMe",
