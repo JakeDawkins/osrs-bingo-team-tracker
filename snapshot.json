@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T11:50:29.000Z",
+ "generatedAt": "2026-12-07T12:00:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T11:50:29.000Z",
-   "end": "2026-12-07T11:50:29.000Z"
+   "start": "2026-12-06T12:00:33.000Z",
+   "end": "2026-12-07T12:00:33.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T11:50:29.000Z"
+   "end": "2026-12-07T12:00:33.000Z"
   }
  },
  "players": {
@@ -153,11 +153,11 @@
     "updatedAt": "2026-12-07T03:39:38.898Z",
     "lastChangedAt": "2026-12-07T03:39:38.898Z",
     "stale": false,
-    "recentXp": 909803,
+    "recentXp": 900164,
     "longerXp": 1893200,
     "recentTop": [
      "17 Moons chests",
-     "10 GotR games",
+     "9 GotR games",
      "8 Wintertodt",
      "5 Scurrius",
      "329k xp thieving",
@@ -677,6 +677,34 @@
     "clogLonger": 1
    },
    {
+    "name": "Koala Juice",
+    "updatedAt": "2026-12-07T11:59:12.293Z",
+    "lastChangedAt": "2026-12-07T11:59:12.293Z",
+    "stale": false,
+    "recentXp": 554388,
+    "longerXp": 1339890,
+    "recentTop": [
+     "52 Zulrah",
+     "6 Royal Titans",
+     "3 ToA",
+     "2 Moons chests",
+     "225k xp ranged",
+     "109k xp hitpoints",
+     "103k xp thieving"
+    ],
+    "longerTop": [
+     "52 Zulrah",
+     "19 Amoxliatl",
+     "9 Moons chests",
+     "9 Corrupted Gauntlet",
+     "410k xp smithing",
+     "250k xp ranged",
+     "162k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 6
+   },
+   {
     "name": "Siehre",
     "updatedAt": "2026-12-07T04:56:41.579Z",
     "lastChangedAt": "2026-12-07T04:56:41.579Z",
@@ -703,33 +731,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
-   },
-   {
-    "name": "Koala Juice",
-    "updatedAt": "2026-12-07T10:24:39.331Z",
-    "lastChangedAt": "2026-12-07T10:24:39.331Z",
-    "stale": false,
-    "recentXp": 493435,
-    "longerXp": 1278937,
-    "recentTop": [
-     "52 Zulrah",
-     "3 ToA",
-     "2 Moons chests",
-     "208k xp ranged",
-     "103k xp thieving",
-     "93k xp hitpoints"
-    ],
-    "longerTop": [
-     "52 Zulrah",
-     "19 Amoxliatl",
-     "9 Moons chests",
-     "9 Corrupted Gauntlet",
-     "410k xp smithing",
-     "234k xp ranged",
-     "146k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 6
    },
    {
     "name": "i like plant",
@@ -1385,12 +1386,19 @@
      ]
     },
     "green": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "active",
+     "evidence": [
+      {
+       "player": "Koala Juice",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "6 Royal Titans"
+      }
+     ]
     }
    },
    "target": 200,
@@ -1398,7 +1406,7 @@
    "metric": "the_royal_titans",
    "totals": {
     "red": 216,
-    "green": 0
+    "green": 6
    }
   },
   {
@@ -1957,7 +1965,7 @@
        "player": "matut0",
        "window": "24h",
        "strength": "tracked",
-       "text": "10 GotR games"
+       "text": "9 GotR games"
       },
       {
        "player": "DiscoSnail",
