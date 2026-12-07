@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T07:30:28.000Z",
+ "generatedAt": "2026-12-07T07:40:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T07:30:28.000Z",
-   "end": "2026-12-07T07:30:28.000Z"
+   "start": "2026-12-06T07:40:31.000Z",
+   "end": "2026-12-07T07:40:31.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T07:30:28.000Z"
+   "end": "2026-12-07T07:40:31.000Z"
   }
  },
  "players": {
@@ -612,17 +612,17 @@
    },
    {
     "name": "Koala Juice",
-    "updatedAt": "2026-12-07T06:54:41.246Z",
-    "lastChangedAt": "2026-12-07T06:54:41.246Z",
+    "updatedAt": "2026-12-07T07:39:13.636Z",
+    "lastChangedAt": "2026-12-07T07:39:13.636Z",
     "stale": false,
-    "recentXp": 1049129,
-    "longerXp": 1194398,
+    "recentXp": 1066798,
+    "longerXp": 1212067,
     "recentTop": [
      "52 Zulrah",
      "8 Moons chests",
      "2 ToA",
      "408k xp smithing",
-     "162k xp ranged",
+     "174k xp ranged",
      "110k xp construction"
     ],
     "longerTop": [
@@ -631,8 +631,8 @@
      "9 Moons chests",
      "9 Corrupted Gauntlet",
      "410k xp smithing",
-     "188k xp ranged",
-     "125k xp hitpoints"
+     "199k xp ranged",
+     "129k xp hitpoints"
     ],
     "clogRecent": 4,
     "clogLonger": 6
@@ -2110,7 +2110,7 @@
    "metric": "construction",
    "totals": {
     "red": 38167,
-    "green": 2058455
+    "green": 2058485
    }
   },
   {
