@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T21:48:42.000Z",
+ "generatedAt": "2026-12-07T21:50:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T21:48:42.000Z",
-   "end": "2026-12-07T21:48:42.000Z"
+   "start": "2026-12-06T21:50:33.000Z",
+   "end": "2026-12-07T21:50:33.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T21:48:42.000Z"
+   "end": "2026-12-07T21:50:33.000Z"
   }
  },
  "players": {
@@ -561,30 +561,6 @@
     "clogLonger": 1
    },
    {
-    "name": "PuruFS",
-    "updatedAt": "2026-12-07T13:24:24.332Z",
-    "lastChangedAt": "2026-12-07T13:24:24.332Z",
-    "stale": false,
-    "recentXp": 417057,
-    "longerXp": 2732886,
-    "recentTop": [
-     "58 Zalcano",
-     "10 Tempoross",
-     "196k xp woodcutting",
-     "84k xp crafting",
-     "57k xp fishing"
-    ],
-    "longerTop": [
-     "58 Zalcano",
-     "24 Tempoross",
-     "1.43m xp farming",
-     "465k xp smithing",
-     "232k xp construction"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "J usti",
     "updatedAt": "2026-12-07T19:44:06.491Z",
     "lastChangedAt": "2026-12-07T19:44:06.491Z",
@@ -661,6 +637,30 @@
     ],
     "clogRecent": 0,
     "clogLonger": 4
+   },
+   {
+    "name": "PuruFS",
+    "updatedAt": "2026-12-07T13:24:24.332Z",
+    "lastChangedAt": "2026-12-07T13:24:24.332Z",
+    "stale": false,
+    "recentXp": 290421,
+    "longerXp": 2732886,
+    "recentTop": [
+     "58 Zalcano",
+     "4 Tempoross",
+     "196k xp woodcutting",
+     "38k xp mining",
+     "23k xp fishing"
+    ],
+    "longerTop": [
+     "58 Zalcano",
+     "24 Tempoross",
+     "1.43m xp farming",
+     "465k xp smithing",
+     "232k xp construction"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "oDapperDano",
@@ -767,12 +767,12 @@
     "updatedAt": "2026-12-07T13:24:39.415Z",
     "lastChangedAt": "2026-12-07T13:24:39.415Z",
     "stale": false,
-    "recentXp": 30064,
+    "recentXp": 18503,
     "longerXp": 929836,
     "recentTop": [
-     "2 General Graardor",
-     "23k xp ranged",
-     "7.5k xp hitpoints"
+     "1 General Graardor",
+     "14k xp ranged",
+     "4.6k xp hitpoints"
     ],
     "longerTop": [
      "44 Scurrius",
@@ -2593,7 +2593,7 @@
        "player": "wetcarr0t",
        "window": "24h",
        "strength": "strong",
-       "text": "2 General Graardor"
+       "text": "1 General Graardor"
       }
      ]
     }
@@ -3586,23 +3586,17 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 5.4,
+     "score": 4.4,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
       {
        "player": "oDapperDano",
        "window": "24h",
        "strength": "tracked",
        "text": "101k xp crafting"
-      },
-      {
-       "player": "PuruFS",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "84k xp crafting"
       },
       {
        "player": "VitamineMe",
@@ -3633,6 +3627,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "54k xp crafting"
+      },
+      {
+       "player": "PuruFS",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "193k xp crafting"
       },
       {
        "player": "wetcarr0t",
@@ -3778,7 +3778,7 @@
        "player": "PuruFS",
        "window": "24h",
        "strength": "tracked",
-       "text": "10 Tempoross"
+       "text": "4 Tempoross"
       },
       {
        "player": "bestie grae",
