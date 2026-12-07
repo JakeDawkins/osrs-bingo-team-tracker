@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T14:30:37.000Z",
+ "generatedAt": "2026-12-07T14:40:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T14:30:37.000Z",
-   "end": "2026-12-07T14:30:37.000Z"
+   "start": "2026-12-06T14:40:34.000Z",
+   "end": "2026-12-07T14:40:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T14:30:37.000Z"
+   "end": "2026-12-07T14:40:34.000Z"
   }
  },
  "players": {
@@ -127,15 +127,15 @@
     "updatedAt": "2026-12-07T13:26:01.403Z",
     "lastChangedAt": "2026-12-07T13:26:01.403Z",
     "stale": false,
-    "recentXp": 959555,
+    "recentXp": 941164,
     "longerXp": 1289429,
     "recentTop": [
      "35 Wintertodt",
      "14 Scurrius",
      "1 Calvarion",
      "764k xp firemaking",
-     "54k xp thieving",
-     "45k xp fletching"
+     "45k xp fletching",
+     "40k xp attack"
     ],
     "longerTop": [
      "35 Wintertodt",
@@ -148,62 +148,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "Mobbiinn",
-    "updatedAt": "2026-12-07T13:26:17.611Z",
-    "lastChangedAt": "2026-12-07T06:16:12.464Z",
-    "stale": false,
-    "recentXp": 873942,
-    "longerXp": 1740974,
-    "recentTop": [
-     "101 Calvarion",
-     "31 Scurrius",
-     "14 Chaos Fanatic",
-     "6 Zalcano",
-     "345k xp strength",
-     "283k xp ranged",
-     "209k xp hitpoints"
-    ],
-    "longerTop": [
-     "143 Calvarion",
-     "31 Scurrius",
-     "31 Royal Titans",
-     "14 Chaos Fanatic",
-     "508k xp strength",
-     "327k xp ranged",
-     "313k xp farming"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
-    "name": "dr loads",
-    "updatedAt": "2026-12-07T13:25:46.821Z",
-    "lastChangedAt": "2026-12-07T13:25:46.821Z",
-    "stale": false,
-    "recentXp": 835060,
-    "longerXp": 1566530,
-    "recentTop": [
-     "10 Vardorvis",
-     "8 Wintertodt",
-     "4 General Graardor",
-     "2 CoX",
-     "240k xp strength",
-     "192k xp firemaking",
-     "160k xp hitpoints"
-    ],
-    "longerTop": [
-     "113 Calvarion",
-     "26 General Graardor",
-     "22 Phantom Muspah",
-     "21 Royal Titans",
-     "525k xp strength",
-     "354k xp hitpoints",
-     "289k xp ranged"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 4
    },
    {
     "name": "DiscoSnail",
@@ -313,20 +257,48 @@
     "clogLonger": 4
    },
    {
+    "name": "dr loads",
+    "updatedAt": "2026-12-07T13:25:46.821Z",
+    "lastChangedAt": "2026-12-07T13:25:46.821Z",
+    "stale": false,
+    "recentXp": 699426,
+    "longerXp": 1566530,
+    "recentTop": [
+     "10 Vardorvis",
+     "4 General Graardor",
+     "3 Wintertodt",
+     "2 CoX",
+     "240k xp strength",
+     "160k xp hitpoints",
+     "153k xp ranged"
+    ],
+    "longerTop": [
+     "113 Calvarion",
+     "26 General Graardor",
+     "22 Phantom Muspah",
+     "21 Royal Titans",
+     "525k xp strength",
+     "354k xp hitpoints",
+     "289k xp ranged"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 4
+   },
+   {
     "name": "liymxd",
     "updatedAt": "2026-12-07T13:25:52.716Z",
     "lastChangedAt": "2026-12-07T13:25:52.716Z",
     "stale": false,
-    "recentXp": 654869,
+    "recentXp": 593189,
     "longerXp": 1043174,
     "recentTop": [
      "57 Crazy Archaeologist",
      "15 Wintertodt",
-     "14 Scurrius",
      "6 Zalcano",
+     "5 Scurrius",
      "348k xp firemaking",
-     "89k xp magic",
-     "72k xp woodcutting"
+     "72k xp woodcutting",
+     "71k xp magic"
     ],
     "longerTop": [
      "57 Crazy Archaeologist",
@@ -339,6 +311,34 @@
     ],
     "clogRecent": 1,
     "clogLonger": 2
+   },
+   {
+    "name": "Mobbiinn",
+    "updatedAt": "2026-12-07T13:26:17.611Z",
+    "lastChangedAt": "2026-12-07T06:16:12.464Z",
+    "stale": false,
+    "recentXp": 567509,
+    "longerXp": 1740974,
+    "recentTop": [
+     "101 Calvarion",
+     "31 Scurrius",
+     "14 Chaos Fanatic",
+     "6 Zalcano",
+     "345k xp strength",
+     "138k xp hitpoints",
+     "69k xp ranged"
+    ],
+    "longerTop": [
+     "143 Calvarion",
+     "31 Scurrius",
+     "31 Royal Titans",
+     "14 Chaos Fanatic",
+     "508k xp strength",
+     "327k xp ranged",
+     "313k xp farming"
+    ],
+    "clogRecent": 1,
+    "clogLonger": 1
    },
    {
     "name": "eileenie",
@@ -450,14 +450,9 @@
     "updatedAt": "2026-12-07T13:25:39.132Z",
     "lastChangedAt": "2026-12-07T13:25:39.132Z",
     "stale": false,
-    "recentXp": 72862,
+    "recentXp": 0,
     "longerXp": 72862,
-    "recentTop": [
-     "1 Hespori",
-     "21k xp farming",
-     "18k xp attack",
-     "16k xp sailing"
-    ],
+    "recentTop": [],
     "longerTop": [
      "1 Hespori",
      "21k xp farming",
@@ -1060,7 +1055,7 @@
        "player": "dr loads",
        "window": "24h",
        "strength": "tracked",
-       "text": "8 Wintertodt"
+       "text": "3 Wintertodt"
       },
       {
        "player": "Girt",
@@ -1840,7 +1835,7 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
-       "text": "54k xp thieving"
+       "text": "35k xp thieving"
       },
       {
        "player": "kendarthe0rc",
@@ -2397,7 +2392,7 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "54k xp thieving"
+       "text": "35k xp thieving"
       },
       {
        "player": "kendarthe0rc",
@@ -2649,18 +2644,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 5.4,
+     "score": 4.4,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
-      {
-       "player": "bigswifty69",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "21k xp farming"
-      },
       {
        "player": "Bird Baff",
        "window": "24h",
@@ -2672,6 +2661,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "97k xp farming"
+      },
+      {
+       "player": "bigswifty69",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "21k xp farming"
       },
       {
        "player": "DiscoSnail",
@@ -3151,18 +3146,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 5,
+     "peopleNow": 4,
      "peopleLonger": 5,
-     "score": 2.27,
+     "score": 1.92,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "bigswifty69",
-       "window": "24h",
-       "strength": "guess",
-       "text": "16k xp sailing"
-      },
       {
        "player": "Bubbasbeans",
        "window": "24h",
@@ -3186,6 +3175,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "27k xp sailing"
+      },
+      {
+       "player": "bigswifty69",
+       "window": "longer",
+       "strength": "guess",
+       "text": "16k xp sailing"
       }
      ]
     },
@@ -3491,7 +3486,7 @@
        "player": "liymxd",
        "window": "24h",
        "strength": "tracked",
-       "text": "14 Scurrius"
+       "text": "5 Scurrius"
       },
       {
        "player": "matut0",
@@ -3680,7 +3675,7 @@
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "54k xp thieving"
+       "text": "35k xp thieving"
       },
       {
        "player": "kendarthe0rc",
