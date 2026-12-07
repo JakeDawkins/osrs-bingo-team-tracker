@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T14:50:31.000Z",
+ "generatedAt": "2026-12-07T15:00:39.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T14:50:31.000Z",
-   "end": "2026-12-07T14:50:31.000Z"
+   "start": "2026-12-06T15:00:39.000Z",
+   "end": "2026-12-07T15:00:39.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T14:50:31.000Z"
+   "end": "2026-12-07T15:00:39.000Z"
   }
  },
  "players": {
@@ -71,7 +71,7 @@
     "updatedAt": "2026-12-07T13:26:20.708Z",
     "lastChangedAt": "2026-12-07T13:26:20.708Z",
     "stale": false,
-    "recentXp": 1023022,
+    "recentXp": 945625,
     "longerXp": 2544875,
     "recentTop": [
      "24 Hueycoatl",
@@ -80,7 +80,7 @@
      "2 Scurrius",
      "469k xp firemaking",
      "212k xp woodcutting",
-     "67k xp hitpoints"
+     "57k xp attack"
     ],
     "longerTop": [
      "24 Hueycoatl",
@@ -99,7 +99,7 @@
     "updatedAt": "2026-12-07T13:26:01.403Z",
     "lastChangedAt": "2026-12-07T13:26:01.403Z",
     "stale": false,
-    "recentXp": 941164,
+    "recentXp": 920959,
     "longerXp": 1289429,
     "recentTop": [
      "35 Wintertodt",
@@ -317,13 +317,13 @@
     "updatedAt": "2026-12-07T13:26:27.324Z",
     "lastChangedAt": "2026-12-07T07:28:57.026Z",
     "stale": false,
-    "recentXp": 422807,
+    "recentXp": 395989,
     "longerXp": 1711983,
     "recentTop": [
      "97 Commander Zilyana",
      "295k xp ranged",
      "98k xp hitpoints",
-     "27k xp thieving"
+     "1.1k xp magic"
     ],
     "longerTop": [
      "97 Commander Zilyana",
@@ -575,34 +575,6 @@
     "clogLonger": 0
    },
    {
-    "name": "wetcarr0t",
-    "updatedAt": "2026-12-07T13:24:39.415Z",
-    "lastChangedAt": "2026-12-07T13:24:39.415Z",
-    "stale": false,
-    "recentXp": 750655,
-    "longerXp": 929836,
-    "recentTop": [
-     "44 Scurrius",
-     "5 General Graardor",
-     "4 Moons chests",
-     "3 Hueycoatl",
-     "489k xp crafting",
-     "153k xp strength",
-     "64k xp hitpoints"
-    ],
-    "longerTop": [
-     "44 Scurrius",
-     "20 Moons chests",
-     "5 General Graardor",
-     "3 Hueycoatl",
-     "489k xp crafting",
-     "218k xp strength",
-     "102k xp hitpoints"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "bbycakes",
     "updatedAt": "2026-12-07T13:24:53.534Z",
     "lastChangedAt": "2026-12-07T06:59:40.831Z",
@@ -656,6 +628,34 @@
      "247k xp ranged"
     ],
     "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
+    "name": "wetcarr0t",
+    "updatedAt": "2026-12-07T13:24:39.415Z",
+    "lastChangedAt": "2026-12-07T13:24:39.415Z",
+    "stale": false,
+    "recentXp": 636555,
+    "longerXp": 929836,
+    "recentTop": [
+     "44 Scurrius",
+     "5 General Graardor",
+     "4 Moons chests",
+     "3 Hueycoatl",
+     "375k xp crafting",
+     "153k xp strength",
+     "64k xp hitpoints"
+    ],
+    "longerTop": [
+     "44 Scurrius",
+     "20 Moons chests",
+     "5 General Graardor",
+     "3 Hueycoatl",
+     "489k xp crafting",
+     "218k xp strength",
+     "102k xp hitpoints"
+    ],
+    "clogRecent": 1,
     "clogLonger": 1
    },
    {
@@ -765,24 +765,26 @@
    },
    {
     "name": "air5wolf",
-    "updatedAt": "2026-12-07T14:08:54.933Z",
-    "lastChangedAt": "2026-12-07T14:08:54.933Z",
+    "updatedAt": "2026-12-07T14:51:07.385Z",
+    "lastChangedAt": "2026-12-07T14:51:07.385Z",
     "stale": false,
-    "recentXp": 467190,
-    "longerXp": 467190,
+    "recentXp": 498085,
+    "longerXp": 498085,
     "recentTop": [
      "14 Moons chests",
      "12 Tempoross",
+     "8 Spindel",
      "1 Skotizo",
-     "108k xp attack",
+     "109k xp attack",
      "93k xp fishing",
      "89k xp cooking"
     ],
     "longerTop": [
      "14 Moons chests",
      "12 Tempoross",
+     "8 Spindel",
      "1 Skotizo",
-     "108k xp attack",
+     "109k xp attack",
      "93k xp fishing",
      "89k xp cooking"
     ],
@@ -842,30 +844,6 @@
     "clogLonger": 1
    },
    {
-    "name": "FatNuts",
-    "updatedAt": "2026-12-07T13:25:27.805Z",
-    "lastChangedAt": "2026-12-07T13:25:27.805Z",
-    "stale": false,
-    "recentXp": 191974,
-    "longerXp": 216110,
-    "recentTop": [
-     "12 The Leviathan",
-     "2 Dagannoth Supreme",
-     "131k xp ranged",
-     "47k xp hitpoints",
-     "6.7k xp strength"
-    ],
-    "longerTop": [
-     "12 The Leviathan",
-     "2 Dagannoth Supreme",
-     "131k xp ranged",
-     "47k xp hitpoints",
-     "24k xp fletching"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 1
-   },
-   {
     "name": "langilly",
     "updatedAt": "2026-12-07T13:24:41.894Z",
     "lastChangedAt": "2026-12-07T13:24:41.894Z",
@@ -890,6 +868,24 @@
     ],
     "clogRecent": 1,
     "clogLonger": 3
+   },
+   {
+    "name": "FatNuts",
+    "updatedAt": "2026-12-07T13:25:27.805Z",
+    "lastChangedAt": "2026-12-07T13:25:27.805Z",
+    "stale": false,
+    "recentXp": 0,
+    "longerXp": 216110,
+    "recentTop": [],
+    "longerTop": [
+     "12 The Leviathan",
+     "2 Dagannoth Supreme",
+     "131k xp ranged",
+     "47k xp hitpoints",
+     "24k xp fletching"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
    },
    {
     "name": "Im Triicky",
@@ -1174,7 +1170,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "21k xp slayer"
+       "text": "26k xp slayer"
       }
      ]
     }
@@ -1302,7 +1298,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "21k xp slayer"
+       "text": "26k xp slayer"
       }
      ]
     }
@@ -1332,18 +1328,12 @@
      ]
     },
     "green": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 4,
-     "score": 4.2,
+     "score": 3.2,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
-      {
-       "player": "FatNuts",
-       "window": "24h",
-       "strength": "strong",
-       "text": "12 The Leviathan"
-      },
       {
        "player": "i like plant",
        "window": "24h",
@@ -1357,16 +1347,22 @@
        "text": "4 Duke Sucellus"
       },
       {
-       "player": "FatNuts",
-       "window": "24h",
-       "strength": "partial",
-       "text": "2 Dagannoth Supreme"
-      },
-      {
        "player": "bbycakes",
        "window": "longer",
        "strength": "strong",
        "text": "52 Duke Sucellus"
+      },
+      {
+       "player": "FatNuts",
+       "window": "longer",
+       "strength": "strong",
+       "text": "12 The Leviathan"
+      },
+      {
+       "player": "FatNuts",
+       "window": "longer",
+       "strength": "partial",
+       "text": "2 Dagannoth Supreme"
       }
      ]
     }
@@ -1811,23 +1807,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 6,
-     "score": 4.8,
+     "score": 3.8,
      "guessOnly": false,
-     "activity": "hot",
+     "activity": "active",
      "evidence": [
-      {
-       "player": "eileenie",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "27k xp thieving"
-      },
       {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "tracked",
-       "text": "35k xp thieving"
+       "text": "15k xp thieving"
       },
       {
        "player": "matut0",
@@ -1840,6 +1830,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "452k xp thieving"
+      },
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "640k xp thieving"
       },
       {
        "player": "kendarthe0rc",
@@ -2368,23 +2364,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 6,
-     "score": 1.68,
+     "score": 1.33,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
       {
-       "player": "eileenie",
-       "window": "24h",
-       "strength": "guess",
-       "text": "27k xp thieving"
-      },
-      {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "35k xp thieving"
+       "text": "15k xp thieving"
       },
       {
        "player": "matut0",
@@ -2397,6 +2387,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "452k xp thieving"
+      },
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "guess",
+       "text": "640k xp thieving"
       },
       {
        "player": "kendarthe0rc",
@@ -2922,7 +2918,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "21k xp slayer"
+       "text": "26k xp slayer"
       }
      ]
     }
@@ -3138,18 +3134,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 5,
-     "score": 1.57,
+     "score": 1.23,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
-      {
-       "player": "kendarthe0rc",
-       "window": "24h",
-       "strength": "guess",
-       "text": "17k xp sailing"
-      },
       {
        "player": "matut0",
        "window": "24h",
@@ -3173,6 +3163,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "26k xp sailing"
+      },
+      {
+       "player": "kendarthe0rc",
+       "window": "longer",
+       "strength": "guess",
+       "text": "52k xp sailing"
       }
      ]
     },
@@ -3356,12 +3352,18 @@
      ]
     },
     "green": {
-     "peopleNow": 3,
-     "peopleLonger": 3,
-     "score": 3.9,
+     "peopleNow": 4,
+     "peopleLonger": 4,
+     "score": 5.2,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
+      {
+       "player": "air5wolf",
+       "window": "24h",
+       "strength": "strong",
+       "text": "8 Spindel"
+      },
       {
        "player": "bbycakes",
        "window": "24h",
@@ -3617,7 +3619,7 @@
        "player": "wetcarr0t",
        "window": "24h",
        "strength": "tracked",
-       "text": "489k xp crafting"
+       "text": "375k xp crafting"
       },
       {
        "player": "i like plant",
@@ -3651,23 +3653,17 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 2,
      "peopleLonger": 6,
-     "score": 1.68,
+     "score": 1.33,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
       {
-       "player": "eileenie",
-       "window": "24h",
-       "strength": "guess",
-       "text": "27k xp thieving"
-      },
-      {
        "player": "IR0N RYAN",
        "window": "24h",
        "strength": "guess",
-       "text": "35k xp thieving"
+       "text": "15k xp thieving"
       },
       {
        "player": "matut0",
@@ -3680,6 +3676,12 @@
        "window": "longer",
        "strength": "guess",
        "text": "452k xp thieving"
+      },
+      {
+       "player": "eileenie",
+       "window": "longer",
+       "strength": "guess",
+       "text": "640k xp thieving"
       },
       {
        "player": "kendarthe0rc",
