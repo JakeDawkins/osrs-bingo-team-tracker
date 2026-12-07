@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T10:50:30.000Z",
+ "generatedAt": "2026-12-07T11:00:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T10:50:30.000Z",
-   "end": "2026-12-07T10:50:30.000Z"
+   "start": "2026-12-06T11:00:34.000Z",
+   "end": "2026-12-07T11:00:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T10:50:30.000Z"
+   "end": "2026-12-07T11:00:34.000Z"
   }
  },
  "players": {
@@ -707,32 +707,6 @@
     "clogLonger": 1
    },
    {
-    "name": "i like plant",
-    "updatedAt": "2026-12-07T06:53:23.668Z",
-    "lastChangedAt": "2026-12-07T06:53:23.668Z",
-    "stale": false,
-    "recentXp": 495414,
-    "longerXp": 1128528,
-    "recentTop": [
-     "37 Corrupted Gauntlet",
-     "10 Duke Sucellus",
-     "135k xp crafting",
-     "113k xp ranged",
-     "98k xp hitpoints"
-    ],
-    "longerTop": [
-     "54 Corrupted Gauntlet",
-     "33 Amoxliatl",
-     "10 Duke Sucellus",
-     "9 Phantom Muspah",
-     "233k xp ranged",
-     "187k xp hitpoints",
-     "166k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "Koala Juice",
     "updatedAt": "2026-12-07T10:24:39.331Z",
     "lastChangedAt": "2026-12-07T10:24:39.331Z",
@@ -760,11 +734,37 @@
     "clogLonger": 6
    },
    {
+    "name": "i like plant",
+    "updatedAt": "2026-12-07T06:53:23.668Z",
+    "lastChangedAt": "2026-12-07T06:53:23.668Z",
+    "stale": false,
+    "recentXp": 347175,
+    "longerXp": 1128528,
+    "recentTop": [
+     "37 Corrupted Gauntlet",
+     "5 Duke Sucellus",
+     "113k xp ranged",
+     "94k xp hitpoints",
+     "82k xp magic"
+    ],
+    "longerTop": [
+     "54 Corrupted Gauntlet",
+     "33 Amoxliatl",
+     "10 Duke Sucellus",
+     "9 Phantom Muspah",
+     "233k xp ranged",
+     "187k xp hitpoints",
+     "166k xp farming"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
+   },
+   {
     "name": "PuruFS",
     "updatedAt": "2026-12-07T00:56:39.559Z",
     "lastChangedAt": "2026-12-07T00:56:39.559Z",
     "stale": false,
-    "recentXp": 269394,
+    "recentXp": 265931,
     "longerXp": 2469724,
     "recentTop": [
      "10 Tempoross",
@@ -1303,7 +1303,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "strong",
-       "text": "10 Duke Sucellus"
+       "text": "5 Duke Sucellus"
       },
       {
        "player": "langilly",
@@ -3433,9 +3433,9 @@
      "evidence": []
     },
     "green": {
-     "peopleNow": 7,
+     "peopleNow": 6,
      "peopleLonger": 8,
-     "score": 9.4,
+     "score": 8.4,
      "guessOnly": false,
      "activity": "hot",
      "evidence": [
@@ -3450,12 +3450,6 @@
        "window": "24h",
        "strength": "tracked",
        "text": "453k xp crafting"
-      },
-      {
-       "player": "i like plant",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "135k xp crafting"
       },
       {
        "player": "oDapperDano",
@@ -3480,6 +3474,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "489k xp crafting"
+      },
+      {
+       "player": "i like plant",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "138k xp crafting"
       },
       {
        "player": "Koala Juice",
