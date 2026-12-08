@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T08:20:35.000Z",
+ "generatedAt": "2026-12-08T08:30:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -143,8 +143,8 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-08T06:35:25.944Z",
-    "lastChangedAt": "2026-12-08T06:35:25.944Z",
+    "updatedAt": "2026-12-08T08:22:07.337Z",
+    "lastChangedAt": "2026-12-08T08:22:07.337Z",
     "stale": false,
     "recentXp": 439168,
     "longerXp": 1922807,
