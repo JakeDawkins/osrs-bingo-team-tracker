@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T02:20:27.000Z",
+ "generatedAt": "2026-12-08T02:30:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-07T02:20:27.000Z",
-   "end": "2026-12-08T02:20:27.000Z"
+   "start": "2026-12-07T02:30:33.000Z",
+   "end": "2026-12-08T02:30:33.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-08T02:20:27.000Z"
+   "end": "2026-12-08T02:30:33.000Z"
   }
  },
  "players": {
@@ -64,11 +64,11 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-08T00:42:47.721Z",
-    "lastChangedAt": "2026-12-08T00:42:47.721Z",
+    "updatedAt": "2026-12-08T02:26:27.068Z",
+    "lastChangedAt": "2026-12-08T02:26:27.068Z",
     "stale": false,
-    "recentXp": 518708,
-    "longerXp": 2069482,
+    "recentXp": 529951,
+    "longerXp": 2080725,
     "recentTop": [
      "19 Chaos Fanatic",
      "6 Zalcano",
@@ -838,12 +838,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 12,
-     "score": 3.6,
+     "score": 4.6,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "Mobbiinn",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "19k xp agility"
+      },
       {
        "player": "Bird Baff",
        "window": "longer",
@@ -899,12 +905,6 @@
        "text": "190k xp agility"
       },
       {
-       "player": "Mobbiinn",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "280k xp agility"
-      },
-      {
        "player": "prae rafras",
        "window": "longer",
        "strength": "tracked",
@@ -931,7 +931,7 @@
    "unit": "xp",
    "metric": "agility",
    "totals": {
-    "red": 1865958,
+    "red": 1877201,
     "green": 17753
    }
   },
