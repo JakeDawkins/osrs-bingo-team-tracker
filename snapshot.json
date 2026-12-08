@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T00:40:33.000Z",
+ "generatedAt": "2026-12-08T00:50:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-07T00:40:33.000Z",
-   "end": "2026-12-08T00:40:33.000Z"
+   "start": "2026-12-07T00:50:34.000Z",
+   "end": "2026-12-08T00:50:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-08T00:40:33.000Z"
+   "end": "2026-12-08T00:50:34.000Z"
   }
  },
  "players": {
@@ -92,18 +92,18 @@
    },
    {
     "name": "Mobbiinn",
-    "updatedAt": "2026-12-07T20:11:34.964Z",
-    "lastChangedAt": "2026-12-07T20:11:34.964Z",
+    "updatedAt": "2026-12-08T00:42:47.721Z",
+    "lastChangedAt": "2026-12-08T00:42:47.721Z",
     "stale": false,
-    "recentXp": 439168,
-    "longerXp": 1922807,
+    "recentXp": 585843,
+    "longerXp": 2069482,
     "recentTop": [
      "27 Calvarion",
      "19 Chaos Fanatic",
      "6 Zalcano",
      "140k xp strength",
-     "136k xp ranged",
-     "107k xp hitpoints"
+     "138k xp farming",
+     "136k xp ranged"
     ],
     "longerTop": [
      "143 Calvarion",
@@ -111,11 +111,11 @@
      "31 Royal Titans",
      "19 Chaos Fanatic",
      "530k xp strength",
-     "394k xp ranged",
-     "325k xp hitpoints"
+     "450k xp farming",
+     "394k xp ranged"
     ],
-    "clogRecent": 0,
-    "clogLonger": 1
+    "clogRecent": 9,
+    "clogLonger": 10
    },
    {
     "name": "eileenie",
@@ -908,7 +908,7 @@
        "player": "Mobbiinn",
        "window": "longer",
        "strength": "tracked",
-       "text": "272k xp agility"
+       "text": "280k xp agility"
       },
       {
        "player": "prae rafras",
@@ -937,7 +937,7 @@
    "unit": "xp",
    "metric": "agility",
    "totals": {
-    "red": 1858236,
+    "red": 1865958,
     "green": 3607
    }
   },
@@ -2651,9 +2651,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 1,
+     "peopleNow": 2,
      "peopleLonger": 8,
-     "score": 3.4,
+     "score": 4.4,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
@@ -2662,6 +2662,12 @@
        "window": "24h",
        "strength": "tracked",
        "text": "97k xp farming"
+      },
+      {
+       "player": "Mobbiinn",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "138k xp farming"
       },
       {
        "player": "bigswifty69",
@@ -2692,12 +2698,6 @@
        "window": "longer",
        "strength": "tracked",
        "text": "540k xp farming"
-      },
-      {
-       "player": "Mobbiinn",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "313k xp farming"
       },
       {
        "player": "surelythiskc",
@@ -2757,7 +2757,7 @@
    "unit": "xp",
    "metric": "farming",
    "totals": {
-    "red": 3102574,
+    "red": 3240357,
     "green": 2333683
    }
   },
