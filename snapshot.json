@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T07:40:35.000Z",
+ "generatedAt": "2026-12-08T07:50:31.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -272,7 +272,7 @@
    },
    {
     "name": "Girt",
-    "updatedAt": "2026-12-08T06:18:38.673Z",
+    "updatedAt": "2026-12-08T07:47:34.857Z",
     "lastChangedAt": "2026-12-08T06:18:38.673Z",
     "stale": false,
     "recentXp": 147526,
