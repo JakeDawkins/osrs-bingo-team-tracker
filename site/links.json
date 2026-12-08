@@ -1,6 +1,9 @@
 {
-  "_how": "Links shown under the page title. Add one entry per link with a label and a url, in the order they should appear. Everyone sees the same links, and the file is public. The page picks up changes within about 5 minutes.",
+  "_how": "Links shown under the page title, one entry per link with a label and a url, in order. The page reads this file from the Netlify deploy, so a change shows after the next deploy of main.",
   "links": [
-    {"label": "WOM competition", "url": "https://wiseoldman.net/competitions/168538"}
+    {
+      "label": "WOM competition",
+      "url": "https://wiseoldman.net/competitions/168538"
+    }
   ]
 }

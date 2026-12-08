@@ -1,5 +1,5 @@
 {
-  "_how": "Add one line per claimed tile, like \"zulrah\": {\"team\": \"red\", \"note\": \"Tanzanite fang, by PlayerName\"}. team is red or green; note is optional. Each tile's id shows on its panel on the page. XP/KC goal tiles count as claimed when a team's WOM total reaches the target, so list those only to correct them (team none un-claims). The page picks up changes within about 5 minutes.",
+  "_how": "Final claims for the finished bingo, one line per tile, like \"zulrah\": {\"team\": \"red\"}. XP/KC goal tiles count as claimed when a team's WOM total reached the target, so they are listed only to correct that (team none un-claims). The page reads this file from the Netlify deploy, so a change shows after the next deploy of main.",
   "claims": {
     "farming": {
       "team": "green"

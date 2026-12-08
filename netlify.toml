@@ -1,7 +1,4 @@
-# Static site, no build step. Netlify deploys only when main changes;
-# scout data goes to the "data" branch and is fetched by the page at runtime.
+# Static site, no build step. The bingo is over, so the page and its final
+# data (snapshot.json, claims.json, links.json) all deploy from main.
 [build]
   publish = "site"
-  # Skip the deploy when a push only edits site/claims.json or site/links.json.
-  # The page reads both from GitHub directly, so it picks them up without a deploy.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)site/claims.json' ':(exclude)site/links.json'"

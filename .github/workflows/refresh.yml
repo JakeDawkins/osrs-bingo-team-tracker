@@ -1,11 +1,9 @@
 name: Refresh scout data
 
-# Every 10 minutes (started by the Netlify function): pull both teams' new WOM
-# snapshots and commit snapshot.json plus the snapshot cache to the data branch.
-# The Netlify page reads it from there, so no deploy is needed.
+# Manual only: pull both teams' WOM snapshots and commit snapshot.json plus the
+# snapshot cache to the data branch. The bingo is over and the page reads its
+# final data from site/snapshot.json on main, so this no longer runs by itself.
 on:
-  schedule:
-    - cron: "13 * * * *"  # GitHub may start scheduled runs a few minutes late
   workflow_dispatch:
 
 permissions:

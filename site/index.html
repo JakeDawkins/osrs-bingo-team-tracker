@@ -3,24 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Bingo Overview</title>
-<meta name="description" content="RNG Rejects bingo at a glance: which tiles each team has claimed, and which open tiles each team is working on, estimated every 10 minutes from Wise Old Man gains.">
-<!-- Scout data lives on the repo's "data" branch so data updates never need a Netlify redeploy. -->
-<meta name="scout-data" content="https://raw.githubusercontent.com/jakedawkins/osrs-bingo-team-tracker/data/snapshot.json">
-<!-- Claims are read from main on GitHub so an edit shows up without a Netlify deploy. -->
-<meta name="scout-claims" content="https://raw.githubusercontent.com/jakedawkins/osrs-bingo-team-tracker/main/site/claims.json">
-<meta name="scout-links" content="https://raw.githubusercontent.com/jakedawkins/osrs-bingo-team-tracker/main/site/links.json">
-<meta name="scout-claims-edit" content="https://github.com/jakedawkins/osrs-bingo-team-tracker/edit/main/site/claims.json">
+<title>Bingo Final Results</title>
+<meta name="description" content="Final results of the RNG Rejects bingo: which team claimed each tile, and what each team gained on Wise Old Man during the bingo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-/* Layout: header with the matchup and Discord copy, scoreboard, 6x6 board beside the tile panel, then tile lists and rosters. */
+/* Layout: header with the matchup, winner card, scoreboard, 6x6 board beside the tile panel, then tile lists and rosters. */
 :root {
   --bg: #f2efe8; --surface: #ffffff; --surface-2: #ebe6dc; --line: #ddd5c6;
   --fg: #1f1c17; --muted: #6b6457; --accent: #8a5d00; --accent-soft: #f6e7bf;
   --red: #c8372f; --red-soft: #f8dedb; --red-bar: #e0574e; --red-head: #c0352d;
   --green: #1b7f52; --green-soft: #d6eee1; --green-bar: #34a56f; --green-head: #187a4d;
-  --warn: #b35500; --warn-soft: #fbe6cf;
   --frame: #2a251d; --shadow: 0 1px 2px rgba(40, 30, 10, .06), 0 4px 16px rgba(40, 30, 10, .06);
   --font-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -30,14 +23,14 @@
   --fg: #efe8d8; --muted: #a59c89; --accent: #ffd54a; --accent-soft: #3d3418;
   --red: #f0726a; --red-soft: #47211e; --red-bar: #e8564c; --red-head: #b8322b;
   --green: #52c891; --green-soft: #173a2a; --green-bar: #3fb57c; --green-head: #1d8656;
-  --warn: #f5a04a; --warn-soft: #43301a; --frame: #0f0d09; --shadow: none; color-scheme: dark;
+  --frame: #0f0d09; --shadow: none; color-scheme: dark;
 } }
 :root[data-theme="dark"] {
   --bg: #17150f; --surface: #221f18; --surface-2: #2c281f; --line: #3a352a;
   --fg: #efe8d8; --muted: #a59c89; --accent: #ffd54a; --accent-soft: #3d3418;
   --red: #f0726a; --red-soft: #47211e; --red-bar: #e8564c; --red-head: #b8322b;
   --green: #52c891; --green-soft: #173a2a; --green-bar: #3fb57c; --green-head: #1d8656;
-  --warn: #f5a04a; --warn-soft: #43301a; --frame: #0f0d09; --shadow: none; color-scheme: dark;
+  --frame: #0f0d09; --shadow: none; color-scheme: dark;
 }
 /* Anything inside a .t-red or .t-green block picks up that team's colors. */
 :root { --team: var(--fg); --team-soft: var(--surface-2); --team-bar: var(--muted); --team-head: var(--fg); }
@@ -78,21 +71,27 @@ h3 { font-size: 18px; }
 .docs a:hover { border-color: var(--fg); }
 .docs a:focus-visible { outline: 2px solid var(--fg); outline-offset: 1px; }
 .docs svg { width: 12px; height: 12px; flex: none; opacity: .7; }
-.hero-actions { display: grid; gap: 10px; justify-items: end; }
-@media (max-width: 640px) { .hero-actions { justify-items: start; width: 100%; } h1 { font-size: 32px; } }
-.row-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
-.fresh { font-size: 12px; color: var(--muted); }
-.fresh.late { color: var(--warn); font-weight: 600; }
+@media (max-width: 640px) { h1 { font-size: 32px; } }
 .btn { font: inherit; font-weight: 600; font-size: 13px; padding: 8px 14px; border-radius: 8px; border: 1px solid transparent; background: var(--fg); color: var(--bg); cursor: pointer; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
 .btn:hover { filter: brightness(1.15); }
 .btn:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
 .btn:disabled { opacity: .5; cursor: default; }
 .btn svg { width: 16px; height: 16px; }
 .btn.done { background: var(--green-head); color: #fff; }
-.btn.ghost { background: var(--surface); color: var(--fg); border-color: var(--line); }
+.load-note { font-size: 13px; color: var(--muted); }
 
-.banner { border: 1px solid var(--line); background: var(--surface-2); border-radius: 10px; padding: 10px 14px; font-size: 13px; }
-.banner.warn { background: var(--warn-soft); border-color: transparent; }
+/* Winner */
+.winner { border-radius: 14px; padding: 22px 24px; color: #fff; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 20px; align-items: center;
+  background: linear-gradient(120deg, var(--team-head), color-mix(in srgb, var(--team-head) 65%, #000)); box-shadow: var(--shadow); }
+.winner .trophy { width: 64px; height: 64px; grid-row: span 3; opacity: .95; }
+.winner .eyebrow { color: rgba(255,255,255,.8); }
+.winner .win-name { font-family: var(--font-display); font-weight: 700; font-size: 48px; line-height: 1; text-transform: uppercase; letter-spacing: .02em; overflow-wrap: anywhere; }
+.winner .win-sub { font-size: 15px; font-weight: 500; color: rgba(255,255,255,.92); }
+@media (max-width: 520px) {
+  .winner { padding: 18px 16px; gap: 4px 14px; }
+  .winner .trophy { width: 44px; height: 44px; }
+  .winner .win-name { font-size: 34px; }
+}
 
 /* Scoreboard */
 .score { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); gap: 12px; }
@@ -101,11 +100,9 @@ h3 { font-size: 18px; }
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); min-width: 0; }
 .stat { padding: 12px 14px; display: grid; gap: 2px; align-content: start; }
 .stat .v { font-family: var(--font-display); font-size: 32px; line-height: 1; font-variant-numeric: tabular-nums; }
-.stat .v small { font-size: 16px; color: var(--muted); }
 .stat .v .red { color: var(--red); } .stat .v .green { color: var(--green); }
 .stat .v .sep { color: var(--line); margin: 0 4px; }
 .stat .l { font-size: 12px; color: var(--muted); }
-.stat.contest .v { color: var(--warn); }
 .claims { padding: 12px 14px; display: grid; gap: 8px; }
 .claims-top { display: flex; justify-content: space-between; align-items: end; gap: 8px; }
 .claims .side { display: grid; gap: 0; }
@@ -120,20 +117,11 @@ h3 { font-size: 18px; }
 /* Board */
 .main { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 20px; align-items: start; }
 @media (max-width: 900px) { .main { grid-template-columns: minmax(0, 1fr); } }
-.tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin-bottom: 10px; }
-.switch { font: inherit; font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px 5px 6px; border-radius: 999px;
-  border: 1px solid var(--line); background: var(--surface); color: var(--muted); cursor: pointer; }
-.switch:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
-.switch i { width: 28px; height: 16px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); position: relative; flex: none; transition: background .15s; }
-.switch i::after { content: ""; position: absolute; top: 1px; left: 1px; width: 12px; height: 12px; border-radius: 50%; background: var(--muted); transition: transform .15s, background .15s; }
-.switch[aria-pressed="true"] { color: var(--fg); border-color: var(--fg); }
-.switch[aria-pressed="true"] i { background: var(--fg); border-color: var(--fg); }
-.switch[aria-pressed="true"] i::after { transform: translateX(12px); background: var(--bg); }
 .board { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; padding: 5px; background: var(--frame); border-radius: 12px; box-shadow: var(--shadow); }
 .tile { position: relative; aspect-ratio: 1; border: 0; padding: 0; border-radius: 6px; cursor: pointer; overflow: hidden;
   background-image: var(--sprite); background-size: 600% 600%; background-color: #3e3529; transition: filter .15s, transform .15s; }
 .tile:focus-visible { outline: 3px solid #fff; outline-offset: -3px; }
-/* Open tiles with nothing to show are dimmed so claims and shown activity stand out. */
+/* Unclaimed tiles are dimmed so the claims stand out. */
 .tile.dim { filter: grayscale(.75) brightness(.5); }
 .tile:hover { filter: none; transform: translateY(-1px); }
 .tile.sel { box-shadow: 0 0 0 3px var(--frame), 0 0 0 5px #fff; z-index: 2; }
@@ -143,36 +131,12 @@ h3 { font-size: 18px; }
 .ribbon { position: absolute; left: 0; right: 0; bottom: 0; padding: 2px 4px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: #fff; text-align: center; line-height: 16px; display: flex; align-items: center; justify-content: center; gap: 3px; white-space: nowrap; overflow: hidden; }
 .ribbon svg { width: 11px; height: 11px; flex: none; }
 .cl-red .ribbon { background: var(--red-head); } .cl-green .ribbon { background: var(--green-head); }
-.badge { position: absolute; bottom: 3px; min-width: 22px; padding: 1px 6px; border-radius: 999px; font-size: 12px; font-weight: 700; line-height: 18px; text-align: center;
-  color: #fff; font-variant-numeric: tabular-nums; box-shadow: 0 1px 3px rgba(0,0,0,.5); }
-.badge.red { left: 3px; background: var(--red-head); } .badge.green { right: 3px; background: var(--green-head); }
-.badge.hot { box-shadow: 0 0 0 2px #fff, 0 1px 3px rgba(0,0,0,.5); }
-.badge.guess { background: rgba(20, 16, 10, .8); border: 2px dashed; line-height: 14px; }
-.badge.guess.red { border-color: var(--red-bar); color: #ffd3cf; } .badge.guess.green { border-color: var(--green-bar); color: #cdf3de; }
-.vs { position: absolute; left: 3px; top: 3px; padding: 1px 5px; border-radius: 4px; font-size: 10px; font-weight: 800; letter-spacing: .04em; line-height: 16px;
-  background: #ff9d2e; color: #241400; box-shadow: 0 1px 3px rgba(0,0,0,.5); }
-.bars { position: absolute; left: 4px; right: 4px; bottom: 26px; display: grid; gap: 2px; }
-.bars span { height: 4px; border-radius: 2px; background: rgba(0,0,0,.6); overflow: hidden; display: block; }
-.bars i { display: block; height: 100%; }
-.bars .red i { background: var(--red-bar); } .bars .green i { background: var(--green-bar); }
-@media (max-width: 520px) {
-  .badge { font-size: 10px; line-height: 14px; min-width: 16px; padding: 0 4px; bottom: 2px; }
-  .badge.red { left: 2px; } .badge.green { right: 2px; } .badge.guess { line-height: 10px; }
-  .vs { font-size: 9px; line-height: 13px; padding: 0 3px; left: 2px; top: 2px; }
-  .bars { bottom: 18px; } .bars span { height: 3px; }
-  .ribbon { font-size: 0; height: 6px; padding: 0; } .ribbon svg { display: none; }
-}
+@media (max-width: 520px) { .ribbon { font-size: 0; height: 6px; padding: 0; } .ribbon svg { display: none; } }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12px; color: var(--muted); margin-top: 10px; align-items: center; }
 .legend > span { display: inline-flex; align-items: center; gap: 6px; }
 .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; background: #6b5d48; flex: none; }
 .sw.dim { filter: grayscale(1) brightness(.6); }
 .sw.cl.red { background: var(--red-head); } .sw.cl.green { background: var(--green-head); }
-.sw.sw-vs { background: #ff9d2e; color: #241400; font-size: 8px; font-weight: 800; display: inline-grid; place-items: center; width: auto; padding: 0 3px; }
-.sw.sw-badge { color: #fff; border-radius: 999px; font-size: 10px; font-weight: 700; display: inline-grid; place-items: center; width: 18px; font-style: normal; }
-.sw.sw-badge.red { background: var(--red-head); } .sw.sw-badge.green { background: var(--green-head); }
-.sw.sw-badge.hot { box-shadow: 0 0 0 2px var(--surface), 0 0 0 3px var(--fg); }
-.sw.sw-badge.guess { background: transparent; border: 2px dashed var(--muted); color: var(--muted); }
-.sw.sw-bars { background: linear-gradient(180deg, var(--red-bar) 0 40%, transparent 40% 60%, var(--green-bar) 60%); height: 10px; width: 18px; }
 
 /* Panels */
 .panel { padding: 16px; display: grid; gap: 14px; }
@@ -182,9 +146,7 @@ h3 { font-size: 18px; }
 .chip { display: inline-flex; align-items: center; gap: 5px; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
 .chip.cl-red { background: var(--red-soft); color: var(--red); }
 .chip.cl-green { background: var(--green-soft); color: var(--green); }
-.chip.contest { background: var(--warn-soft); color: var(--warn); }
-.chip.a-close, .chip.a-hot, .chip.a-active { background: var(--team-soft); color: var(--team); }
-.chip.a-possible, .chip.a-earlier, .chip.a-quiet { background: var(--surface-2); color: var(--muted); }
+.chip.open { background: var(--surface-2); color: var(--muted); }
 .chip.s-tracked, .chip.s-strong { background: var(--team-soft); color: var(--team); }
 .chip.s-partial { background: var(--accent-soft); color: var(--accent); }
 .chip.s-guess { background: var(--surface-2); color: var(--muted); }
@@ -213,10 +175,8 @@ h3 { font-size: 18px; }
 .ev-group { display: grid; gap: 4px; }
 .ev-head { display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-weight: 700; font-size: 17px; color: var(--team); border-bottom: 2px solid var(--team-bar); padding-bottom: 2px; }
 .ev-head small { font-family: var(--font-body); font-size: 12px; font-weight: 500; color: var(--muted); }
-details.ev-more summary { cursor: pointer; font-size: 12px; color: var(--muted); font-weight: 600; padding: 4px 0; }
 .note { font-size: 13px; color: var(--muted); border-left: 3px solid var(--line); padding-left: 10px; }
-.claim-box { font-size: 13px; border-radius: 8px; padding: 8px 12px; background: var(--surface-2); display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between; align-items: center; }
-.claim-box code { font-size: 12px; background: var(--surface); padding: 1px 6px; border-radius: 4px; border: 1px solid var(--line); }
+.claim-box { font-size: 13px; border-radius: 8px; padding: 8px 12px; background: var(--surface-2); }
 
 .lists { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
 @media (max-width: 900px) { .lists { grid-template-columns: minmax(0, 1fr); } }
@@ -228,12 +188,8 @@ details.ev-more summary { cursor: pointer; font-size: 12px; color: var(--muted);
 .rk .ico { width: 38px; height: 38px; border-radius: 5px; background-image: var(--sprite); background-size: 600% 600%; }
 .rk .nm { font-weight: 600; margin-right: 6px; }
 .rk .sub { color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
-.rk .chips { display: inline-flex; gap: 4px; vertical-align: middle; }
 .vsrow { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-display); font-size: 20px; font-weight: 700; line-height: 1; }
 .vsrow .r { color: var(--red); } .vsrow .g { color: var(--green); } .vsrow small { font-size: 11px; color: var(--muted); font-family: var(--font-body); }
-details.more { border-top: 1px solid var(--line); }
-details.more summary { cursor: pointer; padding: 10px 6px; color: var(--muted); font-size: 13px; font-weight: 600; }
-details.more summary:hover { color: var(--fg); }
 .claimed-groups { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; }
 .claimed-groups ul { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: 13px; }
 .claimed-groups li button { font: inherit; background: none; border: 0; padding: 0; color: inherit; cursor: pointer; text-align: left; }
@@ -245,7 +201,6 @@ table { width: 100%; border-collapse: collapse; font-size: 13px; }
 th { text-align: left; font-weight: 600; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line); white-space: nowrap; }
 td { padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
 td.r, th.r { text-align: right; }
-tr.stale td { color: var(--muted); }
 tr.grp td { padding-top: 16px; border-bottom: 2px solid var(--team-bar); }
 tr.grp .ev-head { border: 0; padding: 0; }
 .how { font-size: 13px; color: var(--muted); display: grid; gap: 8px; max-width: 80ch; }
@@ -266,73 +221,65 @@ tr.grp .ev-head { border: 0; padding: 0; }
         </div>
         <nav class="docs" id="docs" aria-label="Bingo links" hidden></nav>
       </div>
-      <div class="hero-actions">
-        <div class="row-actions">
-          <span class="fresh" id="fresh">Waiting for data</span>
-          <button class="btn" id="copyBtn" type="button" disabled>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
-            <span>Copy update for Discord</span>
-          </button>
-        </div>
-      </div>
+      <button class="btn" id="copyBtn" type="button" disabled>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+        <span>Copy results for Discord</span>
+      </button>
     </div>
   </header>
 <div class="wrap">
 
-  <div id="banner" class="banner" hidden></div>
+  <div class="load-note" id="loadNote">Loading results</div>
 
-  <section class="score" aria-label="Summary">
-    <div class="card claims" id="claimsCard">
+  <section class="winner" id="winner" hidden>
+    <svg class="trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 6h3v1a4 4 0 0 1-4 4"/><path d="M7 6H4v1a4 4 0 0 0 4 4"/></svg>
+    <span class="eyebrow" id="winWhen">Final result</span>
+    <h2 class="win-name" id="winName"></h2>
+    <span class="win-sub" id="winSub"></span>
+  </section>
+
+  <section class="score" aria-label="Final score" id="score" hidden>
+    <div class="card claims">
       <div class="claims-top">
         <div class="side red"><span class="v" id="clRed">0</span><span class="eyebrow" id="clRedL">Claimed</span></div>
-        <div class="mid" id="clLeft">36 tiles open</div>
+        <div class="mid" id="clLeft"></div>
         <div class="side green right"><span class="v" id="clGreen">0</span><span class="eyebrow" id="clGreenL">Claimed</span></div>
       </div>
       <div class="split" id="split" aria-hidden="true"></div>
     </div>
-    <div class="card stat contest"><span class="v" id="stContest">–</span><span class="l">Open tiles both teams worked on in the last 24h</span></div>
-    <div class="card stat"><span class="v" id="stActive">–</span><span class="l">Players with gains in the last 24h</span></div>
-    <div class="card stat"><span class="v" id="stStale">–</span><span class="l">Players not updated on WOM for 24h+</span></div>
+    <div class="card stat"><span class="v" id="stOpen">–</span><span class="l">Tiles nobody claimed</span></div>
+    <div class="card stat"><span class="v" id="stXp">–</span><span class="l">XP gained during the bingo</span></div>
+    <div class="card stat"><span class="v" id="stClog">–</span><span class="l">New collection log slots</span></div>
   </section>
 
   <section class="main">
     <div>
-      <div class="tools" role="group" aria-label="Show on board">
-        <span class="eyebrow">Show on board</span>
-        <button class="switch" type="button" id="swActivity" aria-pressed="false"><i aria-hidden="true"></i>Activity</button>
-        <button class="switch" type="button" id="swGuesses" aria-pressed="false"><i aria-hidden="true"></i>XP guesses</button>
-      </div>
-      <div class="board" id="board" role="grid" aria-label="Bingo board"></div>
+      <div class="board" id="board" role="grid" aria-label="Final bingo board"></div>
       <div class="legend" id="legend"></div>
     </div>
     <article class="card panel" id="detail" aria-live="polite">
-      <div class="empty">Pick a tile to see who is working on it.</div>
+      <div class="empty">Pick a tile to see who worked on it.</div>
     </article>
   </section>
 
   <section class="lists">
     <div class="stack">
-      <article class="card panel" id="contestPanel">
-        <div class="panel-head"><h2>Both teams on it</h2><span class="muted" id="contestNote"></span></div>
-        <div class="ranked" id="contested"></div>
+      <article class="card panel">
+        <div class="panel-head"><h2>Claimed tiles</h2></div>
+        <div class="claimed-groups" id="claimedGroups"></div>
       </article>
       <article class="card panel">
-        <div class="panel-head"><h2>Open tiles with activity</h2><span class="muted" id="rankedNote"></span></div>
-        <div class="ranked" id="ranked"><div class="empty">No data yet.</div></div>
+        <div class="panel-head"><h2>Tiles nobody claimed</h2><span class="muted" id="openNote"></span></div>
+        <div class="ranked" id="openList"></div>
       </article>
     </div>
     <div class="stack">
       <article class="card panel">
-        <div class="panel-head"><h2>Claimed tiles</h2><a class="btn ghost" id="editClaims" target="_blank" rel="noopener">Edit claims</a></div>
-        <div class="claimed-groups" id="claimedGroups"></div>
-        <span class="muted" style="font-size:12px">XP and KC goal tiles count as claimed when a team's WOM total reaches the target. Everything else is entered by hand in <code>site/claims.json</code>, and edits show up here within about 5 minutes.</span>
-      </article>
-      <article class="card panel">
-        <div class="panel-head"><h2>Rosters</h2><span class="muted" id="rosterNote"></span></div>
+        <div class="panel-head"><h2>Rosters</h2></div>
         <div class="tablewrap">
           <table>
-            <thead><tr><th>Player</th><th>Last WOM update</th><th class="r">XP, 24h</th><th>Top gains, 24h</th><th class="r">New clog slots</th></tr></thead>
-            <tbody id="roster"><tr><td colspan="5" class="empty">No data yet.</td></tr></tbody>
+            <thead><tr><th>Player</th><th class="r">XP gained</th><th>Top gains</th><th class="r">New clog slots</th></tr></thead>
+            <tbody id="roster"></tbody>
           </table>
         </div>
       </article>
@@ -340,34 +287,26 @@ tr.grp .ev-head { border: 0; padding: 0; }
   </section>
 
   <section class="how">
-    <h3 style="color:var(--fg)">How the estimate works</h3>
-    <p>Every 10 minutes a script pulls each player's gains from Wise Old Man for the last 24 hours and for the whole bingo, then maps them to tiles. A player counts toward a tile when their gains match it.</p>
-    <p>The board shows claims by default. <b>Activity</b> adds each team's player count on open tiles they worked on in the last 24 hours, progress bars for XP and KC goals, and a VS tag where both teams are on the same tile. <b>XP guesses</b> adds dashed counts for tiles a team only touched through XP that could mean several tiles. Your choice is remembered on this device.</p>
-    <p>Each piece of evidence has a label. <b>Counts toward total</b> means the gain counts directly toward an XP or KC goal tile, such as thieving XP for 2m Thieving. <b>Strong sign</b> means kills that only fit that tile, such as Zulrah KC for Zulrah uniques. <b>Shared sign</b> means kills that also fit another tile, such as Cerberus for Any Jar. <b>XP guess</b> means XP that could mean several tiles, such as slayer XP for Tormented Demons or Zenyte.</p>
-    <p><b>Both teams on it</b> means neither team has claimed the tile and both teams have players with matching boss KC or goal-tile gains in the last 24 hours, or both teams are at least a quarter of the way to an XP or KC goal.</p>
-    <p>WOM only sees what the hiscores track, and only after a player updates (the RuneLite plugin does it on logout). Champion scrolls, revenants, gorillas and tormented demons have no hiscore, so those tiles are guesses at best. New collection log slots hint that someone got a new drop.</p>
-    <p><b>Terms.</b> WOM is Wise Old Man, the stat tracker the bingo uses. KC is kill count. XP is experience. Clog is the in-game collection log.</p>
+    <h3 style="color:var(--fg)">Where these numbers come from</h3>
+    <p>Claims were entered by hand as each team got a tile, except XP and KC goal tiles, which count as claimed once a team's Wise Old Man total reached the target. Player gains cover the whole bingo, from start to end, as Wise Old Man recorded them.</p>
+    <p>Each piece of evidence on a tile has a label. <b>Counts toward total</b> means the gain counted directly toward an XP or KC goal tile, such as thieving XP for 2m Thieving. <b>Strong sign</b> means kills that only fit that tile, such as Zulrah KC for Zulrah uniques. <b>Shared sign</b> means kills that also fit another tile, such as Cerberus for Any Jar. <b>XP guess</b> means XP that could mean several tiles, such as slayer XP for Tormented Demons or Zenyte.</p>
+    <p>Wise Old Man only sees what the hiscores track. Champion scrolls, revenants, gorillas and tormented demons have no hiscore, so evidence for those tiles is a guess at best.</p>
+    <p><b>Terms.</b> KC is kill count. XP is experience. Clog is the in-game collection log.</p>
   </section>
 </div>
 
 <script>
 (function () {
   const SPRITE_POS = (r, c) => `${c * 20}% ${r * 20}%`;
-  // Display names. The scout still matches players by their WOM team names ("Red Team", "Green Team").
+  // Display names. The scout matched players by their WOM team names ("Red Team", "Green Team").
   const TEAM_INFO = { red: { name: "Team Pspspsps", short: "Pspspsps" }, green: { name: "Awooo", short: "Awooo" } };
   const KEYS = ["red", "green"];
-  const ACTIVITY = { close: "Close to total", hot: "Hot", active: "Active", possible: "XP guess only", earlier: "Earlier only", quiet: "Quiet" };
+  // The bingo is over. The winner is set here; the tile counts come from claims.json and snapshot.json.
+  const WINNER = "red";
   const STRENGTH = { tracked: "Counts toward total", strong: "Strong sign", partial: "Shared sign", guess: "XP guess" };
   const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
-  const DATA_URL_META = document.querySelector('meta[name="scout-data"]').content;
-  const CLAIMS_URL_META = document.querySelector('meta[name="scout-claims"]').content;
-  const LOCAL = new URLSearchParams(location.search).has("local");
-  const DATA_URL = LOCAL ? "data/snapshot.json" : DATA_URL_META;
-  $("editClaims").href = document.querySelector('meta[name="scout-claims-edit"]').content;
 
-  let snap = null, claims = {}, selected = null, dataNote = "";
-  // Board overlays. Both start off so the board shows only claims.
-  const show = { activity: readFlag("activity"), guesses: readFlag("guesses") };
+  let snap = null, claims = {}, selected = null;
 
   function $(id) { return document.getElementById(id); }
   const el = (tag, attrs, ...kids) => {
@@ -388,31 +327,14 @@ tr.grp .ev-head { border: 0; padding: 0; }
     if (Math.abs(v) >= 1e3) return (v / 1e3).toFixed(1).replace(/\.0$/, "") + "k";
     return String(Math.round(v));
   };
-  const ago = (iso) => {
-    if (!iso) return "never";
-    const s = (Date.now() - new Date(iso).getTime()) / 1000;
-    if (s < 90) return "just now";
-    if (s < 3600) return Math.round(s / 60) + " min ago";
-    if (s < 86400 * 2) return Math.round(s / 3600) + " h ago";
-    return Math.round(s / 86400) + " days ago";
-  };
   const when = (iso) => new Date(iso).toLocaleString([], { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
   const day = (iso) => new Date(iso).toLocaleDateString([], { weekday: "short", month: "short", day: "numeric" });
   const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
-
-  function readFlag(k) { try { return localStorage.getItem("bingo-show-" + k) === "1"; } catch (e) { return false; } }
-  function setFlag(k, v) {
-    show[k] = v;
-    try { localStorage.setItem("bingo-show-" + k, v ? "1" : "0"); } catch (e) {}
-    render();
-  }
-  $("swActivity").addEventListener("click", () => setFlag("activity", !show.activity));
-  $("swGuesses").addEventListener("click", () => setFlag("guesses", !show.guesses));
-
-  // ---------------------------------------------------------------- model
-
   const tname = (k) => (TEAM_INFO[k] || {}).name || k;
   const tshort = (k) => (TEAM_INFO[k] || {}).short || tname(k);
+  const other = (k) => KEYS.find((x) => x !== k);
+
+  // ---------------------------------------------------------------- model
 
   function normTeam(v) {
     if (v == null) return null;
@@ -439,187 +361,75 @@ tr.grp .ev-head { border: 0; padding: 0; }
     }
     if (t.target) {
       const done = KEYS.filter((k) => pct(t, k) >= 100).sort((a, z) => pct(t, z) - pct(t, a));
-      if (done.length) return { team: done[0], note: `Reached ${fmt(t.target)} ${t.unit} on WOM`, source: "auto" };
+      if (done.length) return { team: done[0], note: `Reached ${fmt(t.target)} ${t.unit} on WOM.`, source: "auto" };
     }
     return null;
   }
 
-  function status(t, k) {
-    if (t.target && pct(t, k) >= 75) return "close";
-    return t.teams[k].activity;
-  }
-  const onIt = (t, k) => ["hot", "active"].includes(t.teams[k].activity);
-  function contested(t) {
-    if (claimOf(t)) return false;
-    const [a, b] = KEYS;
-    if (onIt(t, a) && onIt(t, b)) return true;
-    return !!t.target && pct(t, a) >= 25 && pct(t, b) >= 25;
-  }
-  // What the board and lists show for a team on an open tile, given the switches. Null means nothing.
-  const STRONG = ["close", "hot", "active"];
-  function shown(t, k) {
-    const st = status(t, k);
-    if (STRONG.includes(st)) return show.activity ? st : null;
-    if (st === "possible") return show.guesses ? st : null;
-    return null;
-  }
-  // Open-tile list ignores the Activity switch but respects XP guesses.
-  const listed = (t, k) => STRONG.includes(status(t, k)) || (show.guesses && status(t, k) === "possible");
-  const rankOrder = { close: 0, hot: 1, active: 2, possible: 3, earlier: 4, quiet: 5 };
-  const bestRank = (t) => Math.min(...KEYS.map((k) => rankOrder[status(t, k)]));
-  const totalScore = (t) => KEYS.reduce((s, k) => s + t.teams[k].score, 0);
+  // Whole-bingo evidence only. The scout also records the last 24 hours, which no longer matters.
+  const bingoEv = (t, k) => t.teams[k].evidence.filter((e) => e.window === "longer");
+  const sumOf = (k, f) => (snap.players[k] || []).reduce((s, p) => s + (p[f] || 0), 0);
 
   // ---------------------------------------------------------------- render
 
-  function renderSwitches() {
-    $("swActivity").setAttribute("aria-pressed", String(show.activity));
-    $("swGuesses").setAttribute("aria-pressed", String(show.guesses));
-  }
-
-  function renderLegend() {
-    const sw = (cls, text) => el("i", { class: "sw " + cls }, text || null);
-    const items = [
-      [[sw("cl red")], `Claimed by ${tname("red")}`],
-      [[sw("cl green")], `Claimed by ${tname("green")}`],
-      [[sw("dim")], show.activity || show.guesses ? "Open, nothing to show" : "Open"],
-    ];
-    if (show.activity) {
-      items.push([[sw("sw-badge red", "2"), sw("sw-badge green", "3")], "Players on it in the last 24h"]);
-      items.push([[sw("sw-badge red hot", "4")], "Hot"]);
-      items.push([[sw("sw-bars")], "Progress to goal"]);
-      items.push([[sw("sw-vs", "VS")], "Both teams on it"]);
-    }
-    if (show.guesses) items.push([[sw("sw-badge guess", "1")], "XP guess only"]);
-    $("legend").replaceChildren(...items.map(([icons, text]) => el("span", null, ...icons, text)));
-  }
-
-  function renderFresh() {
-    const f = $("fresh");
-    if (!snap) { f.textContent = dataNote || "Waiting for data"; return; }
-    const ageH = (Date.now() - new Date(snap.generatedAt).getTime()) / 3.6e6;
-    const late = ageH > 0.75; // updates run every 10 minutes
-    f.className = "fresh" + (late ? " late" : "");
-    f.textContent = (late ? "Updates look stuck. " : "") + "Updated " + ago(snap.generatedAt);
-    f.title = when(snap.generatedAt);
-  }
-
-  // "9/17 · 11/17", colored by team.
+  // "26.4m · 20.7m", colored by team.
   function pairStat(fn) {
     const out = [];
     KEYS.forEach((k, i) => {
-      const ps = snap.players[k] || [];
       if (i) out.push(el("span", { class: "sep" }, "·"));
-      out.push(el("span", { class: k, title: tname(k) }, fn(ps)), el("small", null, `/${ps.length}`));
+      out.push(el("span", { class: k, title: tname(k) }, fn(k)));
     });
     return out;
   }
 
   function render() {
-    renderSwitches();
-    renderLegend();
-    renderFresh();
-    renderLinks();
-    $("nmRed").textContent = tname("red"); $("nmGreen").textContent = tname("green");
-    $("clRedL").textContent = `${tshort("red")} claimed`; $("clGreenL").textContent = `${tshort("green")} claimed`;
-    if (!snap) return;
     const c = snap.competition, tiles = snap.tiles;
     const title = c.title || "RNG Rejects bingo";
-    document.title = title;
+    document.title = `${title} final results`;
     $("compTitle").textContent = title;
+    $("nmRed").textContent = tname("red"); $("nmGreen").textContent = tname("green");
     $("dates").textContent = `${day(c.startsAt)} to ${day(c.endsAt)}`;
     $("copyBtn").disabled = false;
+    $("loadNote").hidden = true;
 
-    const b = $("banner");
-    const errs = KEYS.reduce((n, k) => n + ((snap.errors || {})[k] || []).length, 0);
-    if (!c.started) {
-      b.hidden = false; b.className = "banner";
-      b.textContent = `Bingo starts ${when(c.startsAt)}. Until then this shows activity from the last 24 hours and last 7 days, and goal-tile totals stay at zero.`;
-    } else if (c.finished) {
-      b.hidden = false; b.className = "banner"; b.textContent = `Bingo ended ${when(c.endsAt)}.`;
-    } else if (errs) {
-      b.hidden = false; b.className = "banner warn";
-      b.textContent = `WOM did not return data for ${plural(errs, "player")} this run, so their numbers may be out of date.`;
-    } else b.hidden = true;
+    const cl = tiles.map(claimOf);
+    const count = (k) => cl.filter((x) => x && x.team === k).length;
+    const nRed = count("red"), nGreen = count("green"), nOpen = tiles.length - nRed - nGreen;
+
+    // Winner
+    const w = $("winner");
+    w.hidden = false; w.className = `winner t-${WINNER}`;
+    $("winWhen").textContent = `Final result · ended ${when(c.endsAt)}`;
+    $("winName").textContent = `${tname(WINNER)} wins`;
+    $("winSub").textContent = `${count(WINNER)} tiles to ${count(other(WINNER))}. ${plural(nOpen, "tile")} went unclaimed.`;
 
     // Scoreboard
-    const cl = tiles.map(claimOf);
-    const nRed = cl.filter((x) => x && x.team === "red").length, nGreen = cl.filter((x) => x && x.team === "green").length;
+    $("score").hidden = false;
     $("clRed").textContent = nRed; $("clGreen").textContent = nGreen;
-    $("clLeft").textContent = `${tiles.length - nRed - nGreen} of ${tiles.length} open`;
-    const cells = [...Array(nRed).fill("red"), ...Array(tiles.length - nRed - nGreen).fill(""), ...Array(nGreen).fill("green")];
+    $("clRedL").textContent = `${tshort("red")} claimed`; $("clGreenL").textContent = `${tshort("green")} claimed`;
+    $("clLeft").textContent = `${nOpen} of ${tiles.length} unclaimed`;
+    const cells = [...Array(nRed).fill("red"), ...Array(nOpen).fill(""), ...Array(nGreen).fill("green")];
     $("split").replaceChildren(...cells.map((k) => el("i", { class: k })));
-    const cont = tiles.filter(contested);
-    $("stContest").textContent = cont.length;
-    $("stActive").replaceChildren(...pairStat((ps) => ps.filter((p) => p.recentXp > 0 || p.recentTop.length).length));
-    $("stStale").replaceChildren(...pairStat((ps) => ps.filter((p) => p.stale).length));
+    $("stOpen").textContent = nOpen;
+    $("stXp").replaceChildren(...pairStat((k) => fmt(sumOf(k, "longerXp"))));
+    $("stClog").replaceChildren(...pairStat((k) => sumOf(k, "clogLonger")));
 
     // Board
     $("board").replaceChildren(...tiles.map((t, i) => {
       const claim = cl[i];
-      if (claim) {
-        const label = `${t.name}, claimed by ${tname(claim.team)}`;
-        const btn = el("button", {
-          class: `tile cl-${claim.team}${selected === t.id ? " sel" : ""}`, type: "button", title: label, "aria-label": label,
-          style: `background-position:${SPRITE_POS(t.row, t.col)}`, onclick: () => select(t.id),
-        });
-        btn.append(el("span", { class: "shade" }), el("span", { class: "ribbon", html: CHECK + tshort(claim.team) }));
-        return btn;
-      }
-      const hints = Object.fromEntries(KEYS.map((k) => [k, shown(t, k)]));
-      const vs = show.activity && contested(t);
-      const lit = vs || KEYS.some((k) => hints[k]);
-      const bits = [t.name, "open"];
-      for (const k of KEYS) if (hints[k]) bits.push(`${tname(k)} ${ACTIVITY[hints[k]].toLowerCase()}, ${plural(t.teams[k].peopleNow, "player")} in the last 24h`);
-      if (vs) bits.push("both teams on it");
-      const label = bits.join(", ");
+      const label = claim ? `${t.name}, claimed by ${tname(claim.team)}` : `${t.name}, unclaimed`;
       const btn = el("button", {
-        class: `tile${lit ? "" : " dim"}${selected === t.id ? " sel" : ""}`, type: "button", title: label, "aria-label": label,
+        class: `tile ${claim ? "cl-" + claim.team : "dim"}${selected === t.id ? " sel" : ""}`, type: "button", title: label, "aria-label": label,
         style: `background-position:${SPRITE_POS(t.row, t.col)}`, onclick: () => select(t.id),
       });
-      if (show.activity && t.target && KEYS.some((k) => pct(t, k) > 0)) {
-        btn.append(el("span", { class: "bars" }, ...KEYS.map((k) =>
-          el("span", { class: k }, el("i", { style: `width:${Math.min(100, pct(t, k))}%` })))));
-      }
-      if (vs) btn.append(el("span", { class: "vs" }, "VS"));
-      for (const k of KEYS) {
-        const h = hints[k], n = t.teams[k].peopleNow;
-        if (h && n) btn.append(el("span", { class: `badge ${k}${h === "hot" ? " hot" : ""}${h === "possible" ? " guess" : ""}` }, n));
-      }
+      if (claim) btn.append(el("span", { class: "shade" }), el("span", { class: "ribbon", html: CHECK + tshort(claim.team) }));
       return btn;
     }));
-
-    // Both teams on it
-    $("contestNote").textContent = cont.length ? plural(cont.length, "tile") : "";
-    $("contested").replaceChildren(...(cont.length ? [...cont]
-      .sort((x, y) => KEYS.reduce((s, k) => s + y.teams[k].peopleNow - x.teams[k].peopleNow, 0))
-      .map((t) => {
-        const sub = t.target
-          ? `${KEYS.map((k) => `${tshort(k)} ${Math.round(pct(t, k))}%`).join(" · ")} of ${fmt(t.target)} ${t.unit}`
-          : KEYS.map((k) => `${tshort(k)}: ${recentNames(t, k).join(", ")}`).join(" · ");
-        return rkRow(t, null, sub);
-      }) : [el("div", { class: "empty" }, "No open tile has both teams on it right now.")]));
-
-    // Open tiles with activity from either team
-    const open = tiles.filter((t, i) => !cl[i]);
-    const ranked = open.filter((t) => KEYS.some((k) => listed(t, k)))
-      .sort((x, y) => bestRank(x) - bestRank(y) || totalScore(y) - totalScore(x));
-    const earlier = open.filter((t) => !ranked.includes(t) && KEYS.some((k) => status(t, k) === "earlier"))
-      .sort((x, y) => totalScore(y) - totalScore(x));
-    $("rankedNote").textContent = plural(ranked.length, "tile");
-    const rankRow = (t) => {
-      const chips = el("span", { class: "chips" }, ...KEYS.filter((k) => status(t, k) !== "quiet" && (show.guesses || status(t, k) !== "possible"))
-        .map((k) => el("span", { class: `chip a-${status(t, k)} t-${k}` }, `${tshort(k)}: ${ACTIVITY[status(t, k)]}`)));
-      const sub = t.target
-        ? `${KEYS.map((k) => `${tshort(k)} ${fmt(t.totals[k])} (${Math.round(pct(t, k))}%)`).join(" · ")} of ${fmt(t.target)} ${t.unit}`
-        : KEYS.map((k) => { const n = recentNames(t, k); return n.length ? `${tshort(k)}: ${n.slice(0, 3).join(", ")}` : null; }).filter(Boolean).join(" · ");
-      return rkRow(t, chips, sub);
-    };
-    $("ranked").replaceChildren(...(ranked.length || earlier.length ? [
-      ...(ranked.length ? ranked.map(rankRow) : [el("div", { class: "empty" }, "No activity on open tiles in the last 24h.")]),
-      earlier.length ? el("details", { class: "more" },
-        el("summary", null, `${plural(earlier.length, "more tile")} with older activity only`),
-        ...earlier.map(rankRow)) : null,
-    ].filter(Boolean) : [el("div", { class: "empty" }, "No open tile matches either team's gains yet.")]));
+    const sw = (cls) => el("i", { class: "sw " + cls });
+    $("legend").replaceChildren(
+      el("span", null, sw("cl red"), `Claimed by ${tname("red")}`),
+      el("span", null, sw("cl green"), `Claimed by ${tname("green")}`),
+      el("span", null, sw("dim"), "Unclaimed"));
 
     // Claimed tiles
     $("claimedGroups").replaceChildren(...KEYS.map((k) => {
@@ -627,95 +437,81 @@ tr.grp .ev-head { border: 0; padding: 0; }
       return el("div", { class: `t-${k}` },
         el("div", { class: "ev-head" }, el("i", { class: `dot ${k}` }), tname(k), el("small", null, String(mine.length))),
         mine.length ? el("ul", null, ...mine.map((t) => el("li", null, el("button", { type: "button", onclick: () => select(t.id, true) }, t.name))))
-          : el("div", { class: "muted", style: "font-size:13px;margin-top:6px" }, "None yet"));
+          : el("div", { class: "muted", style: "font-size:13px;margin-top:6px" }, "None"));
     }));
 
-    // Rosters
-    const totalStale = KEYS.reduce((n, k) => n + (snap.players[k] || []).filter((p) => p.stale).length, 0);
-    $("rosterNote").textContent = totalStale ? `${totalStale} not updated in 24h+` : "";
+    // Unclaimed tiles, with how far each team got
+    const open = tiles.filter((t, i) => !cl[i]);
+    $("openNote").textContent = plural(open.length, "tile");
+    $("openList").replaceChildren(...(open.length ? open.map((t) => {
+      const sub = t.target
+        ? `${KEYS.map((k) => `${tshort(k)} ${fmt(t.totals[k])} (${Math.round(pct(t, k))}%)`).join(" · ")} of ${fmt(t.target)} ${t.unit}`
+        : `Players with matching gains: ${KEYS.map((k) => `${tshort(k)} ${t.teams[k].peopleLonger}`).join(" · ")}`;
+      return el("button", { class: "rk", type: "button", onclick: () => select(t.id, true) },
+        el("span", { class: "ico", style: `background-position:${SPRITE_POS(t.row, t.col)}`, "aria-hidden": "true" }),
+        el("span", { style: "min-width:0" }, el("span", { class: "nm" }, t.name), el("div", { class: "sub" }, sub)),
+        el("span", { class: "vsrow", "aria-label": KEYS.map((k) => `${tname(k)} ${t.teams[k].peopleLonger}`).join(", ") + " players" },
+          el("span", { class: "r" }, t.teams.red.peopleLonger), el("small", null, "vs"), el("span", { class: "g" }, t.teams.green.peopleLonger)));
+    }) : [el("div", { class: "empty" }, "Every tile was claimed.")]));
+
+    // Rosters, most XP first
     const rows = [];
     for (const k of KEYS) {
-      const players = snap.players[k] || [];
-      const stale = players.filter((p) => p.stale).length;
-      rows.push(el("tr", { class: `grp t-${k}` }, el("td", { colspan: 5 },
-        el("div", { class: "ev-head" }, el("i", { class: `dot ${k}` }), tname(k),
-          el("small", null, plural(players.length, "player") + (stale ? `, ${stale} not updated in 24h+` : ""))))));
-      rows.push(...(players.length ? players.map((p) => el("tr", { class: p.stale ? "stale" : "" },
+      const players = [...(snap.players[k] || [])].sort((a, z) => z.longerXp - a.longerXp);
+      rows.push(el("tr", { class: `grp t-${k}` }, el("td", { colspan: 4 },
+        el("div", { class: "ev-head" }, el("i", { class: `dot ${k}` }), tname(k), el("small", null, plural(players.length, "player"))))));
+      rows.push(...players.map((p) => el("tr", null,
         el("td", null, el("a", { href: `https://wiseoldman.net/players/${encodeURIComponent(p.name)}`, target: "_blank", rel: "noopener" }, p.name)),
-        el("td", null, ago(p.updatedAt)),
-        el("td", { class: "r num" }, p.recentXp ? fmt(p.recentXp) : "–"),
-        el("td", null, p.recentTop.length ? p.recentTop.slice(0, 4).join(", ") : (p.stale ? "Not updated" : "Nothing tracked")),
-        el("td", { class: "r num" }, p.clogRecent ? `+${p.clogRecent}` : "–")))
-        : [el("tr", null, el("td", { colspan: 5, class: "empty" }, "No players."))]));
+        el("td", { class: "r num" }, p.longerXp ? fmt(p.longerXp) : "–"),
+        el("td", null, (p.longerTop || []).length ? p.longerTop.slice(0, 4).join(", ") : "Nothing tracked"),
+        el("td", { class: "r num" }, p.clogLonger ? `+${p.clogLonger}` : "–"))));
     }
     $("roster").replaceChildren(...rows);
 
-    if (!selected) selected = (cont[0] || ranked[0] || tiles[0]).id;
+    if (!selected) selected = (tiles.find((t, i) => cl[i] && cl[i].team === WINNER) || tiles[0]).id;
     renderDetail();
   }
-
-  function rkRow(t, chips, sub) {
-    return el("button", { class: "rk", type: "button", onclick: () => select(t.id, true) },
-      el("span", { class: "ico", style: `background-position:${SPRITE_POS(t.row, t.col)}`, "aria-hidden": "true" }),
-      el("span", { style: "min-width:0" }, el("span", { class: "nm" }, t.name), chips, el("div", { class: "sub" }, sub || "")),
-      el("span", { class: "vsrow", "aria-label": KEYS.map((k) => `${tname(k)} ${t.teams[k].peopleNow}`).join(", ") + " in the last 24h" },
-        el("span", { class: "r" }, t.teams.red.peopleNow), el("small", null, "vs"), el("span", { class: "g" }, t.teams.green.peopleNow)));
-  }
-
-  // Players on a team with gains matching the tile in the last 24h.
-  const recentNames = (t, k) => [...new Set(t.teams[k].evidence.filter((e) => e.window === "24h").map((e) => e.player))];
 
   function renderDetail() {
     const d = $("detail");
     document.querySelectorAll("#board .tile").forEach((n, i) => n.classList.toggle("sel", snap.tiles[i].id === selected));
     const t = snap.tiles.find((x) => x.id === selected);
-    if (!t) { d.replaceChildren(el("div", { class: "empty" }, "Pick a tile to see who is working on it.")); return; }
-    const claim = claimOf(t), vs = contested(t), longLabel = snap.competition.started ? "this bingo" : "the last 7 days";
-
-    const chips = el("div", { class: "chips" },
-      claim ? el("span", { class: `chip cl-${claim.team}`, html: CHECK + `Claimed by ${tname(claim.team)}` })
-        : el("span", { class: "chip a-quiet" }, "Open"),
-      vs ? el("span", { class: "chip contest" }, "Both teams on it") : null);
+    if (!t) { d.replaceChildren(el("div", { class: "empty" }, "Pick a tile to see who worked on it.")); return; }
+    const claim = claimOf(t);
 
     const kids = [el("div", { class: "detail-head" },
       el("span", { class: "ico", style: `background-position:${SPRITE_POS(t.row, t.col)}`, "aria-hidden": "true" }),
-      el("div", { style: "display:grid;gap:6px;min-width:0" }, el("h2", null, t.name), chips))];
+      el("div", { style: "display:grid;gap:6px;min-width:0" }, el("h2", null, t.name),
+        el("div", { class: "chips" }, claim ? el("span", { class: `chip cl-${claim.team}`, html: CHECK + `Claimed by ${tname(claim.team)}` })
+          : el("span", { class: "chip open" }, "Unclaimed"))))];
 
     // Head to head
     kids.push(el("div", { class: "h2h" }, ...KEYS.map((k) => {
-      const a = t.teams[k], won = claim && claim.team === k, st = status(t, k);
+      const won = claim && claim.team === k;
       return el("div", { class: `side-card t-${k}${won ? " won" : ""}` },
-        el("div", { class: "side-head" },
-          el("span", { class: "tn" }, tname(k)),
-          won ? el("span", { class: "tag", html: CHECK + "Claimed" }) : (claim ? null : el("span", { class: "tag" }, ACTIVITY[st]))),
+        el("div", { class: "side-head" }, el("span", { class: "tn" }, tname(k)), won ? el("span", { class: "tag", html: CHECK + "Claimed" }) : null),
         el("div", { class: "side-body" },
-          el("div", null, el("span", { class: "big" }, a.peopleNow), el("span", { class: "small" }, " on it in the last 24h")),
-          el("div", { class: "small" }, `${plural(a.peopleLonger, "player")} over ${longLabel}`),
+          el("div", null, el("span", { class: "big" }, t.teams[k].peopleLonger), el("span", { class: "small" }, " players with matching gains")),
           t.target ? el("div", { style: "display:grid;gap:4px" },
             el("span", { class: "track" }, el("i", { style: `width:${Math.min(100, pct(t, k))}%` })),
             el("span", { class: "small num" }, `${fmt(t.totals[k])} / ${fmt(t.target)} ${t.unit} · ${Math.round(pct(t, k))}%`)) : null));
     })));
 
-    // Claim info
-    kids.push(el("div", { class: "claim-box" },
-      el("span", null, claim
-        ? [el("b", null, `${tname(claim.team)} claimed this. `), claim.note || (claim.source === "manual" ? "Entered by hand." : "")]
-        : "Not claimed yet."),
-      el("span", { class: "muted" }, "Tile id ", el("code", null, t.id))));
+    kids.push(el("div", { class: "claim-box" }, claim
+      ? [el("b", null, `${tname(claim.team)} claimed this. `), claim.note]
+      : "Nobody claimed this tile."));
 
     const evList = (list) => el("ul", { class: "ev" }, ...list.map((e) => el("li", null,
       el("span", null, el("span", { class: "who" }, e.player), " ", el("span", { class: "what" }, e.text)),
       el("span", { class: `chip s-${e.strength}` }, STRENGTH[e.strength]))));
     for (const k of KEYS) {
-      const ev = t.teams[k].evidence;
+      const ev = bingoEv(t, k);
       if (!ev.length) continue;
-      const recent = ev.filter((e) => e.window === "24h"), older = ev.filter((e) => e.window !== "24h");
       kids.push(el("div", { class: `ev-group t-${k}` },
-        el("div", { class: "ev-head" }, el("i", { class: `dot ${k}` }), tname(k), el("small", null, recent.length ? "last 24h" : `nothing in the last 24h`)),
-        recent.length ? evList(recent) : null,
-        older.length ? el("details", { class: "ev-more" }, el("summary", null, `${plural(older.length, "player")} earlier in ${longLabel}`), evList(older)) : null));
+        el("div", { class: "ev-head" }, el("i", { class: `dot ${k}` }), tname(k), el("small", null, "gains during the bingo")),
+        evList(ev)));
     }
-    if (!KEYS.some((k) => t.teams[k].evidence.length)) kids.push(el("div", { class: "muted" }, t.trackable ? "No gains from either team match this tile." : "WOM has no data that maps to this tile."));
+    if (!KEYS.some((k) => bingoEv(t, k).length)) kids.push(el("div", { class: "muted" }, t.trackable ? "No gains from either team matched this tile." : "WOM has no data that maps to this tile."));
     if (t.note) kids.push(el("div", { class: "note" }, t.note));
     d.replaceChildren(...kids.filter(Boolean));
   }
@@ -730,39 +526,19 @@ tr.grp .ev-head { border: 0; padding: 0; }
   // ---------------------------------------------------------------- Discord
 
   function discordText() {
-    const s = snap, tiles = s.tiles, c = s.competition;
-    const ts = Math.floor(new Date(s.generatedAt).getTime() / 1000);
-    const lines = [`**${c.title || "Bingo"}: ${tname("red")} vs ${tname("green")}** (updated <t:${ts}:R>)`];
-    if (!c.started) lines.push(`_Bingo starts <t:${Math.floor(new Date(c.startsAt).getTime() / 1000)}:F>. This is pre-bingo activity._`);
+    const tiles = snap.tiles, c = snap.competition;
     const cl = tiles.map(claimOf);
+    const count = (k) => cl.filter((x) => x && x.team === k).length;
     const open = tiles.filter((t, i) => !cl[i]);
-    lines.push(`**Claimed:** ${KEYS.map((k) => `${tname(k)} ${cl.filter((x) => x && x.team === k).length}`).join(" · ")} · ${open.length} open`);
+    const lines = [
+      `**${c.title || "Bingo"}: final results**`,
+      `**${tname(WINNER)} wins**, ${count(WINNER)} tiles to ${count(other(WINNER))} against ${tname(other(WINNER))}.`,
+    ];
     for (const k of KEYS) {
       const mine = tiles.filter((t, i) => cl[i] && cl[i].team === k);
-      if (mine.length) lines.push(`- ${tname(k)}: ${mine.map((t) => t.name).join(", ")}`);
+      if (mine.length) lines.push(`- ${tname(k)} (${mine.length}): ${mine.map((t) => t.name).join(", ")}`);
     }
-    const pcts = (t) => KEYS.map((k) => `${tshort(k)} ${Math.round(pct(t, k))}%`).join(", ");
-    const cont = tiles.filter(contested);
-    if (cont.length) {
-      lines.push("**Both teams on it:** " + cont.map((t) => t.target ? `${t.name} (${pcts(t)})`
-        : `${t.name} (${KEYS.map((k) => `${tshort(k)} ${t.teams[k].peopleNow}`).join(", ")})`).join(", "));
-    }
-    const close = open.filter((t) => KEYS.some((k) => status(t, k) === "close"))
-      .sort((a, z) => Math.max(...KEYS.map((k) => pct(z, k))) - Math.max(...KEYS.map((k) => pct(a, k))));
-    if (close.length) lines.push("**Close to a goal:** " + close.map((t) => `${t.name} (${pcts(t)})`).join(", "));
-    let any = false;
-    for (const k of KEYS) {
-      const hot = open.filter((t) => STRONG.includes(status(t, k)) && t.teams[k].peopleNow > 0)
-        .sort((a, z) => z.teams[k].score - a.teams[k].score || z.teams[k].peopleNow - a.teams[k].peopleNow).slice(0, 5);
-      if (hot.length) { any = true; lines.push(`**${tname(k)} on it now (last 24h):** ` + hot.map((t) => `${t.name} (${t.teams[k].peopleNow})`).join(", ")); }
-      if (show.guesses) {
-        const g = open.filter((t) => status(t, k) === "possible").sort((a, z) => z.teams[k].score - a.teams[k].score).slice(0, 4);
-        if (g.length) { any = true; lines.push(`_${tname(k)} maybe (XP guesses):_ ` + g.map((t) => `${t.name} (${t.teams[k].peopleNow})`).join(", ")); }
-      }
-    }
-    if (!any) lines.push("No activity on open tiles in the last 24h.");
-    const stale = KEYS.map((k) => [k, (s.players[k] || []).filter((p) => p.stale).length]).filter(([, n]) => n);
-    if (stale.length) lines.push(`_Not updated on WOM in 24h+: ${stale.map(([k, n]) => `${tname(k)} ${n}`).join(", ")}, so their recent work is hidden._`);
+    if (open.length) lines.push(`- Unclaimed (${open.length}): ${open.map((t) => t.name).join(", ")}`);
     lines.push(`Full board: <${location.origin + location.pathname.replace(/index\.html$/, "")}>`);
     return lines.join("\n").slice(0, 1990);
   }
@@ -780,65 +556,39 @@ tr.grp .ev-head { border: 0; padding: 0; }
     }
     label.textContent = ok ? "Copied, paste it in Discord" : "Copy failed, try again";
     btn.classList.toggle("done", ok);
-    setTimeout(() => { label.textContent = "Copy update for Discord"; btn.classList.remove("done"); }, 2500);
+    setTimeout(() => { label.textContent = "Copy results for Discord"; btn.classList.remove("done"); }, 2500);
   });
 
   // ---------------------------------------------------------------- data
 
+  // The final data ships with the page, so it loads once and never changes.
   async function getJSON(url) {
-    const res = await fetch(`${url}${url.includes("?") ? "&" : "?"}t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
+    const res = await fetch(url);
     if (!res.ok) throw new Error("HTTP " + res.status);
     return res.json();
   }
 
   const LINK_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
-  let docLinks = [];
-  function renderLinks() {
-    const nav = $("docs");
-    nav.replaceChildren(...docLinks.map((l) => el("a", { href: l.url, target: "_blank", rel: "noopener", html: LINK_ICON }, l.label)));
-    nav.hidden = !docLinks.length;
-  }
   async function loadLinks() {
-    const metaUrl = document.querySelector('meta[name="scout-links"]').content;
-    for (const url of LOCAL ? ["links.json"] : [metaUrl, "links.json"]) {
-      try {
-        const j = await getJSON(url);
-        // Team-only links are no longer shown, since the page is the same for everyone.
-        docLinks = ((j && j.links) || []).filter((l) => l && l.label && !l.team && /^https?:\/\//.test(l.url || ""));
-        renderLinks();
-        return;
-      } catch (e) {}
-    }
-  }
-
-  async function loadClaims() {
-    // GitHub copy first so an edit shows without a deploy; the deployed copy is the fallback.
-    for (const url of LOCAL ? ["claims.json"] : [CLAIMS_URL_META, "claims.json"]) {
-      try { const j = await getJSON(url); return (j && j.claims) || {}; } catch (e) {}
-    }
-    return claims;
+    try {
+      const j = await getJSON("links.json");
+      const links = ((j && j.links) || []).filter((l) => l && l.label && !l.team && /^https?:\/\//.test(l.url || ""));
+      $("docs").replaceChildren(...links.map((l) => el("a", { href: l.url, target: "_blank", rel: "noopener", html: LINK_ICON }, l.label)));
+      $("docs").hidden = !links.length;
+    } catch (e) {}
   }
 
   async function load() {
-    const [next, nextClaims] = await Promise.all([getJSON(DATA_URL).catch((e) => e), loadClaims()]);
-    const claimsChanged = JSON.stringify(nextClaims) !== JSON.stringify(claims);
-    claims = nextClaims;
-    if (next instanceof Error) {
-      if (!snap) { dataNote = `Couldn't load scout data (${next.message}). Retrying in 5 min.`; renderFresh(); }
-      return;
+    try {
+      const [s, c] = await Promise.all([getJSON("snapshot.json"), getJSON("claims.json")]);
+      snap = s; claims = (c && c.claims) || {};
+      render();
+    } catch (e) {
+      $("loadNote").textContent = `Couldn't load the results (${e.message}). Try reloading the page.`;
     }
-    if (next.version !== 2) {
-      if (!snap) { dataNote = "Data is still in the old format. The next refresh fixes it."; renderFresh(); }
-      return;
-    }
-    if (!snap || next.generatedAt !== snap.generatedAt || claimsChanged) { snap = next; render(); }
   }
-  render();
   load();
   loadLinks();
-  setInterval(load, 5 * 60 * 1000);
-  setInterval(loadLinks, 5 * 60 * 1000);
-  setInterval(renderFresh, 60000);
 })();
 </script>
 </body>

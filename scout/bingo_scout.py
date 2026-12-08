@@ -508,9 +508,10 @@ def scout_team(members: list[dict], now: datetime, recent: dict, longer: dict,
             for tid, metric, strength, g in hits["longer"]:
                 if tid != tile["id"]:
                     continue
-                if player not in now_players:
-                    ev.append({"player": player, "window": "longer", "strength": strength,
-                               "text": evidence_text(metric, g)})
+                # Every player gets whole-bingo evidence, so the final results page can
+                # show bingo totals even for players who also had gains in the last 24h.
+                ev.append({"player": player, "window": "longer", "strength": strength,
+                           "text": evidence_text(metric, g)})
                 long_players.add(player)
                 best_long = max(best_long, WEIGHT[strength])
             score_now += best_now
