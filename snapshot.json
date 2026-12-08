@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T02:40:35.000Z",
+ "generatedAt": "2026-12-08T02:50:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-07T02:40:35.000Z",
-   "end": "2026-12-08T02:40:35.000Z"
+   "start": "2026-12-07T02:50:32.000Z",
+   "end": "2026-12-08T02:50:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-08T02:40:35.000Z"
+   "end": "2026-12-08T02:50:32.000Z"
   }
  },
  "players": {
@@ -138,6 +138,32 @@
     "clogLonger": 1
    },
    {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-08T02:46:14.423Z",
+    "lastChangedAt": "2026-12-08T02:46:14.423Z",
+    "stale": false,
+    "recentXp": 260091,
+    "longerXp": 1968029,
+    "recentTop": [
+     "75 Crazy Archaeologist",
+     "1 Zalcano",
+     "172k xp magic",
+     "59k xp hitpoints",
+     "22k xp slayer"
+    ],
+    "longerTop": [
+     "85 Zalcano",
+     "75 Crazy Archaeologist",
+     "17 Wintertodt",
+     "16 Amoxliatl",
+     "394k xp agility",
+     "340k xp firemaking",
+     "243k xp thieving"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 4
+   },
+   {
     "name": "dr loads",
     "updatedAt": "2026-12-07T23:46:12.257Z",
     "lastChangedAt": "2026-12-07T23:46:12.257Z",
@@ -160,32 +186,6 @@
      "341k xp ranged"
     ],
     "clogRecent": 0,
-    "clogLonger": 4
-   },
-   {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-08T01:21:25.161Z",
-    "lastChangedAt": "2026-12-08T01:21:25.161Z",
-    "stale": false,
-    "recentXp": 234575,
-    "longerXp": 1942513,
-    "recentTop": [
-     "75 Crazy Archaeologist",
-     "1 Zalcano",
-     "156k xp magic",
-     "53k xp hitpoints",
-     "18k xp slayer"
-    ],
-    "longerTop": [
-     "85 Zalcano",
-     "75 Crazy Archaeologist",
-     "17 Wintertodt",
-     "16 Amoxliatl",
-     "394k xp agility",
-     "340k xp firemaking",
-     "243k xp thieving"
-    ],
-    "clogRecent": 2,
     "clogLonger": 4
    },
    {
@@ -489,6 +489,31 @@
     "clogLonger": 0
    },
    {
+    "name": "alpheta314",
+    "updatedAt": "2026-12-08T02:49:10.970Z",
+    "lastChangedAt": "2026-12-08T02:49:10.970Z",
+    "stale": false,
+    "recentXp": 431397,
+    "longerXp": 2218816,
+    "recentTop": [
+     "5 ToA expert",
+     "122k xp hitpoints",
+     "103k xp ranged",
+     "102k xp strength"
+    ],
+    "longerTop": [
+     "45 Amoxliatl",
+     "16 Moons chests",
+     "16 Phantom Muspah",
+     "15 ToA expert",
+     "578k xp strength",
+     "534k xp hitpoints",
+     "466k xp ranged"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 2
+   },
+   {
     "name": "air5wolf",
     "updatedAt": "2026-12-08T01:20:41.267Z",
     "lastChangedAt": "2026-12-08T01:20:41.267Z",
@@ -536,31 +561,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 1
-   },
-   {
-    "name": "alpheta314",
-    "updatedAt": "2026-12-07T13:24:50.514Z",
-    "lastChangedAt": "2026-12-07T08:55:24.172Z",
-    "stale": false,
-    "recentXp": 338840,
-    "longerXp": 2126259,
-    "recentTop": [
-     "4 ToA expert",
-     "96k xp hitpoints",
-     "82k xp ranged",
-     "80k xp strength"
-    ],
-    "longerTop": [
-     "45 Amoxliatl",
-     "16 Moons chests",
-     "16 Phantom Muspah",
-     "14 ToA expert",
-     "556k xp strength",
-     "509k xp hitpoints",
-     "445k xp ranged"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 2
    },
    {
     "name": "hoilmion",
@@ -932,7 +932,7 @@
    "metric": "agility",
    "totals": {
     "red": 1877201,
-    "green": 17753
+    "green": 17758
    }
   },
   {
@@ -1090,7 +1090,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "guess",
-       "text": "18k xp slayer"
+       "text": "22k xp slayer"
       },
       {
        "player": "Bubbasbeans",
@@ -1248,7 +1248,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "guess",
-       "text": "18k xp slayer"
+       "text": "22k xp slayer"
       },
       {
        "player": "Bubbasbeans",
@@ -1885,7 +1885,7 @@
    "metric": "thieving",
    "totals": {
     "red": 2032991,
-    "green": 213185
+    "green": 215453
    }
   },
   {
@@ -2169,7 +2169,7 @@
    "metric": "construction",
    "totals": {
     "red": 46418,
-    "green": 2064559
+    "green": 2064579
    }
   },
   {
@@ -2940,7 +2940,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "guess",
-       "text": "18k xp slayer"
+       "text": "22k xp slayer"
       },
       {
        "player": "Bubbasbeans",
@@ -3500,7 +3500,7 @@
        "player": "alpheta314",
        "window": "24h",
        "strength": "strong",
-       "text": "4 ToA expert"
+       "text": "5 ToA expert"
       },
       {
        "player": "bbycakes",
