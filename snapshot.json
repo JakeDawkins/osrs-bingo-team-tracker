@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T11:00:36.000Z",
+ "generatedAt": "2026-12-08T11:10:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -488,8 +488,8 @@
    },
    {
     "name": "Koala Juice",
-    "updatedAt": "2026-12-07T15:23:53.808Z",
-    "lastChangedAt": "2026-12-07T15:23:53.808Z",
+    "updatedAt": "2026-12-08T11:02:48.065Z",
+    "lastChangedAt": "2026-12-08T11:02:48.065Z",
     "stale": false,
     "recentXp": 559328,
     "longerXp": 1487175,
