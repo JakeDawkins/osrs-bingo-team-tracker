@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T01:20:34.000Z",
+ "generatedAt": "2026-12-08T01:30:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-07T01:20:34.000Z",
-   "end": "2026-12-08T01:20:34.000Z"
+   "start": "2026-12-07T01:30:30.000Z",
+   "end": "2026-12-08T01:30:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-08T01:20:34.000Z"
+   "end": "2026-12-08T01:30:30.000Z"
   }
  },
  "players": {
@@ -163,6 +163,32 @@
     "clogLonger": 4
    },
    {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-08T01:21:25.161Z",
+    "lastChangedAt": "2026-12-08T01:21:25.161Z",
+    "stale": false,
+    "recentXp": 234575,
+    "longerXp": 1942513,
+    "recentTop": [
+     "75 Crazy Archaeologist",
+     "1 Zalcano",
+     "156k xp magic",
+     "53k xp hitpoints",
+     "18k xp slayer"
+    ],
+    "longerTop": [
+     "85 Zalcano",
+     "75 Crazy Archaeologist",
+     "17 Wintertodt",
+     "16 Amoxliatl",
+     "394k xp agility",
+     "340k xp firemaking",
+     "243k xp thieving"
+    ],
+    "clogRecent": 2,
+    "clogLonger": 4
+   },
+   {
     "name": "IR0N RYAN",
     "updatedAt": "2026-12-07T21:57:13.334Z",
     "lastChangedAt": "2026-12-07T21:57:13.334Z",
@@ -261,32 +287,6 @@
      "285k xp thieving"
     ],
     "clogRecent": 0,
-    "clogLonger": 4
-   },
-   {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-07T13:26:24.112Z",
-    "lastChangedAt": "2026-12-07T06:39:36.293Z",
-    "stale": false,
-    "recentXp": 128642,
-    "longerXp": 1836580,
-    "recentTop": [
-     "75 Crazy Archaeologist",
-     "1 Zalcano",
-     "93k xp magic",
-     "28k xp hitpoints",
-     "5.8k xp woodcutting"
-    ],
-    "longerTop": [
-     "85 Zalcano",
-     "75 Crazy Archaeologist",
-     "17 Wintertodt",
-     "16 Amoxliatl",
-     "394k xp agility",
-     "340k xp firemaking",
-     "243k xp thieving"
-    ],
-    "clogRecent": 2,
     "clogLonger": 4
    },
    {
@@ -484,6 +484,31 @@
     "clogLonger": 6
    },
    {
+    "name": "air5wolf",
+    "updatedAt": "2026-12-08T01:20:41.267Z",
+    "lastChangedAt": "2026-12-08T01:20:41.267Z",
+    "stale": false,
+    "recentXp": 426116,
+    "longerXp": 679405,
+    "recentTop": [
+     "17 Spindel",
+     "114k xp attack",
+     "81k xp cooking",
+     "72k xp hitpoints"
+    ],
+    "longerTop": [
+     "17 Spindel",
+     "14 Moons chests",
+     "12 Tempoross",
+     "1 Skotizo",
+     "159k xp attack",
+     "109k xp hitpoints",
+     "93k xp fishing"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
     "name": "Siehre",
     "updatedAt": "2026-12-07T19:36:07.056Z",
     "lastChangedAt": "2026-12-07T19:36:07.056Z",
@@ -533,31 +558,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "air5wolf",
-    "updatedAt": "2026-12-07T23:05:45.602Z",
-    "lastChangedAt": "2026-12-07T23:05:45.602Z",
-    "stale": false,
-    "recentXp": 281628,
-    "longerXp": 534917,
-    "recentTop": [
-     "17 Spindel",
-     "81k xp cooking",
-     "65k xp attack",
-     "42k xp hitpoints"
-    ],
-    "longerTop": [
-     "17 Spindel",
-     "14 Moons chests",
-     "12 Tempoross",
-     "1 Skotizo",
-     "109k xp attack",
-     "93k xp fishing",
-     "90k xp strength"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
    },
    {
     "name": "hoilmion",
@@ -1047,9 +1047,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
-     "peopleLonger": 5,
-     "score": 1.57,
+     "peopleNow": 4,
+     "peopleLonger": 6,
+     "score": 2.03,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1084,6 +1084,12 @@
        "text": "200k xp combat, no boss KC"
       },
       {
+       "player": "prae rafras",
+       "window": "24h",
+       "strength": "guess",
+       "text": "18k xp slayer"
+      },
+      {
        "player": "Bubbasbeans",
        "window": "longer",
        "strength": "guess",
@@ -1114,7 +1120,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "29k xp slayer"
+       "text": "52k xp slayer"
       }
      ]
     }
@@ -1199,9 +1205,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
-     "peopleLonger": 5,
-     "score": 1.57,
+     "peopleNow": 4,
+     "peopleLonger": 6,
+     "score": 2.03,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1236,6 +1242,12 @@
        "text": "200k xp combat, no boss KC"
       },
       {
+       "player": "prae rafras",
+       "window": "24h",
+       "strength": "guess",
+       "text": "18k xp slayer"
+      },
+      {
        "player": "Bubbasbeans",
        "window": "longer",
        "strength": "guess",
@@ -1266,7 +1278,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "29k xp slayer"
+       "text": "52k xp slayer"
       }
      ]
     }
@@ -2885,9 +2897,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
-     "peopleLonger": 5,
-     "score": 1.57,
+     "peopleNow": 4,
+     "peopleLonger": 6,
+     "score": 2.03,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2922,6 +2934,12 @@
        "text": "200k xp combat, no boss KC"
       },
       {
+       "player": "prae rafras",
+       "window": "24h",
+       "strength": "guess",
+       "text": "18k xp slayer"
+      },
+      {
        "player": "Bubbasbeans",
        "window": "longer",
        "strength": "guess",
@@ -2952,7 +2970,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "29k xp slayer"
+       "text": "52k xp slayer"
       }
      ]
     }
