@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T03:40:31.000Z",
+ "generatedAt": "2026-12-08T03:50:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-07T03:40:31.000Z",
-   "end": "2026-12-08T03:40:31.000Z"
+   "start": "2026-12-07T03:50:34.000Z",
+   "end": "2026-12-08T03:50:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-08T03:40:31.000Z"
+   "end": "2026-12-08T03:50:34.000Z"
   }
  },
  "players": {
@@ -465,14 +465,14 @@
     "updatedAt": "2026-12-07T15:23:53.808Z",
     "lastChangedAt": "2026-12-07T15:23:53.808Z",
     "stale": false,
-    "recentXp": 468366,
+    "recentXp": 445717,
     "longerXp": 1487175,
     "recentTop": [
-     "42 Zulrah",
+     "34 Zulrah",
      "9 Royal Titans",
      "2 ToA",
-     "183k xp ranged",
-     "88k xp hitpoints",
+     "166k xp ranged",
+     "82k xp hitpoints",
      "78k xp woodcutting"
     ],
     "longerTop": [
@@ -513,31 +513,6 @@
     "clogLonger": 2
    },
    {
-    "name": "air5wolf",
-    "updatedAt": "2026-12-08T01:20:41.267Z",
-    "lastChangedAt": "2026-12-08T01:20:41.267Z",
-    "stale": false,
-    "recentXp": 426116,
-    "longerXp": 679405,
-    "recentTop": [
-     "17 Spindel",
-     "114k xp attack",
-     "81k xp cooking",
-     "72k xp hitpoints"
-    ],
-    "longerTop": [
-     "17 Spindel",
-     "14 Moons chests",
-     "12 Tempoross",
-     "1 Skotizo",
-     "159k xp attack",
-     "109k xp hitpoints",
-     "93k xp fishing"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
-   },
-   {
     "name": "Siehre",
     "updatedAt": "2026-12-07T19:36:07.056Z",
     "lastChangedAt": "2026-12-07T19:36:07.056Z",
@@ -557,6 +532,31 @@
      "386k xp woodcutting",
      "256k xp strength",
      "184k xp fishing"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
+    "name": "air5wolf",
+    "updatedAt": "2026-12-08T01:20:41.267Z",
+    "lastChangedAt": "2026-12-08T01:20:41.267Z",
+    "stale": false,
+    "recentXp": 225614,
+    "longerXp": 679405,
+    "recentTop": [
+     "17 Spindel",
+     "59k xp attack",
+     "47k xp hitpoints",
+     "43k xp ranged"
+    ],
+    "longerTop": [
+     "17 Spindel",
+     "14 Moons chests",
+     "12 Tempoross",
+     "1 Skotizo",
+     "159k xp attack",
+     "109k xp hitpoints",
+     "93k xp fishing"
     ],
     "clogRecent": 0,
     "clogLonger": 1
@@ -1116,7 +1116,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "52k xp slayer"
+       "text": "34k xp slayer"
       }
      ]
     }
@@ -1274,7 +1274,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "52k xp slayer"
+       "text": "34k xp slayer"
       }
      ]
     }
@@ -1762,7 +1762,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "partial",
-       "text": "42 Zulrah"
+       "text": "34 Zulrah"
       },
       {
        "player": "air5wolf",
@@ -2966,7 +2966,7 @@
        "player": "air5wolf",
        "window": "24h",
        "strength": "guess",
-       "text": "52k xp slayer"
+       "text": "34k xp slayer"
       }
      ]
     }
@@ -3289,7 +3289,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "strong",
-       "text": "42 Zulrah"
+       "text": "34 Zulrah"
       },
       {
        "player": "VitamineMe",
