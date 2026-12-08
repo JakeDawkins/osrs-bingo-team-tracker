@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T01:40:34.000Z",
+ "generatedAt": "2026-12-08T01:50:36.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-07T01:40:34.000Z",
-   "end": "2026-12-08T01:40:34.000Z"
+   "start": "2026-12-07T01:50:36.000Z",
+   "end": "2026-12-08T01:50:36.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-08T01:40:34.000Z"
+   "end": "2026-12-08T01:50:36.000Z"
   }
  },
  "players": {
@@ -431,32 +431,6 @@
   ],
   "green": [
    {
-    "name": "alpheta314",
-    "updatedAt": "2026-12-07T13:24:50.514Z",
-    "lastChangedAt": "2026-12-07T08:55:24.172Z",
-    "stale": false,
-    "recentXp": 670973,
-    "longerXp": 2126259,
-    "recentTop": [
-     "14 Moons chests",
-     "6 ToA expert",
-     "235k xp strength",
-     "184k xp hitpoints",
-     "128k xp ranged"
-    ],
-    "longerTop": [
-     "45 Amoxliatl",
-     "16 Moons chests",
-     "16 Phantom Muspah",
-     "14 ToA expert",
-     "556k xp strength",
-     "509k xp hitpoints",
-     "445k xp ranged"
-    ],
-    "clogRecent": 1,
-    "clogLonger": 2
-   },
-   {
     "name": "Koala Juice",
     "updatedAt": "2026-12-07T15:23:53.808Z",
     "lastChangedAt": "2026-12-07T15:23:53.808Z",
@@ -482,6 +456,33 @@
     ],
     "clogRecent": 0,
     "clogLonger": 6
+   },
+   {
+    "name": "J usti",
+    "updatedAt": "2026-12-08T01:42:06.846Z",
+    "lastChangedAt": "2026-12-08T01:42:06.846Z",
+    "stale": false,
+    "recentXp": 475010,
+    "longerXp": 2143886,
+    "recentTop": [
+     "49 Crazy Archaeologist",
+     "28 Zulrah",
+     "7 Corrupted Gauntlet",
+     "167k xp ranged",
+     "105k xp hitpoints",
+     "78k xp strength"
+    ],
+    "longerTop": [
+     "114 Zulrah",
+     "49 Crazy Archaeologist",
+     "35 Scurrius",
+     "31 Amoxliatl",
+     "549k xp ranged",
+     "298k xp hitpoints",
+     "232k xp construction"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "air5wolf",
@@ -533,44 +534,42 @@
     "clogLonger": 1
    },
    {
-    "name": "J usti",
-    "updatedAt": "2026-12-07T19:44:06.491Z",
-    "lastChangedAt": "2026-12-07T19:44:06.491Z",
+    "name": "alpheta314",
+    "updatedAt": "2026-12-07T13:24:50.514Z",
+    "lastChangedAt": "2026-12-07T08:55:24.172Z",
     "stale": false,
-    "recentXp": 378068,
-    "longerXp": 2046944,
+    "recentXp": 338840,
+    "longerXp": 2126259,
     "recentTop": [
-     "49 Crazy Archaeologist",
-     "28 Zulrah",
-     "7 Corrupted Gauntlet",
-     "103k xp hitpoints",
-     "78k xp strength",
-     "77k xp ranged"
+     "4 ToA expert",
+     "96k xp hitpoints",
+     "82k xp ranged",
+     "80k xp strength"
     ],
     "longerTop": [
-     "114 Zulrah",
-     "49 Crazy Archaeologist",
-     "35 Scurrius",
-     "31 Amoxliatl",
-     "458k xp ranged",
-     "296k xp hitpoints",
-     "232k xp construction"
+     "45 Amoxliatl",
+     "16 Moons chests",
+     "16 Phantom Muspah",
+     "14 ToA expert",
+     "556k xp strength",
+     "509k xp hitpoints",
+     "445k xp ranged"
     ],
     "clogRecent": 0,
-    "clogLonger": 0
+    "clogLonger": 2
    },
    {
     "name": "hoilmion",
     "updatedAt": "2026-12-08T01:36:44.663Z",
     "lastChangedAt": "2026-12-08T01:36:44.663Z",
     "stale": false,
-    "recentXp": 357731,
+    "recentXp": 207087,
     "longerXp": 950111,
     "recentTop": [
-     "16 Moons chests",
-     "188k xp woodcutting",
-     "78k xp strength",
-     "39k xp hitpoints"
+     "9 Moons chests",
+     "110k xp woodcutting",
+     "45k xp strength",
+     "22k xp hitpoints"
     ],
     "longerTop": [
      "46 Moons chests",
@@ -686,18 +685,18 @@
    },
    {
     "name": "oDapperDano",
-    "updatedAt": "2026-12-08T00:21:18.158Z",
-    "lastChangedAt": "2026-12-08T00:21:18.158Z",
+    "updatedAt": "2026-12-08T01:47:04.060Z",
+    "lastChangedAt": "2026-12-08T01:47:04.060Z",
     "stale": false,
-    "recentXp": 95297,
-    "longerXp": 1202939,
+    "recentXp": 118184,
+    "longerXp": 1225826,
     "recentTop": [
      "8 Royal Titans",
      "4 Crazy Archaeologist",
      "2 Barrows chests",
      "26k xp fishing",
      "24k xp woodcutting",
-     "13k xp strength"
+     "17k xp strength"
     ],
     "longerTop": [
      "62 Tempoross",
@@ -929,7 +928,7 @@
    "metric": "agility",
    "totals": {
     "red": 1865958,
-    "green": 3607
+    "green": 17753
    }
   },
   {
@@ -2277,7 +2276,7 @@
        "player": "hoilmion",
        "window": "24h",
        "strength": "guess",
-       "text": "188k xp woodcutting"
+       "text": "110k xp woodcutting"
       },
       {
        "player": "Koala Juice",
@@ -2806,29 +2805,29 @@
      ]
     },
     "green": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 12,
-     "score": 5.6,
+     "score": 4.6,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
       {
-       "player": "alpheta314",
-       "window": "24h",
-       "strength": "strong",
-       "text": "14 Moons chests"
-      },
-      {
        "player": "hoilmion",
        "window": "24h",
        "strength": "strong",
-       "text": "16 Moons chests"
+       "text": "9 Moons chests"
       },
       {
        "player": "air5wolf",
        "window": "longer",
        "strength": "strong",
        "text": "14 Moons chests"
+      },
+      {
+       "player": "alpheta314",
+       "window": "longer",
+       "strength": "strong",
+       "text": "16 Moons chests"
       },
       {
        "player": "bbycakes",
@@ -3497,7 +3496,7 @@
        "player": "alpheta314",
        "window": "24h",
        "strength": "strong",
-       "text": "6 ToA expert"
+       "text": "4 ToA expert"
       },
       {
        "player": "bbycakes",
