@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T01:50:36.000Z",
+ "generatedAt": "2026-12-08T02:00:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-07T01:50:36.000Z",
-   "end": "2026-12-08T01:50:36.000Z"
+   "start": "2026-12-07T02:00:32.000Z",
+   "end": "2026-12-08T02:00:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-08T01:50:36.000Z"
+   "end": "2026-12-08T02:00:32.000Z"
   }
  },
  "players": {
@@ -340,6 +340,31 @@
     "clogLonger": 2
    },
    {
+    "name": "Reinagayde",
+    "updatedAt": "2026-12-08T01:56:09.508Z",
+    "lastChangedAt": "2026-12-08T01:56:09.508Z",
+    "stale": false,
+    "recentXp": 55757,
+    "longerXp": 1026400,
+    "recentTop": [
+     "15 Amoxliatl",
+     "35k xp strength",
+     "12k xp hitpoints",
+     "3.5k xp crafting"
+    ],
+    "longerTop": [
+     "78 Giant Mole",
+     "40 Amoxliatl",
+     "12 Wintertodt",
+     "8 Moons chests",
+     "309k xp hunter",
+     "271k xp strength",
+     "216k xp firemaking"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 1
+   },
+   {
     "name": "Bird Baff",
     "updatedAt": "2026-12-07T13:26:13.228Z",
     "lastChangedAt": "2026-12-07T13:26:13.228Z",
@@ -395,26 +420,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 0
-   },
-   {
-    "name": "Reinagayde",
-    "updatedAt": "2026-12-07T13:25:50.043Z",
-    "lastChangedAt": "2026-12-06T22:33:56.919Z",
-    "stale": false,
-    "recentXp": 0,
-    "longerXp": 970643,
-    "recentTop": [],
-    "longerTop": [
-     "78 Giant Mole",
-     "25 Amoxliatl",
-     "12 Wintertodt",
-     "8 Moons chests",
-     "309k xp hunter",
-     "236k xp strength",
-     "216k xp firemaking"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 1
    },
    {
     "name": "Menasos",
@@ -609,32 +614,6 @@
     "clogLonger": 4
    },
    {
-    "name": "i like plant",
-    "updatedAt": "2026-12-07T22:56:58.255Z",
-    "lastChangedAt": "2026-12-07T22:56:58.255Z",
-    "stale": false,
-    "recentXp": 184403,
-    "longerXp": 1149947,
-    "recentTop": [
-     "17 Corrupted Gauntlet",
-     "10 Duke Sucellus",
-     "50k xp hitpoints",
-     "49k xp ranged",
-     "37k xp magic"
-    ],
-    "longerTop": [
-     "54 Corrupted Gauntlet",
-     "33 Amoxliatl",
-     "15 Duke Sucellus",
-     "9 Phantom Muspah",
-     "233k xp ranged",
-     "192k xp hitpoints",
-     "166k xp farming"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 0
-   },
-   {
     "name": "VitamineMe",
     "updatedAt": "2026-12-07T21:06:33.627Z",
     "lastChangedAt": "2026-12-07T21:06:33.627Z",
@@ -709,6 +688,32 @@
     ],
     "clogRecent": 2,
     "clogLonger": 2
+   },
+   {
+    "name": "i like plant",
+    "updatedAt": "2026-12-07T22:56:58.255Z",
+    "lastChangedAt": "2026-12-07T22:56:58.255Z",
+    "stale": false,
+    "recentXp": 98459,
+    "longerXp": 1149947,
+    "recentTop": [
+     "10 Duke Sucellus",
+     "7 Corrupted Gauntlet",
+     "26k xp hitpoints",
+     "19k xp ranged",
+     "18k xp strength"
+    ],
+    "longerTop": [
+     "54 Corrupted Gauntlet",
+     "33 Amoxliatl",
+     "15 Duke Sucellus",
+     "9 Phantom Muspah",
+     "233k xp ranged",
+     "192k xp hitpoints",
+     "166k xp farming"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 0
    },
    {
     "name": "PuruFS",
@@ -1893,12 +1898,18 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
+     "peopleNow": 1,
      "peopleLonger": 3,
-     "score": 0.9,
+     "score": 1.9,
      "guessOnly": false,
-     "activity": "earlier",
+     "activity": "active",
      "evidence": [
+      {
+       "player": "Reinagayde",
+       "window": "24h",
+       "strength": "tracked",
+       "text": "15 Amoxliatl"
+      },
       {
        "player": "Bird Baff",
        "window": "longer",
@@ -1910,12 +1921,6 @@
        "window": "longer",
        "strength": "tracked",
        "text": "16 Amoxliatl"
-      },
-      {
-       "player": "Reinagayde",
-       "window": "longer",
-       "strength": "tracked",
-       "text": "25 Amoxliatl"
       }
      ]
     },
@@ -1987,7 +1992,7 @@
    "unit": "kc",
    "metric": "amoxliatl",
    "totals": {
-    "red": 49,
+    "red": 64,
     "green": 209
    }
   },
@@ -3108,7 +3113,7 @@
    "unit": "xp",
    "metric": "smithing",
    "totals": {
-    "red": 1642791,
+    "red": 1646291,
     "green": 1587375
    }
   },
@@ -3158,7 +3163,7 @@
        "player": "i like plant",
        "window": "24h",
        "strength": "strong",
-       "text": "17 Corrupted Gauntlet"
+       "text": "7 Corrupted Gauntlet"
       },
       {
        "player": "J usti",
@@ -3723,7 +3728,7 @@
    "unit": "xp",
    "metric": "crafting",
    "totals": {
-    "red": 80418,
+    "red": 83918,
     "green": 2112971
    }
   },
