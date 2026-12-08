@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T01:30:30.000Z",
+ "generatedAt": "2026-12-08T01:40:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-07T01:30:30.000Z",
-   "end": "2026-12-08T01:30:30.000Z"
+   "start": "2026-12-07T01:40:34.000Z",
+   "end": "2026-12-08T01:40:34.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-08T01:30:30.000Z"
+   "end": "2026-12-08T01:40:34.000Z"
   }
  },
  "players": {
@@ -561,23 +561,23 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-07T23:52:10.879Z",
-    "lastChangedAt": "2026-12-07T07:56:08.317Z",
+    "updatedAt": "2026-12-08T01:36:44.663Z",
+    "lastChangedAt": "2026-12-08T01:36:44.663Z",
     "stale": false,
-    "recentXp": 265052,
-    "longerXp": 857432,
+    "recentXp": 357731,
+    "longerXp": 950111,
     "recentTop": [
-     "7 Moons chests",
+     "16 Moons chests",
      "188k xp woodcutting",
-     "34k xp strength",
-     "17k xp hitpoints"
+     "78k xp strength",
+     "39k xp hitpoints"
     ],
     "longerTop": [
-     "37 Moons chests",
+     "46 Moons chests",
      "35 Tempoross",
      "5 GotR games",
-     "225k xp fishing",
-     "209k xp strength",
+     "254k xp strength",
+     "226k xp fishing",
      "188k xp woodcutting"
     ],
     "clogRecent": 0,
@@ -2822,7 +2822,7 @@
        "player": "hoilmion",
        "window": "24h",
        "strength": "strong",
-       "text": "7 Moons chests"
+       "text": "16 Moons chests"
       },
       {
        "player": "air5wolf",
