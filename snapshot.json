@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T02:00:32.000Z",
+ "generatedAt": "2026-12-08T02:10:30.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-07T02:00:32.000Z",
-   "end": "2026-12-08T02:00:32.000Z"
+   "start": "2026-12-07T02:10:30.000Z",
+   "end": "2026-12-08T02:10:30.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-08T02:00:32.000Z"
+   "end": "2026-12-08T02:10:30.000Z"
   }
  },
  "players": {
@@ -215,18 +215,18 @@
    },
    {
     "name": "surelythiskc",
-    "updatedAt": "2026-12-08T00:24:15.206Z",
-    "lastChangedAt": "2026-12-08T00:24:15.206Z",
+    "updatedAt": "2026-12-08T02:00:57.690Z",
+    "lastChangedAt": "2026-12-08T02:00:57.690Z",
     "stale": false,
-    "recentXp": 153661,
-    "longerXp": 2615062,
+    "recentXp": 208191,
+    "longerXp": 2669592,
     "recentTop": [
      "60 Crazy Archaeologist",
      "38 Chaos Fanatic",
      "15 Scorpia",
+     "71k xp woodcutting",
      "43k xp hitpoints",
-     "39k xp ranged",
-     "33k xp magic"
+     "39k xp ranged"
     ],
     "longerTop": [
      "60 Crazy Archaeologist",
@@ -319,13 +319,12 @@
     "updatedAt": "2026-12-07T23:42:45.705Z",
     "lastChangedAt": "2026-12-07T23:42:45.705Z",
     "stale": false,
-    "recentXp": 92916,
+    "recentXp": 65674,
     "longerXp": 1582736,
     "recentTop": [
-     "1 Hespori",
      "62k xp woodcutting",
-     "29k xp farming",
-     "876 xp defence"
+     "3.3k xp farming",
+     "194 xp magic"
     ],
     "longerTop": [
      "45 Wintertodt",
@@ -440,14 +439,14 @@
     "updatedAt": "2026-12-07T15:23:53.808Z",
     "lastChangedAt": "2026-12-07T15:23:53.808Z",
     "stale": false,
-    "recentXp": 559328,
+    "recentXp": 485358,
     "longerXp": 1487175,
     "recentTop": [
-     "52 Zulrah",
+     "48 Zulrah",
      "9 Royal Titans",
-     "3 ToA",
-     "231k xp ranged",
-     "111k xp hitpoints",
+     "2 ToA",
+     "196k xp ranged",
+     "92k xp hitpoints",
      "78k xp woodcutting"
     ],
     "longerTop": [
@@ -1770,7 +1769,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "partial",
-       "text": "52 Zulrah"
+       "text": "48 Zulrah"
       },
       {
        "player": "air5wolf",
@@ -2242,7 +2241,7 @@
        "player": "surelythiskc",
        "window": "24h",
        "strength": "guess",
-       "text": "16k xp woodcutting"
+       "text": "71k xp woodcutting"
       },
       {
        "player": "Bubbasbeans",
@@ -2658,18 +2657,12 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 1,
      "peopleLonger": 8,
-     "score": 4.4,
+     "score": 3.4,
      "guessOnly": false,
      "activity": "active",
      "evidence": [
-      {
-       "player": "Girt",
-       "window": "24h",
-       "strength": "tracked",
-       "text": "29k xp farming"
-      },
       {
        "player": "Mobbiinn",
        "window": "24h",
@@ -2693,6 +2686,12 @@
        "window": "longer",
        "strength": "tracked",
        "text": "845k xp farming"
+      },
+      {
+       "player": "Girt",
+       "window": "longer",
+       "strength": "tracked",
+       "text": "450k xp farming"
       },
       {
        "player": "IR0N RYAN",
@@ -3297,7 +3296,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "strong",
-       "text": "52 Zulrah"
+       "text": "48 Zulrah"
       },
       {
        "player": "VitamineMe",
@@ -3513,7 +3512,7 @@
        "player": "Koala Juice",
        "window": "24h",
        "strength": "strong",
-       "text": "3 ToA"
+       "text": "2 ToA"
       }
      ]
     }
