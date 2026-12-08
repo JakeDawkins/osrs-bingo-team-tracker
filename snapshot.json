@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T01:00:40.000Z",
+ "generatedAt": "2026-12-08T01:10:35.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-07T01:00:40.000Z",
-   "end": "2026-12-08T01:00:40.000Z"
+   "start": "2026-12-07T01:10:35.000Z",
+   "end": "2026-12-08T01:10:35.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-08T01:00:40.000Z"
+   "end": "2026-12-08T01:10:35.000Z"
   }
  },
  "players": {
