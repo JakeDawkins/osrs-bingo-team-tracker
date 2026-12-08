@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-07T23:50:34.000Z",
+ "generatedAt": "2026-12-08T00:10:32.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-06T23:50:34.000Z",
-   "end": "2026-12-07T23:50:34.000Z"
+   "start": "2026-12-07T00:10:32.000Z",
+   "end": "2026-12-08T00:10:32.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-07T23:50:34.000Z"
+   "end": "2026-12-08T00:10:32.000Z"
   }
  },
  "players": {
@@ -268,6 +268,31 @@
     "clogLonger": 2
    },
    {
+    "name": "ImChill",
+    "updatedAt": "2026-12-08T00:05:30.819Z",
+    "lastChangedAt": "2026-12-08T00:05:30.819Z",
+    "stale": false,
+    "recentXp": 152654,
+    "longerXp": 886178,
+    "recentTop": [
+     "1 ToA",
+     "74k xp woodcutting",
+     "32k xp ranged",
+     "18k xp attack"
+    ],
+    "longerTop": [
+     "51 Giant Mole",
+     "19 Scurrius",
+     "19 Royal Titans",
+     "13 Barrows chests",
+     "193k xp smithing",
+     "150k xp ranged",
+     "117k xp hitpoints"
+    ],
+    "clogRecent": 0,
+    "clogLonger": 3
+   },
+   {
     "name": "kendarthe0rc",
     "updatedAt": "2026-12-07T16:32:56.369Z",
     "lastChangedAt": "2026-12-07T16:32:56.369Z",
@@ -315,30 +340,6 @@
     ],
     "clogRecent": 0,
     "clogLonger": 2
-   },
-   {
-    "name": "ImChill",
-    "updatedAt": "2026-12-07T21:50:42.103Z",
-    "lastChangedAt": "2026-12-07T21:50:42.103Z",
-    "stale": false,
-    "recentXp": 81758,
-    "longerXp": 815282,
-    "recentTop": [
-     "74k xp woodcutting",
-     "3.4k xp firemaking",
-     "2.8k xp construction"
-    ],
-    "longerTop": [
-     "51 Giant Mole",
-     "19 Scurrius",
-     "19 Royal Titans",
-     "13 Barrows chests",
-     "193k xp smithing",
-     "119k xp ranged",
-     "99k xp hitpoints"
-    ],
-    "clogRecent": 0,
-    "clogLonger": 3
    },
    {
     "name": "Bird Baff",
@@ -642,7 +643,7 @@
    },
    {
     "name": "hoilmion",
-    "updatedAt": "2026-12-07T13:24:59.985Z",
+    "updatedAt": "2026-12-07T23:52:10.879Z",
     "lastChangedAt": "2026-12-07T07:56:08.317Z",
     "stale": false,
     "recentXp": 265052,
@@ -945,7 +946,7 @@
    "unit": "xp",
    "metric": "agility",
    "totals": {
-    "red": 1858227,
+    "red": 1858236,
     "green": 3607
    }
   },
@@ -1064,9 +1065,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 4,
      "peopleLonger": 5,
-     "score": 1.57,
+     "score": 1.92,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1081,6 +1082,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "633k xp combat, no boss KC"
+      },
+      {
+       "player": "ImChill",
+       "window": "24h",
+       "strength": "guess",
+       "text": "70k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -1210,9 +1217,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 4,
      "peopleLonger": 5,
-     "score": 1.57,
+     "score": 1.92,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -1227,6 +1234,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "633k xp combat, no boss KC"
+      },
+      {
+       "player": "ImChill",
+       "window": "24h",
+       "strength": "guess",
+       "text": "70k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -2146,7 +2159,7 @@
    "unit": "xp",
    "metric": "construction",
    "totals": {
-    "red": 46388,
+    "red": 46418,
     "green": 2064559
    }
   },
@@ -2878,9 +2891,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 3,
+     "peopleNow": 4,
      "peopleLonger": 5,
-     "score": 1.57,
+     "score": 1.92,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -2895,6 +2908,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "633k xp combat, no boss KC"
+      },
+      {
+       "player": "ImChill",
+       "window": "24h",
+       "strength": "guess",
+       "text": "70k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
@@ -3435,12 +3454,19 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 0,
-     "peopleLonger": 0,
-     "score": 0.0,
+     "peopleNow": 1,
+     "peopleLonger": 1,
+     "score": 1.3,
      "guessOnly": false,
-     "activity": "quiet",
-     "evidence": []
+     "activity": "active",
+     "evidence": [
+      {
+       "player": "ImChill",
+       "window": "24h",
+       "strength": "strong",
+       "text": "1 ToA"
+      }
+     ]
     },
     "green": {
      "peopleNow": 3,
@@ -3693,9 +3719,9 @@
    "trackable": true,
    "teams": {
     "red": {
-     "peopleNow": 2,
+     "peopleNow": 3,
      "peopleLonger": 6,
-     "score": 1.33,
+     "score": 1.68,
      "guessOnly": true,
      "activity": "possible",
      "evidence": [
@@ -3704,6 +3730,12 @@
        "window": "24h",
        "strength": "guess",
        "text": "633k xp combat, no boss KC"
+      },
+      {
+       "player": "ImChill",
+       "window": "24h",
+       "strength": "guess",
+       "text": "70k xp combat, no boss KC"
       },
       {
        "player": "IR0N RYAN",
