@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T09:00:33.000Z",
+ "generatedAt": "2026-12-08T09:10:34.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -40,8 +40,8 @@
   "red": [
    {
     "name": "DiscoSnail",
-    "updatedAt": "2026-12-07T23:09:57.621Z",
-    "lastChangedAt": "2026-12-07T23:09:57.621Z",
+    "updatedAt": "2026-12-08T09:08:12.890Z",
+    "lastChangedAt": "2026-12-08T09:08:12.890Z",
     "stale": false,
     "recentXp": 862182,
     "longerXp": 2823214,
