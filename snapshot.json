@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-08T00:30:33.000Z",
+ "generatedAt": "2026-12-08T00:40:33.000Z",
  "competition": {
   "id": 168538,
   "title": "RNG Rejects First Bingo!",
@@ -27,13 +27,13 @@
  "windows": {
   "recent": {
    "label": "Last 24 hours",
-   "start": "2026-12-07T00:30:33.000Z",
-   "end": "2026-12-08T00:30:33.000Z"
+   "start": "2026-12-07T00:40:33.000Z",
+   "end": "2026-12-08T00:40:33.000Z"
   },
   "longer": {
    "label": "Since bingo start",
    "start": "2026-12-06T05:00:00.000Z",
-   "end": "2026-12-08T00:30:33.000Z"
+   "end": "2026-12-08T00:40:33.000Z"
   }
  },
  "players": {
@@ -217,32 +217,6 @@
     "clogLonger": 0
    },
    {
-    "name": "prae rafras",
-    "updatedAt": "2026-12-07T13:26:24.112Z",
-    "lastChangedAt": "2026-12-07T06:39:36.293Z",
-    "stale": false,
-    "recentXp": 197252,
-    "longerXp": 1836580,
-    "recentTop": [
-     "75 Crazy Archaeologist",
-     "47 Zalcano",
-     "93k xp magic",
-     "53k xp mining",
-     "28k xp hitpoints"
-    ],
-    "longerTop": [
-     "85 Zalcano",
-     "75 Crazy Archaeologist",
-     "17 Wintertodt",
-     "16 Amoxliatl",
-     "394k xp agility",
-     "340k xp firemaking",
-     "243k xp thieving"
-    ],
-    "clogRecent": 2,
-    "clogLonger": 4
-   },
-   {
     "name": "Girt",
     "updatedAt": "2026-12-07T23:42:45.705Z",
     "lastChangedAt": "2026-12-07T23:42:45.705Z",
@@ -314,6 +288,32 @@
      "285k xp thieving"
     ],
     "clogRecent": 0,
+    "clogLonger": 4
+   },
+   {
+    "name": "prae rafras",
+    "updatedAt": "2026-12-07T13:26:24.112Z",
+    "lastChangedAt": "2026-12-07T06:39:36.293Z",
+    "stale": false,
+    "recentXp": 128642,
+    "longerXp": 1836580,
+    "recentTop": [
+     "75 Crazy Archaeologist",
+     "1 Zalcano",
+     "93k xp magic",
+     "28k xp hitpoints",
+     "5.8k xp woodcutting"
+    ],
+    "longerTop": [
+     "85 Zalcano",
+     "75 Crazy Archaeologist",
+     "17 Wintertodt",
+     "16 Amoxliatl",
+     "394k xp agility",
+     "340k xp firemaking",
+     "243k xp thieving"
+    ],
+    "clogRecent": 2,
     "clogLonger": 4
    },
    {
@@ -1577,7 +1577,7 @@
        "player": "prae rafras",
        "window": "24h",
        "strength": "strong",
-       "text": "47 Zalcano"
+       "text": "1 Zalcano"
       },
       {
        "player": "surelythiskc",
